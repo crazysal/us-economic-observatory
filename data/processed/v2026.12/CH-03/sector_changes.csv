@@ -1,0 +1,12 @@
+series_id,concept,nov_2026_thousand,yoy_change_thousand,change_since_nov_2022_thousand,yoy_pct
+USEHS,"All Employees, Private Education and Health Services",28071.0,482.0,3342.0,1.747
+USPBS,"All Employees, Professional and Business Services",22588.0,197.0,-204.0,0.880
+USCONS,"All Employees, Construction",8372.0,93.0,509.0,1.123
+USTPU,"All Employees, Trade, Transportation, and Utilities",28769.0,120.0,6.0,0.419
+MANEMP,"All Employees, Manufacturing",12697.0,104.0,-199.0,0.826
+USFIRE,"All Employees, Financial Activities",9082.0,-103.0,-54.0,-1.121
+USINFO,"All Employees, Information",2739.0,-109.0,-376.0,-3.827
+USLAH,"All Employees, Leisure and Hospitality",16922.0,-14.0,739.0,-0.083
+USMINE,"All Employees, Mining and Logging",607.0,2.0,-17.0,0.331
+USGOVT,"All Employees, Government",23317.0,-42.0,938.0,-0.180
+residual,Other services + rounding/independent seasonal adjustment,,30.0,,

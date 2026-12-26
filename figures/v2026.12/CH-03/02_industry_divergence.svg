@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="805" viewBox="0 0 1000 805">
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="26.0" y="38.0" fill="#172b3a" font-size="25" font-weight="bold" text-anchor="start">Industry divergence: where payrolls went</text>
+<text x="26.0" y="62.0" fill="#172b3a" font-size="15" font-weight="normal" text-anchor="start">November 2026 vs November 2025; multi-year industry levels • U.S. CES, SA</text>
+<text x="26.0" y="90.0" fill="#172b3a" font-size="17" font-weight="bold" text-anchor="start">Contribution to net payroll change (thousand jobs)</text>
+<text x="304.0" y="108.0" fill="#172b3a" font-size="12" font-weight="normal" text-anchor="start">thousands of jobs</text>
+<line x1="464.7" x2="464.7" y1="111.0" y2="321.0" stroke="#8495a1" stroke-width="1.3"/>
+<line x1="306.8" x2="306.8" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="306.8" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">-200</text>
+<line x1="464.7" x2="464.7" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="464.7" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">0</text>
+<line x1="622.7" x2="622.7" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="622.7" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">200</text>
+<line x1="780.6" x2="780.6" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="780.6" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">400</text>
+<text x="26.0" y="124.5" fill="#172b3a" font-size="13" font-weight="normal" text-anchor="start">Private education &amp; health</text>
+<rect x="464.7" y="114.4" width="380.6" height="12.2" fill="#137C80"/>
+<text x="851.3" y="124.5" fill="#137C80" font-size="12" font-weight="bold" text-anchor="start">+482k</text>
+<text x="26.0" y="143.6" fill="#172b3a" font-size="13" font-weight="normal" text-anchor="start">Professional &amp; business</text>
+<rect x="464.7" y="133.5" width="155.6" height="12.2" fill="#137C80"/>
+<text x="626.3" y="143.6" fill="#137C80" font-size="12" font-weight="bold" text-anchor="start">+197k</text>
+<text x="26.0" y="162.7" fill="#172b3a" font-size="13" font-weight="normal" text-anchor="start">Trade, transport &amp; utilities</text>
+<rect x="464.7" y="152.6" width="94.8" height="12.2" fill="#137C80"/>
+<text x="565.5" y="162.7" fill="#137C80" font-size="12" font-weight="bold" text-anchor="start">+120k</text>
+<text x="26.0" y="181.8" fill="#172b3a" font-size="13" font-weight="normal" text-anchor="start">Manufacturing</text>
+<rect x="464.7" y="171.7" width="82.1" height="12.2" fill="#137C80"/>
+<text x="552.9" y="181.8" fill="#137C80" font-size="12" font-weight="bold" text-anchor="start">+104k</text>
+<text x="26.0" y="200.9" fill="#172b3a" font-size="13" font-weight="normal" text-anchor="start">Construction</text>
+<rect x="464.7" y="190.8" width="73.4" height="12.2" fill="#137C80"/>
+<text x="544.2" y="200.9" fill="#137C80" font-size="12" font-weight="bold" text-anchor="start">+93k</text>
+<text x="26.0" y="220.0" fill="#172b3a" font-size="13" font-weight="normal" text-anchor="start">Other services / residual</text>
+<rect x="464.7" y="209.9" width="23.7" height="12.2" fill="#137C80"/>
+<text x="494.4" y="220.0" fill="#137C80" font-size="12" font-weight="bold" text-anchor="start">+30k</text>
+<text x="26.0" y="239.1" fill="#172b3a" font-size="13" font-weight="normal" text-anchor="start">Mining &amp; logging</text>
+<rect x="464.7" y="229.0" width="1.6" height="12.2" fill="#137C80"/>
+<text x="472.3" y="239.1" fill="#137C80" font-size="12" font-weight="bold" text-anchor="start">+2k</text>
+<text x="26.0" y="258.2" fill="#172b3a" font-size="13" font-weight="normal" text-anchor="start">Leisure &amp; hospitality</text>
+<rect x="453.7" y="248.1" width="11.1" height="12.2" fill="#C26727"/>
+<text x="447.7" y="258.2" fill="#C26727" font-size="12" font-weight="bold" text-anchor="end">-14k</text>
+<text x="26.0" y="277.3" fill="#172b3a" font-size="13" font-weight="normal" text-anchor="start">Government</text>
+<rect x="431.6" y="267.2" width="33.2" height="12.2" fill="#C26727"/>
+<text x="425.6" y="277.3" fill="#C26727" font-size="12" font-weight="bold" text-anchor="end">-42k</text>
+<text x="26.0" y="296.4" fill="#172b3a" font-size="13" font-weight="normal" text-anchor="start">Financial activities</text>
+<rect x="383.4" y="286.3" width="81.3" height="12.2" fill="#C26727"/>
+<text x="377.4" y="296.4" fill="#C26727" font-size="12" font-weight="bold" text-anchor="end">-103k</text>
+<text x="26.0" y="315.5" fill="#172b3a" font-size="13" font-weight="normal" text-anchor="start">Information</text>
+<rect x="378.7" y="305.3" width="86.1" height="12.2" fill="#C26727"/>
+<text x="372.7" y="315.5" fill="#C26727" font-size="12" font-weight="bold" text-anchor="end">-109k</text>
+<text x="26.0" y="380.0" fill="#172b3a" font-size="17" font-weight="bold" text-anchor="start">Selected industry payrolls (November 2019 = 100)</text>
+<text x="75.0" y="398.0" fill="#172b3a" font-size="12" font-weight="normal" text-anchor="start">index</text>
+<line x1="75.0" x2="720.0" y1="611.0" y2="611.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="615.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">80</text>
+<line x1="75.0" x2="720.0" y1="558.5" y2="558.5" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="562.5" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">90</text>
+<line x1="75.0" x2="720.0" y1="506.0" y2="506.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="510.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">100</text>
+<line x1="75.0" x2="720.0" y1="453.5" y2="453.5" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="457.5" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">110</text>
+<line x1="75.0" x2="720.0" y1="401.0" y2="401.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="405.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">120</text>
+<line x1="75.0" x2="75.0" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="75.0" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2019</text>
+<line x1="157.3" x2="157.3" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="157.3" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2020</text>
+<line x1="239.7" x2="239.7" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="239.7" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2021</text>
+<line x1="322.0" x2="322.0" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="322.0" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2022</text>
+<line x1="404.4" x2="404.4" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="404.4" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2023</text>
+<line x1="486.7" x2="486.7" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="486.7" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2024</text>
+<line x1="569.0" x2="569.0" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="569.0" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2025</text>
+<line x1="651.4" x2="651.4" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="651.4" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2026</text>
+<polyline points="75.00,513.82 81.86,513.64 88.72,512.55 95.59,513.10 102.45,510.91 109.31,507.82 116.17,509.46 123.03,509.64 129.89,508.55 136.76,508.00 143.62,506.00 150.48,504.91 157.34,503.09 164.20,501.45 171.06,502.91 177.93,550.04 184.79,556.23 191.65,553.86 198.51,553.86 205.37,550.58 212.23,540.58 219.10,542.58 225.96,540.39 232.82,537.48 239.68,531.11 246.54,528.02 253.40,526.93 260.27,522.20 267.13,518.56 273.99,517.10 280.85,506.73 287.71,502.72 294.57,500.18 301.44,496.36 308.30,492.90 315.16,491.08 322.02,487.98 328.88,486.89 335.74,481.80 342.61,478.89 349.47,474.70 356.33,471.24 363.19,467.97 370.05,467.42 376.91,467.79 383.78,466.88 390.64,464.15 397.50,468.33 404.36,473.97 411.22,476.34 418.09,476.16 424.95,477.25 431.81,478.89 438.67,481.25 445.53,484.89 452.39,488.53 459.26,489.62 466.12,493.99 472.98,491.99 479.84,491.81 486.70,491.81 493.56,492.72 500.43,493.99 507.29,495.99 514.15,497.81 521.01,497.81 527.87,500.18 534.73,501.63 541.60,502.72 548.46,505.64 555.32,506.00 562.18,504.18 569.04,507.46 575.90,507.64 582.77,509.28 589.63,509.64 596.49,509.82 603.35,510.00 610.21,510.37 617.07,510.55 623.94,510.73 630.80,511.82 637.66,512.73 644.52,513.82 651.38,518.74 658.24,522.92 665.11,522.74 671.97,523.83 678.83,524.74 685.69,528.20 692.55,527.47 699.41,531.29 706.28,533.11 713.14,532.75 720.00,532.57" stroke="#137C80" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<circle cx="720.00" cy="532.57" r="3.3" fill="#137C80"/>
+<line x1="741.0" x2="761.0" y1="412.0" y2="412.0" stroke="#137C80" stroke-width="3"/>
+<text x="768.0" y="416.0" fill="#172b3a" font-size="13" font-weight="bold" text-anchor="start">Information</text>
+<text x="768.0" y="431.0" fill="#137C80" font-size="12" font-weight="normal" text-anchor="start">2026-11: 94.9</text>
+<polyline points="75.00,521.45 81.86,520.67 88.72,517.88 95.59,515.04 102.45,512.98 109.31,510.54 116.17,508.53 123.03,506.59 129.89,507.14 136.76,507.21 143.62,506.00 150.48,507.25 157.34,503.73 164.20,502.40 171.06,505.79 177.93,518.56 184.79,518.49 191.65,518.11 198.51,518.23 205.37,515.06 212.23,512.53 219.10,509.88 225.96,508.51 232.82,505.24 239.68,502.76 246.54,498.88 253.40,496.16 260.27,493.37 267.13,491.76 273.99,487.54 280.85,482.17 287.71,479.24 294.57,475.24 301.44,472.33 308.30,468.40 315.16,465.64 322.02,461.52 328.88,459.93 335.74,454.52 342.61,453.31 349.47,450.54 356.33,449.36 363.19,449.64 370.05,448.48 376.91,446.75 383.78,444.46 390.64,443.54 397.50,443.51 404.36,444.55 411.22,443.92 418.09,443.39 424.95,443.65 431.81,444.65 438.67,445.90 445.53,446.42 452.39,447.30 459.26,449.78 466.12,450.37 472.98,451.06 479.84,451.37 486.70,452.05 493.56,452.60 500.43,453.73 507.29,453.45 514.15,453.54 521.01,452.57 527.87,453.07 534.73,454.35 541.60,454.25 548.46,455.25 555.32,456.24 562.18,455.72 569.04,456.93 575.90,459.20 582.77,461.05 589.63,460.48 596.49,460.71 603.35,463.17 610.21,464.17 617.07,464.57 623.94,466.08 630.80,467.95 637.66,467.53 644.52,467.74 651.38,469.26 658.24,468.10 665.11,470.34 671.97,470.37 678.83,470.25 685.69,470.65 692.55,472.14 699.41,473.18 706.28,474.79 713.14,474.72 720.00,474.72" stroke="#C26727" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<circle cx="720.00" cy="474.72" r="3.3" fill="#C26727"/>
+<line x1="741.0" x2="761.0" y1="443.0" y2="443.0" stroke="#C26727" stroke-width="3"/>
+<text x="768.0" y="447.0" fill="#172b3a" font-size="13" font-weight="bold" text-anchor="start">Computer systems design</text>
+<text x="768.0" y="462.0" fill="#C26727" font-size="12" font-weight="normal" text-anchor="start">2026-11: 106.0</text>
+<polyline points="75.00,512.99 81.86,512.28 88.72,511.60 95.59,510.20 102.45,509.20 109.31,508.08 116.17,507.61 123.03,506.78 129.89,506.54 136.76,506.27 143.62,506.00 150.48,506.49 157.34,506.27 164.20,506.10 171.06,508.42 177.93,561.32 184.79,556.75 191.65,548.00 198.51,543.48 205.37,538.74 212.23,535.81 219.10,531.22 225.96,527.62 232.82,523.52 239.68,519.80 246.54,517.92 253.40,515.24 260.27,515.38 267.13,513.60 273.99,511.62 280.85,507.69 287.71,504.83 294.57,502.36 301.44,496.57 308.30,493.00 315.16,490.31 322.02,488.99 328.88,484.38 335.74,481.66 342.61,482.03 349.47,481.18 356.33,479.69 363.19,477.39 370.05,476.44 376.91,475.29 383.78,474.33 390.64,474.11 397.50,474.55 404.36,474.14 411.22,473.01 418.09,473.14 424.95,473.01 431.81,472.70 438.67,473.28 445.53,474.43 452.39,474.70 459.26,475.31 466.12,476.00 472.98,477.32 479.84,477.76 486.70,477.14 493.56,477.39 500.43,478.05 507.29,478.41 514.15,478.00 521.01,478.66 527.87,479.20 534.73,480.17 541.60,480.64 548.46,481.59 555.32,481.27 562.18,480.47 569.04,481.74 575.90,481.91 582.77,482.30 589.63,481.98 596.49,482.47 603.35,483.23 610.21,483.62 617.07,484.30 623.94,484.69 630.80,485.28 637.66,483.91 644.52,484.38 651.38,483.50 658.24,483.40 665.11,482.71 671.97,482.23 678.83,482.08 685.69,481.20 692.55,481.35 699.41,480.61 706.28,480.91 713.14,479.51 720.00,479.10" stroke="#364A91" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<circle cx="720.00" cy="479.10" r="3.3" fill="#364A91"/>
+<line x1="741.0" x2="761.0" y1="474.0" y2="474.0" stroke="#364A91" stroke-width="3"/>
+<text x="768.0" y="478.0" fill="#172b3a" font-size="13" font-weight="bold" text-anchor="start">Professional/business</text>
+<text x="768.0" y="493.0" fill="#364A91" font-size="12" font-weight="normal" text-anchor="start">2026-11: 105.1</text>
+<polyline points="75.00,516.53 81.86,516.07 88.72,514.67 95.59,513.25 102.45,512.48 109.31,511.51 116.17,510.52 123.03,509.12 129.89,508.22 136.76,507.36 143.62,506.00 150.48,505.20 157.34,503.44 164.20,502.08 171.06,506.75 177.93,563.02 184.79,554.24 191.65,541.82 198.51,537.60 205.37,533.27 212.23,531.87 219.10,529.96 225.96,528.69 232.82,528.75 239.68,528.15 246.54,527.05 253.40,524.40 260.27,523.37 267.13,522.68 273.99,522.12 280.85,521.22 287.71,520.70 294.57,520.77 301.44,518.72 308.30,517.75 315.16,516.87 322.02,517.24 328.88,514.76 335.74,513.19 342.61,511.90 349.47,510.63 356.33,508.67 363.19,505.91 370.05,504.34 376.91,502.53 383.78,500.60 390.64,498.72 397.50,497.78 404.36,495.41 411.22,493.84 418.09,492.18 424.95,490.46 431.81,488.13 438.67,486.13 445.53,483.53 452.39,481.18 459.26,479.09 466.12,477.07 472.98,474.53 479.84,472.77 486.70,470.66 493.56,468.57 500.43,466.52 507.29,464.63 514.15,463.12 521.01,461.16 527.87,460.28 534.73,459.03 541.60,456.49 548.46,454.45 555.32,452.64 562.18,451.03 569.04,449.71 575.90,448.47 582.77,447.00 589.63,445.19 596.49,443.90 603.35,442.85 610.21,440.97 617.07,440.48 623.94,439.32 630.80,438.37 637.66,437.17 644.52,436.35 651.38,433.79 658.24,434.84 665.11,432.80 671.97,431.35 678.83,430.84 685.69,429.76 692.55,429.46 699.41,428.66 706.28,428.43 713.14,427.31 720.00,426.79" stroke="#99648A" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<circle cx="720.00" cy="426.79" r="3.3" fill="#99648A"/>
+<line x1="741.0" x2="761.0" y1="505.0" y2="505.0" stroke="#99648A" stroke-width="3"/>
+<text x="768.0" y="509.0" fill="#172b3a" font-size="13" font-weight="bold" text-anchor="start">Education/health</text>
+<text x="768.0" y="524.0" fill="#99648A" font-size="12" font-weight="normal" text-anchor="start">2026-11: 115.1</text>
+<line x1="26.0" x2="974.0" y1="673.0" y2="673.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="26.0" y="691.0" fill="#526674" font-size="12" font-weight="normal" text-anchor="start">Source: BLS via FRED; vintage as displayed in December 2026; cutoff Dec 26, 2026 (Pacific).</text>
+<text x="26.0" y="710.0" fill="#526674" font-size="12" font-weight="normal" text-anchor="start">Industry codes: USEHS, USPBS, USCONS, USTPU, MANEMP, USFIRE, USINFO, USLAH, USMINE, USGOVT; CES6054150001.</text>
+<text x="26.0" y="729.0" fill="#526674" font-size="12" font-weight="normal" text-anchor="start">Bars: nonoverlapping major sectors; residual includes other services and rounding / independent seasonal adjustment.</text>
+<text x="26.0" y="748.0" fill="#526674" font-size="12" font-weight="normal" text-anchor="start">Computer systems design is a subset of professional services; Information is NAICS 51, not all technology work.</text>
+<text x="26.0" y="767.0" fill="#526674" font-size="12" font-weight="normal" text-anchor="start">October and November 2026 CES estimates subject to revision; payroll jobs count jobs, not unique people.</text>
+</g></svg>

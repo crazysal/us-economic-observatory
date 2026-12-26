@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="786" viewBox="0 0 1000 786">
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="26.0" y="38.0" fill="#172b3a" font-size="25" font-weight="bold" text-anchor="start">Regional payrolls: selected states and tech metros</text>
+<text x="26.0" y="62.0" fill="#172b3a" font-size="15" font-weight="normal" text-anchor="start">Matched November observations • percentage change since 2019 and 2022, not population-adjusted</text>
+<text x="26.0" y="90.0" fill="#172b3a" font-size="17" font-weight="bold" text-anchor="start">Selected states: November 2019 to November 2026</text>
+<text x="304.0" y="108.0" fill="#172b3a" font-size="12" font-weight="normal" text-anchor="start">% change</text>
+<line x1="378.7" x2="378.7" y1="111.0" y2="321.0" stroke="#8495a1" stroke-width="1.3"/>
+<line x1="378.7" x2="378.7" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="378.7" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">0</text>
+<line x1="558.3" x2="558.3" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="558.3" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">5</text>
+<line x1="738.0" x2="738.0" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="738.0" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">10</text>
+<line x1="917.7" x2="917.7" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="917.7" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">15</text>
+<text x="26.0" y="130.0" fill="#172b3a" font-size="13" font-weight="normal" text-anchor="start">Nevada</text>
+<rect x="378.7" y="117.0" width="466.7" height="18.0" fill="#137C80"/>
+<text x="851.3" y="130.0" fill="#137C80" font-size="12" font-weight="bold" text-anchor="start">+13.0%</text>
+<text x="26.0" y="160.0" fill="#172b3a" font-size="13" font-weight="normal" text-anchor="start">Texas</text>
+<rect x="378.7" y="147.0" width="447.8" height="18.0" fill="#137C80"/>
+<text x="832.5" y="160.0" fill="#137C80" font-size="12" font-weight="bold" text-anchor="start">+12.5%</text>
+<text x="26.0" y="190.0" fill="#172b3a" font-size="13" font-weight="normal" text-anchor="start">Florida</text>
+<rect x="378.7" y="177.0" width="397.9" height="18.0" fill="#137C80"/>
+<text x="782.6" y="190.0" fill="#137C80" font-size="12" font-weight="bold" text-anchor="start">+11.1%</text>
+<text x="26.0" y="220.0" fill="#172b3a" font-size="13" font-weight="normal" text-anchor="start">Arizona</text>
+<rect x="378.7" y="207.0" width="370.0" height="18.0" fill="#137C80"/>
+<text x="754.6" y="220.0" fill="#137C80" font-size="12" font-weight="bold" text-anchor="start">+10.3%</text>
+<text x="26.0" y="250.0" fill="#172b3a" font-size="13" font-weight="normal" text-anchor="start">Washington</text>
+<rect x="378.7" y="237.0" width="176.8" height="18.0" fill="#137C80"/>
+<text x="561.4" y="250.0" fill="#137C80" font-size="12" font-weight="bold" text-anchor="start">+4.9%</text>
+<text x="26.0" y="280.0" fill="#172b3a" font-size="13" font-weight="normal" text-anchor="start">California</text>
+<rect x="378.7" y="267.0" width="136.4" height="18.0" fill="#137C80"/>
+<text x="521.1" y="280.0" fill="#137C80" font-size="12" font-weight="bold" text-anchor="start">+3.8%</text>
+<text x="26.0" y="310.0" fill="#172b3a" font-size="13" font-weight="normal" text-anchor="start">New York</text>
+<rect x="378.7" y="297.0" width="49.4" height="18.0" fill="#137C80"/>
+<text x="434.1" y="310.0" fill="#137C80" font-size="12" font-weight="bold" text-anchor="start">+1.4%</text>
+<text x="26.0" y="380.0" fill="#172b3a" font-size="17" font-weight="bold" text-anchor="start">Selected metro areas: November 2022 to November 2026</text>
+<text x="304.0" y="398.0" fill="#172b3a" font-size="12" font-weight="normal" text-anchor="start">% change</text>
+<line x1="437.8" x2="437.8" y1="401.0" y2="611.0" stroke="#8495a1" stroke-width="1.3"/>
+<line x1="437.8" x2="437.8" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="437.8" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">0</text>
+<line x1="665.6" x2="665.6" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="665.6" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">5</text>
+<line x1="893.5" x2="893.5" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="893.5" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">10</text>
+<text x="26.0" y="431.2" fill="#172b3a" font-size="13" font-weight="normal" text-anchor="start">Austin MSA</text>
+<rect x="437.8" y="418.2" width="407.5" height="18.0" fill="#137C80"/>
+<text x="851.3" y="431.2" fill="#137C80" font-size="12" font-weight="bold" text-anchor="start">+8.9%</text>
+<text x="26.0" y="483.8" fill="#172b3a" font-size="13" font-weight="normal" text-anchor="start">San Jose MSA (NSA)</text>
+<rect x="437.8" y="470.8" width="102.3" height="18.0" fill="#137C80"/>
+<text x="546.1" y="483.8" fill="#137C80" font-size="12" font-weight="bold" text-anchor="start">+2.2%</text>
+<text x="26.0" y="536.2" fill="#172b3a" font-size="13" font-weight="normal" text-anchor="start">Seattle MSA</text>
+<rect x="437.8" y="523.2" width="65.0" height="18.0" fill="#137C80"/>
+<text x="508.8" y="536.2" fill="#137C80" font-size="12" font-weight="bold" text-anchor="start">+1.4%</text>
+<text x="26.0" y="588.8" fill="#172b3a" font-size="13" font-weight="normal" text-anchor="start">San Francisco MSA</text>
+<rect x="378.7" y="575.8" width="59.1" height="18.0" fill="#C26727"/>
+<text x="372.7" y="588.8" fill="#C26727" font-size="12" font-weight="bold" text-anchor="end">-1.3%</text>
+<line x1="26.0" x2="974.0" y1="673.0" y2="673.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="26.0" y="691.0" fill="#526674" font-size="12" font-weight="normal" text-anchor="start">Source: BLS via FRED; vintage as displayed in December 2026; cutoff Dec 26, 2026 (Pacific).</text>
+<text x="26.0" y="710.0" fill="#526674" font-size="12" font-weight="normal" text-anchor="start">BLS State and Metro Area Employment: CANA, TXNA, FLNA, NYNA, WANA, AZNA, NVNA; SANF806NA, SEAT653NA, AUST448NA, SANJ906NAN.</text>
+<text x="26.0" y="729.0" fill="#526674" font-size="12" font-weight="normal" text-anchor="start">State and metro payroll jobs by workplace; selected regions, not national decomposition; geography may change with benchmark.</text>
+<text x="26.0" y="748.0" fill="#526674" font-size="12" font-weight="normal" text-anchor="start">San Jose is NSA, hence matched November only; other series SA. November 2026 preliminary.</text>
+</g></svg>
