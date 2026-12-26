@@ -2,7 +2,6 @@
   "schema_version": 1,
   "release": "v2026.12",
   "research_cutoff": "2026-12-26",
-  "gate": "HOLD",
   "tasks": [
     {
       "id": "ADM-00",
@@ -11,7 +10,9 @@
       "depends_on": [],
       "scope": "Review protocol, scope, data headers, task DAG, hold and PR process; no research.",
       "acceptance": "Approve administrative PR and verify no empirical data exists.",
-      "status": "HOLD"
+      "status": "ACCEPTED",
+      "issue": 1,
+      "accepted_pr": 2
     },
     {
       "id": "FND-01",
@@ -22,7 +23,9 @@
       ],
       "scope": "Prior conversation claims are untrusted leads; produce source/series catalog, vintage availability, license, definitions, and discrepancy log.",
       "acceptance": "Each proposed core series has source/series identifiers and comparability plan; resolve or label every inherited claim.",
-      "status": "HOLD"
+      "status": "ACCEPTED",
+      "issue": 3,
+      "accepted_pr": 21
     },
     {
       "id": "FND-02",
@@ -34,7 +37,9 @@
       ],
       "scope": "Propose pinned environment, schema enforcement, immutable input manifests, transforms and tests using synthetic fixtures first. Reusable run configuration and stable series definitions; per-vintage output isolation, as-published/restated comparisons and revision attribution with synthetic fixtures.",
       "acceptance": "Unit/frequency/release/status/uniqueness constraints and checks pass on fixtures; source acquisition authorized separately. Synthetic multi-vintage replay proves no overwrites, no future leakage, comparable period changes and separate revision deltas; no real collection before explicit approval.",
-      "status": "HOLD"
+      "status": "ACCEPTED",
+      "issue": 4,
+      "accepted_pr": 22
     },
     {
       "id": "CH-01",
@@ -46,7 +51,9 @@
       ],
       "scope": "Real/nominal GDP and GDI, GDP per capita, GDP components, GSP, productivity, profits and labor share; BEA/BLS.",
       "acceptance": "Reconcile components or document chain-weight nonadditivity; match quarters, label annualization, compare real per-capita outcomes.",
-      "status": "HOLD"
+      "status": "ACCEPTED",
+      "issue": 8,
+      "accepted_pr": 23
     },
     {
       "id": "CH-02",
@@ -58,7 +65,9 @@
       ],
       "scope": "Population, births/deaths, migration, working-age structure, domestic/international graduation, F-1 visas, OPT, H-1B and PERM stock-flow measures; Census/CDC/NCES/IIE/State/USCIS/DOL.",
       "acceptance": "Avoid equating visas, arrivals, students, OPT or registrations; use matched cohort/fiscal/academic years, report preliminary vintages.",
-      "status": "HOLD"
+      "status": "ACCEPTED",
+      "issue": 5,
+      "accepted_pr": 24
     },
     {
       "id": "CH-03",
@@ -70,7 +79,9 @@
       ],
       "scope": "CES/CPS/JOLTS/QCEW/OEWS, U-3/U-6, openings, hires, separations, occupation, compensation, graduate outcomes, layoffs and metro data.",
       "acceptance": "Compare net payrolls with realized/announced layoffs separately; distinguish sector from occupation and salary from wage-bill proxy.",
-      "status": "HOLD"
+      "status": "ACCEPTED",
+      "issue": 7,
+      "accepted_pr": 25
     },
     {
       "id": "CH-04",
@@ -82,7 +93,9 @@
       ],
       "scope": "Real income, median vs aggregate, savings, spending, net worth and distribution, household debt and delinquency; BEA/Census/Fed/NY Fed.",
       "acceptance": "Use consistent price deflators and household/person denominators; separate distributional and aggregate measures.",
-      "status": "HOLD"
+      "status": "ACCEPTED",
+      "issue": 6,
+      "accepted_pr": 26
     },
     {
       "id": "CH-05",
@@ -94,7 +107,9 @@
       ],
       "scope": "FHFA price indexes, rents new/existing, rates, housing permits/starts/completions/inventory/vacancy/transactions, commercial RE, insurance/tax/utilities; FHFA/Census/BLS/Freddie Mac.",
       "acceptance": "Constant home/loan assumptions; compare price vs payment and vacancy vs household formation; note commercial data limitations.",
-      "status": "HOLD"
+      "status": "ACCEPTED",
+      "issue": 10,
+      "accepted_pr": 27
     },
     {
       "id": "CH-06",
@@ -106,7 +121,8 @@
       ],
       "scope": "CPI/PCE, categories, PPI/import prices, essential expenditure shares, wage purchasing power; BLS/BEA.",
       "acceptance": "Show cumulative levels not just rates; use same basket where feasible, separate price indices and realized household costs.",
-      "status": "HOLD"
+      "status": "HOLD",
+      "issue": 9
     },
     {
       "id": "CH-07",
@@ -118,7 +134,8 @@
       ],
       "scope": "BEA real fixed investment, Fed capacity/production, Census construction/business dynamics; SEC filings for hyperscalers revenue, profits, headcount, cash/lease CapEx, depreciation, FCF.",
       "acceptance": "Reconcile accounting definitions and calendar periods; distinguish global company spending from domestic investment; no AI attribution without evidence.",
-      "status": "HOLD"
+      "status": "HOLD",
+      "issue": 12
     },
     {
       "id": "CH-08",
@@ -130,7 +147,8 @@
       ],
       "scope": "EIA energy prices/volumes, electricity sales/supply by sector, generation, grid, fuel, natural gas, LNG, water and data center demand; FERC/LBNL/USGS.",
       "acceptance": "Distinguish installed capacity/generation/consumption, quantify price-volume effects, report physical constraints and regional variation.",
-      "status": "HOLD"
+      "status": "HOLD",
+      "issue": 11
     },
     {
       "id": "CH-09",
@@ -142,7 +160,8 @@
       ],
       "scope": "USGS critical materials, Census end-use goods and services, USITC import value/duty, Treasury customs revenue, BLS import prices; source concentration and reliance.",
       "acceptance": "Separate physical volumes from dollar value; align duties and import denominator; distinguish inputs, capital and finished goods; avoid causal overreach.",
-      "status": "HOLD"
+      "status": "HOLD",
+      "issue": 15
     },
     {
       "id": "CH-10",
@@ -154,7 +173,8 @@
       ],
       "scope": "Fed rates/yield curve/liquidity/bank balance sheets/lending standards, FDIC profits/NIM/deposits/asset quality, CRE and consumer credit.",
       "acceptance": "Distinguish nominal/real and stock/flow; segment large/regional banks, realized/unrealized losses and risk-adjusted measures.",
-      "status": "HOLD"
+      "status": "HOLD",
+      "issue": 16
     },
     {
       "id": "CH-11",
@@ -166,7 +186,8 @@
       ],
       "scope": "Treasury receipts/outlays/deficit/debt/interest/maturity, CBO baseline, state/local finances; USAspending and foreign assistance obligations/disbursements.",
       "acceptance": "Match fiscal years; distinguish debt held by public/gross, primary/total deficit, cash/accrual, foreign aid/operations from private flows.",
-      "status": "HOLD"
+      "status": "HOLD",
+      "issue": 13
     },
     {
       "id": "CH-12",
@@ -178,7 +199,8 @@
       ],
       "scope": "Equities, breadth and concentration, bond yields/spreads, commodities/USD, BEA current account/NIIP/FDI, TIC holdings, IMF/OECD global benchmarks.",
       "acceptance": "Price vs total returns, nominal vs real, non-equivalent international methods; no investment advice or projections framed as actuals.",
-      "status": "HOLD"
+      "status": "HOLD",
+      "issue": 14
     },
     {
       "id": "INT-01",
@@ -200,7 +222,8 @@
       ],
       "scope": "Join audited chapter datasets, normalize, cross-check cross-sector relationships and conceptual national balance sheet. On subsequent releases, compare as-published and restated views, revisions, definition breaks and fixed anchors.",
       "acceptance": "All chapter gates passed; align periods, source lineage and comparable units; document causation limitations and contradictory findings. Record noncomparable and unavailable historical observations rather than inventing a bridge.",
-      "status": "HOLD"
+      "status": "HOLD",
+      "issue": 17
     },
     {
       "id": "INT-02",
@@ -211,7 +234,8 @@
       ],
       "scope": "Conditional productivity expansion, decoupling, physical constraints and financial correction with leading indicators, falsifiers and explicit assumptions. Later vintages evaluate previously frozen scenarios against actual results without rewriting assumptions.",
       "acceptance": "No invented scenario probabilities or unqualified forecasts; distinguish observed/derived/scenario data and identify limitations.",
-      "status": "HOLD"
+      "status": "HOLD",
+      "issue": 18
     },
     {
       "id": "REL-01",
@@ -223,7 +247,8 @@
       ],
       "scope": "Reproducible PDF, executive dashboard, dataset, charts, sources, claim ledger and build manifest. Write immutable per-release manifest, source vintages, toolchain and comparison policy.",
       "acceptance": "Report reflects accepted evidence, figures match dataset, exact reproducible commands and checksums recorded; draft only.",
-      "status": "HOLD"
+      "status": "HOLD",
+      "issue": 19
     },
     {
       "id": "REL-02",
@@ -234,9 +259,23 @@
       ],
       "scope": "Review numeric claims, source vintages, cross-chapter consistency, figure accuracy, licenses, build, final release approval.",
       "acceptance": "Independent audit log and material defects resolved; maintainer explicitly approves publication/tag. Demonstrate replay from frozen inputs/manifest and verify previous-release artifacts remain unchanged when applicable.",
-      "status": "HOLD"
+      "status": "HOLD",
+      "issue": 20
+    },
+    {
+      "id": "ADM-01",
+      "wave": 2,
+      "title": "Midpoint repository housekeeping and replay review",
+      "depends_on": [
+        "CH-05"
+      ],
+      "scope": "Audit accepted chapter packs, status docs, reuse, local replay and exports. No research changes or next chapter.",
+      "acceptance": "Frozen chapter artifacts replay exactly; housekeeping PR reviewed; remaining scope preserved.",
+      "status": "IN_REVIEW",
+      "issue": 28
     }
   ],
   "run_config": "config/runs/v2026.12.json",
-  "recurrence": "Repeat chapter/integration/release tasks per explicitly approved vintage; foundation tasks refresh catalog and update infrastructure as needed. Stable ID plus release ID is issue identity."
+  "recurrence": "Repeat chapter/integration/release tasks per explicitly approved vintage; foundation tasks refresh catalog and update infrastructure as needed. Stable ID plus release ID is issue identity.",
+  "status_note": "Midpoint checkpoint after PR #27; issues record live authorization and acceptance. The run gate lives only in config/runs/v2026.12.json."
 }

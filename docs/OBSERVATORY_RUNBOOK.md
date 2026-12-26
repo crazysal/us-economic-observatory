@@ -18,6 +18,10 @@ This is repeatable research infrastructure, not a one-off report. The inaugural 
 6. Generate PDF, dataset, chart/dashboard and claim/source manifest. The maintainer approves release. Tag accepted code, save checksummed deliverable references and a frozen release manifest; no mutable links to private data.
 7. A later 2028 retrospective may compare the December 2026 snapshot with contemporaneous 2027/2028 snapshots and current restated history, without treating later revisions as facts known in 2026.
 
+## What works now versus later
+
+The accepted v2026.12 packs can be replayed offline with the pinned Python interpreter; see [tools](../tools/README.md). Their builders still contain vintage-specific input paths, dates and manual acquisition recipes; replay is not an automatic refresh. For new cycles, parameterize the release/input/output paths and approved date windows when a second actual vintage requires them. Reuse provider-specific acquisition where justified, keep conditionally missing vintages explicit, and never regenerate an old published pack under newer code without identifying a restatement.
+
 ## Comparison modes (must remain separate)
 **As-published:** read each approved release's frozen observations and published conclusions. Compare what we knew at each cutoff, with matching periods or explicitly differing latest periods. If an older publication is missing, mark unavailable; do not substitute current numbers.
 **Restated:** use a new, identified vintage to compute both historical and new periods with one comparable definition. Label revisions and method differences. Never overwrite the original as-published view.

@@ -1,3 +1,3 @@
 # Frozen release manifests
 
-No research releases exist at bootstrap. Each approved release gets an immutable manifest, commit/tag and checksummed deliverable references. See docs/OBSERVATORY_RUNBOOK.md. Future retrospective analysis must preserve original as-published observations separately from later restatements.
+No final research release has been approved. Chapter bundle manifests certify local staged evidence, not a G4 release. REL-02 will record an immutable release manifest, commit/tag, cutoff, rights-reviewed artifact references, checksums and approvals. See [runbook](../docs/OBSERVATORY_RUNBOOK.md); preserve as-published history separately from restatements.
