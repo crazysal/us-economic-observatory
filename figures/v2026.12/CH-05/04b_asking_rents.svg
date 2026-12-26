@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="786" viewBox="0 0 1000 786">
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="26.0" y="38.0" fill="#172b3a" font-size="25" font-weight="bold" text-anchor="start">Asking rents and rental concessions</text>
+<text x="26.0" y="62.0" fill="#172b3a" font-size="15" font-weight="normal" text-anchor="start">Zillow listing-market snapshot • November 2026 (not occupied-unit CPI)</text>
+<text x="26.0" y="90.0" fill="#172b3a" font-size="17" font-weight="bold" text-anchor="start">Asking-rent change, November 2026 versus November 2025</text>
+<text x="304.0" y="108.0" fill="#172b3a" font-size="12" font-weight="normal" text-anchor="start">percent</text>
+<line x1="304.0" x2="304.0" y1="111.0" y2="321.0" stroke="#8495a1" stroke-width="1.3"/>
+<line x1="304.0" x2="304.0" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="304.0" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">0</text>
+<line x1="444.0" x2="444.0" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="444.0" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2.5</text>
+<line x1="584.0" x2="584.0" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="584.0" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">5</text>
+<line x1="724.0" x2="724.0" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="724.0" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">7.5</text>
+<line x1="864.0" x2="864.0" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="864.0" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">10</text>
+<text x="26.0" y="150.0" fill="#172b3a" font-size="13" font-weight="normal" text-anchor="start">United States</text>
+<rect x="304.0" y="137.0" width="173.6" height="18.0" fill="#137C80"/>
+<text x="483.6" y="150.0" fill="#137C80" font-size="12" font-weight="bold" text-anchor="start">3.1%</text>
+<text x="26.0" y="220.0" fill="#172b3a" font-size="13" font-weight="normal" text-anchor="start">San Jose metro</text>
+<rect x="304.0" y="207.0" width="504.0" height="18.0" fill="#364A91"/>
+<text x="814.0" y="220.0" fill="#364A91" font-size="12" font-weight="bold" text-anchor="start">9.0%</text>
+<text x="26.0" y="290.0" fill="#172b3a" font-size="13" font-weight="normal" text-anchor="start">Austin metro</text>
+<rect x="304.0" y="277.0" width="89.6" height="18.0" fill="#C26727"/>
+<text x="399.6" y="290.0" fill="#C26727" font-size="12" font-weight="bold" text-anchor="start">1.6%</text>
+<text x="26.0" y="380.0" fill="#172b3a" font-size="17" font-weight="bold" text-anchor="start">Share of U.S. Zillow listings with concessions</text>
+<text x="304.0" y="398.0" fill="#172b3a" font-size="12" font-weight="normal" text-anchor="start">percent of listings</text>
+<line x1="304.0" x2="304.0" y1="401.0" y2="611.0" stroke="#8495a1" stroke-width="1.3"/>
+<line x1="304.0" x2="304.0" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="304.0" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">0</text>
+<line x1="427.2" x2="427.2" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="427.2" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">10</text>
+<line x1="550.4" x2="550.4" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="550.4" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">20</text>
+<line x1="673.6" x2="673.6" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="673.6" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">30</text>
+<line x1="796.8" x2="796.8" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="796.8" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">40</text>
+<line x1="920.0" x2="920.0" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="920.0" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">50</text>
+<text x="26.0" y="457.5" fill="#172b3a" font-size="13" font-weight="normal" text-anchor="start">2025</text>
+<rect x="304.0" y="444.5" width="484.2" height="18.0" fill="#137C80"/>
+<text x="794.2" y="457.5" fill="#137C80" font-size="12" font-weight="bold" text-anchor="start">39.3%</text>
+<text x="26.0" y="562.5" fill="#172b3a" font-size="13" font-weight="normal" text-anchor="start">2026</text>
+<rect x="304.0" y="549.5" width="503.9" height="18.0" fill="#364A91"/>
+<text x="813.9" y="562.5" fill="#364A91" font-size="12" font-weight="bold" text-anchor="start">40.9%</text>
+<line x1="26.0" x2="974.0" y1="673.0" y2="673.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="26.0" y="691.0" fill="#526674" font-size="12" font-weight="normal" text-anchor="start">Source: Zillow Research, Dec 14, 2026 rental report; selected published facts, not full Zillow data.</text>
+<text x="26.0" y="710.0" fill="#526674" font-size="12" font-weight="normal" text-anchor="start">ZORI asking rent is a listing-based typical rent, not ACS gross rent or CPI occupied rent; concessions are not effective rent.</text>
+<text x="26.0" y="729.0" fill="#526674" font-size="12" font-weight="normal" text-anchor="start">Regions use publisher metro definitions; may differ from FHFA MSA. BLS new-tenant research series paused in April 2026.</text>
+<text x="26.0" y="748.0" fill="#526674" font-size="12" font-weight="normal" text-anchor="start">Data available by December 26, 2026 (Pacific); latest observations may be revised.</text>
+</g></svg>

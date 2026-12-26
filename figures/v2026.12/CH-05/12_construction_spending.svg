@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="786" viewBox="0 0 1000 786">
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="26.0" y="38.0" fill="#172b3a" font-size="25" font-weight="bold" text-anchor="start">Construction spending is not the same as property demand</text>
+<text x="26.0" y="62.0" fill="#172b3a" font-size="15" font-weight="normal" text-anchor="start">U.S. value put in place, monthly Jan 2019–Oct 2026 • nominal SAAR</text>
+<text x="26.0" y="90.0" fill="#172b3a" font-size="17" font-weight="bold" text-anchor="start">Total residential construction spending</text>
+<text x="75.0" y="108.0" fill="#172b3a" font-size="12" font-weight="normal" text-anchor="start">USD billion/year</text>
+<line x1="75.0" x2="700.0" y1="321.0" y2="321.0" stroke="#8698a3" stroke-width="1"/>
+<text x="67.0" y="325.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">0</text>
+<line x1="75.0" x2="700.0" y1="279.0" y2="279.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="283.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">200</text>
+<line x1="75.0" x2="700.0" y1="237.0" y2="237.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="241.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">400</text>
+<line x1="75.0" x2="700.0" y1="195.0" y2="195.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="199.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">600</text>
+<line x1="75.0" x2="700.0" y1="153.0" y2="153.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="157.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">800</text>
+<line x1="75.0" x2="700.0" y1="111.0" y2="111.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="115.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">1000</text>
+<line x1="75.0" x2="75.0" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="75.0" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2019</text>
+<line x1="154.8" x2="154.8" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="154.8" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2020</text>
+<line x1="234.6" x2="234.6" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="234.6" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2021</text>
+<line x1="314.4" x2="314.4" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="314.4" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2022</text>
+<line x1="394.1" x2="394.1" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="394.1" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2023</text>
+<line x1="473.9" x2="473.9" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="473.9" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2024</text>
+<line x1="553.7" x2="553.7" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="553.7" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2025</text>
+<line x1="633.5" x2="633.5" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="633.5" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2026</text>
+<polyline points="75.00,210.96 81.65,211.25 88.30,211.18 94.95,210.16 101.60,208.64 108.24,206.13 114.89,203.63 121.54,202.04 128.19,200.92 134.84,199.53 141.49,197.38 148.14,196.15 154.79,193.57 161.44,191.64 168.09,189.93 174.73,194.35 181.38,196.44 188.03,195.14 194.68,190.75 201.33,184.27 207.98,179.50 214.63,174.78 221.28,171.00 227.93,166.48 234.57,162.23 241.22,164.23 247.87,160.31 254.52,157.92 261.17,155.28 267.82,152.79 274.47,149.45 281.12,148.51 287.77,146.37 294.41,143.93 301.06,138.89 307.71,133.08 314.36,127.15 321.01,122.76 327.66,118.00 334.31,115.65 340.96,113.84 347.61,118.33 354.26,123.30 360.90,126.54 367.55,130.75 374.20,132.72 380.85,135.47 387.50,138.38 394.15,139.55 400.80,140.98 407.45,140.41 414.10,139.94 420.74,138.20 427.39,136.57 434.04,134.14 440.69,133.66 447.34,134.29 453.99,133.25 460.64,130.88 467.29,131.28 473.94,126.44 480.59,122.96 487.23,124.11 493.88,122.71 500.53,120.98 507.18,121.01 513.83,122.54 520.48,123.91 527.13,120.67 533.78,121.95 540.43,124.36 547.07,123.52 553.72,123.75 560.37,123.52 567.02,125.08 573.67,126.54 580.32,126.45 586.97,125.01 593.62,123.61 600.27,123.59 606.91,122.71 613.56,124.69 620.21,125.92 626.86,123.09 633.51,126.84 640.16,127.85 646.81,125.65 653.46,133.21 660.11,134.67 666.76,133.19 673.40,136.51 680.05,134.52 686.70,142.23 693.35,136.69" stroke="#137C80" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<circle cx="693.35" cy="136.69" r="3.3" fill="#137C80"/>
+<line x1="721.0" x2="741.0" y1="122.0" y2="122.0" stroke="#137C80" stroke-width="3"/>
+<text x="748.0" y="126.0" fill="#172b3a" font-size="13" font-weight="bold" text-anchor="start">Residential</text>
+<text x="748.0" y="141.0" fill="#137C80" font-size="12" font-weight="normal" text-anchor="start">2026-10: $878bn</text>
+<text x="26.0" y="380.0" fill="#172b3a" font-size="17" font-weight="bold" text-anchor="start">Office (including data centers) and commercial categories</text>
+<text x="75.0" y="398.0" fill="#172b3a" font-size="12" font-weight="normal" text-anchor="start">USD billion/year</text>
+<line x1="75.0" x2="700.0" y1="611.0" y2="611.0" stroke="#8698a3" stroke-width="1"/>
+<text x="67.0" y="615.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">0</text>
+<line x1="75.0" x2="700.0" y1="558.5" y2="558.5" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="562.5" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">50</text>
+<line x1="75.0" x2="700.0" y1="506.0" y2="506.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="510.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">100</text>
+<line x1="75.0" x2="700.0" y1="453.5" y2="453.5" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="457.5" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">150</text>
+<line x1="75.0" x2="700.0" y1="401.0" y2="401.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="405.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">200</text>
+<line x1="75.0" x2="75.0" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="75.0" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2019</text>
+<line x1="154.8" x2="154.8" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="154.8" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2020</text>
+<line x1="234.6" x2="234.6" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="234.6" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2021</text>
+<line x1="314.4" x2="314.4" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="314.4" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2022</text>
+<line x1="394.1" x2="394.1" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="394.1" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2023</text>
+<line x1="473.9" x2="473.9" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="473.9" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2024</text>
+<line x1="553.7" x2="553.7" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="553.7" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2025</text>
+<line x1="633.5" x2="633.5" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="633.5" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2026</text>
+<polyline points="75.00,524.86 81.65,524.48 88.30,523.26 94.95,521.12 101.60,519.57 108.24,520.38 114.89,514.59 121.54,511.79 128.19,515.08 134.84,513.55 141.49,512.23 148.14,514.15 154.79,509.75 161.44,508.57 168.09,509.48 174.73,515.30 181.38,513.51 188.03,510.63 194.68,512.68 201.33,514.97 207.98,514.51 214.63,516.83 221.28,517.64 227.93,517.38 234.57,515.99 241.22,518.32 247.87,514.32 254.52,516.26 261.17,516.77 267.82,516.65 274.47,516.33 281.12,517.18 287.77,516.45 294.41,517.66 301.06,516.17 307.71,517.04 314.36,516.52 321.01,515.24 327.66,514.53 334.31,511.99 340.96,512.03 347.61,512.36 354.26,511.85 360.90,509.68 367.55,507.40 374.20,508.35 380.85,506.47 387.50,504.79 394.15,503.71 400.80,502.53 407.45,502.51 414.10,503.25 420.74,502.41 427.39,503.27 434.04,504.43 440.69,502.53 447.34,502.48 453.99,502.35 460.64,501.19 467.29,501.92 473.94,501.60 480.59,499.58 487.23,500.23 493.88,503.86 500.53,500.08 507.18,496.49 513.83,495.01 520.48,495.93 527.13,496.13 533.78,494.78 540.43,493.32 547.07,489.29 553.72,485.87 560.37,485.40 567.02,485.16 573.67,478.69 580.32,484.94 586.97,487.09 593.62,485.15 600.27,484.01 606.91,483.28 613.56,478.23 620.21,482.79 626.86,481.27 633.51,482.76 640.16,481.91 646.81,480.94 653.46,476.67 660.11,472.78 666.76,465.51 673.40,456.72 680.05,447.27 686.70,438.96 693.35,431.55" stroke="#364A91" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<circle cx="693.35" cy="431.55" r="3.3" fill="#364A91"/>
+<line x1="721.0" x2="741.0" y1="412.0" y2="412.0" stroke="#364A91" stroke-width="3"/>
+<text x="748.0" y="416.0" fill="#172b3a" font-size="13" font-weight="bold" text-anchor="start">Office incl. data centers</text>
+<text x="748.0" y="431.0" fill="#364A91" font-size="12" font-weight="normal" text-anchor="start">2026-10: $171bn</text>
+<polyline points="75.00,527.55 81.65,527.86 88.30,526.74 94.95,528.07 101.60,525.08 108.24,522.62 114.89,521.36 121.54,520.66 128.19,518.95 134.84,517.51 141.49,515.50 148.14,518.05 154.79,514.95 161.44,513.09 168.09,513.85 174.73,515.35 181.38,516.83 188.03,515.43 194.68,518.02 201.33,520.81 207.98,519.99 214.63,517.58 221.28,516.83 227.93,518.46 234.57,517.01 241.22,517.83 247.87,512.38 254.52,511.43 261.17,512.17 267.82,511.16 274.47,509.40 281.12,507.63 287.77,506.52 294.41,504.26 301.06,499.31 307.71,496.16 314.36,491.04 321.01,487.57 327.66,486.49 334.31,481.44 340.96,478.46 347.61,473.79 354.26,468.56 360.90,467.54 367.55,465.34 374.20,460.52 380.85,460.36 387.50,457.33 394.15,456.58 400.80,457.02 407.45,454.70 414.10,450.52 420.74,448.25 427.39,449.54 434.04,449.46 440.69,449.33 447.34,447.45 453.99,452.43 460.64,452.93 467.29,454.85 473.94,461.01 480.59,458.08 487.23,459.51 493.88,465.97 500.53,468.49 507.18,468.78 513.83,470.59 520.48,469.66 527.13,470.89 533.78,472.66 540.43,473.02 547.07,472.38 553.72,473.48 560.37,470.53 567.02,471.93 573.67,471.54 580.32,473.73 586.97,475.72 593.62,475.74 600.27,474.64 606.91,476.50 613.56,477.94 620.21,479.36 626.86,481.60 633.51,480.48 640.16,480.54 646.81,480.93 653.46,481.69 660.11,481.02 666.76,481.52 673.40,481.12 680.05,481.66 686.70,482.00 693.35,482.68" stroke="#C26727" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<circle cx="693.35" cy="482.68" r="3.3" fill="#C26727"/>
+<line x1="721.0" x2="741.0" y1="443.0" y2="443.0" stroke="#C26727" stroke-width="3"/>
+<text x="748.0" y="447.0" fill="#172b3a" font-size="13" font-weight="bold" text-anchor="start">Commercial category</text>
+<text x="748.0" y="462.0" fill="#C26727" font-size="12" font-weight="normal" text-anchor="start">2026-10: $122bn</text>
+<line x1="26.0" x2="974.0" y1="673.0" y2="673.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="26.0" y="691.0" fill="#526674" font-size="12" font-weight="normal" text-anchor="start">Source: Census Value of Construction Put in Place via FRED TLRESCONS, TLOFCONS, TLCOMCONS (Dec 1, 2026).</text>
+<text x="26.0" y="710.0" fill="#526674" font-size="12" font-weight="normal" text-anchor="start">Office includes data centers and financial buildings; commercial category is retail/wholesale and selected services.</text>
+<text x="26.0" y="729.0" fill="#526674" font-size="12" font-weight="normal" text-anchor="start">These spending flows are not CRE transaction values, office occupancy, floor area or hyperscaler equipment CapEx.</text>
+<text x="26.0" y="748.0" fill="#526674" font-size="12" font-weight="normal" text-anchor="start">Data available by December 26, 2026 (Pacific); latest observations may be revised.</text>
+</g></svg>

@@ -1,0 +1,1045 @@
+{
+  "schema_version": 1,
+  "release_id": "v2026.12",
+  "chapter": "CH-05",
+  "mode": "real",
+  "approval_status": "approved",
+  "approval_ref": "https://github.com/crazysal/us-economic-observatory/issues/10",
+  "series": [
+    {
+      "series_id": "HPIPONM226S",
+      "definition_version": "1",
+      "source_key": "U.S. Federal Housing Finance Agency",
+      "selector": "HPIPONM226S",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; Selected PMMS, ACS, NAR, FSR and Zillow factual observations as published; no bulk proprietary dataset.",
+      "coverage_note": "FHFA repeat-transaction index; purchase-only SA monthly for HPIPONM226S; all-transactions includes refinance appraisals, NSA quarterly; compare within definition.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/HPIPONM226S",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/HPIPONM226S",
+      "rights_evidence_url": "https://www.fhfa.gov/faqs/hpi?tab=coverage"
+    },
+    {
+      "series_id": "USSTHPI",
+      "definition_version": "1",
+      "source_key": "U.S. Federal Housing Finance Agency",
+      "selector": "USSTHPI",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; Selected PMMS, ACS, NAR, FSR and Zillow factual observations as published; no bulk proprietary dataset.",
+      "coverage_note": "FHFA repeat-transaction index; purchase-only SA monthly for HPIPONM226S; all-transactions includes refinance appraisals, NSA quarterly; compare within definition.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/USSTHPI",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/USSTHPI",
+      "rights_evidence_url": "https://www.fhfa.gov/faqs/hpi?tab=coverage"
+    },
+    {
+      "series_id": "CASTHPI",
+      "definition_version": "1",
+      "source_key": "U.S. Federal Housing Finance Agency",
+      "selector": "CASTHPI",
+      "geographies": [
+        "US-CA"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; Selected PMMS, ACS, NAR, FSR and Zillow factual observations as published; no bulk proprietary dataset.",
+      "coverage_note": "FHFA repeat-transaction index; purchase-only SA monthly for HPIPONM226S; all-transactions includes refinance appraisals, NSA quarterly; compare within definition.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/CASTHPI",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/CASTHPI",
+      "rights_evidence_url": "https://www.fhfa.gov/faqs/hpi?tab=coverage"
+    },
+    {
+      "series_id": "ATNHPIUS41940Q",
+      "definition_version": "1",
+      "source_key": "U.S. Federal Housing Finance Agency",
+      "selector": "ATNHPIUS41940Q",
+      "geographies": [
+        "MSA-41940"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; Selected PMMS, ACS, NAR, FSR and Zillow factual observations as published; no bulk proprietary dataset.",
+      "coverage_note": "FHFA repeat-transaction index; purchase-only SA monthly for HPIPONM226S; all-transactions includes refinance appraisals, NSA quarterly; compare within definition.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/ATNHPIUS41940Q",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/ATNHPIUS41940Q",
+      "rights_evidence_url": "https://www.fhfa.gov/faqs/hpi?tab=coverage"
+    },
+    {
+      "series_id": "TXSTHPI",
+      "definition_version": "1",
+      "source_key": "U.S. Federal Housing Finance Agency",
+      "selector": "TXSTHPI",
+      "geographies": [
+        "US-TX"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; Selected PMMS, ACS, NAR, FSR and Zillow factual observations as published; no bulk proprietary dataset.",
+      "coverage_note": "FHFA repeat-transaction index; purchase-only SA monthly for HPIPONM226S; all-transactions includes refinance appraisals, NSA quarterly; compare within definition.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/TXSTHPI",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/TXSTHPI",
+      "rights_evidence_url": "https://www.fhfa.gov/faqs/hpi?tab=coverage"
+    },
+    {
+      "series_id": "WASTHPI",
+      "definition_version": "1",
+      "source_key": "U.S. Federal Housing Finance Agency",
+      "selector": "WASTHPI",
+      "geographies": [
+        "US-WA"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; Selected PMMS, ACS, NAR, FSR and Zillow factual observations as published; no bulk proprietary dataset.",
+      "coverage_note": "FHFA repeat-transaction index; purchase-only SA monthly for HPIPONM226S; all-transactions includes refinance appraisals, NSA quarterly; compare within definition.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/WASTHPI",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/WASTHPI",
+      "rights_evidence_url": "https://www.fhfa.gov/faqs/hpi?tab=coverage"
+    },
+    {
+      "series_id": "AZSTHPI",
+      "definition_version": "1",
+      "source_key": "U.S. Federal Housing Finance Agency",
+      "selector": "AZSTHPI",
+      "geographies": [
+        "US-AZ"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; Selected PMMS, ACS, NAR, FSR and Zillow factual observations as published; no bulk proprietary dataset.",
+      "coverage_note": "FHFA repeat-transaction index; purchase-only SA monthly for HPIPONM226S; all-transactions includes refinance appraisals, NSA quarterly; compare within definition.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/AZSTHPI",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/AZSTHPI",
+      "rights_evidence_url": "https://www.fhfa.gov/faqs/hpi?tab=coverage"
+    },
+    {
+      "series_id": "NVSTHPI",
+      "definition_version": "1",
+      "source_key": "U.S. Federal Housing Finance Agency",
+      "selector": "NVSTHPI",
+      "geographies": [
+        "US-NV"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; Selected PMMS, ACS, NAR, FSR and Zillow factual observations as published; no bulk proprietary dataset.",
+      "coverage_note": "FHFA repeat-transaction index; purchase-only SA monthly for HPIPONM226S; all-transactions includes refinance appraisals, NSA quarterly; compare within definition.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/NVSTHPI",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/NVSTHPI",
+      "rights_evidence_url": "https://www.fhfa.gov/faqs/hpi?tab=coverage"
+    },
+    {
+      "series_id": "NYSTHPI",
+      "definition_version": "1",
+      "source_key": "U.S. Federal Housing Finance Agency",
+      "selector": "NYSTHPI",
+      "geographies": [
+        "US-NY"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; Selected PMMS, ACS, NAR, FSR and Zillow factual observations as published; no bulk proprietary dataset.",
+      "coverage_note": "FHFA repeat-transaction index; purchase-only SA monthly for HPIPONM226S; all-transactions includes refinance appraisals, NSA quarterly; compare within definition.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/NYSTHPI",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/NYSTHPI",
+      "rights_evidence_url": "https://www.fhfa.gov/faqs/hpi?tab=coverage"
+    },
+    {
+      "series_id": "FLSTHPI",
+      "definition_version": "1",
+      "source_key": "U.S. Federal Housing Finance Agency",
+      "selector": "FLSTHPI",
+      "geographies": [
+        "US-FL"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; Selected PMMS, ACS, NAR, FSR and Zillow factual observations as published; no bulk proprietary dataset.",
+      "coverage_note": "FHFA repeat-transaction index; purchase-only SA monthly for HPIPONM226S; all-transactions includes refinance appraisals, NSA quarterly; compare within definition.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/FLSTHPI",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/FLSTHPI",
+      "rights_evidence_url": "https://www.fhfa.gov/faqs/hpi?tab=coverage"
+    },
+    {
+      "series_id": "ATNHPIUS12420Q",
+      "definition_version": "1",
+      "source_key": "U.S. Federal Housing Finance Agency",
+      "selector": "ATNHPIUS12420Q",
+      "geographies": [
+        "MSA-12420"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; Selected PMMS, ACS, NAR, FSR and Zillow factual observations as published; no bulk proprietary dataset.",
+      "coverage_note": "FHFA repeat-transaction index; purchase-only SA monthly for HPIPONM226S; all-transactions includes refinance appraisals, NSA quarterly; compare within definition.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/ATNHPIUS12420Q",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/ATNHPIUS12420Q",
+      "rights_evidence_url": "https://www.fhfa.gov/faqs/hpi?tab=coverage"
+    },
+    {
+      "series_id": "COMPUTSA",
+      "definition_version": "1",
+      "source_key": "U.S. Census Bureau, U.S. Department of Housing and Urban Development",
+      "selector": "COMPUTSA",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; Selected PMMS, ACS, NAR, FSR and Zillow factual observations as published; no bulk proprietary dataset.",
+      "coverage_note": "Census/HUD survey. New-residential construction and sales flow levels SAAR; end-month inventory/under-construction stocks SA. Median price NSA and composition-sensitive. Latest estimates subject to revision; sampling error.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/COMPUTSA",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/COMPUTSA",
+      "rights_evidence_url": "https://www.census.gov/about/policies/citation.html"
+    },
+    {
+      "series_id": "COMPU1USA",
+      "definition_version": "1",
+      "source_key": "U.S. Census Bureau, U.S. Department of Housing and Urban Development",
+      "selector": "COMPU1USA",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; Selected PMMS, ACS, NAR, FSR and Zillow factual observations as published; no bulk proprietary dataset.",
+      "coverage_note": "Census/HUD survey. New-residential construction and sales flow levels SAAR; end-month inventory/under-construction stocks SA. Median price NSA and composition-sensitive. Latest estimates subject to revision; sampling error.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/COMPU1USA",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/COMPU1USA",
+      "rights_evidence_url": "https://www.census.gov/about/policies/citation.html"
+    },
+    {
+      "series_id": "COMPU5MUSA",
+      "definition_version": "1",
+      "source_key": "U.S. Census Bureau, U.S. Department of Housing and Urban Development",
+      "selector": "COMPU5MUSA",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; Selected PMMS, ACS, NAR, FSR and Zillow factual observations as published; no bulk proprietary dataset.",
+      "coverage_note": "Census/HUD survey. New-residential construction and sales flow levels SAAR; end-month inventory/under-construction stocks SA. Median price NSA and composition-sensitive. Latest estimates subject to revision; sampling error.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/COMPU5MUSA",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/COMPU5MUSA",
+      "rights_evidence_url": "https://www.census.gov/about/policies/citation.html"
+    },
+    {
+      "series_id": "CUSR0000SEHA",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Labor Statistics",
+      "selector": "CUSR0000SEHA",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; Selected PMMS, ACS, NAR, FSR and Zillow factual observations as published; no bulk proprietary dataset.",
+      "coverage_note": "CPI-U price index, all urban consumers. Rent of primary residence measures occupied-unit rent; OER imputes owner housing services, not mortgage payments. October 2025 unavailable; never interpolate.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/CUSR0000SEHA",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/CUSR0000SEHA",
+      "rights_evidence_url": "https://www.bls.gov/bls/linksite.htm"
+    },
+    {
+      "series_id": "CUSR0000SEHC",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Labor Statistics",
+      "selector": "CUSR0000SEHC",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; Selected PMMS, ACS, NAR, FSR and Zillow factual observations as published; no bulk proprietary dataset.",
+      "coverage_note": "CPI-U price index, all urban consumers. Rent of primary residence measures occupied-unit rent; OER imputes owner housing services, not mortgage payments. October 2025 unavailable; never interpolate.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/CUSR0000SEHC",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/CUSR0000SEHC",
+      "rights_evidence_url": "https://www.bls.gov/bls/linksite.htm"
+    },
+    {
+      "series_id": "CUSR0000SAH1",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Labor Statistics",
+      "selector": "CUSR0000SAH1",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; Selected PMMS, ACS, NAR, FSR and Zillow factual observations as published; no bulk proprietary dataset.",
+      "coverage_note": "CPI-U price index, all urban consumers. Rent of primary residence measures occupied-unit rent; OER imputes owner housing services, not mortgage payments. October 2025 unavailable; never interpolate.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/CUSR0000SAH1",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/CUSR0000SAH1",
+      "rights_evidence_url": "https://www.bls.gov/bls/linksite.htm"
+    },
+    {
+      "series_id": "RRVRUSQ156N",
+      "definition_version": "1",
+      "source_key": "U.S. Census Bureau",
+      "selector": "RRVRUSQ156N",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; Selected PMMS, ACS, NAR, FSR and Zillow factual observations as published; no bulk proprietary dataset.",
+      "coverage_note": "Census Housing Vacancy Survey inventory or tenure estimates, NSA; sample uncertainty and pandemic collection disruptions.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/RRVRUSQ156N",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/RRVRUSQ156N",
+      "rights_evidence_url": "https://www.census.gov/about/policies/citation.html"
+    },
+    {
+      "series_id": "ETOTALUSQ176N",
+      "definition_version": "1",
+      "source_key": "U.S. Census Bureau",
+      "selector": "ETOTALUSQ176N",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; Selected PMMS, ACS, NAR, FSR and Zillow factual observations as published; no bulk proprietary dataset.",
+      "coverage_note": "Census Housing Vacancy Survey inventory or tenure estimates, NSA; sample uncertainty and pandemic collection disruptions.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/ETOTALUSQ176N",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/ETOTALUSQ176N",
+      "rights_evidence_url": "https://www.census.gov/about/policies/citation.html"
+    },
+    {
+      "series_id": "CREACBM027NBOG",
+      "definition_version": "1",
+      "source_key": "Board of Governors of the Federal Reserve System (US)",
+      "selector": "CREACBM027NBOG",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; Selected PMMS, ACS, NAR, FSR and Zillow factual observations as published; no bulk proprietary dataset.",
+      "coverage_note": "Federal Reserve commercial bank balance or delinquency series; delinquency = 30+ days past due or nonaccrual. CRE loans exclude nonbank lenders; all-bank CRE delinquency excludes farmland; not identical universe to outstanding CRE balance.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/CREACBM027NBOG",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/CREACBM027NBOG",
+      "rights_evidence_url": "https://www.federalreserve.gov/disclaimer.htm"
+    },
+    {
+      "series_id": "DRCRELEXFACBS",
+      "definition_version": "1",
+      "source_key": "Board of Governors of the Federal Reserve System (US)",
+      "selector": "DRCRELEXFACBS",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; Selected PMMS, ACS, NAR, FSR and Zillow factual observations as published; no bulk proprietary dataset.",
+      "coverage_note": "Federal Reserve commercial bank balance or delinquency series; delinquency = 30+ days past due or nonaccrual. CRE loans exclude nonbank lenders; all-bank CRE delinquency excludes farmland; not identical universe to outstanding CRE balance.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/DRCRELEXFACBS",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/DRCRELEXFACBS",
+      "rights_evidence_url": "https://www.federalreserve.gov/disclaimer.htm"
+    },
+    {
+      "series_id": "HOUST",
+      "definition_version": "1",
+      "source_key": "U.S. Census Bureau, U.S. Department of Housing and Urban Development",
+      "selector": "HOUST",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; Selected PMMS, ACS, NAR, FSR and Zillow factual observations as published; no bulk proprietary dataset.",
+      "coverage_note": "Census/HUD survey. New-residential construction and sales flow levels SAAR; end-month inventory/under-construction stocks SA. Median price NSA and composition-sensitive. Latest estimates subject to revision; sampling error.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/HOUST",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/HOUST",
+      "rights_evidence_url": "https://www.census.gov/about/policies/citation.html"
+    },
+    {
+      "series_id": "HOUST1F",
+      "definition_version": "1",
+      "source_key": "U.S. Census Bureau, U.S. Department of Housing and Urban Development",
+      "selector": "HOUST1F",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; Selected PMMS, ACS, NAR, FSR and Zillow factual observations as published; no bulk proprietary dataset.",
+      "coverage_note": "Census/HUD survey. New-residential construction and sales flow levels SAAR; end-month inventory/under-construction stocks SA. Median price NSA and composition-sensitive. Latest estimates subject to revision; sampling error.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/HOUST1F",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/HOUST1F",
+      "rights_evidence_url": "https://www.census.gov/about/policies/citation.html"
+    },
+    {
+      "series_id": "HOUST5F",
+      "definition_version": "1",
+      "source_key": "U.S. Census Bureau, U.S. Department of Housing and Urban Development",
+      "selector": "HOUST5F",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; Selected PMMS, ACS, NAR, FSR and Zillow factual observations as published; no bulk proprietary dataset.",
+      "coverage_note": "Census/HUD survey. New-residential construction and sales flow levels SAAR; end-month inventory/under-construction stocks SA. Median price NSA and composition-sensitive. Latest estimates subject to revision; sampling error.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/HOUST5F",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/HOUST5F",
+      "rights_evidence_url": "https://www.census.gov/about/policies/citation.html"
+    },
+    {
+      "series_id": "PERMIT",
+      "definition_version": "1",
+      "source_key": "U.S. Census Bureau, U.S. Department of Housing and Urban Development",
+      "selector": "PERMIT",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; Selected PMMS, ACS, NAR, FSR and Zillow factual observations as published; no bulk proprietary dataset.",
+      "coverage_note": "Census/HUD survey. New-residential construction and sales flow levels SAAR; end-month inventory/under-construction stocks SA. Median price NSA and composition-sensitive. Latest estimates subject to revision; sampling error. Dec 23 revised permit release supersedes Dec 17 preliminary.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/PERMIT",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/PERMIT",
+      "rights_evidence_url": "https://www.census.gov/about/policies/citation.html"
+    },
+    {
+      "series_id": "PERMIT1",
+      "definition_version": "1",
+      "source_key": "U.S. Census Bureau, U.S. Department of Housing and Urban Development",
+      "selector": "PERMIT1",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; Selected PMMS, ACS, NAR, FSR and Zillow factual observations as published; no bulk proprietary dataset.",
+      "coverage_note": "Census/HUD survey. New-residential construction and sales flow levels SAAR; end-month inventory/under-construction stocks SA. Median price NSA and composition-sensitive. Latest estimates subject to revision; sampling error. Dec 23 revised permit release supersedes Dec 17 preliminary.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/PERMIT1",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/PERMIT1",
+      "rights_evidence_url": "https://www.census.gov/about/policies/citation.html"
+    },
+    {
+      "series_id": "PERMIT5",
+      "definition_version": "1",
+      "source_key": "U.S. Census Bureau, U.S. Department of Housing and Urban Development",
+      "selector": "PERMIT5",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; Selected PMMS, ACS, NAR, FSR and Zillow factual observations as published; no bulk proprietary dataset.",
+      "coverage_note": "Census/HUD survey. New-residential construction and sales flow levels SAAR; end-month inventory/under-construction stocks SA. Median price NSA and composition-sensitive. Latest estimates subject to revision; sampling error. Dec 23 revised permit release supersedes Dec 17 preliminary.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/PERMIT5",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/PERMIT5",
+      "rights_evidence_url": "https://www.census.gov/about/policies/citation.html"
+    },
+    {
+      "series_id": "UNDCONTSA",
+      "definition_version": "1",
+      "source_key": "U.S. Census Bureau, U.S. Department of Housing and Urban Development",
+      "selector": "UNDCONTSA",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; Selected PMMS, ACS, NAR, FSR and Zillow factual observations as published; no bulk proprietary dataset.",
+      "coverage_note": "Census/HUD survey. New-residential construction and sales flow levels SAAR; end-month inventory/under-construction stocks SA. Median price NSA and composition-sensitive. Latest estimates subject to revision; sampling error.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/UNDCONTSA",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/UNDCONTSA",
+      "rights_evidence_url": "https://www.census.gov/about/policies/citation.html"
+    },
+    {
+      "series_id": "HSN1F",
+      "definition_version": "1",
+      "source_key": "U.S. Census Bureau, U.S. Department of Housing and Urban Development",
+      "selector": "HSN1F",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; Selected PMMS, ACS, NAR, FSR and Zillow factual observations as published; no bulk proprietary dataset.",
+      "coverage_note": "Census/HUD survey. New-residential construction and sales flow levels SAAR; end-month inventory/under-construction stocks SA. Median price NSA and composition-sensitive. Latest estimates subject to revision; sampling error.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/HSN1F",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/HSN1F",
+      "rights_evidence_url": "https://www.census.gov/about/policies/citation.html"
+    },
+    {
+      "series_id": "MSACSR",
+      "definition_version": "1",
+      "source_key": "U.S. Census Bureau, U.S. Department of Housing and Urban Development",
+      "selector": "MSACSR",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; Selected PMMS, ACS, NAR, FSR and Zillow factual observations as published; no bulk proprietary dataset.",
+      "coverage_note": "Census/HUD survey. New-residential construction and sales flow levels SAAR; end-month inventory/under-construction stocks SA. Median price NSA and composition-sensitive. Latest estimates subject to revision; sampling error.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/MSACSR",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/MSACSR",
+      "rights_evidence_url": "https://www.census.gov/about/policies/citation.html"
+    },
+    {
+      "series_id": "HNFSEPUSSA",
+      "definition_version": "1",
+      "source_key": "U.S. Census Bureau, U.S. Department of Housing and Urban Development",
+      "selector": "HNFSEPUSSA",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; Selected PMMS, ACS, NAR, FSR and Zillow factual observations as published; no bulk proprietary dataset.",
+      "coverage_note": "Census/HUD survey. New-residential construction and sales flow levels SAAR; end-month inventory/under-construction stocks SA. Median price NSA and composition-sensitive. Latest estimates subject to revision; sampling error.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/HNFSEPUSSA",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/HNFSEPUSSA",
+      "rights_evidence_url": "https://www.census.gov/about/policies/citation.html"
+    },
+    {
+      "series_id": "MSPNHSUS",
+      "definition_version": "1",
+      "source_key": "U.S. Census Bureau, U.S. Department of Housing and Urban Development",
+      "selector": "MSPNHSUS",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; Selected PMMS, ACS, NAR, FSR and Zillow factual observations as published; no bulk proprietary dataset.",
+      "coverage_note": "Census/HUD survey. New-residential construction and sales flow levels SAAR; end-month inventory/under-construction stocks SA. Median price NSA and composition-sensitive. Latest estimates subject to revision; sampling error.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/MSPNHSUS",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/MSPNHSUS",
+      "rights_evidence_url": "https://www.census.gov/about/policies/citation.html"
+    },
+    {
+      "series_id": "RHVRUSQ156N",
+      "definition_version": "1",
+      "source_key": "U.S. Census Bureau",
+      "selector": "RHVRUSQ156N",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; Selected PMMS, ACS, NAR, FSR and Zillow factual observations as published; no bulk proprietary dataset.",
+      "coverage_note": "Census Housing Vacancy Survey inventory or tenure estimates, NSA; sample uncertainty and pandemic collection disruptions.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/RHVRUSQ156N",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/RHVRUSQ156N",
+      "rights_evidence_url": "https://www.census.gov/about/policies/citation.html"
+    },
+    {
+      "series_id": "RHORUSQ156N",
+      "definition_version": "1",
+      "source_key": "U.S. Census Bureau",
+      "selector": "RHORUSQ156N",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; Selected PMMS, ACS, NAR, FSR and Zillow factual observations as published; no bulk proprietary dataset.",
+      "coverage_note": "Census Housing Vacancy Survey inventory or tenure estimates, NSA; sample uncertainty and pandemic collection disruptions.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/RHORUSQ156N",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/RHORUSQ156N",
+      "rights_evidence_url": "https://www.census.gov/about/policies/citation.html"
+    },
+    {
+      "series_id": "ERNTOCCUSQ176N",
+      "definition_version": "1",
+      "source_key": "U.S. Census Bureau",
+      "selector": "ERNTOCCUSQ176N",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; Selected PMMS, ACS, NAR, FSR and Zillow factual observations as published; no bulk proprietary dataset.",
+      "coverage_note": "Census Housing Vacancy Survey inventory or tenure estimates, NSA; sample uncertainty and pandemic collection disruptions.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/ERNTOCCUSQ176N",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/ERNTOCCUSQ176N",
+      "rights_evidence_url": "https://www.census.gov/about/policies/citation.html"
+    },
+    {
+      "series_id": "EOWNOCCUSQ176N",
+      "definition_version": "1",
+      "source_key": "U.S. Census Bureau",
+      "selector": "EOWNOCCUSQ176N",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; Selected PMMS, ACS, NAR, FSR and Zillow factual observations as published; no bulk proprietary dataset.",
+      "coverage_note": "Census Housing Vacancy Survey inventory or tenure estimates, NSA; sample uncertainty and pandemic collection disruptions.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/EOWNOCCUSQ176N",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/EOWNOCCUSQ176N",
+      "rights_evidence_url": "https://www.census.gov/about/policies/citation.html"
+    },
+    {
+      "series_id": "EVACANTUSQ176N",
+      "definition_version": "1",
+      "source_key": "U.S. Census Bureau",
+      "selector": "EVACANTUSQ176N",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; Selected PMMS, ACS, NAR, FSR and Zillow factual observations as published; no bulk proprietary dataset.",
+      "coverage_note": "Census Housing Vacancy Survey inventory or tenure estimates, NSA; sample uncertainty and pandemic collection disruptions.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/EVACANTUSQ176N",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/EVACANTUSQ176N",
+      "rights_evidence_url": "https://www.census.gov/about/policies/citation.html"
+    },
+    {
+      "series_id": "CUSR0000SEHF01",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Labor Statistics",
+      "selector": "CUSR0000SEHF01",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; Selected PMMS, ACS, NAR, FSR and Zillow factual observations as published; no bulk proprietary dataset.",
+      "coverage_note": "CPI-U price index, all urban consumers. Rent of primary residence measures occupied-unit rent; OER imputes owner housing services, not mortgage payments. October 2025 unavailable; never interpolate.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/CUSR0000SEHF01",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/CUSR0000SEHF01",
+      "rights_evidence_url": "https://www.bls.gov/bls/linksite.htm"
+    },
+    {
+      "series_id": "CUSR0000SEHF02",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Labor Statistics",
+      "selector": "CUSR0000SEHF02",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; Selected PMMS, ACS, NAR, FSR and Zillow factual observations as published; no bulk proprietary dataset.",
+      "coverage_note": "CPI-U price index, all urban consumers. Rent of primary residence measures occupied-unit rent; OER imputes owner housing services, not mortgage payments. October 2025 unavailable; never interpolate.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/CUSR0000SEHF02",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/CUSR0000SEHF02",
+      "rights_evidence_url": "https://www.bls.gov/bls/linksite.htm"
+    },
+    {
+      "series_id": "TLRESCONS",
+      "definition_version": "1",
+      "source_key": "U.S. Census Bureau",
+      "selector": "TLRESCONS",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; Selected PMMS, ACS, NAR, FSR and Zillow factual observations as published; no bulk proprietary dataset.",
+      "coverage_note": "Value of construction put in place, nominal SAAR, includes applicable public/private spending; not property values or physical starts. Office classification includes data centers; commercial category is retail/wholesale and selected service buildings, not all CRE.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/TLRESCONS",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/TLRESCONS",
+      "rights_evidence_url": "https://www.census.gov/about/policies/citation.html"
+    },
+    {
+      "series_id": "TLCOMCONS",
+      "definition_version": "1",
+      "source_key": "U.S. Census Bureau",
+      "selector": "TLCOMCONS",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; Selected PMMS, ACS, NAR, FSR and Zillow factual observations as published; no bulk proprietary dataset.",
+      "coverage_note": "Value of construction put in place, nominal SAAR, includes applicable public/private spending; not property values or physical starts. Office classification includes data centers; commercial category is retail/wholesale and selected service buildings, not all CRE.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/TLCOMCONS",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/TLCOMCONS",
+      "rights_evidence_url": "https://www.census.gov/about/policies/citation.html"
+    },
+    {
+      "series_id": "TLOFCONS",
+      "definition_version": "1",
+      "source_key": "U.S. Census Bureau",
+      "selector": "TLOFCONS",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; Selected PMMS, ACS, NAR, FSR and Zillow factual observations as published; no bulk proprietary dataset.",
+      "coverage_note": "Value of construction put in place, nominal SAAR, includes applicable public/private spending; not property values or physical starts. Office classification includes data centers; commercial category is retail/wholesale and selected service buildings, not all CRE.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/TLOFCONS",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/TLOFCONS",
+      "rights_evidence_url": "https://www.census.gov/about/policies/citation.html"
+    },
+    {
+      "series_id": "DRSFRMACBS",
+      "definition_version": "1",
+      "source_key": "Board of Governors of the Federal Reserve System (US)",
+      "selector": "DRSFRMACBS",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; Selected PMMS, ACS, NAR, FSR and Zillow factual observations as published; no bulk proprietary dataset.",
+      "coverage_note": "Federal Reserve commercial bank balance or delinquency series; delinquency = 30+ days past due or nonaccrual. CRE loans exclude nonbank lenders; all-bank CRE delinquency excludes farmland; not identical universe to outstanding CRE balance.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/DRSFRMACBS",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/DRSFRMACBS",
+      "rights_evidence_url": "https://www.federalreserve.gov/disclaimer.htm"
+    },
+    {
+      "series_id": "CPIAUCSL",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Labor Statistics",
+      "selector": "CPIAUCSL",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; Selected PMMS, ACS, NAR, FSR and Zillow factual observations as published; no bulk proprietary dataset.",
+      "coverage_note": "CPI-U price index, all urban consumers. Rent of primary residence measures occupied-unit rent; OER imputes owner housing services, not mortgage payments. October 2025 unavailable; never interpolate.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/CPIAUCSL",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/CPIAUCSL",
+      "rights_evidence_url": "https://www.bls.gov/bls/linksite.htm"
+    },
+    {
+      "series_id": "A229RC0",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Economic Analysis",
+      "selector": "A229RC0",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; Selected PMMS, ACS, NAR, FSR and Zillow factual observations as published; no bulk proprietary dataset.",
+      "coverage_note": "BEA annualized disposable personal income per person (mean) or population denominator, same vintage as CH-04.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/A229RC0",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/A229RC0",
+      "rights_evidence_url": "https://www.bea.gov/help/faq/145"
+    },
+    {
+      "series_id": "MEHOINUSA646N",
+      "definition_version": "1",
+      "source_key": "U.S. Census Bureau",
+      "selector": "MEHOINUSA646N",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; Selected PMMS, ACS, NAR, FSR and Zillow factual observations as published; no bulk proprietary dataset.",
+      "coverage_note": "Census CPS ASEC nominal median household pretax money income, reused CH-04; annual. Not a matched homebuyer income.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/MEHOINUSA646N",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/MEHOINUSA646N",
+      "rights_evidence_url": "https://www.census.gov/about/policies/citation.html"
+    },
+    {
+      "series_id": "POPTHM",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Economic Analysis",
+      "selector": "POPTHM",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; Selected PMMS, ACS, NAR, FSR and Zillow factual observations as published; no bulk proprietary dataset.",
+      "coverage_note": "BEA annualized disposable personal income per person (mean) or population denominator, same vintage as CH-04.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/POPTHM",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/POPTHM",
+      "rights_evidence_url": "https://www.bea.gov/help/faq/145"
+    },
+    {
+      "series_id": "MDSP",
+      "definition_version": "1",
+      "source_key": "Board of Governors of the Federal Reserve System (US)",
+      "selector": "MDSP",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; Selected PMMS, ACS, NAR, FSR and Zillow factual observations as published; no bulk proprietary dataset.",
+      "coverage_note": "Required mortgage payments divided by disposable personal income, aggregate; new credit-bureau-based methodology with back series (CH-04).",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/MDSP",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/MDSP",
+      "rights_evidence_url": "https://www.federalreserve.gov/disclaimer.htm"
+    },
+    {
+      "series_id": "pmms_30yr",
+      "definition_version": "1",
+      "source_key": "Freddie Mac",
+      "selector": "PMMS 30-year FRM",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "reference_only",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; Selected PMMS, ACS, NAR, FSR and Zillow factual observations as published; no bulk proprietary dataset.",
+      "coverage_note": "Last published week of November, plus Dec 24 2026. Weekly release-ending interval marker; holiday weeks may have different collection windows. PMMS revised methodology Nov 2022 from lender survey to loan applications; contemporary observations retained. Quoted rate, not APR; selected facts only.",
+      "definition_evidence_url": "https://www.freddiemac.com/pmms/pmms_archives",
+      "vintage_evidence_url": "https://www.freddiemac.com/pmms/pmms_archives",
+      "rights_evidence_url": "https://www.freddiemac.com/pmms/pmms_archives"
+    },
+    {
+      "series_id": "existing_sales",
+      "definition_version": "1",
+      "source_key": "National Association of Realtors",
+      "selector": "EXHOSLUSM495S",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "reference_only",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; Selected PMMS, ACS, NAR, FSR and Zillow factual observations as published; no bulk proprietary dataset.",
+      "coverage_note": "Selected published November observations; 2024 separate vintage. Sales all existing housing types; median mix-sensitive; inventory NSA. Do not add inventory to new-home stocks without scope reconciliation.",
+      "definition_evidence_url": "https://www.nar.realtor/newsroom/existing-home-sales-decreased-6-2-percent-in-november",
+      "vintage_evidence_url": "https://www.nar.realtor/newsroom/existing-home-sales-decreased-6-2-percent-in-november",
+      "rights_evidence_url": "https://www.nar.realtor/terms-of-use"
+    },
+    {
+      "series_id": "existing_inventory",
+      "definition_version": "1",
+      "source_key": "National Association of Realtors",
+      "selector": "HOSINVUSM495N",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "reference_only",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; Selected PMMS, ACS, NAR, FSR and Zillow factual observations as published; no bulk proprietary dataset.",
+      "coverage_note": "Selected published November observations; 2024 separate vintage. Sales all existing housing types; median mix-sensitive; inventory NSA. Do not add inventory to new-home stocks without scope reconciliation.",
+      "definition_evidence_url": "https://www.nar.realtor/newsroom/existing-home-sales-decreased-6-2-percent-in-november",
+      "vintage_evidence_url": "https://www.nar.realtor/newsroom/existing-home-sales-decreased-6-2-percent-in-november",
+      "rights_evidence_url": "https://www.nar.realtor/terms-of-use"
+    },
+    {
+      "series_id": "existing_supply",
+      "definition_version": "1",
+      "source_key": "National Association of Realtors",
+      "selector": "NAR EHS months supply",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "reference_only",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; Selected PMMS, ACS, NAR, FSR and Zillow factual observations as published; no bulk proprietary dataset.",
+      "coverage_note": "Selected published November observations; 2024 separate vintage. Sales all existing housing types; median mix-sensitive; inventory NSA. Do not add inventory to new-home stocks without scope reconciliation.",
+      "definition_evidence_url": "https://www.nar.realtor/newsroom/existing-home-sales-decreased-6-2-percent-in-november",
+      "vintage_evidence_url": "https://www.nar.realtor/newsroom/existing-home-sales-decreased-6-2-percent-in-november",
+      "rights_evidence_url": "https://www.nar.realtor/terms-of-use"
+    },
+    {
+      "series_id": "existing_price",
+      "definition_version": "1",
+      "source_key": "National Association of Realtors",
+      "selector": "HOSMEDUSM052N",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "reference_only",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; Selected PMMS, ACS, NAR, FSR and Zillow factual observations as published; no bulk proprietary dataset.",
+      "coverage_note": "Selected published November observations; 2024 separate vintage. Sales all existing housing types; median mix-sensitive; inventory NSA. Do not add inventory to new-home stocks without scope reconciliation.",
+      "definition_evidence_url": "https://www.nar.realtor/newsroom/existing-home-sales-decreased-6-2-percent-in-november",
+      "vintage_evidence_url": "https://www.nar.realtor/newsroom/existing-home-sales-decreased-6-2-percent-in-november",
+      "rights_evidence_url": "https://www.nar.realtor/terms-of-use"
+    },
+    {
+      "series_id": "acs_rent",
+      "definition_version": "1",
+      "source_key": "U.S. Census Bureau",
+      "selector": "B25064_001E",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; Selected PMMS, ACS, NAR, FSR and Zillow factual observations as published; no bulk proprietary dataset.",
+      "coverage_note": "Cash-rent-paying occupied units; contract rent plus applicable utilities and fuels. Year-specific current dollars. Standard 2020 ACS 1-year not released.",
+      "definition_evidence_url": "https://data.census.gov/table/ACSDT1Y2025.B25064",
+      "vintage_evidence_url": "https://data.census.gov/table/ACSDT1Y2025.B25064",
+      "rights_evidence_url": "https://www.census.gov/about/policies/citation.html"
+    },
+    {
+      "series_id": "acs_owner_mortgage",
+      "definition_version": "1",
+      "source_key": "U.S. Census Bureau",
+      "selector": "B25088_002E",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; Selected PMMS, ACS, NAR, FSR and Zillow factual observations as published; no bulk proprietary dataset.",
+      "coverage_note": "Selected owner costs include mortgage where applicable, real estate taxes, insurance, utilities and applicable fees; separate tenure groups.",
+      "definition_evidence_url": "https://data.census.gov/table/ACSDT1Y2025.B25088",
+      "vintage_evidence_url": "https://data.census.gov/table/ACSDT1Y2025.B25088",
+      "rights_evidence_url": "https://www.census.gov/about/policies/citation.html"
+    },
+    {
+      "series_id": "acs_owner_no_mortgage",
+      "definition_version": "1",
+      "source_key": "U.S. Census Bureau",
+      "selector": "B25088_003E",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; Selected PMMS, ACS, NAR, FSR and Zillow factual observations as published; no bulk proprietary dataset.",
+      "coverage_note": "Selected owner costs include mortgage where applicable, real estate taxes, insurance, utilities and applicable fees; separate tenure groups.",
+      "definition_evidence_url": "https://data.census.gov/table/ACSDT1Y2025.B25088",
+      "vintage_evidence_url": "https://data.census.gov/table/ACSDT1Y2025.B25088",
+      "rights_evidence_url": "https://www.census.gov/about/policies/citation.html"
+    },
+    {
+      "series_id": "acs_rent_total",
+      "definition_version": "1",
+      "source_key": "U.S. Census Bureau",
+      "selector": "B25070_001E",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; Selected PMMS, ACS, NAR, FSR and Zillow factual observations as published; no bulk proprietary dataset.",
+      "coverage_note": "2024 ACS renter occupied units by gross rent as percentage of household income; denominator excludes not computed. 2025 national distribution not verified.",
+      "definition_evidence_url": "https://data.census.gov/table?tid=ACSDT1Y2024.B25070",
+      "vintage_evidence_url": "https://data.census.gov/table?tid=ACSDT1Y2024.B25070",
+      "rights_evidence_url": "https://www.census.gov/about/policies/citation.html"
+    },
+    {
+      "series_id": "acs_rent_30_34",
+      "definition_version": "1",
+      "source_key": "U.S. Census Bureau",
+      "selector": "B25070_007E",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; Selected PMMS, ACS, NAR, FSR and Zillow factual observations as published; no bulk proprietary dataset.",
+      "coverage_note": "2024 ACS renter occupied units by gross rent as percentage of household income; denominator excludes not computed. 2025 national distribution not verified.",
+      "definition_evidence_url": "https://data.census.gov/table?tid=ACSDT1Y2024.B25070",
+      "vintage_evidence_url": "https://data.census.gov/table?tid=ACSDT1Y2024.B25070",
+      "rights_evidence_url": "https://www.census.gov/about/policies/citation.html"
+    },
+    {
+      "series_id": "acs_rent_35_39",
+      "definition_version": "1",
+      "source_key": "U.S. Census Bureau",
+      "selector": "B25070_008E",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; Selected PMMS, ACS, NAR, FSR and Zillow factual observations as published; no bulk proprietary dataset.",
+      "coverage_note": "2024 ACS renter occupied units by gross rent as percentage of household income; denominator excludes not computed. 2025 national distribution not verified.",
+      "definition_evidence_url": "https://data.census.gov/table?tid=ACSDT1Y2024.B25070",
+      "vintage_evidence_url": "https://data.census.gov/table?tid=ACSDT1Y2024.B25070",
+      "rights_evidence_url": "https://www.census.gov/about/policies/citation.html"
+    },
+    {
+      "series_id": "acs_rent_40_49",
+      "definition_version": "1",
+      "source_key": "U.S. Census Bureau",
+      "selector": "B25070_009E",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; Selected PMMS, ACS, NAR, FSR and Zillow factual observations as published; no bulk proprietary dataset.",
+      "coverage_note": "2024 ACS renter occupied units by gross rent as percentage of household income; denominator excludes not computed. 2025 national distribution not verified.",
+      "definition_evidence_url": "https://data.census.gov/table?tid=ACSDT1Y2024.B25070",
+      "vintage_evidence_url": "https://data.census.gov/table?tid=ACSDT1Y2024.B25070",
+      "rights_evidence_url": "https://www.census.gov/about/policies/citation.html"
+    },
+    {
+      "series_id": "acs_rent_50plus",
+      "definition_version": "1",
+      "source_key": "U.S. Census Bureau",
+      "selector": "B25070_010E",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; Selected PMMS, ACS, NAR, FSR and Zillow factual observations as published; no bulk proprietary dataset.",
+      "coverage_note": "2024 ACS renter occupied units by gross rent as percentage of household income; denominator excludes not computed. 2025 national distribution not verified.",
+      "definition_evidence_url": "https://data.census.gov/table?tid=ACSDT1Y2024.B25070",
+      "vintage_evidence_url": "https://data.census.gov/table?tid=ACSDT1Y2024.B25070",
+      "rights_evidence_url": "https://www.census.gov/about/policies/citation.html"
+    },
+    {
+      "series_id": "acs_rent_not_computed",
+      "definition_version": "1",
+      "source_key": "U.S. Census Bureau",
+      "selector": "B25070_011E",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; Selected PMMS, ACS, NAR, FSR and Zillow factual observations as published; no bulk proprietary dataset.",
+      "coverage_note": "2024 ACS renter occupied units by gross rent as percentage of household income; denominator excludes not computed. 2025 national distribution not verified.",
+      "definition_evidence_url": "https://data.census.gov/table?tid=ACSDT1Y2024.B25070",
+      "vintage_evidence_url": "https://data.census.gov/table?tid=ACSDT1Y2024.B25070",
+      "rights_evidence_url": "https://www.census.gov/about/policies/citation.html"
+    },
+    {
+      "series_id": "cre_real_price",
+      "definition_version": "1",
+      "source_key": "MSCI Real Capital Analytics via Federal Reserve",
+      "selector": "FSR Fig 1.13",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "reference_only",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; Selected PMMS, ACS, NAR, FSR and Zillow factual observations as published; no bulk proprietary dataset.",
+      "coverage_note": "Selected rounded values from November 2026 FSR accessibility tables; page last updated Dec 4. CRE transaction price deflated by CPI; capitalization rates transaction-volume-weighted across office, retail, multifamily and industrial; Aug 2026 cap rate estimated. No raw MSCI series.",
+      "definition_evidence_url": "https://www.federalreserve.gov/publications/2026-november-financial-stability-report-accessibility-tables.htm",
+      "vintage_evidence_url": "https://www.federalreserve.gov/publications/2026-november-financial-stability-report-accessibility-tables.htm",
+      "rights_evidence_url": "https://www.federalreserve.gov/disclaimer.htm"
+    },
+    {
+      "series_id": "cre_cap_rate",
+      "definition_version": "1",
+      "source_key": "MSCI Real Capital Analytics via Federal Reserve",
+      "selector": "FSR Fig 1.14",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "reference_only",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; Selected PMMS, ACS, NAR, FSR and Zillow factual observations as published; no bulk proprietary dataset.",
+      "coverage_note": "Selected rounded values from November 2026 FSR accessibility tables; page last updated Dec 4. CRE transaction price deflated by CPI; capitalization rates transaction-volume-weighted across office, retail, multifamily and industrial; Aug 2026 cap rate estimated. No raw MSCI series.",
+      "definition_evidence_url": "https://www.federalreserve.gov/publications/2026-november-financial-stability-report-accessibility-tables.htm",
+      "vintage_evidence_url": "https://www.federalreserve.gov/publications/2026-november-financial-stability-report-accessibility-tables.htm",
+      "rights_evidence_url": "https://www.federalreserve.gov/disclaimer.htm"
+    },
+    {
+      "series_id": "zori_rent",
+      "definition_version": "1",
+      "source_key": "Zillow Research",
+      "selector": "ZORI USD",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "reference_only",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; Selected PMMS, ACS, NAR, FSR and Zillow factual observations as published; no bulk proprietary dataset.",
+      "coverage_note": "Selected published Zillow rental listing figures; asking-rent index is not CPI occupied-rent or ACS gross rent; listing concessions are not effective rents. No bulk data.",
+      "definition_evidence_url": "https://www.zillow.com/research/november-2026-rent-report/",
+      "vintage_evidence_url": "https://www.zillow.com/research/november-2026-rent-report/",
+      "rights_evidence_url": "https://www.zillow.com/z/corp/terms/"
+    },
+    {
+      "series_id": "zori_yoy",
+      "definition_version": "1",
+      "source_key": "Zillow Research",
+      "selector": "ZORI YoY",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "reference_only",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; Selected PMMS, ACS, NAR, FSR and Zillow factual observations as published; no bulk proprietary dataset.",
+      "coverage_note": "Selected published Zillow rental listing figures; asking-rent index is not CPI occupied-rent or ACS gross rent; listing concessions are not effective rents. No bulk data.",
+      "definition_evidence_url": "https://www.zillow.com/research/november-2026-rent-report/",
+      "vintage_evidence_url": "https://www.zillow.com/research/november-2026-rent-report/",
+      "rights_evidence_url": "https://www.zillow.com/z/corp/terms/"
+    },
+    {
+      "series_id": "zori_sj_yoy",
+      "definition_version": "1",
+      "source_key": "Zillow Research",
+      "selector": "ZORI YoY San Jose",
+      "geographies": [
+        "Zillow San Jose metro"
+      ],
+      "redistribution_status": "reference_only",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; Selected PMMS, ACS, NAR, FSR and Zillow factual observations as published; no bulk proprietary dataset.",
+      "coverage_note": "Selected published Zillow rental listing figures; asking-rent index is not CPI occupied-rent or ACS gross rent; listing concessions are not effective rents. No bulk data.",
+      "definition_evidence_url": "https://www.zillow.com/research/november-2026-rent-report/",
+      "vintage_evidence_url": "https://www.zillow.com/research/november-2026-rent-report/",
+      "rights_evidence_url": "https://www.zillow.com/z/corp/terms/"
+    },
+    {
+      "series_id": "zori_austin_yoy",
+      "definition_version": "1",
+      "source_key": "Zillow Research",
+      "selector": "ZORI YoY Austin",
+      "geographies": [
+        "Zillow Austin metro"
+      ],
+      "redistribution_status": "reference_only",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; Selected PMMS, ACS, NAR, FSR and Zillow factual observations as published; no bulk proprietary dataset.",
+      "coverage_note": "Selected published Zillow rental listing figures; asking-rent index is not CPI occupied-rent or ACS gross rent; listing concessions are not effective rents. No bulk data.",
+      "definition_evidence_url": "https://www.zillow.com/research/november-2026-rent-report/",
+      "vintage_evidence_url": "https://www.zillow.com/research/november-2026-rent-report/",
+      "rights_evidence_url": "https://www.zillow.com/z/corp/terms/"
+    },
+    {
+      "series_id": "zillow_concessions",
+      "definition_version": "1",
+      "source_key": "Zillow Research",
+      "selector": "Zillow listings concessions",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "reference_only",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; Selected PMMS, ACS, NAR, FSR and Zillow factual observations as published; no bulk proprietary dataset.",
+      "coverage_note": "Selected published Zillow rental listing figures; asking-rent index is not CPI occupied-rent or ACS gross rent; listing concessions are not effective rents. No bulk data.",
+      "definition_evidence_url": "https://www.zillow.com/research/november-2026-rent-report/",
+      "vintage_evidence_url": "https://www.zillow.com/research/november-2026-rent-report/",
+      "rights_evidence_url": "https://www.zillow.com/z/corp/terms/"
+    }
+  ]
+}
