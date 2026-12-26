@@ -14,6 +14,7 @@
 - No extrapolated values presented as observations. Preserve missingness; forecasts, preliminary figures, revisions and illustrative values have explicit statuses.
 - Verify all material claims independently and audit prior chat claims rather than treating them as facts. Include contrary findings, limitations, uncertainty, and alternative explanations.
 - Use scripts for transforms and figures. Keep raw inputs immutable; record hashes when snapshots are permitted. Track versions and command output sufficient for reproducibility.
+- Chapter-owned preflight resolves the discovery catalog to exact atomic series, rights, coverage and vintage evidence; get maintainer review before acquiring real observations. Use the shared FND-02 contract, not a new ingestion framework per chapter. Test actual validation and transformation behavior with meaningful fixtures; do not equate hardcoded arithmetic over transcribed numbers with independent source or software validation.
 
 ## Public-repository hygiene
 - Never commit credentials, access tokens, private context, personal datasets, internal employer data, third-party proprietary materials, or raw files with unclear redistribution rights. Use official public data and license-compliant manifests.

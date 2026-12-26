@@ -11,8 +11,8 @@ This is repeatable research infrastructure, not a one-off report. The inaugural 
 
 ## Repeatable cycle
 1. Maintainer authorizes a run, cutoff and scope; copy the config template, leave HOLD until explicitly released. Do not auto-launch tasks or create a schedule from this document.
-2. Preflight: compare accepted source/series catalog with current source availability, definitions, update lags and redistribution rights. Approve changes via PR. If code/schema updates are needed, isolate as foundation issues/PRs.
-3. Ingest only observations available by cutoff. Preserve raw immutable publisher snapshots (or licensed manifests/checksums). Every run has its own source, observation and claim fragments and reproducible validation logs.
+2. Preflight: each chapter owns its localized exact atomic definitions, source availability, rights, revision strategy and data adapters, following [chapter preflight](CHAPTER_PREFLIGHT.md). Review preflight before collection on the chapter PR; separate shared schema changes into foundation issues. The discovery catalog alone never authorizes collection.
+3. Ingest only observations available by cutoff. Preserve raw immutable publisher snapshots (or licensed manifests/checksums). Every run has its own source, observation and claim fragments and reproducible validation logs. Use the FND-02 local bundle validator and no-overwrite staging interface. Staged manifest is not the final G4 release manifest.
 4. Validate and compute standard rolling metrics and charts. Reuse approved chapter code; provide incremental analysis and dedicated issue/PR per work package. Keep per-run outputs in separate paths. Do not rewrite prior findings.
 5. Integrate and compare against prior approved release(s), fixed anchors 2019/2022, matched periods and rolling windows. Independently review changes, discrepancies and historical revisions.
 6. Generate PDF, dataset, chart/dashboard and claim/source manifest. The maintainer approves release. Tag accepted code, save checksummed deliverable references and a frozen release manifest; no mutable links to private data.

@@ -1,0 +1,119 @@
+FND-02 author-side validation; synthetic only.
+2026-12-26T19:22:42Z
+Python 3.12.16
+$ python -m unittest discover -s tests -v
+test_after_cutoff_retrieval_is_valid_when_source_predates_cutoff (test_vintage.VintageTests.test_after_cutoff_retrieval_is_valid_when_source_predates_cutoff) ... ok
+test_claim_and_transform_dangling_references_rejected (test_vintage.VintageTests.test_claim_and_transform_dangling_references_rejected) ... ok
+test_definition_change_blocks_cross_vintage_delta (test_vintage.VintageTests.test_definition_change_blocks_cross_vintage_delta) ... ok
+test_duplicate_period_selected_even_with_different_obs_id_rejected (test_vintage.VintageTests.test_duplicate_period_selected_even_with_different_obs_id_rejected) ... ok
+test_fixture_replays_and_preserves_revision_attribution (test_vintage.VintageTests.test_fixture_replays_and_preserves_revision_attribution) ... ok
+test_freeze_refuses_overwrite_and_verifier_detects_tampering (test_vintage.VintageTests.test_freeze_refuses_overwrite_and_verifier_detects_tampering) ... ok
+test_malformed_observation_and_source_lineage_rejected (test_vintage.VintageTests.test_malformed_observation_and_source_lineage_rejected) ... ok
+test_missing_value_is_not_zero_and_is_not_compared (test_vintage.VintageTests.test_missing_value_is_not_zero_and_is_not_compared) ... ok
+test_raw_hash_mismatch_and_unlisted_files_block_freeze (test_vintage.VintageTests.test_raw_hash_mismatch_and_unlisted_files_block_freeze) ... ok
+test_real_hold_and_discovery_only_rows_cannot_be_frozen (test_vintage.VintageTests.test_real_hold_and_discovery_only_rows_cannot_be_frozen) ... ok
+test_rolling_window_uses_complete_periods_and_traceable_parents (test_vintage.VintageTests.test_rolling_window_uses_complete_periods_and_traceable_parents) ... ok
+test_same_day_release_after_exact_cutoff_rejected (test_vintage.VintageTests.test_same_day_release_after_exact_cutoff_rejected) ... ok
+test_templates_match_versioned_contract (test_vintage.VintageTests.test_templates_match_versioned_contract) ... ok
+test_transform_cycle_rejected (test_vintage.VintageTests.test_transform_cycle_rejected) ... ok
+test_window_respects_measurement_type (test_vintage.VintageTests.test_window_respects_measurement_type) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.302s
+
+OK
+$ python tools/check_bootstrap.py
+PASS: 19 held work packages; dependency DAG acyclic; administrative files and header-only templates present.
+$ python tools/check_fnd01.py (existing regression checker, not independent validation)
+PASS catalog: 82 unique source families; 160 proposed metric rows; 12 chapters; all source references valid
+Selector types: {'atomic_proposal': 62, 'family': 89, 'derived_spec': 9}
+Locator status: {'alternate_id_title_checked': 43, 'table_selector_pending': 102, 'specific_release_locator_checked': 15}
+PASS audit: 35 claim groups; 18 open gaps; 58 direct metadata checks
+Claim dispositions: {'supported': 4, 'supported_with_correction': 14, 'partial': 9, 'unverified': 3, 'hypothesis': 4, 'contradicted': 1}
+PASS spot arithmetic: IIE totals, non-OPT YoY, new-enrollment YoY, calendarized cash CapEx
+PASS run/ingestion HOLD, no observation or source-register template rows, citation-only redistribution
+LIMIT: offline structure/arithmetic only; no URL uptime, full selector, rights, source vintage or independent review certification
+$ python -m tests.fixtures.build_vintages build/fnd02-verified-demo/inputs
+$ python tools/vintage.py validate <synthetic-before>
+VALID v2000.02/CH-01: 1 observations/status rows
+$ python tools/vintage.py freeze <synthetic-before> <output>
+FROZEN build/fnd02-verified-demo/snapshots/synthetic/v2000.02/CH-01
+$ python tools/vintage.py freeze <synthetic-after> <output>
+FROZEN build/fnd02-verified-demo/snapshots/synthetic/v2000.04/CH-01
+$ python tools/vintage.py verify <synthetic-before-snapshot>
+VERIFIED v2000.02/CH-01
+$ python tools/vintage.py compare <before> <after> --series synthetic_widget_output --geography SYNTH --old-period 2000-01-01 2000-01-31 --new-period 2000-03-01 2000-03-31
+{
+  "series_id": "synthetic_widget_output",
+  "geography_id": "SYNTH",
+  "before_release": "v2000.02",
+  "after_release": "v2000.04",
+  "old_period": [
+    "2000-01-01",
+    "2000-01-31"
+  ],
+  "new_period": [
+    "2000-03-01",
+    "2000-03-31"
+  ],
+  "as_published_old": {
+    "observation_id": "synthetic-february-2000-01-01",
+    "series_id": "synthetic_widget_output",
+    "definition_version": "1",
+    "geography_id": "SYNTH",
+    "period_start": "2000-01-01",
+    "period_end": "2000-01-31",
+    "value": "100",
+    "unit": "widgets",
+    "scale": "1",
+    "status": "preliminary",
+    "vintage": "synthetic-initial",
+    "source_id": "synthetic-february",
+    "release_date": "2000-02-03",
+    "available_at_utc": "2000-02-03T20:00:00Z",
+    "source_url": "https://example.invalid/synthetic"
+  },
+  "restated_old": {
+    "observation_id": "synthetic-april-2000-01-01",
+    "series_id": "synthetic_widget_output",
+    "definition_version": "1",
+    "geography_id": "SYNTH",
+    "period_start": "2000-01-01",
+    "period_end": "2000-01-31",
+    "value": "102",
+    "unit": "widgets",
+    "scale": "1",
+    "status": "observed",
+    "vintage": "synthetic-revision",
+    "source_id": "synthetic-april",
+    "release_date": "2000-04-03",
+    "available_at_utc": "2000-04-03T20:00:00Z",
+    "source_url": "https://example.invalid/synthetic"
+  },
+  "later_new": {
+    "observation_id": "synthetic-april-2000-03-01",
+    "series_id": "synthetic_widget_output",
+    "definition_version": "1",
+    "geography_id": "SYNTH",
+    "period_start": "2000-03-01",
+    "period_end": "2000-03-31",
+    "value": "112",
+    "unit": "widgets",
+    "scale": "1",
+    "status": "observed",
+    "vintage": "synthetic-revision",
+    "source_id": "synthetic-april",
+    "release_date": "2000-04-03",
+    "available_at_utc": "2000-04-03T20:00:00Z",
+    "source_url": "https://example.invalid/synthetic"
+  },
+  "as_published_delta": "12",
+  "restated_delta": "10",
+  "revision_delta": "2",
+  "comparison_notes": [
+    "Absolute level deltas in the recorded unit and scale; not growth rates.",
+    "Missing, scenario or semantically incompatible observations are not subtracted.",
+    "Caller chooses comparable periods; no automated calendar/fiscal/academic alignment."
+  ],
+  "status": "complete"
+}
