@@ -1,0 +1,41 @@
+{
+  "chapter": "CH-01",
+  "contract_version": "1",
+  "cutoff": "2026-12-26T23:59:59-08:00",
+  "files": {
+    "claims.csv": {
+      "bytes": 3915,
+      "sha256": "0316b0f9d656761a711f073149bc59562377f22dfb6794685805dc4f20b7bc0b"
+    },
+    "observations.csv": {
+      "bytes": 967951,
+      "sha256": "25eb0ce5732f01ed232cace2216266602dd866a38f38c7d43d485797b7887eda"
+    },
+    "preflight.json": {
+      "bytes": 36458,
+      "sha256": "1059714ab6a782575554cd8c022fe0aae6f84dc4e65de2f10ae40cf30aae9c0d"
+    },
+    "run.json": {
+      "bytes": 763,
+      "sha256": "cd9e6fd59bd9b3c97a3127bd261b32eda58860d18b38dfac3b2b64c8c6f466d8"
+    },
+    "series.csv": {
+      "bytes": 16666,
+      "sha256": "d38e19641ccce6b30941fe095ca8b5c185c15c5f9a10a8b113cb3c4f47e6b932"
+    },
+    "sources.csv": {
+      "bytes": 30151,
+      "sha256": "68ceadaf2fdfd66b52dbe7f8dd6291cd29a239e99393a526bd54e57ec4e19524"
+    },
+    "transforms.csv": {
+      "bytes": 1817,
+      "sha256": "37208ca3309e9e7cbd155d98d003429e10ebee87ca011cf4bafdfd68f7464d61"
+    }
+  },
+  "implementation_sha256": "ea6c58681392af0d7a23d195449b62ccc0e0aacc6b8ad86d7d0d614422ec8b7e",
+  "manifest_version": 1,
+  "mode": "staged",
+  "previous_release": null,
+  "python_version": "3.12.16",
+  "release_id": "v2026.12"
+}

@@ -13,6 +13,6 @@
   "scenario_horizon_year": 2030,
   "comparison_modes": ["as_published", "restated"],
   "methodology_version": "bootstrap-proposal-v0",
-  "gate": "HOLD",
-  "notes": "Initial administrative proposal. No collection or execution until explicit maintainer approval. Subsequent runs use independent configs and freeze prior releases."
+  "gate": "APPROVED",
+  "notes": "Maintainer approved foundation merge and study execution on 2026-12-26; CH-01 launched in issue #8. Subsequent chapters follow issue-specific authorization and review. Preserve earlier releases."
 }
