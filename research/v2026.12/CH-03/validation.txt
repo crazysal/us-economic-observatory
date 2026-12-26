@@ -1,0 +1,23 @@
+v2026.12 CH-03 | December 26, 2026 cutoff (Pacific)
+Research source cross-checks
+- CES December 4, 2026 release: -6,000 November jobs, 4.0% U-3; 6.9m unemployed; matches frozen FRED levels/rates at shown precision.
+- JOLTS December 1 release: October openings 7.7m, hires 5.4m, total separations 5.2m, quits 3.3m, layoffs/discharges 1.6m; matches frozen levels at shown precision.
+- CPI December 10 release: November +3.7% YoY NSA and -0.1% MoM SA; frozen SA index ~3.73% YoY.
+- ECI October 30 release: civilian compensation +3.4% YoY NSA; frozen SA index +3.37% YoY.
+- QCEW December 2 release, OEWS May 2025 national Table 1, and San Jose May 2024/2025 tables: selected factual rows transcribed with precise selectors.
+- FRED table metadata and date coverage checked; 15 October 2025 CPS/CPI values explicitly unavailable, not imputed.
+- Challenger reports preserve matched January–November totals; NY Fed Q3 headline observed at retrieval.
+- Raw publisher file hashes and independently acquired vintage APIs unavailable; no fabricated raw hashes.
+
+Execution
+python research/v2026.12/CH-03/build.py --out /tmp/ch03_clean
+97 series; 12,961 observation/status rows; 15 claims; 9 transforms.
+Validated, frozen, and verified staged snapshot.
+python research/v2026.12/CH-03/build.py --out /tmp/ch03_clean_replay
+diff -qr /tmp/ch03_clean /tmp/ch03_clean_replay
+PASS: byte-identical bundles, manifests, tables and SVGs.
+python -m unittest discover -s tests -v
+PASS: 15 existing shared contract tests (no new arithmetic-only tests).
+python tools/vintage.py verify /tmp/ch03_clean/snapshots/staged/v2026.12/CH-03
+VERIFIED v2026.12/CH-03.
+All 10 SVGs rendered in Inkscape and visual review; axes, units, period and sources present.

@@ -1,0 +1,1465 @@
+{
+  "schema_version": 1,
+  "release_id": "v2026.12",
+  "chapter": "CH-03",
+  "mode": "real",
+  "approval_status": "approved",
+  "approval_ref": "https://github.com/crazysal/us-economic-observatory/issues/7",
+  "series": [
+    {
+      "series_id": "AUST448NA",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Labor Statistics",
+      "selector": "AUST448NA",
+      "geographies": [
+        "MSA_12420"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed snapshot observed on retrieval. Preserve selected factual values only.",
+      "coverage_note": "CES establishment payroll jobs, not unique employed people; benchmarked/revised.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/AUST448NA",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/AUST448NA",
+      "rights_evidence_url": "https://www.bls.gov/bls/linksite.htm"
+    },
+    {
+      "series_id": "AWHAETP",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Labor Statistics",
+      "selector": "AWHAETP",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed snapshot observed on retrieval. Preserve selected factual values only.",
+      "coverage_note": "CES establishment payroll jobs, not unique employed people; benchmarked/revised.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/AWHAETP",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/AWHAETP",
+      "rights_evidence_url": "https://www.bls.gov/bls/linksite.htm"
+    },
+    {
+      "series_id": "AZNA",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Labor Statistics",
+      "selector": "AZNA",
+      "geographies": [
+        "04"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed snapshot observed on retrieval. Preserve selected factual values only.",
+      "coverage_note": "CES establishment payroll jobs, not unique employed people; benchmarked/revised.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/AZNA",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/AZNA",
+      "rights_evidence_url": "https://www.bls.gov/bls/linksite.htm"
+    },
+    {
+      "series_id": "CANA",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Labor Statistics",
+      "selector": "CANA",
+      "geographies": [
+        "06"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed snapshot observed on retrieval. Preserve selected factual values only.",
+      "coverage_note": "CES establishment payroll jobs, not unique employed people; benchmarked/revised.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/CANA",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/CANA",
+      "rights_evidence_url": "https://www.bls.gov/bls/linksite.htm"
+    },
+    {
+      "series_id": "CE16OV",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Labor Statistics",
+      "selector": "CE16OV",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed snapshot observed on retrieval. Preserve selected factual values only.",
+      "coverage_note": "CPS household survey; population-control breaks; October 2025 not collected.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/CE16OV",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/CE16OV",
+      "rights_evidence_url": "https://www.bls.gov/bls/linksite.htm"
+    },
+    {
+      "series_id": "CES0500000003",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Labor Statistics",
+      "selector": "CES0500000003",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed snapshot observed on retrieval. Preserve selected factual values only.",
+      "coverage_note": "CES establishment payroll jobs, not unique employed people; benchmarked/revised. Average earnings include composition changes; not matched-worker pay.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/CES0500000003",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/CES0500000003",
+      "rights_evidence_url": "https://www.bls.gov/bls/linksite.htm"
+    },
+    {
+      "series_id": "CES3000000003",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Labor Statistics",
+      "selector": "CES3000000003",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed snapshot observed on retrieval. Preserve selected factual values only.",
+      "coverage_note": "CES establishment payroll jobs, not unique employed people; benchmarked/revised. Average earnings include composition changes; not matched-worker pay.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/CES3000000003",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/CES3000000003",
+      "rights_evidence_url": "https://www.bls.gov/bls/linksite.htm"
+    },
+    {
+      "series_id": "CES5000000003",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Labor Statistics",
+      "selector": "CES5000000003",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed snapshot observed on retrieval. Preserve selected factual values only.",
+      "coverage_note": "CES establishment payroll jobs, not unique employed people; benchmarked/revised. Average earnings include composition changes; not matched-worker pay.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/CES5000000003",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/CES5000000003",
+      "rights_evidence_url": "https://www.bls.gov/bls/linksite.htm"
+    },
+    {
+      "series_id": "CES6000000003",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Labor Statistics",
+      "selector": "CES6000000003",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed snapshot observed on retrieval. Preserve selected factual values only.",
+      "coverage_note": "CES establishment payroll jobs, not unique employed people; benchmarked/revised. Average earnings include composition changes; not matched-worker pay.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/CES6000000003",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/CES6000000003",
+      "rights_evidence_url": "https://www.bls.gov/bls/linksite.htm"
+    },
+    {
+      "series_id": "CES6054150001",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Labor Statistics",
+      "selector": "CES6054150001",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed snapshot observed on retrieval. Preserve selected factual values only.",
+      "coverage_note": "CES establishment payroll jobs, not unique employed people; benchmarked/revised. Subset of professional and business services, not Information; do not add to supersector total.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/CES6054150001",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/CES6054150001",
+      "rights_evidence_url": "https://www.bls.gov/bls/linksite.htm"
+    },
+    {
+      "series_id": "CIVPART",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Labor Statistics",
+      "selector": "CIVPART",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed snapshot observed on retrieval. Preserve selected factual values only.",
+      "coverage_note": "CPS household survey; population-control breaks; October 2025 not collected.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/CIVPART",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/CIVPART",
+      "rights_evidence_url": "https://www.bls.gov/bls/linksite.htm"
+    },
+    {
+      "series_id": "CLF16OV",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Labor Statistics",
+      "selector": "CLF16OV",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed snapshot observed on retrieval. Preserve selected factual values only.",
+      "coverage_note": "CPS household survey; population-control breaks; October 2025 not collected.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/CLF16OV",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/CLF16OV",
+      "rights_evidence_url": "https://www.bls.gov/bls/linksite.htm"
+    },
+    {
+      "series_id": "CNP16OV",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Labor Statistics",
+      "selector": "CNP16OV",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed snapshot observed on retrieval. Preserve selected factual values only.",
+      "coverage_note": "CPS household survey; population-control breaks; October 2025 not collected.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/CNP16OV",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/CNP16OV",
+      "rights_evidence_url": "https://www.bls.gov/bls/linksite.htm"
+    },
+    {
+      "series_id": "CPIAUCSL",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Labor Statistics",
+      "selector": "CPIAUCSL",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed snapshot observed on retrieval. Preserve selected factual values only.",
+      "coverage_note": "CPI-U all items; October 2025 observation unavailable.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/CPIAUCSL",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/CPIAUCSL",
+      "rights_evidence_url": "https://www.bls.gov/bls/linksite.htm"
+    },
+    {
+      "series_id": "ECIALLCIV",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Labor Statistics",
+      "selector": "ECIALLCIV",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed snapshot observed on retrieval. Preserve selected factual values only.",
+      "coverage_note": "ECI fixed employment-weight index; not average wage.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/ECIALLCIV",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/ECIALLCIV",
+      "rights_evidence_url": "https://www.bls.gov/bls/linksite.htm"
+    },
+    {
+      "series_id": "ECIWAG",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Labor Statistics",
+      "selector": "ECIWAG",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed snapshot observed on retrieval. Preserve selected factual values only.",
+      "coverage_note": "ECI fixed employment-weight index; not average wage.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/ECIWAG",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/ECIWAG",
+      "rights_evidence_url": "https://www.bls.gov/bls/linksite.htm"
+    },
+    {
+      "series_id": "EMRATIO",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Labor Statistics",
+      "selector": "EMRATIO",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed snapshot observed on retrieval. Preserve selected factual values only.",
+      "coverage_note": "CPS household survey; population-control breaks; October 2025 not collected.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/EMRATIO",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/EMRATIO",
+      "rights_evidence_url": "https://www.bls.gov/bls/linksite.htm"
+    },
+    {
+      "series_id": "FLNA",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Labor Statistics",
+      "selector": "FLNA",
+      "geographies": [
+        "12"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed snapshot observed on retrieval. Preserve selected factual values only.",
+      "coverage_note": "CES establishment payroll jobs, not unique employed people; benchmarked/revised.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/FLNA",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/FLNA",
+      "rights_evidence_url": "https://www.bls.gov/bls/linksite.htm"
+    },
+    {
+      "series_id": "JTS540099HIL",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Labor Statistics",
+      "selector": "JTS540099HIL",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed snapshot observed on retrieval. Preserve selected factual values only.",
+      "coverage_note": "JOLTS openings are end-month stock; hires and separations are within-month gross events.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/JTS540099HIL",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/JTS540099HIL",
+      "rights_evidence_url": "https://www.bls.gov/bls/linksite.htm"
+    },
+    {
+      "series_id": "JTS540099JOL",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Labor Statistics",
+      "selector": "JTS540099JOL",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed snapshot observed on retrieval. Preserve selected factual values only.",
+      "coverage_note": "JOLTS openings are end-month stock; hires and separations are within-month gross events.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/JTS540099JOL",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/JTS540099JOL",
+      "rights_evidence_url": "https://www.bls.gov/bls/linksite.htm"
+    },
+    {
+      "series_id": "JTS6000HIL",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Labor Statistics",
+      "selector": "JTS6000HIL",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed snapshot observed on retrieval. Preserve selected factual values only.",
+      "coverage_note": "JOLTS openings are end-month stock; hires and separations are within-month gross events.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/JTS6000HIL",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/JTS6000HIL",
+      "rights_evidence_url": "https://www.bls.gov/bls/linksite.htm"
+    },
+    {
+      "series_id": "JTS6000JOL",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Labor Statistics",
+      "selector": "JTS6000JOL",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed snapshot observed on retrieval. Preserve selected factual values only.",
+      "coverage_note": "JOLTS openings are end-month stock; hires and separations are within-month gross events.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/JTS6000JOL",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/JTS6000JOL",
+      "rights_evidence_url": "https://www.bls.gov/bls/linksite.htm"
+    },
+    {
+      "series_id": "JTSHIL",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Labor Statistics",
+      "selector": "JTSHIL",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed snapshot observed on retrieval. Preserve selected factual values only.",
+      "coverage_note": "JOLTS openings are end-month stock; hires and separations are within-month gross events.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/JTSHIL",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/JTSHIL",
+      "rights_evidence_url": "https://www.bls.gov/bls/linksite.htm"
+    },
+    {
+      "series_id": "JTSHIR",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Labor Statistics",
+      "selector": "JTSHIR",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed snapshot observed on retrieval. Preserve selected factual values only.",
+      "coverage_note": "JOLTS openings are end-month stock; hires and separations are within-month gross events.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/JTSHIR",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/JTSHIR",
+      "rights_evidence_url": "https://www.bls.gov/bls/linksite.htm"
+    },
+    {
+      "series_id": "JTSJOL",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Labor Statistics",
+      "selector": "JTSJOL",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed snapshot observed on retrieval. Preserve selected factual values only.",
+      "coverage_note": "JOLTS openings are end-month stock; hires and separations are within-month gross events.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/JTSJOL",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/JTSJOL",
+      "rights_evidence_url": "https://www.bls.gov/bls/linksite.htm"
+    },
+    {
+      "series_id": "JTSJOR",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Labor Statistics",
+      "selector": "JTSJOR",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed snapshot observed on retrieval. Preserve selected factual values only.",
+      "coverage_note": "JOLTS openings are end-month stock; hires and separations are within-month gross events.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/JTSJOR",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/JTSJOR",
+      "rights_evidence_url": "https://www.bls.gov/bls/linksite.htm"
+    },
+    {
+      "series_id": "JTSLDL",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Labor Statistics",
+      "selector": "JTSLDL",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed snapshot observed on retrieval. Preserve selected factual values only.",
+      "coverage_note": "JOLTS openings are end-month stock; hires and separations are within-month gross events.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/JTSLDL",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/JTSLDL",
+      "rights_evidence_url": "https://www.bls.gov/bls/linksite.htm"
+    },
+    {
+      "series_id": "JTSLDR",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Labor Statistics",
+      "selector": "JTSLDR",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed snapshot observed on retrieval. Preserve selected factual values only.",
+      "coverage_note": "JOLTS openings are end-month stock; hires and separations are within-month gross events.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/JTSLDR",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/JTSLDR",
+      "rights_evidence_url": "https://www.bls.gov/bls/linksite.htm"
+    },
+    {
+      "series_id": "JTSQUL",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Labor Statistics",
+      "selector": "JTSQUL",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed snapshot observed on retrieval. Preserve selected factual values only.",
+      "coverage_note": "JOLTS openings are end-month stock; hires and separations are within-month gross events.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/JTSQUL",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/JTSQUL",
+      "rights_evidence_url": "https://www.bls.gov/bls/linksite.htm"
+    },
+    {
+      "series_id": "JTSQUR",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Labor Statistics",
+      "selector": "JTSQUR",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed snapshot observed on retrieval. Preserve selected factual values only.",
+      "coverage_note": "JOLTS openings are end-month stock; hires and separations are within-month gross events.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/JTSQUR",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/JTSQUR",
+      "rights_evidence_url": "https://www.bls.gov/bls/linksite.htm"
+    },
+    {
+      "series_id": "JTSTSL",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Labor Statistics",
+      "selector": "JTSTSL",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed snapshot observed on retrieval. Preserve selected factual values only.",
+      "coverage_note": "JOLTS openings are end-month stock; hires and separations are within-month gross events.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/JTSTSL",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/JTSTSL",
+      "rights_evidence_url": "https://www.bls.gov/bls/linksite.htm"
+    },
+    {
+      "series_id": "JTU5100HIL",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Labor Statistics",
+      "selector": "JTU5100HIL",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed snapshot observed on retrieval. Preserve selected factual values only.",
+      "coverage_note": "JOLTS openings are end-month stock; hires and separations are within-month gross events. NSA Information; compare identical calendar months or complete 12-month means.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/JTU5100HIL",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/JTU5100HIL",
+      "rights_evidence_url": "https://www.bls.gov/bls/linksite.htm"
+    },
+    {
+      "series_id": "JTU5100JOL",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Labor Statistics",
+      "selector": "JTU5100JOL",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed snapshot observed on retrieval. Preserve selected factual values only.",
+      "coverage_note": "JOLTS openings are end-month stock; hires and separations are within-month gross events. NSA Information; compare identical calendar months or complete 12-month means.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/JTU5100JOL",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/JTU5100JOL",
+      "rights_evidence_url": "https://www.bls.gov/bls/linksite.htm"
+    },
+    {
+      "series_id": "JTU5100LDL",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Labor Statistics",
+      "selector": "JTU5100LDL",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed snapshot observed on retrieval. Preserve selected factual values only.",
+      "coverage_note": "JOLTS openings are end-month stock; hires and separations are within-month gross events. NSA Information; compare identical calendar months or complete 12-month means.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/JTU5100LDL",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/JTU5100LDL",
+      "rights_evidence_url": "https://www.bls.gov/bls/linksite.htm"
+    },
+    {
+      "series_id": "LNS11300060",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Labor Statistics",
+      "selector": "LNS11300060",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed snapshot observed on retrieval. Preserve selected factual values only.",
+      "coverage_note": "CPS household survey; population-control breaks; October 2025 not collected.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/LNS11300060",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/LNS11300060",
+      "rights_evidence_url": "https://www.bls.gov/bls/linksite.htm"
+    },
+    {
+      "series_id": "LNS12032194",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Labor Statistics",
+      "selector": "LNS12032194",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed snapshot observed on retrieval. Preserve selected factual values only.",
+      "coverage_note": "CPS household survey; population-control breaks; October 2025 not collected.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/LNS12032194",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/LNS12032194",
+      "rights_evidence_url": "https://www.bls.gov/bls/linksite.htm"
+    },
+    {
+      "series_id": "LNS12300060",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Labor Statistics",
+      "selector": "LNS12300060",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed snapshot observed on retrieval. Preserve selected factual values only.",
+      "coverage_note": "CPS household survey; population-control breaks; October 2025 not collected.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/LNS12300060",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/LNS12300060",
+      "rights_evidence_url": "https://www.bls.gov/bls/linksite.htm"
+    },
+    {
+      "series_id": "LNS13025703",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Labor Statistics",
+      "selector": "LNS13025703",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed snapshot observed on retrieval. Preserve selected factual values only.",
+      "coverage_note": "CPS household survey; population-control breaks; October 2025 not collected.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/LNS13025703",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/LNS13025703",
+      "rights_evidence_url": "https://www.bls.gov/bls/linksite.htm"
+    },
+    {
+      "series_id": "LNS14000012",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Labor Statistics",
+      "selector": "LNS14000012",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed snapshot observed on retrieval. Preserve selected factual values only.",
+      "coverage_note": "CPS household survey; population-control breaks; October 2025 not collected.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/LNS14000012",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/LNS14000012",
+      "rights_evidence_url": "https://www.bls.gov/bls/linksite.htm"
+    },
+    {
+      "series_id": "LNS14000036",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Labor Statistics",
+      "selector": "LNS14000036",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed snapshot observed on retrieval. Preserve selected factual values only.",
+      "coverage_note": "CPS household survey; population-control breaks; October 2025 not collected.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/LNS14000036",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/LNS14000036",
+      "rights_evidence_url": "https://www.bls.gov/bls/linksite.htm"
+    },
+    {
+      "series_id": "MANEMP",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Labor Statistics",
+      "selector": "MANEMP",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed snapshot observed on retrieval. Preserve selected factual values only.",
+      "coverage_note": "CES establishment payroll jobs, not unique employed people; benchmarked/revised.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/MANEMP",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/MANEMP",
+      "rights_evidence_url": "https://www.bls.gov/bls/linksite.htm"
+    },
+    {
+      "series_id": "NVNA",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Labor Statistics",
+      "selector": "NVNA",
+      "geographies": [
+        "32"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed snapshot observed on retrieval. Preserve selected factual values only.",
+      "coverage_note": "CES establishment payroll jobs, not unique employed people; benchmarked/revised.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/NVNA",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/NVNA",
+      "rights_evidence_url": "https://www.bls.gov/bls/linksite.htm"
+    },
+    {
+      "series_id": "NYNA",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Labor Statistics",
+      "selector": "NYNA",
+      "geographies": [
+        "36"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed snapshot observed on retrieval. Preserve selected factual values only.",
+      "coverage_note": "CES establishment payroll jobs, not unique employed people; benchmarked/revised.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/NYNA",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/NYNA",
+      "rights_evidence_url": "https://www.bls.gov/bls/linksite.htm"
+    },
+    {
+      "series_id": "PAYEMS",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Labor Statistics",
+      "selector": "PAYEMS",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed snapshot observed on retrieval. Preserve selected factual values only.",
+      "coverage_note": "CES establishment payroll jobs, not unique employed people; benchmarked/revised.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/PAYEMS",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/PAYEMS",
+      "rights_evidence_url": "https://www.bls.gov/bls/linksite.htm"
+    },
+    {
+      "series_id": "SANF806NA",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Labor Statistics",
+      "selector": "SANF806NA",
+      "geographies": [
+        "MSA_41860"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed snapshot observed on retrieval. Preserve selected factual values only.",
+      "coverage_note": "CES establishment payroll jobs, not unique employed people; benchmarked/revised.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/SANF806NA",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/SANF806NA",
+      "rights_evidence_url": "https://www.bls.gov/bls/linksite.htm"
+    },
+    {
+      "series_id": "SANJ906NAN",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Labor Statistics",
+      "selector": "SANJ906NAN",
+      "geographies": [
+        "MSA_41940"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed snapshot observed on retrieval. Preserve selected factual values only.",
+      "coverage_note": "CES establishment payroll jobs, not unique employed people; benchmarked/revised. NSA metro series; compare same-month values only; do not compare raw monthly fluctuations with SA series.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/SANJ906NAN",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/SANJ906NAN",
+      "rights_evidence_url": "https://www.bls.gov/bls/linksite.htm"
+    },
+    {
+      "series_id": "SEAT653NA",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Labor Statistics",
+      "selector": "SEAT653NA",
+      "geographies": [
+        "MSA_42660"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed snapshot observed on retrieval. Preserve selected factual values only.",
+      "coverage_note": "CES establishment payroll jobs, not unique employed people; benchmarked/revised.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/SEAT653NA",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/SEAT653NA",
+      "rights_evidence_url": "https://www.bls.gov/bls/linksite.htm"
+    },
+    {
+      "series_id": "SMS06000005000000001",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Labor Statistics",
+      "selector": "SMS06000005000000001",
+      "geographies": [
+        "06"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed snapshot observed on retrieval. Preserve selected factual values only.",
+      "coverage_note": "CES establishment payroll jobs, not unique employed people; benchmarked/revised.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/SMS06000005000000001",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/SMS06000005000000001",
+      "rights_evidence_url": "https://www.bls.gov/bls/linksite.htm"
+    },
+    {
+      "series_id": "TXNA",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Labor Statistics",
+      "selector": "TXNA",
+      "geographies": [
+        "48"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed snapshot observed on retrieval. Preserve selected factual values only.",
+      "coverage_note": "CES establishment payroll jobs, not unique employed people; benchmarked/revised.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/TXNA",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/TXNA",
+      "rights_evidence_url": "https://www.bls.gov/bls/linksite.htm"
+    },
+    {
+      "series_id": "U6RATE",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Labor Statistics",
+      "selector": "U6RATE",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed snapshot observed on retrieval. Preserve selected factual values only.",
+      "coverage_note": "CPS household survey; population-control breaks; October 2025 not collected.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/U6RATE",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/U6RATE",
+      "rights_evidence_url": "https://www.bls.gov/bls/linksite.htm"
+    },
+    {
+      "series_id": "UNEMPLOY",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Labor Statistics",
+      "selector": "UNEMPLOY",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed snapshot observed on retrieval. Preserve selected factual values only.",
+      "coverage_note": "CPS household survey; population-control breaks; October 2025 not collected.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/UNEMPLOY",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/UNEMPLOY",
+      "rights_evidence_url": "https://www.bls.gov/bls/linksite.htm"
+    },
+    {
+      "series_id": "UNRATE",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Labor Statistics",
+      "selector": "UNRATE",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed snapshot observed on retrieval. Preserve selected factual values only.",
+      "coverage_note": "CPS household survey; population-control breaks; October 2025 not collected.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/UNRATE",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/UNRATE",
+      "rights_evidence_url": "https://www.bls.gov/bls/linksite.htm"
+    },
+    {
+      "series_id": "USCONS",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Labor Statistics",
+      "selector": "USCONS",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed snapshot observed on retrieval. Preserve selected factual values only.",
+      "coverage_note": "CES establishment payroll jobs, not unique employed people; benchmarked/revised.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/USCONS",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/USCONS",
+      "rights_evidence_url": "https://www.bls.gov/bls/linksite.htm"
+    },
+    {
+      "series_id": "USEHS",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Labor Statistics",
+      "selector": "USEHS",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed snapshot observed on retrieval. Preserve selected factual values only.",
+      "coverage_note": "CES establishment payroll jobs, not unique employed people; benchmarked/revised.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/USEHS",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/USEHS",
+      "rights_evidence_url": "https://www.bls.gov/bls/linksite.htm"
+    },
+    {
+      "series_id": "USFIRE",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Labor Statistics",
+      "selector": "USFIRE",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed snapshot observed on retrieval. Preserve selected factual values only.",
+      "coverage_note": "CES establishment payroll jobs, not unique employed people; benchmarked/revised.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/USFIRE",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/USFIRE",
+      "rights_evidence_url": "https://www.bls.gov/bls/linksite.htm"
+    },
+    {
+      "series_id": "USGOVT",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Labor Statistics",
+      "selector": "USGOVT",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed snapshot observed on retrieval. Preserve selected factual values only.",
+      "coverage_note": "CES establishment payroll jobs, not unique employed people; benchmarked/revised.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/USGOVT",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/USGOVT",
+      "rights_evidence_url": "https://www.bls.gov/bls/linksite.htm"
+    },
+    {
+      "series_id": "USINFO",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Labor Statistics",
+      "selector": "USINFO",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed snapshot observed on retrieval. Preserve selected factual values only.",
+      "coverage_note": "CES establishment payroll jobs, not unique employed people; benchmarked/revised.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/USINFO",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/USINFO",
+      "rights_evidence_url": "https://www.bls.gov/bls/linksite.htm"
+    },
+    {
+      "series_id": "USLAH",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Labor Statistics",
+      "selector": "USLAH",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed snapshot observed on retrieval. Preserve selected factual values only.",
+      "coverage_note": "CES establishment payroll jobs, not unique employed people; benchmarked/revised.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/USLAH",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/USLAH",
+      "rights_evidence_url": "https://www.bls.gov/bls/linksite.htm"
+    },
+    {
+      "series_id": "USMINE",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Labor Statistics",
+      "selector": "USMINE",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed snapshot observed on retrieval. Preserve selected factual values only.",
+      "coverage_note": "CES establishment payroll jobs, not unique employed people; benchmarked/revised.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/USMINE",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/USMINE",
+      "rights_evidence_url": "https://www.bls.gov/bls/linksite.htm"
+    },
+    {
+      "series_id": "USPBS",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Labor Statistics",
+      "selector": "USPBS",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed snapshot observed on retrieval. Preserve selected factual values only.",
+      "coverage_note": "CES establishment payroll jobs, not unique employed people; benchmarked/revised.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/USPBS",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/USPBS",
+      "rights_evidence_url": "https://www.bls.gov/bls/linksite.htm"
+    },
+    {
+      "series_id": "USPRIV",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Labor Statistics",
+      "selector": "USPRIV",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed snapshot observed on retrieval. Preserve selected factual values only.",
+      "coverage_note": "CES establishment payroll jobs, not unique employed people; benchmarked/revised.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/USPRIV",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/USPRIV",
+      "rights_evidence_url": "https://www.bls.gov/bls/linksite.htm"
+    },
+    {
+      "series_id": "USTPU",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Labor Statistics",
+      "selector": "USTPU",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed snapshot observed on retrieval. Preserve selected factual values only.",
+      "coverage_note": "CES establishment payroll jobs, not unique employed people; benchmarked/revised.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/USTPU",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/USTPU",
+      "rights_evidence_url": "https://www.bls.gov/bls/linksite.htm"
+    },
+    {
+      "series_id": "USTRADE",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Labor Statistics",
+      "selector": "USTRADE",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed snapshot observed on retrieval. Preserve selected factual values only.",
+      "coverage_note": "CES establishment payroll jobs, not unique employed people; benchmarked/revised. Subset of trade, transportation and utilities.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/USTRADE",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/USTRADE",
+      "rights_evidence_url": "https://www.bls.gov/bls/linksite.htm"
+    },
+    {
+      "series_id": "USWTRADE",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Labor Statistics",
+      "selector": "USWTRADE",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed snapshot observed on retrieval. Preserve selected factual values only.",
+      "coverage_note": "CES establishment payroll jobs, not unique employed people; benchmarked/revised. Subset of trade, transportation and utilities.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/USWTRADE",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/USWTRADE",
+      "rights_evidence_url": "https://www.bls.gov/bls/linksite.htm"
+    },
+    {
+      "series_id": "WANA",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Labor Statistics",
+      "selector": "WANA",
+      "geographies": [
+        "53"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed snapshot observed on retrieval. Preserve selected factual values only.",
+      "coverage_note": "CES establishment payroll jobs, not unique employed people; benchmarked/revised.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/WANA",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/WANA",
+      "rights_evidence_url": "https://www.bls.gov/bls/linksite.htm"
+    },
+    {
+      "series_id": "oews_us_computer_math_jobs",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Labor Statistics",
+      "selector": "OEWS SOC 15-0000, employment",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed snapshot observed on retrieval. Preserve selected factual values only.",
+      "coverage_note": "May OEWS estimates cover wage and salary workers, exclude self-employed; 2019 hybrid SOC and post-2021 estimation methodology limit trend interpretation. Overlapping survey panels; not an exact headcount census or monthly employment.",
+      "definition_evidence_url": "https://www.bls.gov/news.release/ocwage.t01.htm",
+      "vintage_evidence_url": "https://www.bls.gov/news.release/ocwage.t01.htm",
+      "rights_evidence_url": "https://www.bls.gov/bls/linksite.htm"
+    },
+    {
+      "series_id": "oews_us_computer_math_wage",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Labor Statistics",
+      "selector": "OEWS SOC 15-0000, annual mean wage",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed snapshot observed on retrieval. Preserve selected factual values only.",
+      "coverage_note": "May OEWS estimates cover wage and salary workers, exclude self-employed; 2019 hybrid SOC and post-2021 estimation methodology limit trend interpretation. Overlapping survey panels; not an exact headcount census or monthly employment.",
+      "definition_evidence_url": "https://www.bls.gov/news.release/ocwage.t01.htm",
+      "vintage_evidence_url": "https://www.bls.gov/news.release/ocwage.t01.htm",
+      "rights_evidence_url": "https://www.bls.gov/bls/linksite.htm"
+    },
+    {
+      "series_id": "oews_us_software_dev_jobs",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Labor Statistics",
+      "selector": "OEWS SOC 15-1252, employment",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed snapshot observed on retrieval. Preserve selected factual values only.",
+      "coverage_note": "May OEWS estimates cover wage and salary workers, exclude self-employed; 2019 hybrid SOC and post-2021 estimation methodology limit trend interpretation. Overlapping survey panels; not an exact headcount census or monthly employment.",
+      "definition_evidence_url": "https://www.bls.gov/news.release/ocwage.t01.htm",
+      "vintage_evidence_url": "https://www.bls.gov/news.release/ocwage.t01.htm",
+      "rights_evidence_url": "https://www.bls.gov/bls/linksite.htm"
+    },
+    {
+      "series_id": "oews_us_software_dev_wage",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Labor Statistics",
+      "selector": "OEWS SOC 15-1252, annual mean wage",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed snapshot observed on retrieval. Preserve selected factual values only.",
+      "coverage_note": "May OEWS estimates cover wage and salary workers, exclude self-employed; 2019 hybrid SOC and post-2021 estimation methodology limit trend interpretation. Overlapping survey panels; not an exact headcount census or monthly employment.",
+      "definition_evidence_url": "https://www.bls.gov/news.release/ocwage.t01.htm",
+      "vintage_evidence_url": "https://www.bls.gov/news.release/ocwage.t01.htm",
+      "rights_evidence_url": "https://www.bls.gov/bls/linksite.htm"
+    },
+    {
+      "series_id": "oews_us_data_scientist_jobs",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Labor Statistics",
+      "selector": "OEWS SOC 15-2051, employment",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed snapshot observed on retrieval. Preserve selected factual values only.",
+      "coverage_note": "May OEWS estimates cover wage and salary workers, exclude self-employed; 2019 hybrid SOC and post-2021 estimation methodology limit trend interpretation. Overlapping survey panels; not an exact headcount census or monthly employment.",
+      "definition_evidence_url": "https://www.bls.gov/news.release/ocwage.t01.htm",
+      "vintage_evidence_url": "https://www.bls.gov/news.release/ocwage.t01.htm",
+      "rights_evidence_url": "https://www.bls.gov/bls/linksite.htm"
+    },
+    {
+      "series_id": "oews_us_data_scientist_wage",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Labor Statistics",
+      "selector": "OEWS SOC 15-2051, annual mean wage",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed snapshot observed on retrieval. Preserve selected factual values only.",
+      "coverage_note": "May OEWS estimates cover wage and salary workers, exclude self-employed; 2019 hybrid SOC and post-2021 estimation methodology limit trend interpretation. Overlapping survey panels; not an exact headcount census or monthly employment.",
+      "definition_evidence_url": "https://www.bls.gov/news.release/ocwage.t01.htm",
+      "vintage_evidence_url": "https://www.bls.gov/news.release/ocwage.t01.htm",
+      "rights_evidence_url": "https://www.bls.gov/bls/linksite.htm"
+    },
+    {
+      "series_id": "oews_sj_computer_math_jobs",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Labor Statistics",
+      "selector": "OEWS SOC 15-0000, employment",
+      "geographies": [
+        "MSA_41940"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed snapshot observed on retrieval. Preserve selected factual values only.",
+      "coverage_note": "May OEWS estimates cover wage and salary workers, exclude self-employed; 2019 hybrid SOC and post-2021 estimation methodology limit trend interpretation. Overlapping survey panels; not an exact headcount census or monthly employment.",
+      "definition_evidence_url": "https://www.bls.gov/regions/west/news-release/2026/occupationalemploymentandwages_sanjose_20260709.htm",
+      "vintage_evidence_url": "https://www.bls.gov/regions/west/news-release/2026/occupationalemploymentandwages_sanjose_20260709.htm",
+      "rights_evidence_url": "https://www.bls.gov/bls/linksite.htm"
+    },
+    {
+      "series_id": "oews_sj_computer_math_wage",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Labor Statistics",
+      "selector": "OEWS SOC 15-0000, annual mean wage",
+      "geographies": [
+        "MSA_41940"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed snapshot observed on retrieval. Preserve selected factual values only.",
+      "coverage_note": "May OEWS estimates cover wage and salary workers, exclude self-employed; 2019 hybrid SOC and post-2021 estimation methodology limit trend interpretation. Overlapping survey panels; not an exact headcount census or monthly employment.",
+      "definition_evidence_url": "https://www.bls.gov/regions/west/news-release/2026/occupationalemploymentandwages_sanjose_20260709.htm",
+      "vintage_evidence_url": "https://www.bls.gov/regions/west/news-release/2026/occupationalemploymentandwages_sanjose_20260709.htm",
+      "rights_evidence_url": "https://www.bls.gov/bls/linksite.htm"
+    },
+    {
+      "series_id": "oews_sj_software_dev_jobs",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Labor Statistics",
+      "selector": "OEWS SOC 15-1252, employment",
+      "geographies": [
+        "MSA_41940"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed snapshot observed on retrieval. Preserve selected factual values only.",
+      "coverage_note": "May OEWS estimates cover wage and salary workers, exclude self-employed; 2019 hybrid SOC and post-2021 estimation methodology limit trend interpretation. Overlapping survey panels; not an exact headcount census or monthly employment.",
+      "definition_evidence_url": "https://www.bls.gov/regions/west/news-release/2026/occupationalemploymentandwages_sanjose_20260709.htm",
+      "vintage_evidence_url": "https://www.bls.gov/regions/west/news-release/2026/occupationalemploymentandwages_sanjose_20260709.htm",
+      "rights_evidence_url": "https://www.bls.gov/bls/linksite.htm"
+    },
+    {
+      "series_id": "oews_sj_software_dev_wage",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Labor Statistics",
+      "selector": "OEWS SOC 15-1252, annual mean wage",
+      "geographies": [
+        "MSA_41940"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed snapshot observed on retrieval. Preserve selected factual values only.",
+      "coverage_note": "May OEWS estimates cover wage and salary workers, exclude self-employed; 2019 hybrid SOC and post-2021 estimation methodology limit trend interpretation. Overlapping survey panels; not an exact headcount census or monthly employment.",
+      "definition_evidence_url": "https://www.bls.gov/regions/west/news-release/2026/occupationalemploymentandwages_sanjose_20260709.htm",
+      "vintage_evidence_url": "https://www.bls.gov/regions/west/news-release/2026/occupationalemploymentandwages_sanjose_20260709.htm",
+      "rights_evidence_url": "https://www.bls.gov/bls/linksite.htm"
+    },
+    {
+      "series_id": "oews_sj_data_scientist_jobs",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Labor Statistics",
+      "selector": "OEWS SOC 15-2051, employment",
+      "geographies": [
+        "MSA_41940"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed snapshot observed on retrieval. Preserve selected factual values only.",
+      "coverage_note": "May OEWS estimates cover wage and salary workers, exclude self-employed; 2019 hybrid SOC and post-2021 estimation methodology limit trend interpretation. Overlapping survey panels; not an exact headcount census or monthly employment.",
+      "definition_evidence_url": "https://www.bls.gov/regions/west/news-release/2026/occupationalemploymentandwages_sanjose_20260709.htm",
+      "vintage_evidence_url": "https://www.bls.gov/regions/west/news-release/2026/occupationalemploymentandwages_sanjose_20260709.htm",
+      "rights_evidence_url": "https://www.bls.gov/bls/linksite.htm"
+    },
+    {
+      "series_id": "oews_sj_data_scientist_wage",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Labor Statistics",
+      "selector": "OEWS SOC 15-2051, annual mean wage",
+      "geographies": [
+        "MSA_41940"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed snapshot observed on retrieval. Preserve selected factual values only.",
+      "coverage_note": "May OEWS estimates cover wage and salary workers, exclude self-employed; 2019 hybrid SOC and post-2021 estimation methodology limit trend interpretation. Overlapping survey panels; not an exact headcount census or monthly employment.",
+      "definition_evidence_url": "https://www.bls.gov/regions/west/news-release/2026/occupationalemploymentandwages_sanjose_20260709.htm",
+      "vintage_evidence_url": "https://www.bls.gov/regions/west/news-release/2026/occupationalemploymentandwages_sanjose_20260709.htm",
+      "rights_evidence_url": "https://www.bls.gov/bls/linksite.htm"
+    },
+    {
+      "series_id": "qcew_US_jobs",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Labor Statistics",
+      "selector": "QCEW Table 1, employment",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed snapshot observed on retrieval. Preserve selected factual values only.",
+      "coverage_note": "UI-covered jobs, preliminary Q2 release; wages include irregular compensation and composition effects. US employment rounded to 157.3m in press release.",
+      "definition_evidence_url": "https://www.bls.gov/news.release/archives/cewqtr_12022026.htm",
+      "vintage_evidence_url": "https://www.bls.gov/news.release/archives/cewqtr_12022026.htm",
+      "rights_evidence_url": "https://www.bls.gov/bls/linksite.htm"
+    },
+    {
+      "series_id": "qcew_US_jobs_yoy",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Labor Statistics",
+      "selector": "QCEW Table 1, employment percent change",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed snapshot observed on retrieval. Preserve selected factual values only.",
+      "coverage_note": "UI-covered jobs, preliminary Q2 release; wages include irregular compensation and composition effects. US employment rounded to 157.3m in press release.",
+      "definition_evidence_url": "https://www.bls.gov/news.release/archives/cewqtr_12022026.htm",
+      "vintage_evidence_url": "https://www.bls.gov/news.release/archives/cewqtr_12022026.htm",
+      "rights_evidence_url": "https://www.bls.gov/bls/linksite.htm"
+    },
+    {
+      "series_id": "qcew_US_wage",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Labor Statistics",
+      "selector": "QCEW Table 1, average weekly wage",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed snapshot observed on retrieval. Preserve selected factual values only.",
+      "coverage_note": "UI-covered jobs, preliminary Q2 release; wages include irregular compensation and composition effects. US employment rounded to 157.3m in press release.",
+      "definition_evidence_url": "https://www.bls.gov/news.release/archives/cewqtr_12022026.htm",
+      "vintage_evidence_url": "https://www.bls.gov/news.release/archives/cewqtr_12022026.htm",
+      "rights_evidence_url": "https://www.bls.gov/bls/linksite.htm"
+    },
+    {
+      "series_id": "qcew_US_wage_yoy",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Labor Statistics",
+      "selector": "QCEW Table 1, weekly wage percent change",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed snapshot observed on retrieval. Preserve selected factual values only.",
+      "coverage_note": "UI-covered jobs, preliminary Q2 release; wages include irregular compensation and composition effects. US employment rounded to 157.3m in press release.",
+      "definition_evidence_url": "https://www.bls.gov/news.release/archives/cewqtr_12022026.htm",
+      "vintage_evidence_url": "https://www.bls.gov/news.release/archives/cewqtr_12022026.htm",
+      "rights_evidence_url": "https://www.bls.gov/bls/linksite.htm"
+    },
+    {
+      "series_id": "qcew_06085_jobs",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Labor Statistics",
+      "selector": "QCEW Table 1, employment",
+      "geographies": [
+        "06085"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed snapshot observed on retrieval. Preserve selected factual values only.",
+      "coverage_note": "UI-covered jobs, preliminary Q2 release; wages include irregular compensation and composition effects. US employment rounded to 157.3m in press release.",
+      "definition_evidence_url": "https://www.bls.gov/news.release/archives/cewqtr_12022026.htm",
+      "vintage_evidence_url": "https://www.bls.gov/news.release/archives/cewqtr_12022026.htm",
+      "rights_evidence_url": "https://www.bls.gov/bls/linksite.htm"
+    },
+    {
+      "series_id": "qcew_06085_jobs_yoy",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Labor Statistics",
+      "selector": "QCEW Table 1, employment percent change",
+      "geographies": [
+        "06085"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed snapshot observed on retrieval. Preserve selected factual values only.",
+      "coverage_note": "UI-covered jobs, preliminary Q2 release; wages include irregular compensation and composition effects. US employment rounded to 157.3m in press release.",
+      "definition_evidence_url": "https://www.bls.gov/news.release/archives/cewqtr_12022026.htm",
+      "vintage_evidence_url": "https://www.bls.gov/news.release/archives/cewqtr_12022026.htm",
+      "rights_evidence_url": "https://www.bls.gov/bls/linksite.htm"
+    },
+    {
+      "series_id": "qcew_06085_wage",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Labor Statistics",
+      "selector": "QCEW Table 1, average weekly wage",
+      "geographies": [
+        "06085"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed snapshot observed on retrieval. Preserve selected factual values only.",
+      "coverage_note": "UI-covered jobs, preliminary Q2 release; wages include irregular compensation and composition effects. US employment rounded to 157.3m in press release.",
+      "definition_evidence_url": "https://www.bls.gov/news.release/archives/cewqtr_12022026.htm",
+      "vintage_evidence_url": "https://www.bls.gov/news.release/archives/cewqtr_12022026.htm",
+      "rights_evidence_url": "https://www.bls.gov/bls/linksite.htm"
+    },
+    {
+      "series_id": "qcew_06085_wage_yoy",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Labor Statistics",
+      "selector": "QCEW Table 1, weekly wage percent change",
+      "geographies": [
+        "06085"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed snapshot observed on retrieval. Preserve selected factual values only.",
+      "coverage_note": "UI-covered jobs, preliminary Q2 release; wages include irregular compensation and composition effects. US employment rounded to 157.3m in press release.",
+      "definition_evidence_url": "https://www.bls.gov/news.release/archives/cewqtr_12022026.htm",
+      "vintage_evidence_url": "https://www.bls.gov/news.release/archives/cewqtr_12022026.htm",
+      "rights_evidence_url": "https://www.bls.gov/bls/linksite.htm"
+    },
+    {
+      "series_id": "qcew_53033_jobs",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Labor Statistics",
+      "selector": "QCEW Table 1, employment",
+      "geographies": [
+        "53033"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed snapshot observed on retrieval. Preserve selected factual values only.",
+      "coverage_note": "UI-covered jobs, preliminary Q2 release; wages include irregular compensation and composition effects. US employment rounded to 157.3m in press release.",
+      "definition_evidence_url": "https://www.bls.gov/news.release/archives/cewqtr_12022026.htm",
+      "vintage_evidence_url": "https://www.bls.gov/news.release/archives/cewqtr_12022026.htm",
+      "rights_evidence_url": "https://www.bls.gov/bls/linksite.htm"
+    },
+    {
+      "series_id": "qcew_53033_jobs_yoy",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Labor Statistics",
+      "selector": "QCEW Table 1, employment percent change",
+      "geographies": [
+        "53033"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed snapshot observed on retrieval. Preserve selected factual values only.",
+      "coverage_note": "UI-covered jobs, preliminary Q2 release; wages include irregular compensation and composition effects. US employment rounded to 157.3m in press release.",
+      "definition_evidence_url": "https://www.bls.gov/news.release/archives/cewqtr_12022026.htm",
+      "vintage_evidence_url": "https://www.bls.gov/news.release/archives/cewqtr_12022026.htm",
+      "rights_evidence_url": "https://www.bls.gov/bls/linksite.htm"
+    },
+    {
+      "series_id": "qcew_53033_wage",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Labor Statistics",
+      "selector": "QCEW Table 1, average weekly wage",
+      "geographies": [
+        "53033"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed snapshot observed on retrieval. Preserve selected factual values only.",
+      "coverage_note": "UI-covered jobs, preliminary Q2 release; wages include irregular compensation and composition effects. US employment rounded to 157.3m in press release.",
+      "definition_evidence_url": "https://www.bls.gov/news.release/archives/cewqtr_12022026.htm",
+      "vintage_evidence_url": "https://www.bls.gov/news.release/archives/cewqtr_12022026.htm",
+      "rights_evidence_url": "https://www.bls.gov/bls/linksite.htm"
+    },
+    {
+      "series_id": "qcew_53033_wage_yoy",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Labor Statistics",
+      "selector": "QCEW Table 1, weekly wage percent change",
+      "geographies": [
+        "53033"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed snapshot observed on retrieval. Preserve selected factual values only.",
+      "coverage_note": "UI-covered jobs, preliminary Q2 release; wages include irregular compensation and composition effects. US employment rounded to 157.3m in press release.",
+      "definition_evidence_url": "https://www.bls.gov/news.release/archives/cewqtr_12022026.htm",
+      "vintage_evidence_url": "https://www.bls.gov/news.release/archives/cewqtr_12022026.htm",
+      "rights_evidence_url": "https://www.bls.gov/bls/linksite.htm"
+    },
+    {
+      "series_id": "qcew_48453_jobs",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Labor Statistics",
+      "selector": "QCEW Table 1, employment",
+      "geographies": [
+        "48453"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed snapshot observed on retrieval. Preserve selected factual values only.",
+      "coverage_note": "UI-covered jobs, preliminary Q2 release; wages include irregular compensation and composition effects. US employment rounded to 157.3m in press release.",
+      "definition_evidence_url": "https://www.bls.gov/news.release/archives/cewqtr_12022026.htm",
+      "vintage_evidence_url": "https://www.bls.gov/news.release/archives/cewqtr_12022026.htm",
+      "rights_evidence_url": "https://www.bls.gov/bls/linksite.htm"
+    },
+    {
+      "series_id": "qcew_48453_jobs_yoy",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Labor Statistics",
+      "selector": "QCEW Table 1, employment percent change",
+      "geographies": [
+        "48453"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed snapshot observed on retrieval. Preserve selected factual values only.",
+      "coverage_note": "UI-covered jobs, preliminary Q2 release; wages include irregular compensation and composition effects. US employment rounded to 157.3m in press release.",
+      "definition_evidence_url": "https://www.bls.gov/news.release/archives/cewqtr_12022026.htm",
+      "vintage_evidence_url": "https://www.bls.gov/news.release/archives/cewqtr_12022026.htm",
+      "rights_evidence_url": "https://www.bls.gov/bls/linksite.htm"
+    },
+    {
+      "series_id": "qcew_48453_wage",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Labor Statistics",
+      "selector": "QCEW Table 1, average weekly wage",
+      "geographies": [
+        "48453"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed snapshot observed on retrieval. Preserve selected factual values only.",
+      "coverage_note": "UI-covered jobs, preliminary Q2 release; wages include irregular compensation and composition effects. US employment rounded to 157.3m in press release.",
+      "definition_evidence_url": "https://www.bls.gov/news.release/archives/cewqtr_12022026.htm",
+      "vintage_evidence_url": "https://www.bls.gov/news.release/archives/cewqtr_12022026.htm",
+      "rights_evidence_url": "https://www.bls.gov/bls/linksite.htm"
+    },
+    {
+      "series_id": "qcew_48453_wage_yoy",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Labor Statistics",
+      "selector": "QCEW Table 1, weekly wage percent change",
+      "geographies": [
+        "48453"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed snapshot observed on retrieval. Preserve selected factual values only.",
+      "coverage_note": "UI-covered jobs, preliminary Q2 release; wages include irregular compensation and composition effects. US employment rounded to 157.3m in press release.",
+      "definition_evidence_url": "https://www.bls.gov/news.release/archives/cewqtr_12022026.htm",
+      "vintage_evidence_url": "https://www.bls.gov/news.release/archives/cewqtr_12022026.htm",
+      "rights_evidence_url": "https://www.bls.gov/bls/linksite.htm"
+    },
+    {
+      "series_id": "challenger_tech",
+      "definition_version": "1",
+      "source_key": "Challenger, Gray & Christmas",
+      "selector": "Challenger November report: job cut announcements",
+      "geographies": [
+        "US_based_employers"
+      ],
+      "redistribution_status": "reference_only",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed snapshot observed on retrieval. Preserve selected factual values only.",
+      "coverage_note": "Matched Jan–Nov cumulative announcements; not realized US payroll losses, not BLS NAICS Information; some announcements may affect non-US jobs.",
+      "definition_evidence_url": "https://www.challengergray.com/blog/challenger-report-november-2026-job-cut-plans-rise-71/",
+      "vintage_evidence_url": "https://www.challengergray.com/blog/challenger-report-november-2026-job-cut-plans-rise-71/",
+      "rights_evidence_url": "https://www.challengergray.com/blog/challenger-report-november-2026-job-cut-plans-rise-71/"
+    },
+    {
+      "series_id": "challenger_total",
+      "definition_version": "1",
+      "source_key": "Challenger, Gray & Christmas",
+      "selector": "Challenger November report: job cut announcements",
+      "geographies": [
+        "US_based_employers"
+      ],
+      "redistribution_status": "reference_only",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed snapshot observed on retrieval. Preserve selected factual values only.",
+      "coverage_note": "Matched Jan–Nov cumulative announcements; not realized US payroll losses, not BLS NAICS Information; some announcements may affect non-US jobs.",
+      "definition_evidence_url": "https://www.challengergray.com/blog/challenger-report-november-2026-job-cut-plans-rise-71/",
+      "vintage_evidence_url": "https://www.challengergray.com/blog/challenger-report-november-2026-job-cut-plans-rise-71/",
+      "rights_evidence_url": "https://www.challengergray.com/blog/challenger-report-november-2026-job-cut-plans-rise-71/"
+    },
+    {
+      "series_id": "recent_grad_unrate",
+      "definition_version": "1",
+      "source_key": "Federal Reserve Bank of New York",
+      "selector": "NY Fed Q3 2026 highlights: Unemployment rate",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "reference_only",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed snapshot observed on retrieval. Preserve selected factual values only.",
+      "coverage_note": "Ages 22–27; unemployment is share of labor force; underemployment is share of employed graduates in jobs not typically requiring a college degree. Q3 value observed at retrieval, exact November publication day not established.",
+      "definition_evidence_url": "https://www.newyorkfed.org/research/college-labor-market",
+      "vintage_evidence_url": "https://www.newyorkfed.org/research/college-labor-market",
+      "rights_evidence_url": "https://www.newyorkfed.org/research/college-labor-market"
+    },
+    {
+      "series_id": "recent_grad_under",
+      "definition_version": "1",
+      "source_key": "Federal Reserve Bank of New York",
+      "selector": "NY Fed Q3 2026 highlights: Underemployment rate",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "reference_only",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed snapshot observed on retrieval. Preserve selected factual values only.",
+      "coverage_note": "Ages 22–27; unemployment is share of labor force; underemployment is share of employed graduates in jobs not typically requiring a college degree. Q3 value observed at retrieval, exact November publication day not established.",
+      "definition_evidence_url": "https://www.newyorkfed.org/research/college-labor-market",
+      "vintage_evidence_url": "https://www.newyorkfed.org/research/college-labor-market",
+      "rights_evidence_url": "https://www.newyorkfed.org/research/college-labor-market"
+    }
+  ]
+}

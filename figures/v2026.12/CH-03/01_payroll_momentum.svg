@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="786" viewBox="0 0 1000 786">
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="26.0" y="38.0" fill="#172b3a" font-size="25" font-weight="bold" text-anchor="start">U.S. payroll jobs: level and momentum</text>
+<text x="26.0" y="62.0" fill="#172b3a" font-size="15" font-weight="normal" text-anchor="start">Monthly data, January 2019–November 2026 • seasonally adjusted</text>
+<text x="26.0" y="90.0" fill="#172b3a" font-size="17" font-weight="bold" text-anchor="start">Payroll employment (millions of jobs)</text>
+<text x="75.0" y="108.0" fill="#172b3a" font-size="12" font-weight="normal" text-anchor="start">millions</text>
+<line x1="75.0" x2="720.0" y1="321.0" y2="321.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="325.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">100</text>
+<line x1="75.0" x2="720.0" y1="251.0" y2="251.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="255.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">120</text>
+<line x1="75.0" x2="720.0" y1="181.0" y2="181.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="185.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">140</text>
+<line x1="75.0" x2="720.0" y1="111.0" y2="111.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="115.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">160</text>
+<line x1="75.0" x2="75.0" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="75.0" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2019</text>
+<line x1="157.3" x2="157.3" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="157.3" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2020</text>
+<line x1="239.7" x2="239.7" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="239.7" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2021</text>
+<line x1="322.0" x2="322.0" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="322.0" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2022</text>
+<line x1="404.4" x2="404.4" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="404.4" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2023</text>
+<line x1="486.7" x2="486.7" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="486.7" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2024</text>
+<line x1="569.0" x2="569.0" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="569.0" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2025</text>
+<line x1="651.4" x2="651.4" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="651.4" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2026</text>
+<polyline points="75.00,145.79 81.86,145.77 88.72,144.97 95.59,143.93 102.45,143.84 109.31,143.07 116.17,142.72 123.03,141.91 129.89,141.22 136.76,140.89 143.62,140.17 150.48,139.72 157.34,138.89 164.20,137.97 171.06,142.87 177.93,214.51 184.79,205.36 191.65,189.15 198.51,183.61 205.37,178.13 212.23,174.80 219.10,172.39 225.96,171.43 232.82,172.08 239.68,170.98 246.54,169.17 253.40,166.19 260.27,164.95 267.13,163.27 273.99,160.63 280.85,157.33 287.71,155.40 294.57,153.80 301.44,151.00 308.30,148.70 315.16,146.64 322.02,145.98 328.88,143.11 335.74,141.40 342.61,140.32 349.47,139.27 356.33,137.75 363.19,135.25 370.05,134.23 376.91,133.46 383.78,132.21 390.64,131.15 397.50,130.80 404.36,129.28 411.22,128.27 418.09,128.03 424.95,127.19 431.81,126.21 438.67,125.42 445.53,124.85 452.39,124.09 459.26,123.54 466.12,122.98 472.98,122.54 479.84,122.00 486.70,121.39 493.56,120.67 500.43,119.87 507.29,119.64 514.15,119.37 521.01,119.07 527.87,118.88 534.73,118.85 541.60,118.31 548.46,118.19 555.32,117.72 562.18,116.89 569.04,117.06 575.90,116.91 582.77,116.68 589.63,116.30 596.49,116.26 603.35,116.33 610.21,116.10 617.07,116.35 623.94,116.08 630.80,116.57 637.66,116.43 644.52,116.49 651.38,115.93 658.24,116.47 665.11,115.72 671.97,115.21 678.83,114.99 685.69,114.88 692.55,114.91 699.41,114.26 706.28,114.25 713.14,113.75 720.00,113.77" stroke="#137C80" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<circle cx="720.00" cy="113.77" r="3.3" fill="#137C80"/>
+<line x1="741.0" x2="761.0" y1="122.0" y2="122.0" stroke="#137C80" stroke-width="3"/>
+<text x="768.0" y="126.0" fill="#172b3a" font-size="13" font-weight="bold" text-anchor="start">Total nonfarm</text>
+<text x="768.0" y="141.0" fill="#137C80" font-size="12" font-weight="normal" text-anchor="start">2026-11: 159.21m</text>
+<polyline points="75.00,224.57 81.86,224.60 88.72,223.96 95.59,223.10 102.45,222.80 109.31,222.18 116.17,221.72 123.03,221.10 129.89,220.51 136.76,220.24 143.62,219.65 150.48,219.26 157.34,218.62 164.20,217.97 171.06,222.76 177.93,291.19 184.79,280.24 191.65,264.09 198.51,258.91 205.37,255.13 212.23,251.56 219.10,248.71 225.96,247.33 232.82,247.95 239.68,247.07 246.54,245.31 253.40,242.64 260.27,241.57 267.13,240.02 273.99,237.74 280.85,234.47 287.71,232.88 294.57,231.16 301.44,228.09 308.30,225.86 315.16,223.86 322.02,223.15 328.88,220.22 335.74,218.51 342.61,217.56 349.47,216.70 356.33,215.24 363.19,213.32 370.05,212.30 376.91,211.50 383.78,210.24 390.64,209.48 397.50,209.08 404.36,207.98 411.22,207.15 418.09,207.06 424.95,206.43 431.81,205.73 438.67,205.19 445.53,204.78 452.39,204.26 459.26,203.86 466.12,203.46 472.98,203.17 479.84,202.82 486.70,202.38 493.56,201.91 500.43,201.41 507.29,201.18 514.15,201.03 521.01,200.75 527.87,200.78 534.73,200.88 541.60,200.38 548.46,200.39 555.32,199.99 562.18,199.25 569.04,199.51 575.90,199.37 582.77,199.14 589.63,198.79 596.49,198.72 603.35,198.88 610.21,198.65 617.07,198.72 623.94,198.48 630.80,198.44 637.66,198.19 644.52,198.21 651.38,197.58 658.24,198.10 665.11,197.39 671.97,196.87 678.83,196.65 685.69,196.56 692.55,196.46 699.41,195.97 706.28,195.89 713.14,195.40 720.00,195.38" stroke="#364A91" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<circle cx="720.00" cy="195.38" r="3.3" fill="#364A91"/>
+<line x1="741.0" x2="761.0" y1="153.0" y2="153.0" stroke="#364A91" stroke-width="3"/>
+<text x="768.0" y="157.0" fill="#172b3a" font-size="13" font-weight="bold" text-anchor="start">Private</text>
+<text x="768.0" y="172.0" fill="#364A91" font-size="12" font-weight="normal" text-anchor="start">2026-11: 135.89m</text>
+<text x="26.0" y="380.0" fill="#172b3a" font-size="17" font-weight="bold" text-anchor="start">Post-reopening net change, January 2022–November 2026</text>
+<text x="75.0" y="398.0" fill="#172b3a" font-size="12" font-weight="normal" text-anchor="start">million jobs</text>
+<line x1="75.0" x2="720.0" y1="611.0" y2="611.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="615.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">-2</text>
+<line x1="75.0" x2="720.0" y1="569.0" y2="569.0" stroke="#8698a3" stroke-width="1"/>
+<text x="67.0" y="573.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">0</text>
+<line x1="75.0" x2="720.0" y1="527.0" y2="527.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="531.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">2</text>
+<line x1="75.0" x2="720.0" y1="485.0" y2="485.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="489.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">4</text>
+<line x1="75.0" x2="720.0" y1="443.0" y2="443.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="447.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">6</text>
+<line x1="75.0" x2="720.0" y1="401.0" y2="401.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="405.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">8</text>
+<line x1="75.0" x2="75.0" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="75.0" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2022</text>
+<line x1="208.4" x2="208.4" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="208.4" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2023</text>
+<line x1="341.9" x2="341.9" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="341.9" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2024</text>
+<line x1="475.3" x2="475.3" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="475.3" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2025</text>
+<line x1="608.8" x2="608.8" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="608.8" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2026</text>
+<polyline points="75.00,419.00 86.12,412.65 97.24,420.26 108.36,421.24 119.48,424.96 130.60,431.70 141.72,436.49 152.84,441.99 163.97,446.97 175.09,456.29 186.21,463.75 197.33,473.95 208.45,468.83 219.57,479.94 230.69,488.80 241.81,490.21 252.93,490.65 264.05,495.04 275.17,506.61 286.29,508.12 297.41,509.47 308.53,513.62 319.66,517.32 330.78,516.18 341.90,521.62 353.02,523.39 364.14,520.03 375.26,523.75 386.38,527.99 397.50,530.88 408.62,533.19 419.74,537.58 430.86,537.61 441.98,540.25 453.10,540.10 464.22,538.36 475.34,543.04 486.47,546.49 497.59,549.87 508.71,548.94 519.83,550.31 530.95,552.56 542.07,552.33 553.19,553.99 564.31,555.64 575.43,559.28 586.55,561.23 597.67,566.56 608.79,562.20 619.91,566.35 631.03,563.27 642.16,562.43 653.28,561.38 664.40,560.31 675.52,561.86 686.64,556.48 697.76,558.02 708.88,552.05 720.00,553.04" stroke="#137C80" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<circle cx="720.00" cy="553.04" r="3.3" fill="#137C80"/>
+<line x1="741.0" x2="761.0" y1="412.0" y2="412.0" stroke="#137C80" stroke-width="3"/>
+<text x="768.0" y="416.0" fill="#172b3a" font-size="13" font-weight="bold" text-anchor="start">12-month change</text>
+<text x="768.0" y="431.0" fill="#137C80" font-size="12" font-weight="normal" text-anchor="start">2026-11: +0.760m</text>
+<polyline points="75.00,558.96 86.12,557.83 97.24,558.51 108.36,557.68 119.48,561.31 130.60,561.70 141.72,558.86 152.84,558.93 163.97,560.43 175.09,562.93 186.21,562.84 197.33,563.68 208.45,563.14 219.57,563.23 230.69,563.46 241.81,564.81 252.93,564.88 264.05,563.78 275.17,564.32 286.29,564.76 297.41,565.24 308.53,565.27 319.66,565.91 330.78,565.92 341.90,565.81 353.02,565.26 364.14,564.74 375.26,565.51 386.38,566.41 397.50,567.40 408.62,567.47 419.74,567.96 430.86,567.48 441.98,567.62 453.10,566.75 464.22,566.17 475.34,566.74 486.47,567.38 497.59,568.57 508.71,567.48 519.83,567.68 530.95,568.29 542.07,568.60 553.19,569.18 564.31,568.51 575.43,569.94 586.55,569.16 597.67,569.81 608.79,567.71 619.91,569.09 631.03,567.47 642.16,567.56 653.28,566.02 664.40,567.31 675.52,568.41 686.64,567.55 697.76,567.75 708.88,566.67 720.00,568.01" stroke="#C26727" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<circle cx="720.00" cy="568.01" r="3.3" fill="#C26727"/>
+<line x1="741.0" x2="761.0" y1="443.0" y2="443.0" stroke="#C26727" stroke-width="3"/>
+<text x="768.0" y="447.0" fill="#172b3a" font-size="13" font-weight="bold" text-anchor="start">3-month avg / month</text>
+<text x="768.0" y="462.0" fill="#C26727" font-size="12" font-weight="normal" text-anchor="start">2026-11: +0.047m</text>
+<line x1="26.0" x2="974.0" y1="673.0" y2="673.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="26.0" y="691.0" fill="#526674" font-size="12" font-weight="normal" text-anchor="start">Source: BLS via FRED; vintage as displayed in December 2026; cutoff Dec 26, 2026 (Pacific).</text>
+<text x="26.0" y="710.0" fill="#526674" font-size="12" font-weight="normal" text-anchor="start">FRED PAYEMS, USPRIV, USGOVT. Three-month average = (current payroll level − level 3 months earlier) / 3.</text>
+<text x="26.0" y="729.0" fill="#526674" font-size="12" font-weight="normal" text-anchor="start">October and November 2026 CES estimates subject to revision; payroll jobs count jobs, not unique people.</text>
+<text x="26.0" y="748.0" fill="#526674" font-size="12" font-weight="normal" text-anchor="start">Momentum panel starts January 2022 to make the post-reopening trajectory legible; full 2010–26 panel retained.</text>
+</g></svg>

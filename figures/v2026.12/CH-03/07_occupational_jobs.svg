@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="805" viewBox="0 0 1000 805">
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="26.0" y="38.0" fill="#172b3a" font-size="25" font-weight="bold" text-anchor="start">Technology occupations: national vs Silicon Valley</text>
+<text x="26.0" y="62.0" fill="#172b3a" font-size="15" font-weight="normal" text-anchor="start">May OEWS occupational jobs across all industries; national 2022–2025 and San Jose 2024–2025</text>
+<text x="26.0" y="90.0" fill="#172b3a" font-size="17" font-weight="bold" text-anchor="start">United States: May 2022 to May 2025</text>
+<text x="304.0" y="108.0" fill="#172b3a" font-size="12" font-weight="normal" text-anchor="start">% change in estimated jobs</text>
+<line x1="401.3" x2="401.3" y1="111.0" y2="321.0" stroke="#8495a1" stroke-width="1.3"/>
+<line x1="401.3" x2="401.3" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="401.3" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">0</text>
+<line x1="530.9" x2="530.9" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="530.9" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">20</text>
+<line x1="660.6" x2="660.6" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="660.6" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">40</text>
+<line x1="790.3" x2="790.3" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="790.3" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">60</text>
+<line x1="920.0" x2="920.0" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="920.0" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">80</text>
+<text x="26.0" y="150.0" fill="#172b3a" font-size="13" font-weight="normal" text-anchor="start">All computer &amp; mathematical</text>
+<rect x="401.3" y="137.0" width="33.2" height="18.0" fill="#137C80"/>
+<text x="440.5" y="150.0" fill="#137C80" font-size="12" font-weight="bold" text-anchor="start">+5.1%</text>
+<text x="26.0" y="220.0" fill="#172b3a" font-size="13" font-weight="normal" text-anchor="start">Software developers</text>
+<rect x="401.3" y="207.0" width="64.7" height="18.0" fill="#137C80"/>
+<text x="471.9" y="220.0" fill="#137C80" font-size="12" font-weight="bold" text-anchor="start">+10.0%</text>
+<text x="26.0" y="290.0" fill="#172b3a" font-size="13" font-weight="normal" text-anchor="start">Data scientists</text>
+<rect x="401.3" y="277.0" width="417.6" height="18.0" fill="#137C80"/>
+<text x="824.9" y="290.0" fill="#137C80" font-size="12" font-weight="bold" text-anchor="start">+64.4%</text>
+<text x="26.0" y="380.0" fill="#172b3a" font-size="17" font-weight="bold" text-anchor="start">San Jose MSA: May 2024 to May 2025</text>
+<text x="304.0" y="398.0" fill="#172b3a" font-size="12" font-weight="normal" text-anchor="start">% change in estimated jobs</text>
+<line x1="401.3" x2="401.3" y1="401.0" y2="611.0" stroke="#8495a1" stroke-width="1.3"/>
+<line x1="401.3" x2="401.3" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="401.3" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">0</text>
+<line x1="530.9" x2="530.9" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="530.9" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">20</text>
+<line x1="660.6" x2="660.6" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="660.6" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">40</text>
+<line x1="790.3" x2="790.3" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="790.3" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">60</text>
+<line x1="920.0" x2="920.0" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="920.0" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">80</text>
+<text x="26.0" y="440.0" fill="#172b3a" font-size="13" font-weight="normal" text-anchor="start">All computer &amp; mathematical</text>
+<rect x="375.0" y="427.0" width="26.2" height="18.0" fill="#C26727"/>
+<text x="369.0" y="440.0" fill="#C26727" font-size="12" font-weight="bold" text-anchor="end">-4.0%</text>
+<text x="26.0" y="510.0" fill="#172b3a" font-size="13" font-weight="normal" text-anchor="start">Software developers</text>
+<rect x="380.2" y="497.0" width="21.0" height="18.0" fill="#C26727"/>
+<text x="374.2" y="510.0" fill="#C26727" font-size="12" font-weight="bold" text-anchor="end">-3.2%</text>
+<text x="26.0" y="580.0" fill="#172b3a" font-size="13" font-weight="normal" text-anchor="start">Data scientists</text>
+<rect x="350.9" y="567.0" width="50.3" height="18.0" fill="#C26727"/>
+<text x="344.9" y="580.0" fill="#C26727" font-size="12" font-weight="bold" text-anchor="end">-7.8%</text>
+<line x1="26.0" x2="974.0" y1="673.0" y2="673.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="26.0" y="691.0" fill="#526674" font-size="12" font-weight="normal" text-anchor="start">Source: BLS OEWS May 2022 SOC 15-0000, 15-1252, 15-2051; May 2025 national table 1, released May 15, 2026.</text>
+<text x="26.0" y="710.0" fill="#526674" font-size="12" font-weight="normal" text-anchor="start">San Jose MSA: BLS regional May 2024 (May 1, 2025) and May 2025 (July 9, 2026) releases. Cutoff Dec 26, 2026.</text>
+<text x="26.0" y="729.0" fill="#526674" font-size="12" font-weight="normal" text-anchor="start">Bars show percent difference between estimated counts, not exact realized job changes; survey panels overlap.</text>
+<text x="26.0" y="748.0" fill="#526674" font-size="12" font-weight="normal" text-anchor="start">Software developers and data scientists are subsets of computer/math; estimates exclude self-employment.</text>
+<text x="26.0" y="767.0" fill="#526674" font-size="12" font-weight="normal" text-anchor="start">National and metro intervals differ; no 2026 OEWS observations available.</text>
+</g></svg>
