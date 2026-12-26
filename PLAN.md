@@ -11,6 +11,8 @@ Produce a recurring, evidence-led assessment of the United States, beginning wit
 - G4: scenario analysis and PDF release candidate reproducibly build and pass audit.
 No phase starts solely because an issue exists. Maintainer explicitly authorizes each wave; issues are backlog, not running jobs. Every subsequent release repeats the cutoff, validation, review and publication gates; reuse accepted infrastructure instead of duplicating it. The runbook specifies retrospective and revision comparisons.
 
+**Midpoint checkpoint:** ADM-00, FND-01/02 and CH-01–05 accepted. ADM-01 ([#28](https://github.com/crazysal/us-economic-observatory/issues/28)) audits the accepted baseline and adds offline replay/export; CH-06 is held pending explicit instruction. The original task DAG and chapter order remain unchanged. See [midpoint review](docs/MIDPOINT_REVIEW.md) for integration priorities.
+
 ## Time, geography and analysis
 - Focus: 2022–2026 rolling five-year trajectory; 2019 baseline and 2010–2019 comparator; 2000 onward where structurally relevant; conditional 2027–2030 scenarios.
 - Compare same-month or same-quarter observations, full-year actuals and matched YTD where needed. Explicitly align federal fiscal, academic and visa seasons. Use cutoff 2026-12-26 Pacific.
@@ -45,6 +47,8 @@ Each CH task owns research/<release_id>/CH-xx/ and distinct validated data/figur
 
 ## Integration investigations
 Capital vs labor, output vs household prosperity, population vs housing, mortgage affordability, talent cohorts vs job demand, power/grid vs CapEx, materials/trade dependence, tariff pass-through, credit quality and bank performance, fiscal servicing vs GDP and tax capacity, asset prices vs profits/earnings, and regional redistribution. Use time lags and confounders; descriptive results are not causal proof.
+
+At INT-01, reconcile publisher selectors, definition versions, geography IDs, overlapping values and source vintages before constructing the canonical master panel. Keep chapter-qualified input keys and retain unresolved differences; map chart/table-only derived indicators to repeatable transforms with lineage before exposing them in the master dashboard. See the midpoint review.
 
 ## Release package
 - Comprehensive PDF, executive summary, chapters, methodology, limitations, references.

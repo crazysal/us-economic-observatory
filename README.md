@@ -1,38 +1,45 @@
 # US Economic Observatory
 
-A recurring, versioned, reproducible public economic observatory: output, populations, employment, households, real estate, resources, trade, fiscal standing, banking, and markets. The inaugural snapshot studies the U.S. entering 2027. Later quarterly, annual or on-demand releases reuse the same series, definitions, evidence contracts and build pipeline; compare them without overwriting prior snapshots.
+A recurring, vintage-locked assessment of the United States: output, population, labor, households, property, resources, trade, fiscal accounts, credit and markets. The inaugural snapshot studies the economy entering 2027; later snapshots support as-published comparisons, restatements and retrospective evaluation.
 
-**Status: administrative bootstrap. Research execution is on HOLD pending maintainer approval.** No empirical findings or validated data are included in this bootstrap.
+**v2026.12 · cutoff December 26, 2026 (Pacific) · research in progress.** Foundation and CH-01–05 accepted; CH-06 onward paused at the maintainer's midpoint review. No integrated dataset, final dashboard or PDF is published yet. See [midpoint review](docs/MIDPOINT_REVIEW.md) and [work queue](config/backlog.json). [GitHub issues](https://github.com/crazysal/us-economic-observatory/issues) track current authorization and acceptance.
 
-## Start here
-- [AGENTS.md](AGENTS.md) — binding agent workflow and evidence standards.
-- [PLAN.md](PLAN.md) — scope, sequence, work packages, dependencies and acceptance gates.
-- [Research protocol](docs/RESEARCH_PROTOCOL.md) — methodological rules.
-- [Data contract](docs/DATA_CONTRACT.md) — schemas, provenance and reproducibility.
-- [Review and release process](docs/REVIEW_AND_RELEASE.md) — branch, issue, PR and publication process.
-- [Recurring observatory / vintage runbook](docs/OBSERVATORY_RUNBOOK.md) — repeatable runs, immutable releases, revision attribution and retrospective comparisons.
-- [Initial run configuration](config/runs/v2026.12.json) — cutoff, anchors, and explicit HOLD.
-- [Machine-readable backlog](config/backlog.json) — stable task keys. GitHub issues track execution once seeded.
+## Evidence completed
+
+| Chapter | Evidence pack | Accepted PR |
+|---|---|---|
+| CH-01 | [Output, national income and productivity](research/v2026.12/CH-01/README.md) | [#23](https://github.com/crazysal/us-economic-observatory/pull/23) |
+| CH-02 | [Population, education and international labor](research/v2026.12/CH-02/README.md) | [#24](https://github.com/crazysal/us-economic-observatory/pull/24) |
+| CH-03 | [Employment, hiring and payrolls](research/v2026.12/CH-03/README.md) | [#25](https://github.com/crazysal/us-economic-observatory/pull/25) |
+| CH-04 | [Household purchasing power and balance sheets](research/v2026.12/CH-04/README.md) | [#26](https://github.com/crazysal/us-economic-observatory/pull/26) |
+| CH-05 | [Housing, rents and commercial real estate](research/v2026.12/CH-05/README.md) | [#27](https://github.com/crazysal/us-economic-observatory/pull/27) |
+
+## Replay accepted evidence
+
+Use Python 3.12.16 (standard library only), from the repo root:
+
+```sh
+python -m unittest discover -s tests
+python -m tools.replay_release v2026.12 --out build/replay-v2026.12 --export
+```
+
+This rebuilds the chapter bundles and charts offline, checks the frozen manifests and committed outputs, and optionally writes chapter-qualified CSVs for local review. Choose a new output directory for each replay. It does not fetch new observations, certify their accuracy, or publish an integrated release. See [tools](tools/README.md) for the export key contract and rights limits.
 
 ## Repository map
+
 | Path | Purpose |
 |---|---|
-| config/ | Shared contracts, work packages and per-vintage run configurations |
-| releases/ | Immutable release manifests, versions and references to checksummed deliverables |
-| data/raw/ | Source snapshots or authorized retrieval manifests (no secrets; large or restricted sources remain external) |
-| data/processed/ | Validated observations; no hand-entered unsupported figures |
-| research/ | Chapter evidence, methods, results, claim ledgers |
-| figures/ | Reproducible figures and manifests |
-| report/ | PDF source, release assets and build manifest |
-| tests/ | Validation tests |
-| tools/ | Administrative and later reproducibility tools |
-| docs/ | Standards and decisions |
+| [config/](config/) | Run configs, backlog, discovery catalogs and series header |
+| [research/](research/) | Chapter-specific inputs, evidence, findings, build code and manifests |
+| [data/processed/](data/processed/) | Frozen normalized input panels, reviewed derived tables and CSV headers |
+| [data/raw/](data/raw/) | Local, ignored source assets when permitted |
+| [figures/](figures/) | Reviewed, standalone SVG figures |
+| [tools/](tools/) · [tests/](tests/) | Shared validation, replay, prospective chart primitives and fixtures |
+| [report/](report/) · [releases/](releases/) | Reserved for release assembly and approved manifests |
+| [docs/](docs/) | Methodology, workflow and maintenance decisions |
 
-## Deliverables (future, not initiated)
-1. Master dataset (raw provenance + normalized observations).
-2. Twelve chapter evidence packs and a consolidated dashboard.
-3. Cross-sector analyses, conditional scenarios, and comprehensive cited PDF.
-4. Reproducible build and source/claim register.
-5. A vintage-to-vintage comparison pack and retrospective evaluation on subsequent releases (as-published and restated, with revisions separately attributed).
+## Working on the next vintage or chapter
 
-Public materials must be free of personal context, credentials, proprietary data and unlicensed redistribution. No license is selected in this bootstrap; choose a license and publication policy explicitly before distributing derived packages. Public repository visibility does not waive source licenses.
+Read [AGENTS.md](AGENTS.md), [PLAN.md](PLAN.md), the [research protocol](docs/RESEARCH_PROTOCOL.md), [data contract](docs/DATA_CONTRACT.md), [chapter preflight](docs/CHAPTER_PREFLIGHT.md), [runbook](docs/OBSERVATORY_RUNBOOK.md), [review process](docs/REVIEW_AND_RELEASE.md) and the approved [run config](config/runs/v2026.12.json). Each new unit requires explicit authorization. Preserve the immutable cutoff, existing chapter packs and provenance.
+
+Public repository visibility does not grant data redistribution rights. No repository-wide license or final publication policy has been approved; source rights must be respected.

@@ -16,7 +16,7 @@ Backlog (held) → approved ready → branch/PR in progress → draft PR → rea
 - Transformations reproducible, data sanity checks passing, missing values/revisions explicitly documented. Visuals reconcile to the data.
 - Claims reviewed with counterexamples and uncertainties; no unsupported causal inference, unverified figures, or political rhetoric.
 - Shared contracts changed only with explicit review; no unrelated paths changed.
-- Attach exact commands, relevant outputs and blockers. For admin PRs verify structure and no research data rather than pretending empirical checks ran.
+- Attach exact commands, relevant outputs and blockers. For admin PRs verify structure, unchanged accepted research artifacts and replay where relevant; do not imply a reproducibility check independently revalidates publisher data.
 
 ## Release discipline
 Tag only after G4 and explicit maintainer approval. Record git commit, toolchain lock, cutoff, source/observation/claim register versions, verification notes and checksums. Do not publish report drafts as final. Subsequent quarterly/on-demand updates use a new cutoff/vintage rather than changing historical releases in place. Keep prior Git tags and manifests immutable; a correction uses a new patch ID linked to the superseded release, with an explanation. See OBSERVATORY_RUNBOOK.md for as-published and restated comparison requirements.
