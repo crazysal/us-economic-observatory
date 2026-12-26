@@ -1,0 +1,5 @@
+{
+  "CH-03": ["CPIAUCSL", "CES0500000003", "ECIWAG"],
+  "CH-04": ["PCEPI", "A229RX0", "ce_spending", "ce_food", "ce_housing", "ce_transport", "ce_health", "ce_health_ins", "ce_rented", "ce_utilities"],
+  "CH-05": ["CUSR0000SAH1", "CUSR0000SEHA", "CUSR0000SEHC", "CUSR0000SEHF01", "CUSR0000SEHF02"]
+}

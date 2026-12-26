@@ -1,0 +1,181 @@
+{
+  "retrieved_at": "2026-12-26T23:46:11Z",
+  "fred": {
+    "CPIAUCNS": {
+      "Title": "Consumer Price Index for All Urban Consumers: All Items in U.S. City Average",
+      "Series ID": "CPIAUCNS",
+      "Source": "U.S. Bureau of Labor Statistics",
+      "Release": "Consumer Price Index",
+      "Seasonal Adjustment": "Not Seasonally Adjusted",
+      "Frequency": "Monthly",
+      "Units": "Index 1982-1984=100",
+      "Date Range": "1913-01-01 to 2026-11-01",
+      "Last Updated": "2026-12-10 8:03 AM CST"
+    },
+    "CPILFESL": {
+      "Title": "Consumer Price Index for All Urban Consumers: All Items Less Food and Energy in U.S. City Average",
+      "Series ID": "CPILFESL",
+      "Source": "U.S. Bureau of Labor Statistics",
+      "Release": "Consumer Price Index",
+      "Seasonal Adjustment": "Seasonally Adjusted",
+      "Frequency": "Monthly",
+      "Units": "Index 1982-1984=100",
+      "Date Range": "1957-01-01 to 2026-11-01",
+      "Last Updated": "2026-12-10 8:04 AM CST"
+    },
+    "CUSR0000SAF11": {
+      "Title": "Consumer Price Index for All Urban Consumers: Food at Home in U.S. City Average",
+      "Series ID": "CUSR0000SAF11",
+      "Source": "U.S. Bureau of Labor Statistics",
+      "Release": "Consumer Price Index",
+      "Seasonal Adjustment": "Seasonally Adjusted",
+      "Frequency": "Monthly",
+      "Units": "Index 1982-1984=100",
+      "Date Range": "1952-01-01 to 2026-11-01",
+      "Last Updated": "2026-12-10 8:03 AM CST"
+    },
+    "CUSR0000SEFV": {
+      "Title": "Consumer Price Index for All Urban Consumers: Food Away from Home in U.S. City Average",
+      "Series ID": "CUSR0000SEFV",
+      "Source": "U.S. Bureau of Labor Statistics",
+      "Release": "Consumer Price Index",
+      "Seasonal Adjustment": "Seasonally Adjusted",
+      "Frequency": "Monthly",
+      "Units": "Index 1982-1984=100",
+      "Date Range": "1953-01-01 to 2026-11-01",
+      "Last Updated": "2026-12-10 8:03 AM CST"
+    },
+    "CUSR0000SETB01": {
+      "Title": "Consumer Price Index for All Urban Consumers: Gasoline (All Types) in U.S. City Average",
+      "Series ID": "CUSR0000SETB01",
+      "Source": "U.S. Bureau of Labor Statistics",
+      "Release": "Consumer Price Index",
+      "Seasonal Adjustment": "Seasonally Adjusted",
+      "Frequency": "Monthly",
+      "Units": "Index 1982-1984=100",
+      "Date Range": "1967-01-01 to 2026-11-01",
+      "Last Updated": "2026-12-10 8:05 AM CST"
+    },
+    "PCEPILFE": {
+      "Title": "Personal Consumption Expenditures Excluding Food and Energy (Chain-Type Price Index)",
+      "Series ID": "PCEPILFE",
+      "Source": "U.S. Bureau of Economic Analysis",
+      "Release": "Personal Income and Outlays",
+      "Seasonal Adjustment": "Seasonally Adjusted",
+      "Frequency": "Monthly",
+      "Units": "Index 2017=100",
+      "Date Range": "1959-01-01 to 2026-11-01",
+      "Last Updated": "2026-12-23 7:42 AM CST"
+    },
+    "PPIFDG": {
+      "Title": "Producer Price Index by Commodity: Final Demand: Final Demand Goods",
+      "Series ID": "PPIFDG",
+      "Source": "U.S. Bureau of Labor Statistics",
+      "Release": "Producer Price Index",
+      "Seasonal Adjustment": "Not Seasonally Adjusted",
+      "Frequency": "Monthly",
+      "Units": "Index Nov 2009=100",
+      "Date Range": "2009-11-01 to 2026-11-01",
+      "Last Updated": "2026-12-15 9:10 AM CST"
+    },
+    "PPIFDS": {
+      "Title": "Producer Price Index by Commodity: Final Demand: Final Demand Services",
+      "Series ID": "PPIFDS",
+      "Source": "U.S. Bureau of Labor Statistics",
+      "Release": "Producer Price Index",
+      "Seasonal Adjustment": "Not Seasonally Adjusted",
+      "Frequency": "Monthly",
+      "Units": "Index Nov 2009=100",
+      "Date Range": "2009-11-01 to 2026-11-01",
+      "Last Updated": "2026-12-15 9:10 AM CST"
+    },
+    "IR": {
+      "Title": "Import Price Index (End Use): All Commodities",
+      "Series ID": "IR",
+      "Source": "U.S. Bureau of Labor Statistics",
+      "Release": "U.S. Import and Export Price Indexes",
+      "Seasonal Adjustment": "Not Seasonally Adjusted",
+      "Frequency": "Monthly",
+      "Units": "Index 2000=100",
+      "Date Range": "1982-09-01 to 2026-11-01",
+      "Last Updated": "2026-12-17 7:42 AM CST"
+    },
+    "IQ": {
+      "Title": "Export Price Index (End Use): All Commodities",
+      "Series ID": "IQ",
+      "Source": "U.S. Bureau of Labor Statistics",
+      "Release": "U.S. Import and Export Price Indexes",
+      "Seasonal Adjustment": "Not Seasonally Adjusted",
+      "Frequency": "Monthly",
+      "Units": "Index 2000=100",
+      "Date Range": "1983-09-01 to 2026-11-01",
+      "Last Updated": "2026-12-17 7:41 AM CST"
+    },
+    "DGDSRG3M086SBEA": {
+      "Title": "Personal consumption expenditures: Goods (chain-type price index)",
+      "Series ID": "DGDSRG3M086SBEA",
+      "Source": "U.S. Bureau of Economic Analysis",
+      "Release": "Personal Income and Outlays",
+      "Seasonal Adjustment": "Seasonally Adjusted",
+      "Frequency": "Monthly",
+      "Units": "Index 2017=100",
+      "Date Range": "1959-01-01 to 2026-11-01",
+      "Last Updated": "2026-12-23 7:42 AM CST"
+    },
+    "DSERRG3M086SBEA": {
+      "Title": "Personal consumption expenditures: Services (chain-type price index)",
+      "Series ID": "DSERRG3M086SBEA",
+      "Source": "U.S. Bureau of Economic Analysis",
+      "Release": "Personal Income and Outlays",
+      "Seasonal Adjustment": "Seasonally Adjusted",
+      "Frequency": "Monthly",
+      "Units": "Index 2017=100",
+      "Date Range": "1959-01-01 to 2026-11-01",
+      "Last Updated": "2026-12-23 7:42 AM CST"
+    },
+    "CPIUFDSL": {
+      "Title": "Consumer Price Index for All Urban Consumers: Food in U.S. City Average",
+      "Series ID": "CPIUFDSL",
+      "Source": "U.S. Bureau of Labor Statistics",
+      "Release": "Consumer Price Index",
+      "Seasonal Adjustment": "Seasonally Adjusted",
+      "Frequency": "Monthly",
+      "Units": "Index 1982-1984=100",
+      "Date Range": "1947-01-01 to 2026-11-01",
+      "Last Updated": "2026-12-10 8:04 AM CST"
+    },
+    "CPIENGSL": {
+      "Title": "Consumer Price Index for All Urban Consumers: Energy in U.S. City Average",
+      "Series ID": "CPIENGSL",
+      "Source": "U.S. Bureau of Labor Statistics",
+      "Release": "Consumer Price Index",
+      "Seasonal Adjustment": "Seasonally Adjusted",
+      "Frequency": "Monthly",
+      "Units": "Index 1982-1984=100",
+      "Date Range": "1957-01-01 to 2026-11-01",
+      "Last Updated": "2026-12-10 8:03 AM CST"
+    },
+    "CPIMEDSL": {
+      "Title": "Consumer Price Index for All Urban Consumers: Medical Care in U.S. City Average",
+      "Series ID": "CPIMEDSL",
+      "Source": "U.S. Bureau of Labor Statistics",
+      "Release": "Consumer Price Index",
+      "Seasonal Adjustment": "Seasonally Adjusted",
+      "Frequency": "Monthly",
+      "Units": "Index 1982-1984=100",
+      "Date Range": "1947-01-01 to 2026-11-01",
+      "Last Updated": "2026-12-10 8:04 AM CST"
+    },
+    "PPIFIS": {
+      "Title": "Producer Price Index by Commodity: Final Demand",
+      "Series ID": "PPIFIS",
+      "Source": "U.S. Bureau of Labor Statistics",
+      "Release": "Producer Price Index",
+      "Seasonal Adjustment": "Seasonally Adjusted",
+      "Frequency": "Monthly",
+      "Units": "Index Nov 2009=100",
+      "Date Range": "2009-11-01 to 2026-11-01",
+      "Last Updated": "2026-12-15 9:10 AM CST"
+    }
+  }
+}

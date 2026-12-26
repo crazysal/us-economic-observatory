@@ -121,7 +121,7 @@
       ],
       "scope": "CPI/PCE, categories, PPI/import prices, essential expenditure shares, wage purchasing power; BLS/BEA.",
       "acceptance": "Show cumulative levels not just rates; use same basket where feasible, separate price indices and realized household costs.",
-      "status": "HOLD",
+      "status": "IN_REVIEW",
       "issue": 9
     },
     {
@@ -271,11 +271,12 @@
       ],
       "scope": "Audit accepted chapter packs, status docs, reuse, local replay and exports. No research changes or next chapter.",
       "acceptance": "Frozen chapter artifacts replay exactly; housekeeping PR reviewed; remaining scope preserved.",
-      "status": "IN_REVIEW",
-      "issue": 28
+      "status": "ACCEPTED",
+      "issue": 28,
+      "accepted_pr": 29
     }
   ],
   "run_config": "config/runs/v2026.12.json",
   "recurrence": "Repeat chapter/integration/release tasks per explicitly approved vintage; foundation tasks refresh catalog and update infrastructure as needed. Stable ID plus release ID is issue identity.",
-  "status_note": "Midpoint checkpoint after PR #27; issues record live authorization and acceptance. The run gate lives only in config/runs/v2026.12.json."
+  "status_note": "Checkpoint at CH-06 review; issues record live authorization and acceptance. The run gate lives only in config/runs/v2026.12.json."
 }

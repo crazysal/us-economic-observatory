@@ -1,0 +1,775 @@
+{
+  "schema_version": 1,
+  "release_id": "v2026.12",
+  "chapter": "CH-06",
+  "mode": "real",
+  "approval_status": "approved",
+  "approval_ref": "https://github.com/crazysal/us-economic-observatory/issues/9",
+  "series": [
+    {
+      "series_id": "CES0500000003",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Labor Statistics",
+      "selector": "CES0500000003",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed snapshot observed on retrieval. Preserve selected factual values only.",
+      "coverage_note": "CES establishment payroll jobs, not unique employed people; benchmarked/revised. Average earnings include composition changes; not matched-worker pay. Exact accepted CH-03 bundle reused; original observation/source IDs retained.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/CES0500000003",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/CES0500000003",
+      "rights_evidence_url": "https://www.bls.gov/bls/linksite.htm"
+    },
+    {
+      "series_id": "CPIAUCSL",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Labor Statistics",
+      "selector": "CPIAUCSL",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed snapshot observed on retrieval. Preserve selected factual values only.",
+      "coverage_note": "CPI-U all items; October 2025 observation unavailable. Exact accepted CH-03 bundle reused; original observation/source IDs retained.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/CPIAUCSL",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/CPIAUCSL",
+      "rights_evidence_url": "https://www.bls.gov/bls/linksite.htm"
+    },
+    {
+      "series_id": "ECIWAG",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Labor Statistics",
+      "selector": "ECIWAG",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed snapshot observed on retrieval. Preserve selected factual values only.",
+      "coverage_note": "ECI fixed employment-weight index; not average wage. Exact accepted CH-03 bundle reused; original observation/source IDs retained.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/ECIWAG",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/ECIWAG",
+      "rights_evidence_url": "https://www.bls.gov/bls/linksite.htm"
+    },
+    {
+      "series_id": "A229RX0",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Economic Analysis",
+      "selector": "A229RX0",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed matched Q3 release facts as published; SCF/SHED latest report vintage. Preserve selected factual values only.",
+      "coverage_note": "BEA national accounts; personal sector includes nonprofit institutions serving households. Dollar flows in this panel are annual rates, not amounts earned in the observation period. Exact accepted CH-04 bundle reused; original observation/source IDs retained.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/A229RX0",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/A229RX0",
+      "rights_evidence_url": "https://www.bea.gov/help/faq/145"
+    },
+    {
+      "series_id": "PCEPI",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Economic Analysis",
+      "selector": "PCEPI",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed matched Q3 release facts as published; SCF/SHED latest report vintage. Preserve selected factual values only.",
+      "coverage_note": "BEA chain-type PCE price index (2017=100); used for approximate price-adjusted stock comparisons. Exact accepted CH-04 bundle reused; original observation/source IDs retained.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/PCEPI",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/PCEPI",
+      "rights_evidence_url": "https://www.bea.gov/help/faq/145"
+    },
+    {
+      "series_id": "ce_spending",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Labor Statistics",
+      "selector": "Table 1: Average total expenditure",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed matched Q3 release facts as published; SCF/SHED latest report vintage. Preserve selected factual values only.",
+      "coverage_note": "BLS CE annual means, nominal. Rented dwellings averaged over all units, not rent paid by renter only. Mixed recent table vintages; 2025 geographic sample changed, Oct/Nov not collected, weights adjusted. Exact accepted CH-04 bundle reused; original observation/source IDs retained.",
+      "definition_evidence_url": "https://www.bls.gov/news.release/archives/cesan_10292026.htm",
+      "vintage_evidence_url": "https://www.bls.gov/news.release/archives/cesan_10292026.htm",
+      "rights_evidence_url": "https://www.bls.gov/bls/linksite.htm"
+    },
+    {
+      "series_id": "ce_food",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Labor Statistics",
+      "selector": "Table 1: Food",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed matched Q3 release facts as published; SCF/SHED latest report vintage. Preserve selected factual values only.",
+      "coverage_note": "BLS CE annual means, nominal. Rented dwellings averaged over all units, not rent paid by renter only. Mixed recent table vintages; 2025 geographic sample changed, Oct/Nov not collected, weights adjusted. Exact accepted CH-04 bundle reused; original observation/source IDs retained.",
+      "definition_evidence_url": "https://www.bls.gov/news.release/archives/cesan_10292026.htm",
+      "vintage_evidence_url": "https://www.bls.gov/news.release/archives/cesan_10292026.htm",
+      "rights_evidence_url": "https://www.bls.gov/bls/linksite.htm"
+    },
+    {
+      "series_id": "ce_housing",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Labor Statistics",
+      "selector": "Table 1: Housing",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed matched Q3 release facts as published; SCF/SHED latest report vintage. Preserve selected factual values only.",
+      "coverage_note": "BLS CE annual means, nominal. Rented dwellings averaged over all units, not rent paid by renter only. Mixed recent table vintages; 2025 geographic sample changed, Oct/Nov not collected, weights adjusted. Exact accepted CH-04 bundle reused; original observation/source IDs retained.",
+      "definition_evidence_url": "https://www.bls.gov/news.release/archives/cesan_10292026.htm",
+      "vintage_evidence_url": "https://www.bls.gov/news.release/archives/cesan_10292026.htm",
+      "rights_evidence_url": "https://www.bls.gov/bls/linksite.htm"
+    },
+    {
+      "series_id": "ce_transport",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Labor Statistics",
+      "selector": "Table 1: Transportation",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed matched Q3 release facts as published; SCF/SHED latest report vintage. Preserve selected factual values only.",
+      "coverage_note": "BLS CE annual means, nominal. Rented dwellings averaged over all units, not rent paid by renter only. Mixed recent table vintages; 2025 geographic sample changed, Oct/Nov not collected, weights adjusted. Exact accepted CH-04 bundle reused; original observation/source IDs retained.",
+      "definition_evidence_url": "https://www.bls.gov/news.release/archives/cesan_10292026.htm",
+      "vintage_evidence_url": "https://www.bls.gov/news.release/archives/cesan_10292026.htm",
+      "rights_evidence_url": "https://www.bls.gov/bls/linksite.htm"
+    },
+    {
+      "series_id": "ce_health",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Labor Statistics",
+      "selector": "Table 1: Healthcare",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed matched Q3 release facts as published; SCF/SHED latest report vintage. Preserve selected factual values only.",
+      "coverage_note": "BLS CE annual means, nominal. Rented dwellings averaged over all units, not rent paid by renter only. Mixed recent table vintages; 2025 geographic sample changed, Oct/Nov not collected, weights adjusted. Exact accepted CH-04 bundle reused; original observation/source IDs retained.",
+      "definition_evidence_url": "https://www.bls.gov/news.release/archives/cesan_10292026.htm",
+      "vintage_evidence_url": "https://www.bls.gov/news.release/archives/cesan_10292026.htm",
+      "rights_evidence_url": "https://www.bls.gov/bls/linksite.htm"
+    },
+    {
+      "series_id": "ce_health_ins",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Labor Statistics",
+      "selector": "Table 1: Health insurance",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed matched Q3 release facts as published; SCF/SHED latest report vintage. Preserve selected factual values only.",
+      "coverage_note": "BLS CE annual means, nominal. Rented dwellings averaged over all units, not rent paid by renter only. Mixed recent table vintages; 2025 geographic sample changed, Oct/Nov not collected, weights adjusted. Exact accepted CH-04 bundle reused; original observation/source IDs retained.",
+      "definition_evidence_url": "https://www.bls.gov/news.release/archives/cesan_10292026.htm",
+      "vintage_evidence_url": "https://www.bls.gov/news.release/archives/cesan_10292026.htm",
+      "rights_evidence_url": "https://www.bls.gov/bls/linksite.htm"
+    },
+    {
+      "series_id": "ce_rented",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Labor Statistics",
+      "selector": "Table 1: Rented dwellings",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed matched Q3 release facts as published; SCF/SHED latest report vintage. Preserve selected factual values only.",
+      "coverage_note": "BLS CE annual means, nominal. Rented dwellings averaged over all units, not rent paid by renter only. Mixed recent table vintages; 2025 geographic sample changed, Oct/Nov not collected, weights adjusted. Exact accepted CH-04 bundle reused; original observation/source IDs retained.",
+      "definition_evidence_url": "https://www.bls.gov/news.release/archives/cesan_10292026.htm",
+      "vintage_evidence_url": "https://www.bls.gov/news.release/archives/cesan_10292026.htm",
+      "rights_evidence_url": "https://www.bls.gov/bls/linksite.htm"
+    },
+    {
+      "series_id": "ce_utilities",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Labor Statistics",
+      "selector": "Table 1: Utilities, fuels and public services",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed matched Q3 release facts as published; SCF/SHED latest report vintage. Preserve selected factual values only.",
+      "coverage_note": "Subset of housing; average all units; expenditures not unit prices or consumption. 2025 weighted for missing Oct/Nov. Exact accepted CH-04 bundle reused; original observation/source IDs retained.",
+      "definition_evidence_url": "https://www.bls.gov/news.release/archives/cesan_10292026.htm",
+      "vintage_evidence_url": "https://www.bls.gov/news.release/archives/cesan_10292026.htm",
+      "rights_evidence_url": "https://www.bls.gov/bls/linksite.htm"
+    },
+    {
+      "series_id": "CUSR0000SEHA",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Labor Statistics",
+      "selector": "CUSR0000SEHA",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; Selected PMMS, ACS, NAR, FSR and Zillow factual observations as published; no bulk proprietary dataset.",
+      "coverage_note": "CPI-U price index, all urban consumers. Rent of primary residence measures occupied-unit rent; OER imputes owner housing services, not mortgage payments. October 2025 unavailable; never interpolate. Exact accepted CH-05 bundle reused; original observation/source IDs retained.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/CUSR0000SEHA",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/CUSR0000SEHA",
+      "rights_evidence_url": "https://www.bls.gov/bls/linksite.htm"
+    },
+    {
+      "series_id": "CUSR0000SEHC",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Labor Statistics",
+      "selector": "CUSR0000SEHC",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; Selected PMMS, ACS, NAR, FSR and Zillow factual observations as published; no bulk proprietary dataset.",
+      "coverage_note": "CPI-U price index, all urban consumers. Rent of primary residence measures occupied-unit rent; OER imputes owner housing services, not mortgage payments. October 2025 unavailable; never interpolate. Exact accepted CH-05 bundle reused; original observation/source IDs retained.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/CUSR0000SEHC",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/CUSR0000SEHC",
+      "rights_evidence_url": "https://www.bls.gov/bls/linksite.htm"
+    },
+    {
+      "series_id": "CUSR0000SAH1",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Labor Statistics",
+      "selector": "CUSR0000SAH1",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; Selected PMMS, ACS, NAR, FSR and Zillow factual observations as published; no bulk proprietary dataset.",
+      "coverage_note": "CPI-U price index, all urban consumers. Rent of primary residence measures occupied-unit rent; OER imputes owner housing services, not mortgage payments. October 2025 unavailable; never interpolate. Exact accepted CH-05 bundle reused; original observation/source IDs retained.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/CUSR0000SAH1",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/CUSR0000SAH1",
+      "rights_evidence_url": "https://www.bls.gov/bls/linksite.htm"
+    },
+    {
+      "series_id": "CUSR0000SEHF01",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Labor Statistics",
+      "selector": "CUSR0000SEHF01",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; Selected PMMS, ACS, NAR, FSR and Zillow factual observations as published; no bulk proprietary dataset.",
+      "coverage_note": "CPI-U price index, all urban consumers. Rent of primary residence measures occupied-unit rent; OER imputes owner housing services, not mortgage payments. October 2025 unavailable; never interpolate. Exact accepted CH-05 bundle reused; original observation/source IDs retained.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/CUSR0000SEHF01",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/CUSR0000SEHF01",
+      "rights_evidence_url": "https://www.bls.gov/bls/linksite.htm"
+    },
+    {
+      "series_id": "CUSR0000SEHF02",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Labor Statistics",
+      "selector": "CUSR0000SEHF02",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; Selected PMMS, ACS, NAR, FSR and Zillow factual observations as published; no bulk proprietary dataset.",
+      "coverage_note": "CPI-U price index, all urban consumers. Rent of primary residence measures occupied-unit rent; OER imputes owner housing services, not mortgage payments. October 2025 unavailable; never interpolate. Exact accepted CH-05 bundle reused; original observation/source IDs retained.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/CUSR0000SEHF02",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/CUSR0000SEHF02",
+      "rights_evidence_url": "https://www.bls.gov/bls/linksite.htm"
+    },
+    {
+      "series_id": "CPIAUCNS",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Labor Statistics",
+      "selector": "CPIAUCNS",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Exact December 2026 displayed source last-update or dated publisher news release",
+      "coverage_note": "Monthly BLS CPI-U price index, U.S. city average; SA series can be revised and are not identical to official NSA 12-month rates; October 2025 gaps retained.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/CPIAUCNS",
+      "vintage_evidence_url": "https://www.bls.gov/news.release/archives/cpi_12102026.htm",
+      "rights_evidence_url": "https://www.bls.gov/bls/linksite.htm"
+    },
+    {
+      "series_id": "CPILFESL",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Labor Statistics",
+      "selector": "CPILFESL",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Exact December 2026 displayed source last-update or dated publisher news release",
+      "coverage_note": "Monthly BLS CPI-U price index, U.S. city average; SA series can be revised and are not identical to official NSA 12-month rates; October 2025 gaps retained.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/CPILFESL",
+      "vintage_evidence_url": "https://www.bls.gov/news.release/archives/cpi_12102026.htm",
+      "rights_evidence_url": "https://www.bls.gov/bls/linksite.htm"
+    },
+    {
+      "series_id": "CUSR0000SAF11",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Labor Statistics",
+      "selector": "CUSR0000SAF11",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Exact December 2026 displayed source last-update or dated publisher news release",
+      "coverage_note": "Monthly BLS CPI-U price index, U.S. city average; SA series can be revised and are not identical to official NSA 12-month rates; October 2025 gaps retained.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/CUSR0000SAF11",
+      "vintage_evidence_url": "https://www.bls.gov/news.release/archives/cpi_12102026.htm",
+      "rights_evidence_url": "https://www.bls.gov/bls/linksite.htm"
+    },
+    {
+      "series_id": "CUSR0000SEFV",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Labor Statistics",
+      "selector": "CUSR0000SEFV",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Exact December 2026 displayed source last-update or dated publisher news release",
+      "coverage_note": "Monthly BLS CPI-U price index, U.S. city average; SA series can be revised and are not identical to official NSA 12-month rates; October 2025 gaps retained.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/CUSR0000SEFV",
+      "vintage_evidence_url": "https://www.bls.gov/news.release/archives/cpi_12102026.htm",
+      "rights_evidence_url": "https://www.bls.gov/bls/linksite.htm"
+    },
+    {
+      "series_id": "CUSR0000SETB01",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Labor Statistics",
+      "selector": "CUSR0000SETB01",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Exact December 2026 displayed source last-update or dated publisher news release",
+      "coverage_note": "Monthly BLS CPI-U price index, U.S. city average; SA series can be revised and are not identical to official NSA 12-month rates; October 2025 gaps retained.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/CUSR0000SETB01",
+      "vintage_evidence_url": "https://www.bls.gov/news.release/archives/cpi_12102026.htm",
+      "rights_evidence_url": "https://www.bls.gov/bls/linksite.htm"
+    },
+    {
+      "series_id": "PCEPILFE",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Economic Analysis",
+      "selector": "PCEPILFE",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Exact December 2026 displayed source last-update or dated publisher news release",
+      "coverage_note": "BEA chain-type PCE price index, not the CPI basket; December 23 displayed vintage and recent estimates subject to revision.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/PCEPILFE",
+      "vintage_evidence_url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026",
+      "rights_evidence_url": "https://www.bea.gov/help/faq/145"
+    },
+    {
+      "series_id": "PPIFDG",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Labor Statistics",
+      "selector": "PPIFDG",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Exact December 2026 displayed source last-update or dated publisher news release",
+      "coverage_note": "BLS PPI final demand measures prices received by domestic producers; revision window and different scope/adjustment from CPI.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/PPIFDG",
+      "vintage_evidence_url": "https://www.bls.gov/news.release/archives/ppi_12152026.htm",
+      "rights_evidence_url": "https://www.bls.gov/bls/linksite.htm"
+    },
+    {
+      "series_id": "PPIFDS",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Labor Statistics",
+      "selector": "PPIFDS",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Exact December 2026 displayed source last-update or dated publisher news release",
+      "coverage_note": "BLS PPI final demand measures prices received by domestic producers; revision window and different scope/adjustment from CPI.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/PPIFDS",
+      "vintage_evidence_url": "https://www.bls.gov/news.release/archives/ppi_12152026.htm",
+      "rights_evidence_url": "https://www.bls.gov/bls/linksite.htm"
+    },
+    {
+      "series_id": "IR",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Labor Statistics",
+      "selector": "IR",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Exact December 2026 displayed source last-update or dated publisher news release",
+      "coverage_note": "BLS import/export price index, not tariff-inclusive landed cost or trade dollar value; recent months subject to revision.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/IR",
+      "vintage_evidence_url": "https://www.bls.gov/news.release/archives/ximpim_12172026.htm",
+      "rights_evidence_url": "https://www.bls.gov/bls/linksite.htm"
+    },
+    {
+      "series_id": "IQ",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Labor Statistics",
+      "selector": "IQ",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Exact December 2026 displayed source last-update or dated publisher news release",
+      "coverage_note": "BLS import/export price index, not tariff-inclusive landed cost or trade dollar value; recent months subject to revision.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/IQ",
+      "vintage_evidence_url": "https://www.bls.gov/news.release/archives/ximpim_12172026.htm",
+      "rights_evidence_url": "https://www.bls.gov/bls/linksite.htm"
+    },
+    {
+      "series_id": "DGDSRG3M086SBEA",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Economic Analysis",
+      "selector": "DGDSRG3M086SBEA",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Exact December 2026 displayed source last-update or dated publisher news release",
+      "coverage_note": "BEA chain-type PCE price index, not the CPI basket; December 23 displayed vintage and recent estimates subject to revision.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/DGDSRG3M086SBEA",
+      "vintage_evidence_url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026",
+      "rights_evidence_url": "https://www.bea.gov/help/faq/145"
+    },
+    {
+      "series_id": "DSERRG3M086SBEA",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Economic Analysis",
+      "selector": "DSERRG3M086SBEA",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Exact December 2026 displayed source last-update or dated publisher news release",
+      "coverage_note": "BEA chain-type PCE price index, not the CPI basket; December 23 displayed vintage and recent estimates subject to revision.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/DSERRG3M086SBEA",
+      "vintage_evidence_url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026",
+      "rights_evidence_url": "https://www.bea.gov/help/faq/145"
+    },
+    {
+      "series_id": "CPIUFDSL",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Labor Statistics",
+      "selector": "CPIUFDSL",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Exact December 2026 displayed source last-update or dated publisher news release",
+      "coverage_note": "Monthly BLS CPI-U price index, U.S. city average; SA series can be revised and are not identical to official NSA 12-month rates; October 2025 gaps retained.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/CPIUFDSL",
+      "vintage_evidence_url": "https://www.bls.gov/news.release/archives/cpi_12102026.htm",
+      "rights_evidence_url": "https://www.bls.gov/bls/linksite.htm"
+    },
+    {
+      "series_id": "CPIENGSL",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Labor Statistics",
+      "selector": "CPIENGSL",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Exact December 2026 displayed source last-update or dated publisher news release",
+      "coverage_note": "Monthly BLS CPI-U price index, U.S. city average; SA series can be revised and are not identical to official NSA 12-month rates; October 2025 gaps retained.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/CPIENGSL",
+      "vintage_evidence_url": "https://www.bls.gov/news.release/archives/cpi_12102026.htm",
+      "rights_evidence_url": "https://www.bls.gov/bls/linksite.htm"
+    },
+    {
+      "series_id": "CPIMEDSL",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Labor Statistics",
+      "selector": "CPIMEDSL",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Exact December 2026 displayed source last-update or dated publisher news release",
+      "coverage_note": "Monthly BLS CPI-U price index, U.S. city average; SA series can be revised and are not identical to official NSA 12-month rates; October 2025 gaps retained.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/CPIMEDSL",
+      "vintage_evidence_url": "https://www.bls.gov/news.release/archives/cpi_12102026.htm",
+      "rights_evidence_url": "https://www.bls.gov/bls/linksite.htm"
+    },
+    {
+      "series_id": "PPIFIS",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Labor Statistics",
+      "selector": "PPIFIS",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Exact December 2026 displayed source last-update or dated publisher news release",
+      "coverage_note": "BLS PPI final demand measures prices received by domestic producers; revision window and different scope/adjustment from CPI.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/PPIFIS",
+      "vintage_evidence_url": "https://www.bls.gov/news.release/archives/ppi_12152026.htm",
+      "rights_evidence_url": "https://www.bls.gov/bls/linksite.htm"
+    },
+    {
+      "series_id": "cpi_u_yoy_release",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Labor Statistics",
+      "selector": "Table A: All items unadjusted 12-month change",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Exact December 2026 displayed source last-update or dated publisher news release",
+      "coverage_note": "Published 12-month percentage change; single November 2026 release point, not a historical level.",
+      "definition_evidence_url": "https://www.bls.gov/news.release/archives/cpi_12102026.htm",
+      "vintage_evidence_url": "https://www.bls.gov/news.release/archives/cpi_12102026.htm",
+      "rights_evidence_url": "https://www.bls.gov/bls/linksite.htm"
+    },
+    {
+      "series_id": "cpi_core_yoy_release",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Labor Statistics",
+      "selector": "Table A: All items less food and energy unadjusted 12-month change",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Exact December 2026 displayed source last-update or dated publisher news release",
+      "coverage_note": "Published 12-month percentage change; single November 2026 release point, not a historical level.",
+      "definition_evidence_url": "https://www.bls.gov/news.release/archives/cpi_12102026.htm",
+      "vintage_evidence_url": "https://www.bls.gov/news.release/archives/cpi_12102026.htm",
+      "rights_evidence_url": "https://www.bls.gov/bls/linksite.htm"
+    },
+    {
+      "series_id": "cpi_food_yoy_release",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Labor Statistics",
+      "selector": "Table A: Food unadjusted 12-month change",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Exact December 2026 displayed source last-update or dated publisher news release",
+      "coverage_note": "Published 12-month percentage change; single November 2026 release point, not a historical level.",
+      "definition_evidence_url": "https://www.bls.gov/news.release/archives/cpi_12102026.htm",
+      "vintage_evidence_url": "https://www.bls.gov/news.release/archives/cpi_12102026.htm",
+      "rights_evidence_url": "https://www.bls.gov/bls/linksite.htm"
+    },
+    {
+      "series_id": "cpi_grocery_yoy_release",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Labor Statistics",
+      "selector": "Table A: Food at home unadjusted 12-month change",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Exact December 2026 displayed source last-update or dated publisher news release",
+      "coverage_note": "Published 12-month percentage change; single November 2026 release point, not a historical level.",
+      "definition_evidence_url": "https://www.bls.gov/news.release/archives/cpi_12102026.htm",
+      "vintage_evidence_url": "https://www.bls.gov/news.release/archives/cpi_12102026.htm",
+      "rights_evidence_url": "https://www.bls.gov/bls/linksite.htm"
+    },
+    {
+      "series_id": "cpi_dining_yoy_release",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Labor Statistics",
+      "selector": "Table A: Food away from home unadjusted 12-month change",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Exact December 2026 displayed source last-update or dated publisher news release",
+      "coverage_note": "Published 12-month percentage change; single November 2026 release point, not a historical level.",
+      "definition_evidence_url": "https://www.bls.gov/news.release/archives/cpi_12102026.htm",
+      "vintage_evidence_url": "https://www.bls.gov/news.release/archives/cpi_12102026.htm",
+      "rights_evidence_url": "https://www.bls.gov/bls/linksite.htm"
+    },
+    {
+      "series_id": "cpi_energy_yoy_release",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Labor Statistics",
+      "selector": "Table A: Energy unadjusted 12-month change",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Exact December 2026 displayed source last-update or dated publisher news release",
+      "coverage_note": "Published 12-month percentage change; single November 2026 release point, not a historical level.",
+      "definition_evidence_url": "https://www.bls.gov/news.release/archives/cpi_12102026.htm",
+      "vintage_evidence_url": "https://www.bls.gov/news.release/archives/cpi_12102026.htm",
+      "rights_evidence_url": "https://www.bls.gov/bls/linksite.htm"
+    },
+    {
+      "series_id": "cpi_gasoline_yoy_release",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Labor Statistics",
+      "selector": "Table A: Gasoline unadjusted 12-month change",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Exact December 2026 displayed source last-update or dated publisher news release",
+      "coverage_note": "Published 12-month percentage change; single November 2026 release point, not a historical level.",
+      "definition_evidence_url": "https://www.bls.gov/news.release/archives/cpi_12102026.htm",
+      "vintage_evidence_url": "https://www.bls.gov/news.release/archives/cpi_12102026.htm",
+      "rights_evidence_url": "https://www.bls.gov/bls/linksite.htm"
+    },
+    {
+      "series_id": "cpi_electricity_yoy_release",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Labor Statistics",
+      "selector": "Table A: Electricity unadjusted 12-month change",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Exact December 2026 displayed source last-update or dated publisher news release",
+      "coverage_note": "Published 12-month percentage change; single November 2026 release point, not a historical level.",
+      "definition_evidence_url": "https://www.bls.gov/news.release/archives/cpi_12102026.htm",
+      "vintage_evidence_url": "https://www.bls.gov/news.release/archives/cpi_12102026.htm",
+      "rights_evidence_url": "https://www.bls.gov/bls/linksite.htm"
+    },
+    {
+      "series_id": "cpi_utility_gas_yoy_release",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Labor Statistics",
+      "selector": "Table A: Utility gas service unadjusted 12-month change",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Exact December 2026 displayed source last-update or dated publisher news release",
+      "coverage_note": "Published 12-month percentage change; single November 2026 release point, not a historical level.",
+      "definition_evidence_url": "https://www.bls.gov/news.release/archives/cpi_12102026.htm",
+      "vintage_evidence_url": "https://www.bls.gov/news.release/archives/cpi_12102026.htm",
+      "rights_evidence_url": "https://www.bls.gov/bls/linksite.htm"
+    },
+    {
+      "series_id": "cpi_shelter_yoy_release",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Labor Statistics",
+      "selector": "Table A: Shelter unadjusted 12-month change",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Exact December 2026 displayed source last-update or dated publisher news release",
+      "coverage_note": "Published 12-month percentage change; single November 2026 release point, not a historical level.",
+      "definition_evidence_url": "https://www.bls.gov/news.release/archives/cpi_12102026.htm",
+      "vintage_evidence_url": "https://www.bls.gov/news.release/archives/cpi_12102026.htm",
+      "rights_evidence_url": "https://www.bls.gov/bls/linksite.htm"
+    },
+    {
+      "series_id": "ppi_final_yoy_release",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Labor Statistics",
+      "selector": "Summary: Final demand unadjusted 12-month change",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Exact December 2026 displayed source last-update or dated publisher news release",
+      "coverage_note": "Published 12-month percentage change; single November 2026 release point, not a historical level.",
+      "definition_evidence_url": "https://www.bls.gov/news.release/archives/ppi_12152026.htm",
+      "vintage_evidence_url": "https://www.bls.gov/news.release/archives/ppi_12152026.htm",
+      "rights_evidence_url": "https://www.bls.gov/bls/linksite.htm"
+    },
+    {
+      "series_id": "ppi_ex_food_energy_trade_yoy_release",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Labor Statistics",
+      "selector": "Summary: Final demand less foods energy and trade services 12-month change",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Exact December 2026 displayed source last-update or dated publisher news release",
+      "coverage_note": "Published 12-month percentage change; single November 2026 release point, not a historical level.",
+      "definition_evidence_url": "https://www.bls.gov/news.release/archives/ppi_12152026.htm",
+      "vintage_evidence_url": "https://www.bls.gov/news.release/archives/ppi_12152026.htm",
+      "rights_evidence_url": "https://www.bls.gov/bls/linksite.htm"
+    },
+    {
+      "series_id": "import_all_yoy_release",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Labor Statistics",
+      "selector": "Summary: All imports 12-month change",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Exact December 2026 displayed source last-update or dated publisher news release",
+      "coverage_note": "Published 12-month percentage change; single November 2026 release point, not a historical level.",
+      "definition_evidence_url": "https://www.bls.gov/news.release/archives/ximpim_12172026.htm",
+      "vintage_evidence_url": "https://www.bls.gov/news.release/archives/ximpim_12172026.htm",
+      "rights_evidence_url": "https://www.bls.gov/bls/linksite.htm"
+    },
+    {
+      "series_id": "import_fuel_yoy_release",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Labor Statistics",
+      "selector": "Summary: Fuel imports 12-month change",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Exact December 2026 displayed source last-update or dated publisher news release",
+      "coverage_note": "Published 12-month percentage change; single November 2026 release point, not a historical level.",
+      "definition_evidence_url": "https://www.bls.gov/news.release/archives/ximpim_12172026.htm",
+      "vintage_evidence_url": "https://www.bls.gov/news.release/archives/ximpim_12172026.htm",
+      "rights_evidence_url": "https://www.bls.gov/bls/linksite.htm"
+    },
+    {
+      "series_id": "import_nonfuel_yoy_release",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Labor Statistics",
+      "selector": "Summary: All imports excluding fuel 12-month change",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Exact December 2026 displayed source last-update or dated publisher news release",
+      "coverage_note": "Published 12-month percentage change; single November 2026 release point, not a historical level.",
+      "definition_evidence_url": "https://www.bls.gov/news.release/archives/ximpim_12172026.htm",
+      "vintage_evidence_url": "https://www.bls.gov/news.release/archives/ximpim_12172026.htm",
+      "rights_evidence_url": "https://www.bls.gov/bls/linksite.htm"
+    },
+    {
+      "series_id": "pce_head_yoy_release",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Economic Analysis",
+      "selector": "News release: PCE price index same month one year ago",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Exact December 2026 displayed source last-update or dated publisher news release",
+      "coverage_note": "Published 12-month percentage change; single November 2026 release point, not a historical level.",
+      "definition_evidence_url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026",
+      "vintage_evidence_url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026",
+      "rights_evidence_url": "https://www.bea.gov/help/faq/145"
+    },
+    {
+      "series_id": "pce_core_yoy_release",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Economic Analysis",
+      "selector": "News release: PCE price index excluding food and energy same month one year ago",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Exact December 2026 displayed source last-update or dated publisher news release",
+      "coverage_note": "Published 12-month percentage change; single November 2026 release point, not a historical level.",
+      "definition_evidence_url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026",
+      "vintage_evidence_url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026",
+      "rights_evidence_url": "https://www.bea.gov/help/faq/145"
+    }
+  ]
+}

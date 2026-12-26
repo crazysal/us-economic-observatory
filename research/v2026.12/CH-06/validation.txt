@@ -1,0 +1,25 @@
+v2026.12/CH-06 — 2026-12-26; Python 3.12.16
+Command:
+  python -m unittest discover -s tests
+Result: 19 behavioral tests PASS.
+
+Command:
+  python research/v2026.12/CH-06/build.py --out build/ch06-verified
+Result:
+  Dated release spot-checks: NSA CPI-U, PCE headline/core, import prices agree within published rounding.
+  CH-03 real hourly proxy agrees at every month (including blank months).
+  51 definitions; 5,210 observations/status; 10 claims; 18 reused series.
+  91 exact source records; 7 claim transforms. 5,151 observed, 44 preliminary, 15 unavailable.
+  Parent CH-03/04/05 bundle manifests verified before exact evidence reuse.
+  FND-02 validate/freeze/verify PASS. 9 SVG charts rendered and inspected.
+
+Command:
+  python -m tools.replay_release v2026.12 --out build/replay-ch06 --export
+Result:
+  All 6 manifests, committed tables, normalized observation checksums and 50 SVGs match byte-for-byte.
+  Qualified export and structural inventory generated offline.
+  Exact key overlap groups: 2,501; value disagreements 0; status disagreements 0;
+  vintage-label disagreements 203 (unchanged from midpoint).
+  All 5 accepted chapter packs and run config remain byte-for-byte unchanged.
+  The full monthly convenience table remains generated-only, accessible by replay.
+  This is an artifact/provenance check, not independent research or publication clearance.

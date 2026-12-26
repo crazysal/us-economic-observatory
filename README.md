@@ -2,17 +2,18 @@
 
 A recurring, vintage-locked assessment of the United States: output, population, labor, households, property, resources, trade, fiscal accounts, credit and markets. The inaugural snapshot studies the economy entering 2027; later snapshots support as-published comparisons, restatements and retrospective evaluation.
 
-**v2026.12 · cutoff December 26, 2026 (Pacific) · research in progress.** Foundation and CH-01–05 accepted; CH-06 onward paused at the maintainer's midpoint review. No integrated dataset, final dashboard or PDF is published yet. See [midpoint review](docs/MIDPOINT_REVIEW.md) and [work queue](config/backlog.json). [GitHub issues](https://github.com/crazysal/us-economic-observatory/issues) track current authorization and acceptance.
+**v2026.12 · cutoff December 26, 2026 (Pacific) · research in progress.** Foundation and CH-01–05 accepted at midpoint; ADM-01 merged. See the chapter index and GitHub issues for subsequent work and current authorization. No integrated dataset, final dashboard or PDF is published yet. See [midpoint review](docs/MIDPOINT_REVIEW.md) and [work queue](config/backlog.json). [GitHub issues](https://github.com/crazysal/us-economic-observatory/issues) track current authorization and acceptance.
 
 ## Evidence completed
 
-| Chapter | Evidence pack | Accepted PR |
+| Chapter | Evidence pack | Review / accepted PR |
 |---|---|---|
 | CH-01 | [Output, national income and productivity](research/v2026.12/CH-01/README.md) | [#23](https://github.com/crazysal/us-economic-observatory/pull/23) |
 | CH-02 | [Population, education and international labor](research/v2026.12/CH-02/README.md) | [#24](https://github.com/crazysal/us-economic-observatory/pull/24) |
 | CH-03 | [Employment, hiring and payrolls](research/v2026.12/CH-03/README.md) | [#25](https://github.com/crazysal/us-economic-observatory/pull/25) |
 | CH-04 | [Household purchasing power and balance sheets](research/v2026.12/CH-04/README.md) | [#26](https://github.com/crazysal/us-economic-observatory/pull/26) |
 | CH-05 | [Housing, rents and commercial real estate](research/v2026.12/CH-05/README.md) | [#27](https://github.com/crazysal/us-economic-observatory/pull/27) |
+| CH-06 | [Inflation, essential costs and upstream prices](research/v2026.12/CH-06/README.md) | [Issue #9](https://github.com/crazysal/us-economic-observatory/issues/9) |
 
 ## Replay accepted evidence
 
