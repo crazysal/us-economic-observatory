@@ -1,0 +1,31 @@
+# Recurring observatory and historical vintages
+
+This is repeatable research infrastructure, not a one-off report. The inaugural v2026.12 release is a baseline. Subsequent quarterly, annual, or on-demand runs reuse shared source definitions, ingestion/validation code, schemas, transforms, charts, and release workflow. No live schedule or autonomous execution is authorized until the maintainer chooses and approves it.
+
+## Run identity
+- Stable release ID: vYYYY.MM (e.g. v2026.12; future examples v2027.03, v2027.06). One release per label; correction suffix .N (e.g. v2026.12.1) keeps the original cutoff. A different cutoff is a distinct vintage; choose a distinct month label or documented distinct ID if multiple snapshots are needed in a month.
+- A run config in config/runs/<release_id>.json records cutoff date/timezone, previous release, comparison anchors, methodology version, scope, gate and requested comparison policy. Actual data cutoff is the configured instant, not just label.
+- Source vintage (publisher release/revision) is separate from observation period, retrieval time, run ID and published release date. Fetching after cutoff is permitted solely when historical availability by cutoff is provable.
+- Share versioned stable series definitions and transforms; never overwrite a published release. Record definition changes, superseded series, breakpoints and bridge methods.
+- Work ID is release_id/task_id (e.g. v2026.12/CH-05). Infra maintenance tasks may be global. New cycles get fresh issue IDs; retain historical PRs and issues.
+
+## Repeatable cycle
+1. Maintainer authorizes a run, cutoff and scope; copy the config template, leave HOLD until explicitly released. Do not auto-launch tasks or create a schedule from this document.
+2. Preflight: compare accepted source/series catalog with current source availability, definitions, update lags and redistribution rights. Approve changes via PR. If code/schema updates are needed, isolate as foundation issues/PRs.
+3. Ingest only observations available by cutoff. Preserve raw immutable publisher snapshots (or licensed manifests/checksums). Every run has its own source, observation and claim fragments and reproducible validation logs.
+4. Validate and compute standard rolling metrics and charts. Reuse approved chapter code; provide incremental analysis and dedicated issue/PR per work package. Keep per-run outputs in separate paths. Do not rewrite prior findings.
+5. Integrate and compare against prior approved release(s), fixed anchors 2019/2022, matched periods and rolling windows. Independently review changes, discrepancies and historical revisions.
+6. Generate PDF, dataset, chart/dashboard and claim/source manifest. The maintainer approves release. Tag accepted code, save checksummed deliverable references and a frozen release manifest; no mutable links to private data.
+7. A later 2028 retrospective may compare the December 2026 snapshot with contemporaneous 2027/2028 snapshots and current restated history, without treating later revisions as facts known in 2026.
+
+## Comparison modes (must remain separate)
+**As-published:** read each approved release's frozen observations and published conclusions. Compare what we knew at each cutoff, with matching periods or explicitly differing latest periods. If an older publication is missing, mark unavailable; do not substitute current numbers.
+**Restated:** use a new, identified vintage to compute both historical and new periods with one comparable definition. Label revisions and method differences. Never overwrite the original as-published view.
+**Attribution:** where same numeric unit/definition and periods are comparable, decompose the observed change: new-period value in later vintage minus old-period value in early vintage = (new-period minus old-period, both later vintage) + (old-period later vintage minus old-period early vintage). Flag incompatible definitions or missing bridge as noncomparable. For nonlinear ratios/indexes, recompute consistently or document decomposition limits.
+**Scenario review:** preserve each scenario assumption and falsifier from its original release; later reports check against subsequent realized observations and explicitly distinguish hindsight from prior evidence.
+
+## Minimum frozen manifest
+release_id, cutoff, previous release, release date, Git commit/tag, schema/series definition versions, toolchain lock hash, source snapshot IDs and hashes or immutable evidence locators, transformation versions, validation results, artifact names/locations/checksums, known missing/late/changed series, approval record, comparison-mode and methodology notes. Large artifacts can live in GitHub Releases or authorized storage; commit manifests and small licensed artifacts only. No final manifest exists until REL-02 is accepted.
+
+## Cadence
+Quarterly refresh is the proposed default, annual deep review, with on-demand runs when useful. The maintainer chooses dates and authorizes each release. We do not claim that every source updates quarterly: annual series carry last released value with age and status rather than invented interpolation.

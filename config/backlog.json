@@ -1,0 +1,242 @@
+{
+  "schema_version": 1,
+  "release": "v2026.12",
+  "research_cutoff": "2026-12-26",
+  "gate": "HOLD",
+  "tasks": [
+    {
+      "id": "ADM-00",
+      "wave": 0,
+      "title": "Bootstrap repository governance and templates",
+      "depends_on": [],
+      "scope": "Review protocol, scope, data headers, task DAG, hold and PR process; no research.",
+      "acceptance": "Approve administrative PR and verify no empirical data exists.",
+      "status": "HOLD"
+    },
+    {
+      "id": "FND-01",
+      "wave": 1,
+      "title": "Validate inherited claims and inventory primary sources",
+      "depends_on": [
+        "ADM-00"
+      ],
+      "scope": "Prior conversation claims are untrusted leads; produce source/series catalog, vintage availability, license, definitions, and discrepancy log.",
+      "acceptance": "Each proposed core series has source/series identifiers and comparability plan; resolve or label every inherited claim.",
+      "status": "HOLD"
+    },
+    {
+      "id": "FND-02",
+      "wave": 1,
+      "title": "Establish reusable vintage-aware ingestion and validation",
+      "depends_on": [
+        "ADM-00",
+        "FND-01"
+      ],
+      "scope": "Propose pinned environment, schema enforcement, immutable input manifests, transforms and tests using synthetic fixtures first. Reusable run configuration and stable series definitions; per-vintage output isolation, as-published/restated comparisons and revision attribution with synthetic fixtures.",
+      "acceptance": "Unit/frequency/release/status/uniqueness constraints and checks pass on fixtures; source acquisition authorized separately. Synthetic multi-vintage replay proves no overwrites, no future leakage, comparable period changes and separate revision deltas; no real collection before explicit approval.",
+      "status": "HOLD"
+    },
+    {
+      "id": "CH-01",
+      "wave": 2,
+      "title": "Economic output, national income and productivity",
+      "depends_on": [
+        "FND-01",
+        "FND-02"
+      ],
+      "scope": "Real/nominal GDP and GDI, GDP per capita, GDP components, GSP, productivity, profits and labor share; BEA/BLS.",
+      "acceptance": "Reconcile components or document chain-weight nonadditivity; match quarters, label annualization, compare real per-capita outcomes.",
+      "status": "HOLD"
+    },
+    {
+      "id": "CH-02",
+      "wave": 2,
+      "title": "Population, education and international labor pipeline",
+      "depends_on": [
+        "FND-01",
+        "FND-02"
+      ],
+      "scope": "Population, births/deaths, migration, working-age structure, domestic/international graduation, F-1 visas, OPT, H-1B and PERM stock-flow measures; Census/CDC/NCES/IIE/State/USCIS/DOL.",
+      "acceptance": "Avoid equating visas, arrivals, students, OPT or registrations; use matched cohort/fiscal/academic years, report preliminary vintages.",
+      "status": "HOLD"
+    },
+    {
+      "id": "CH-03",
+      "wave": 2,
+      "title": "Employment, hiring and actual payrolls",
+      "depends_on": [
+        "FND-01",
+        "FND-02"
+      ],
+      "scope": "CES/CPS/JOLTS/QCEW/OEWS, U-3/U-6, openings, hires, separations, occupation, compensation, graduate outcomes, layoffs and metro data.",
+      "acceptance": "Compare net payrolls with realized/announced layoffs separately; distinguish sector from occupation and salary from wage-bill proxy.",
+      "status": "HOLD"
+    },
+    {
+      "id": "CH-04",
+      "wave": 2,
+      "title": "Household purchasing power and balance sheets",
+      "depends_on": [
+        "FND-01",
+        "FND-02"
+      ],
+      "scope": "Real income, median vs aggregate, savings, spending, net worth and distribution, household debt and delinquency; BEA/Census/Fed/NY Fed.",
+      "acceptance": "Use consistent price deflators and household/person denominators; separate distributional and aggregate measures.",
+      "status": "HOLD"
+    },
+    {
+      "id": "CH-05",
+      "wave": 2,
+      "title": "Real estate, rents and affordability",
+      "depends_on": [
+        "FND-01",
+        "FND-02"
+      ],
+      "scope": "FHFA price indexes, rents new/existing, rates, housing permits/starts/completions/inventory/vacancy/transactions, commercial RE, insurance/tax/utilities; FHFA/Census/BLS/Freddie Mac.",
+      "acceptance": "Constant home/loan assumptions; compare price vs payment and vacancy vs household formation; note commercial data limitations.",
+      "status": "HOLD"
+    },
+    {
+      "id": "CH-06",
+      "wave": 2,
+      "title": "Inflation and essential living costs",
+      "depends_on": [
+        "FND-01",
+        "FND-02"
+      ],
+      "scope": "CPI/PCE, categories, PPI/import prices, essential expenditure shares, wage purchasing power; BLS/BEA.",
+      "acceptance": "Show cumulative levels not just rates; use same basket where feasible, separate price indices and realized household costs.",
+      "status": "HOLD"
+    },
+    {
+      "id": "CH-07",
+      "wave": 2,
+      "title": "Investment, technology CapEx and production",
+      "depends_on": [
+        "FND-01",
+        "FND-02"
+      ],
+      "scope": "BEA real fixed investment, Fed capacity/production, Census construction/business dynamics; SEC filings for hyperscalers revenue, profits, headcount, cash/lease CapEx, depreciation, FCF.",
+      "acceptance": "Reconcile accounting definitions and calendar periods; distinguish global company spending from domestic investment; no AI attribution without evidence.",
+      "status": "HOLD"
+    },
+    {
+      "id": "CH-08",
+      "wave": 2,
+      "title": "Power, utilities, fuels and infrastructure",
+      "depends_on": [
+        "FND-01",
+        "FND-02"
+      ],
+      "scope": "EIA energy prices/volumes, electricity sales/supply by sector, generation, grid, fuel, natural gas, LNG, water and data center demand; FERC/LBNL/USGS.",
+      "acceptance": "Distinguish installed capacity/generation/consumption, quantify price-volume effects, report physical constraints and regional variation.",
+      "status": "HOLD"
+    },
+    {
+      "id": "CH-09",
+      "wave": 2,
+      "title": "Raw materials, trade and realized tariffs",
+      "depends_on": [
+        "FND-01",
+        "FND-02"
+      ],
+      "scope": "USGS critical materials, Census end-use goods and services, USITC import value/duty, Treasury customs revenue, BLS import prices; source concentration and reliance.",
+      "acceptance": "Separate physical volumes from dollar value; align duties and import denominator; distinguish inputs, capital and finished goods; avoid causal overreach.",
+      "status": "HOLD"
+    },
+    {
+      "id": "CH-10",
+      "wave": 2,
+      "title": "Interest rates, banking and credit",
+      "depends_on": [
+        "FND-01",
+        "FND-02"
+      ],
+      "scope": "Fed rates/yield curve/liquidity/bank balance sheets/lending standards, FDIC profits/NIM/deposits/asset quality, CRE and consumer credit.",
+      "acceptance": "Distinguish nominal/real and stock/flow; segment large/regional banks, realized/unrealized losses and risk-adjusted measures.",
+      "status": "HOLD"
+    },
+    {
+      "id": "CH-11",
+      "wave": 2,
+      "title": "Federal fiscal standing and external spending",
+      "depends_on": [
+        "FND-01",
+        "FND-02"
+      ],
+      "scope": "Treasury receipts/outlays/deficit/debt/interest/maturity, CBO baseline, state/local finances; USAspending and foreign assistance obligations/disbursements.",
+      "acceptance": "Match fiscal years; distinguish debt held by public/gross, primary/total deficit, cash/accrual, foreign aid/operations from private flows.",
+      "status": "HOLD"
+    },
+    {
+      "id": "CH-12",
+      "wave": 2,
+      "title": "Markets, international accounts and competitiveness",
+      "depends_on": [
+        "FND-01",
+        "FND-02"
+      ],
+      "scope": "Equities, breadth and concentration, bond yields/spreads, commodities/USD, BEA current account/NIIP/FDI, TIC holdings, IMF/OECD global benchmarks.",
+      "acceptance": "Price vs total returns, nominal vs real, non-equivalent international methods; no investment advice or projections framed as actuals.",
+      "status": "HOLD"
+    },
+    {
+      "id": "INT-01",
+      "wave": 3,
+      "title": "Integrate master dataset and test competing explanations",
+      "depends_on": [
+        "CH-01",
+        "CH-02",
+        "CH-03",
+        "CH-04",
+        "CH-05",
+        "CH-06",
+        "CH-07",
+        "CH-08",
+        "CH-09",
+        "CH-10",
+        "CH-11",
+        "CH-12"
+      ],
+      "scope": "Join audited chapter datasets, normalize, cross-check cross-sector relationships and conceptual national balance sheet. On subsequent releases, compare as-published and restated views, revisions, definition breaks and fixed anchors.",
+      "acceptance": "All chapter gates passed; align periods, source lineage and comparable units; document causation limitations and contradictory findings. Record noncomparable and unavailable historical observations rather than inventing a bridge.",
+      "status": "HOLD"
+    },
+    {
+      "id": "INT-02",
+      "wave": 3,
+      "title": "Develop conditional 2027\u20132030 scenarios",
+      "depends_on": [
+        "INT-01"
+      ],
+      "scope": "Conditional productivity expansion, decoupling, physical constraints and financial correction with leading indicators, falsifiers and explicit assumptions. Later vintages evaluate previously frozen scenarios against actual results without rewriting assumptions.",
+      "acceptance": "No invented scenario probabilities or unqualified forecasts; distinguish observed/derived/scenario data and identify limitations.",
+      "status": "HOLD"
+    },
+    {
+      "id": "REL-01",
+      "wave": 4,
+      "title": "Assemble report and release-candidate artifacts",
+      "depends_on": [
+        "INT-01",
+        "INT-02"
+      ],
+      "scope": "Reproducible PDF, executive dashboard, dataset, charts, sources, claim ledger and build manifest. Write immutable per-release manifest, source vintages, toolchain and comparison policy.",
+      "acceptance": "Report reflects accepted evidence, figures match dataset, exact reproducible commands and checksums recorded; draft only.",
+      "status": "HOLD"
+    },
+    {
+      "id": "REL-02",
+      "wave": 4,
+      "title": "Independent evidence and reproducibility audit",
+      "depends_on": [
+        "REL-01"
+      ],
+      "scope": "Review numeric claims, source vintages, cross-chapter consistency, figure accuracy, licenses, build, final release approval.",
+      "acceptance": "Independent audit log and material defects resolved; maintainer explicitly approves publication/tag. Demonstrate replay from frozen inputs/manifest and verify previous-release artifacts remain unchanged when applicable.",
+      "status": "HOLD"
+    }
+  ],
+  "run_config": "config/runs/v2026.12.json",
+  "recurrence": "Repeat chapter/integration/release tasks per explicitly approved vintage; foundation tasks refresh catalog and update infrastructure as needed. Stable ID plus release ID is issue identity."
+}
