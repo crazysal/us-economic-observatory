@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="767" viewBox="0 0 1000 767">
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="26.0" y="38.0" fill="#172b3a" font-size="25" font-weight="bold" text-anchor="start">Typical income and income inequality</text>
+<text x="26.0" y="62.0" fill="#172b3a" font-size="15" font-weight="normal" text-anchor="start">Census CPS ASEC, calendar years 2019–2025 • U.S. estimates, not seasonally adjusted</text>
+<text x="26.0" y="90.0" fill="#172b3a" font-size="17" font-weight="bold" text-anchor="start">Real annual median money income by unit</text>
+<text x="75.0" y="108.0" fill="#172b3a" font-size="12" font-weight="normal" text-anchor="start">thousand 2025 USD</text>
+<line x1="75.0" x2="700.0" y1="321.0" y2="321.0" stroke="#8698a3" stroke-width="1"/>
+<text x="67.0" y="325.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">0</text>
+<line x1="75.0" x2="700.0" y1="279.0" y2="279.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="283.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">25</text>
+<line x1="75.0" x2="700.0" y1="237.0" y2="237.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="241.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">50</text>
+<line x1="75.0" x2="700.0" y1="195.0" y2="195.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="199.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">75</text>
+<line x1="75.0" x2="700.0" y1="153.0" y2="153.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="157.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">100</text>
+<line x1="75.0" x2="700.0" y1="111.0" y2="111.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="115.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">125</text>
+<line x1="75.0" x2="75.0" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="75.0" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2019</text>
+<line x1="179.2" x2="179.2" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="179.2" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2020</text>
+<line x1="283.3" x2="283.3" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="283.3" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2021</text>
+<line x1="387.5" x2="387.5" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="387.5" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2022</text>
+<line x1="491.7" x2="491.7" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="491.7" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2023</text>
+<line x1="595.8" x2="595.8" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="595.8" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2024</text>
+<line x1="700.0" x2="700.0" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="700.0" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2025</text>
+<polyline points="75.00,177.66 179.17,180.57 283.33,181.11 387.50,184.15 491.67,178.65 595.83,177.85 700.00,174.07" stroke="#137C80" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<circle cx="700.00" cy="174.07" r="3.3" fill="#137C80"/>
+<line x1="721.0" x2="741.0" y1="122.0" y2="122.0" stroke="#137C80" stroke-width="3"/>
+<text x="748.0" y="126.0" fill="#172b3a" font-size="13" font-weight="bold" text-anchor="start">Household</text>
+<text x="748.0" y="141.0" fill="#137C80" font-size="12" font-weight="normal" text-anchor="start">2025: $87.5k</text>
+<polyline points="75.00,141.58 179.17,146.78 283.33,145.94 387.50,150.82 491.67,142.92 595.83,139.73 700.00,135.36" stroke="#364A91" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<circle cx="700.00" cy="135.36" r="3.3" fill="#364A91"/>
+<line x1="721.0" x2="741.0" y1="153.0" y2="153.0" stroke="#364A91" stroke-width="3"/>
+<text x="748.0" y="157.0" fill="#172b3a" font-size="13" font-weight="bold" text-anchor="start">Family</text>
+<text x="748.0" y="172.0" fill="#364A91" font-size="12" font-weight="normal" text-anchor="start">2025: $110.5k</text>
+<polyline points="75.00,245.94 179.17,246.96 283.33,246.84 387.50,246.71 491.67,246.44 595.83,243.48 700.00,242.11" stroke="#C26727" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<circle cx="700.00" cy="242.11" r="3.3" fill="#C26727"/>
+<line x1="721.0" x2="741.0" y1="184.0" y2="184.0" stroke="#C26727" stroke-width="3"/>
+<text x="748.0" y="188.0" fill="#172b3a" font-size="13" font-weight="bold" text-anchor="start">Person</text>
+<text x="748.0" y="203.0" fill="#C26727" font-size="12" font-weight="normal" text-anchor="start">2025: $47.0k</text>
+<text x="26.0" y="380.0" fill="#172b3a" font-size="17" font-weight="bold" text-anchor="start">Household money-income Gini ratio</text>
+<text x="75.0" y="398.0" fill="#172b3a" font-size="12" font-weight="normal" text-anchor="start">ratio</text>
+<line x1="75.0" x2="700.0" y1="611.0" y2="611.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="615.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">0.47</text>
+<line x1="75.0" x2="700.0" y1="558.5" y2="558.5" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="562.5" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">0.48</text>
+<line x1="75.0" x2="700.0" y1="506.0" y2="506.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="510.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">0.49</text>
+<line x1="75.0" x2="700.0" y1="453.5" y2="453.5" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="457.5" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">0.5</text>
+<line x1="75.0" x2="700.0" y1="401.0" y2="401.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="405.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">0.51</text>
+<line x1="75.0" x2="75.0" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="75.0" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2019</text>
+<line x1="179.2" x2="179.2" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="179.2" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2020</text>
+<line x1="283.3" x2="283.3" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="283.3" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2021</text>
+<line x1="387.5" x2="387.5" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="387.5" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2022</text>
+<line x1="491.7" x2="491.7" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="491.7" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2023</text>
+<line x1="595.8" x2="595.8" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="595.8" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2024</text>
+<line x1="700.0" x2="700.0" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="700.0" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2025</text>
+<polyline points="75.00,537.50 179.17,516.50 283.33,485.00 387.50,516.50 491.67,532.25 595.83,511.25 700.00,506.00" stroke="#137C80" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<circle cx="700.00" cy="506.00" r="3.3" fill="#137C80"/>
+<line x1="721.0" x2="741.0" y1="412.0" y2="412.0" stroke="#137C80" stroke-width="3"/>
+<text x="748.0" y="416.0" fill="#172b3a" font-size="13" font-weight="bold" text-anchor="start">Gini</text>
+<text x="748.0" y="431.0" fill="#137C80" font-size="12" font-weight="normal" text-anchor="start">2025: 0.490</text>
+<line x1="26.0" x2="974.0" y1="673.0" y2="673.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="26.0" y="691.0" fill="#526674" font-size="12" font-weight="normal" text-anchor="start">Source: Census Income in the United States: 2025 (Sep 15, 2026); FRED MEHOINUSA672N, MEFAINUSA672N,</text>
+<text x="26.0" y="710.0" fill="#526674" font-size="12" font-weight="normal" text-anchor="start">MEPAINUSA672N, GINIALLRH. Real medians in 2025 C-CPI-U dollars; household/family/person universes differ.</text>
+<text x="26.0" y="729.0" fill="#526674" font-size="12" font-weight="normal" text-anchor="start">Gini: 0 = complete equality; 1 = complete concentration. Survey estimates; not 2026 income or BEA disposable income.</text>
+</g></svg>

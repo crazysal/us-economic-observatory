@@ -1,0 +1,1420 @@
+{
+  "schema_version": 1,
+  "release_id": "v2026.12",
+  "chapter": "CH-04",
+  "mode": "real",
+  "approval_status": "approved",
+  "approval_ref": "https://github.com/crazysal/us-economic-observatory/issues/6",
+  "series": [
+    {
+      "series_id": "A229RC0",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Economic Analysis",
+      "selector": "A229RC0",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed matched Q3 release facts as published; SCF/SHED latest report vintage. Preserve selected factual values only.",
+      "coverage_note": "BEA national accounts; personal sector includes nonprofit institutions serving households. Dollar flows in this panel are annual rates, not amounts earned in the observation period.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/A229RC0",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/A229RC0",
+      "rights_evidence_url": "https://www.bea.gov/help/faq/145"
+    },
+    {
+      "series_id": "A229RX0",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Economic Analysis",
+      "selector": "A229RX0",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed matched Q3 release facts as published; SCF/SHED latest report vintage. Preserve selected factual values only.",
+      "coverage_note": "BEA national accounts; personal sector includes nonprofit institutions serving households. Dollar flows in this panel are annual rates, not amounts earned in the observation period.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/A229RX0",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/A229RX0",
+      "rights_evidence_url": "https://www.bea.gov/help/faq/145"
+    },
+    {
+      "series_id": "A229RX0Q048SBEA",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Economic Analysis",
+      "selector": "A229RX0Q048SBEA",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed matched Q3 release facts as published; SCF/SHED latest report vintage. Preserve selected factual values only.",
+      "coverage_note": "BEA national accounts; personal sector includes nonprofit institutions serving households. Dollar flows in this panel are annual rates, not amounts earned in the observation period.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/A229RX0Q048SBEA",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/A229RX0Q048SBEA",
+      "rights_evidence_url": "https://www.bea.gov/help/faq/145"
+    },
+    {
+      "series_id": "A576RC1",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Economic Analysis",
+      "selector": "A576RC1",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed matched Q3 release facts as published; SCF/SHED latest report vintage. Preserve selected factual values only.",
+      "coverage_note": "BEA national accounts; personal sector includes nonprofit institutions serving households. Dollar flows in this panel are annual rates, not amounts earned in the observation period.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/A576RC1",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/A576RC1",
+      "rights_evidence_url": "https://www.bea.gov/help/faq/145"
+    },
+    {
+      "series_id": "A794RX0Q048SBEA",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Economic Analysis",
+      "selector": "A794RX0Q048SBEA",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed matched Q3 release facts as published; SCF/SHED latest report vintage. Preserve selected factual values only.",
+      "coverage_note": "BEA national accounts; personal sector includes nonprofit institutions serving households. Dollar flows in this panel are annual rates, not amounts earned in the observation period.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/A794RX0Q048SBEA",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/A794RX0Q048SBEA",
+      "rights_evidence_url": "https://www.bea.gov/help/faq/145"
+    },
+    {
+      "series_id": "BOGZ1FL192090005Q",
+      "definition_version": "1",
+      "source_key": "Board of Governors of the Federal Reserve System (US)",
+      "selector": "BOGZ1FL192090005Q",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed matched Q3 release facts as published; SCF/SHED latest report vintage. Preserve selected factual values only.",
+      "coverage_note": "Z.1 end-quarter levels; households and nonprofit organizations unless household-only explicitly indicated; no annualization of stocks despite publisher adjustment label.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/BOGZ1FL192090005Q",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/BOGZ1FL192090005Q",
+      "rights_evidence_url": "https://www.federalreserve.gov/disclaimer.htm"
+    },
+    {
+      "series_id": "CDSP",
+      "definition_version": "1",
+      "source_key": "Board of Governors of the Federal Reserve System (US)",
+      "selector": "CDSP",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed matched Q3 release facts as published; SCF/SHED latest report vintage. Preserve selected factual values only.",
+      "coverage_note": "Required debt payments / DPI. New credit-bureau-based methodology released 2024Q2 with historical back series; old DSR not spliced.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/CDSP",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/CDSP",
+      "rights_evidence_url": "https://www.federalreserve.gov/disclaimer.htm"
+    },
+    {
+      "series_id": "CMDEBT",
+      "definition_version": "1",
+      "source_key": "Board of Governors of the Federal Reserve System (US)",
+      "selector": "CMDEBT",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed matched Q3 release facts as published; SCF/SHED latest report vintage. Preserve selected factual values only.",
+      "coverage_note": "Z.1 end-quarter levels; households and nonprofit organizations unless household-only explicitly indicated; no annualization of stocks despite publisher adjustment label.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/CMDEBT",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/CMDEBT",
+      "rights_evidence_url": "https://www.federalreserve.gov/disclaimer.htm"
+    },
+    {
+      "series_id": "CPIAUCSL",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Labor Statistics",
+      "selector": "CPIAUCSL",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed matched Q3 release facts as published; SCF/SHED latest report vintage. Preserve selected factual values only.",
+      "coverage_note": "All-items CPI-U; October 2025 observation unavailable; no interpolation.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/CPIAUCSL",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/CPIAUCSL",
+      "rights_evidence_url": "https://www.bls.gov/bls/linksite.htm"
+    },
+    {
+      "series_id": "DRCCLACBS",
+      "definition_version": "1",
+      "source_key": "Board of Governors of the Federal Reserve System (US)",
+      "selector": "DRCCLACBS",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed matched Q3 release facts as published; SCF/SHED latest report vintage. Preserve selected factual values only.",
+      "coverage_note": "Commercial-bank delinquent balances / loans outstanding (30+ days past due or nonaccrual); not NY Fed consumer credit panel.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/DRCCLACBS",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/DRCCLACBS",
+      "rights_evidence_url": "https://www.federalreserve.gov/disclaimer.htm"
+    },
+    {
+      "series_id": "DRCLACBS",
+      "definition_version": "1",
+      "source_key": "Board of Governors of the Federal Reserve System (US)",
+      "selector": "DRCLACBS",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed matched Q3 release facts as published; SCF/SHED latest report vintage. Preserve selected factual values only.",
+      "coverage_note": "Commercial-bank delinquent balances / loans outstanding (30+ days past due or nonaccrual); not NY Fed consumer credit panel.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/DRCLACBS",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/DRCLACBS",
+      "rights_evidence_url": "https://www.federalreserve.gov/disclaimer.htm"
+    },
+    {
+      "series_id": "DRSFRMACBS",
+      "definition_version": "1",
+      "source_key": "Board of Governors of the Federal Reserve System (US)",
+      "selector": "DRSFRMACBS",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed matched Q3 release facts as published; SCF/SHED latest report vintage. Preserve selected factual values only.",
+      "coverage_note": "Commercial-bank delinquent balances / loans outstanding (30+ days past due or nonaccrual); not NY Fed consumer credit panel.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/DRSFRMACBS",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/DRSFRMACBS",
+      "rights_evidence_url": "https://www.federalreserve.gov/disclaimer.htm"
+    },
+    {
+      "series_id": "DSPI",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Economic Analysis",
+      "selector": "DSPI",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed matched Q3 release facts as published; SCF/SHED latest report vintage. Preserve selected factual values only.",
+      "coverage_note": "BEA national accounts; personal sector includes nonprofit institutions serving households. Dollar flows in this panel are annual rates, not amounts earned in the observation period.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/DSPI",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/DSPI",
+      "rights_evidence_url": "https://www.bea.gov/help/faq/145"
+    },
+    {
+      "series_id": "DSPIC96",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Economic Analysis",
+      "selector": "DSPIC96",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed matched Q3 release facts as published; SCF/SHED latest report vintage. Preserve selected factual values only.",
+      "coverage_note": "BEA national accounts; personal sector includes nonprofit institutions serving households. Dollar flows in this panel are annual rates, not amounts earned in the observation period.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/DSPIC96",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/DSPIC96",
+      "rights_evidence_url": "https://www.bea.gov/help/faq/145"
+    },
+    {
+      "series_id": "GINIALLRH",
+      "definition_version": "1",
+      "source_key": "U.S. Census Bureau",
+      "selector": "GINIALLRH",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed matched Q3 release facts as published; SCF/SHED latest report vintage. Preserve selected factual values only.",
+      "coverage_note": "CPS ASEC annual money income estimates; population and survey methods may change; 2025 dollars for real series.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/GINIALLRH",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/GINIALLRH",
+      "rights_evidence_url": "https://www.census.gov/about/policies/citation.html"
+    },
+    {
+      "series_id": "HCCSDODNS",
+      "definition_version": "1",
+      "source_key": "Board of Governors of the Federal Reserve System (US)",
+      "selector": "HCCSDODNS",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed matched Q3 release facts as published; SCF/SHED latest report vintage. Preserve selected factual values only.",
+      "coverage_note": "Z.1 end-quarter levels; households and nonprofit organizations unless household-only explicitly indicated; no annualization of stocks despite publisher adjustment label.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/HCCSDODNS",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/HCCSDODNS",
+      "rights_evidence_url": "https://www.federalreserve.gov/disclaimer.htm"
+    },
+    {
+      "series_id": "HHMSDODNS",
+      "definition_version": "1",
+      "source_key": "Board of Governors of the Federal Reserve System (US)",
+      "selector": "HHMSDODNS",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed matched Q3 release facts as published; SCF/SHED latest report vintage. Preserve selected factual values only.",
+      "coverage_note": "Z.1 end-quarter levels; households and nonprofit organizations unless household-only explicitly indicated; no annualization of stocks despite publisher adjustment label.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/HHMSDODNS",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/HHMSDODNS",
+      "rights_evidence_url": "https://www.federalreserve.gov/disclaimer.htm"
+    },
+    {
+      "series_id": "HNOCEA",
+      "definition_version": "1",
+      "source_key": "Board of Governors of the Federal Reserve System (US)",
+      "selector": "HNOCEA",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed matched Q3 release facts as published; SCF/SHED latest report vintage. Preserve selected factual values only.",
+      "coverage_note": "Z.1 end-quarter levels; households and nonprofit organizations unless household-only explicitly indicated; no annualization of stocks despite publisher adjustment label.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/HNOCEA",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/HNOCEA",
+      "rights_evidence_url": "https://www.federalreserve.gov/disclaimer.htm"
+    },
+    {
+      "series_id": "HNONWPDPI",
+      "definition_version": "1",
+      "source_key": "Board of Governors of the Federal Reserve System (US)",
+      "selector": "HNONWPDPI",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed matched Q3 release facts as published; SCF/SHED latest report vintage. Preserve selected factual values only.",
+      "coverage_note": "Published net worth / annualized disposable personal income; combined household and nonprofit sector.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/HNONWPDPI",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/HNONWPDPI",
+      "rights_evidence_url": "https://www.federalreserve.gov/disclaimer.htm"
+    },
+    {
+      "series_id": "HNOREMQ027S",
+      "definition_version": "1",
+      "source_key": "Board of Governors of the Federal Reserve System (US)",
+      "selector": "HNOREMQ027S",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed matched Q3 release facts as published; SCF/SHED latest report vintage. Preserve selected factual values only.",
+      "coverage_note": "Z.1 end-quarter levels; households and nonprofit organizations unless household-only explicitly indicated; no annualization of stocks despite publisher adjustment label.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/HNOREMQ027S",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/HNOREMQ027S",
+      "rights_evidence_url": "https://www.federalreserve.gov/disclaimer.htm"
+    },
+    {
+      "series_id": "MDSP",
+      "definition_version": "1",
+      "source_key": "Board of Governors of the Federal Reserve System (US)",
+      "selector": "MDSP",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed matched Q3 release facts as published; SCF/SHED latest report vintage. Preserve selected factual values only.",
+      "coverage_note": "Required debt payments / DPI. New credit-bureau-based methodology released 2024Q2 with historical back series; old DSR not spliced.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/MDSP",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/MDSP",
+      "rights_evidence_url": "https://www.federalreserve.gov/disclaimer.htm"
+    },
+    {
+      "series_id": "MEFAINUSA672N",
+      "definition_version": "1",
+      "source_key": "U.S. Census Bureau",
+      "selector": "MEFAINUSA672N",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed matched Q3 release facts as published; SCF/SHED latest report vintage. Preserve selected factual values only.",
+      "coverage_note": "CPS ASEC annual money income estimates; population and survey methods may change; 2025 dollars for real series.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/MEFAINUSA672N",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/MEFAINUSA672N",
+      "rights_evidence_url": "https://www.census.gov/about/policies/citation.html"
+    },
+    {
+      "series_id": "MEHOINUSA646N",
+      "definition_version": "1",
+      "source_key": "U.S. Census Bureau",
+      "selector": "MEHOINUSA646N",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed matched Q3 release facts as published; SCF/SHED latest report vintage. Preserve selected factual values only.",
+      "coverage_note": "CPS ASEC annual money income estimates; population and survey methods may change; 2025 dollars for real series.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/MEHOINUSA646N",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/MEHOINUSA646N",
+      "rights_evidence_url": "https://www.census.gov/about/policies/citation.html"
+    },
+    {
+      "series_id": "MEHOINUSA672N",
+      "definition_version": "1",
+      "source_key": "U.S. Census Bureau",
+      "selector": "MEHOINUSA672N",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed matched Q3 release facts as published; SCF/SHED latest report vintage. Preserve selected factual values only.",
+      "coverage_note": "CPS ASEC annual money income estimates; population and survey methods may change; 2025 dollars for real series.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/MEHOINUSA672N",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/MEHOINUSA672N",
+      "rights_evidence_url": "https://www.census.gov/about/policies/citation.html"
+    },
+    {
+      "series_id": "MEPAINUSA672N",
+      "definition_version": "1",
+      "source_key": "U.S. Census Bureau",
+      "selector": "MEPAINUSA672N",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed matched Q3 release facts as published; SCF/SHED latest report vintage. Preserve selected factual values only.",
+      "coverage_note": "CPS ASEC annual money income estimates; population and survey methods may change; 2025 dollars for real series.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/MEPAINUSA672N",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/MEPAINUSA672N",
+      "rights_evidence_url": "https://www.census.gov/about/policies/citation.html"
+    },
+    {
+      "series_id": "PCE",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Economic Analysis",
+      "selector": "PCE",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed matched Q3 release facts as published; SCF/SHED latest report vintage. Preserve selected factual values only.",
+      "coverage_note": "BEA national accounts; personal sector includes nonprofit institutions serving households. Dollar flows in this panel are annual rates, not amounts earned in the observation period.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/PCE",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/PCE",
+      "rights_evidence_url": "https://www.bea.gov/help/faq/145"
+    },
+    {
+      "series_id": "PCEC96",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Economic Analysis",
+      "selector": "PCEC96",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed matched Q3 release facts as published; SCF/SHED latest report vintage. Preserve selected factual values only.",
+      "coverage_note": "BEA national accounts; personal sector includes nonprofit institutions serving households. Dollar flows in this panel are annual rates, not amounts earned in the observation period.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/PCEC96",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/PCEC96",
+      "rights_evidence_url": "https://www.bea.gov/help/faq/145"
+    },
+    {
+      "series_id": "PCEDG",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Economic Analysis",
+      "selector": "PCEDG",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed matched Q3 release facts as published; SCF/SHED latest report vintage. Preserve selected factual values only.",
+      "coverage_note": "BEA national accounts; personal sector includes nonprofit institutions serving households. Dollar flows in this panel are annual rates, not amounts earned in the observation period.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/PCEDG",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/PCEDG",
+      "rights_evidence_url": "https://www.bea.gov/help/faq/145"
+    },
+    {
+      "series_id": "PCEND",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Economic Analysis",
+      "selector": "PCEND",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed matched Q3 release facts as published; SCF/SHED latest report vintage. Preserve selected factual values only.",
+      "coverage_note": "BEA national accounts; personal sector includes nonprofit institutions serving households. Dollar flows in this panel are annual rates, not amounts earned in the observation period.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/PCEND",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/PCEND",
+      "rights_evidence_url": "https://www.bea.gov/help/faq/145"
+    },
+    {
+      "series_id": "PCEPI",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Economic Analysis",
+      "selector": "PCEPI",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed matched Q3 release facts as published; SCF/SHED latest report vintage. Preserve selected factual values only.",
+      "coverage_note": "BEA chain-type PCE price index (2017=100); used for approximate price-adjusted stock comparisons.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/PCEPI",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/PCEPI",
+      "rights_evidence_url": "https://www.bea.gov/help/faq/145"
+    },
+    {
+      "series_id": "PCES",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Economic Analysis",
+      "selector": "PCES",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed matched Q3 release facts as published; SCF/SHED latest report vintage. Preserve selected factual values only.",
+      "coverage_note": "BEA national accounts; personal sector includes nonprofit institutions serving households. Dollar flows in this panel are annual rates, not amounts earned in the observation period.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/PCES",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/PCES",
+      "rights_evidence_url": "https://www.bea.gov/help/faq/145"
+    },
+    {
+      "series_id": "PCTR",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Economic Analysis",
+      "selector": "PCTR",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed matched Q3 release facts as published; SCF/SHED latest report vintage. Preserve selected factual values only.",
+      "coverage_note": "BEA national accounts; personal sector includes nonprofit institutions serving households. Dollar flows in this panel are annual rates, not amounts earned in the observation period.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/PCTR",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/PCTR",
+      "rights_evidence_url": "https://www.bea.gov/help/faq/145"
+    },
+    {
+      "series_id": "PI",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Economic Analysis",
+      "selector": "PI",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed matched Q3 release facts as published; SCF/SHED latest report vintage. Preserve selected factual values only.",
+      "coverage_note": "BEA national accounts; personal sector includes nonprofit institutions serving households. Dollar flows in this panel are annual rates, not amounts earned in the observation period.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/PI",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/PI",
+      "rights_evidence_url": "https://www.bea.gov/help/faq/145"
+    },
+    {
+      "series_id": "POPTHM",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Economic Analysis",
+      "selector": "POPTHM",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed matched Q3 release facts as published; SCF/SHED latest report vintage. Preserve selected factual values only.",
+      "coverage_note": "BEA population (thousands of persons); denominator proxy for per-resident stocks, not per household or credit borrower.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/POPTHM",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/POPTHM",
+      "rights_evidence_url": "https://www.bea.gov/help/faq/145"
+    },
+    {
+      "series_id": "PSAVE",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Economic Analysis",
+      "selector": "PSAVE",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed matched Q3 release facts as published; SCF/SHED latest report vintage. Preserve selected factual values only.",
+      "coverage_note": "BEA national accounts; personal sector includes nonprofit institutions serving households. Dollar flows in this panel are annual rates, not amounts earned in the observation period.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/PSAVE",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/PSAVE",
+      "rights_evidence_url": "https://www.bea.gov/help/faq/145"
+    },
+    {
+      "series_id": "PSAVERT",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Economic Analysis",
+      "selector": "PSAVERT",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed matched Q3 release facts as published; SCF/SHED latest report vintage. Preserve selected factual values only.",
+      "coverage_note": "BEA national accounts; personal sector includes nonprofit institutions serving households. Dollar flows in this panel are annual rates, not amounts earned in the observation period.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/PSAVERT",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/PSAVERT",
+      "rights_evidence_url": "https://www.bea.gov/help/faq/145"
+    },
+    {
+      "series_id": "TABSHNO",
+      "definition_version": "1",
+      "source_key": "Board of Governors of the Federal Reserve System (US)",
+      "selector": "TABSHNO",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed matched Q3 release facts as published; SCF/SHED latest report vintage. Preserve selected factual values only.",
+      "coverage_note": "Z.1 end-quarter levels; households and nonprofit organizations unless household-only explicitly indicated; no annualization of stocks despite publisher adjustment label.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/TABSHNO",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/TABSHNO",
+      "rights_evidence_url": "https://www.federalreserve.gov/disclaimer.htm"
+    },
+    {
+      "series_id": "TDSP",
+      "definition_version": "1",
+      "source_key": "Board of Governors of the Federal Reserve System (US)",
+      "selector": "TDSP",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed matched Q3 release facts as published; SCF/SHED latest report vintage. Preserve selected factual values only.",
+      "coverage_note": "Required debt payments / DPI. New credit-bureau-based methodology released 2024Q2 with historical back series; old DSR not spliced.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/TDSP",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/TDSP",
+      "rights_evidence_url": "https://www.federalreserve.gov/disclaimer.htm"
+    },
+    {
+      "series_id": "TFAABSHNO",
+      "definition_version": "1",
+      "source_key": "Board of Governors of the Federal Reserve System (US)",
+      "selector": "TFAABSHNO",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed matched Q3 release facts as published; SCF/SHED latest report vintage. Preserve selected factual values only.",
+      "coverage_note": "Z.1 end-quarter levels; households and nonprofit organizations unless household-only explicitly indicated; no annualization of stocks despite publisher adjustment label.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/TFAABSHNO",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/TFAABSHNO",
+      "rights_evidence_url": "https://www.federalreserve.gov/disclaimer.htm"
+    },
+    {
+      "series_id": "TLBSHNO",
+      "definition_version": "1",
+      "source_key": "Board of Governors of the Federal Reserve System (US)",
+      "selector": "TLBSHNO",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed matched Q3 release facts as published; SCF/SHED latest report vintage. Preserve selected factual values only.",
+      "coverage_note": "Z.1 end-quarter levels; households and nonprofit organizations unless household-only explicitly indicated; no annualization of stocks despite publisher adjustment label.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/TLBSHNO",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/TLBSHNO",
+      "rights_evidence_url": "https://www.federalreserve.gov/disclaimer.htm"
+    },
+    {
+      "series_id": "TNWBSHNO",
+      "definition_version": "1",
+      "source_key": "Board of Governors of the Federal Reserve System (US)",
+      "selector": "TNWBSHNO",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed matched Q3 release facts as published; SCF/SHED latest report vintage. Preserve selected factual values only.",
+      "coverage_note": "Z.1 end-quarter levels; households and nonprofit organizations unless household-only explicitly indicated; no annualization of stocks despite publisher adjustment label.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/TNWBSHNO",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/TNWBSHNO",
+      "rights_evidence_url": "https://www.federalreserve.gov/disclaimer.htm"
+    },
+    {
+      "series_id": "W055RC1",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Economic Analysis",
+      "selector": "W055RC1",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed matched Q3 release facts as published; SCF/SHED latest report vintage. Preserve selected factual values only.",
+      "coverage_note": "BEA national accounts; personal sector includes nonprofit institutions serving households. Dollar flows in this panel are annual rates, not amounts earned in the observation period.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/W055RC1",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/W055RC1",
+      "rights_evidence_url": "https://www.bea.gov/help/faq/145"
+    },
+    {
+      "series_id": "W209RC1",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Economic Analysis",
+      "selector": "W209RC1",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed matched Q3 release facts as published; SCF/SHED latest report vintage. Preserve selected factual values only.",
+      "coverage_note": "BEA national accounts; personal sector includes nonprofit institutions serving households. Dollar flows in this panel are annual rates, not amounts earned in the observation period.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/W209RC1",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/W209RC1",
+      "rights_evidence_url": "https://www.bea.gov/help/faq/145"
+    },
+    {
+      "series_id": "W875RX1",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Economic Analysis",
+      "selector": "W875RX1",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed matched Q3 release facts as published; SCF/SHED latest report vintage. Preserve selected factual values only.",
+      "coverage_note": "BEA national accounts; personal sector includes nonprofit institutions serving households. Dollar flows in this panel are annual rates, not amounts earned in the observation period.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/W875RX1",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/W875RX1",
+      "rights_evidence_url": "https://www.bea.gov/help/faq/145"
+    },
+    {
+      "series_id": "WFRBSB50215",
+      "definition_version": "1",
+      "source_key": "Board of Governors of the Federal Reserve System (US)",
+      "selector": "WFRBSB50215",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed matched Q3 release facts as published; SCF/SHED latest report vintage. Preserve selected factual values only.",
+      "coverage_note": "DFA household wealth shares, modeled quarterly; 2025 SCF incorporated Dec 18, 2026; 2022Q3–2025Q3 interpolated, later quarters extrapolated. Top 0.1% is nested in top 1%.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/WFRBSB50215",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/WFRBSB50215",
+      "rights_evidence_url": "https://www.federalreserve.gov/disclaimer.htm"
+    },
+    {
+      "series_id": "WFRBSN09161",
+      "definition_version": "1",
+      "source_key": "Board of Governors of the Federal Reserve System (US)",
+      "selector": "WFRBSN09161",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed matched Q3 release facts as published; SCF/SHED latest report vintage. Preserve selected factual values only.",
+      "coverage_note": "DFA household wealth shares, modeled quarterly; 2025 SCF incorporated Dec 18, 2026; 2022Q3–2025Q3 interpolated, later quarters extrapolated. Top 0.1% is nested in top 1%.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/WFRBSN09161",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/WFRBSN09161",
+      "rights_evidence_url": "https://www.federalreserve.gov/disclaimer.htm"
+    },
+    {
+      "series_id": "WFRBSN40188",
+      "definition_version": "1",
+      "source_key": "Board of Governors of the Federal Reserve System (US)",
+      "selector": "WFRBSN40188",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed matched Q3 release facts as published; SCF/SHED latest report vintage. Preserve selected factual values only.",
+      "coverage_note": "DFA household wealth shares, modeled quarterly; 2025 SCF incorporated Dec 18, 2026; 2022Q3–2025Q3 interpolated, later quarters extrapolated. Top 0.1% is nested in top 1%.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/WFRBSN40188",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/WFRBSN40188",
+      "rights_evidence_url": "https://www.federalreserve.gov/disclaimer.htm"
+    },
+    {
+      "series_id": "WFRBST01134",
+      "definition_version": "1",
+      "source_key": "Board of Governors of the Federal Reserve System (US)",
+      "selector": "WFRBST01134",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed matched Q3 release facts as published; SCF/SHED latest report vintage. Preserve selected factual values only.",
+      "coverage_note": "DFA household wealth shares, modeled quarterly; 2025 SCF incorporated Dec 18, 2026; 2022Q3–2025Q3 interpolated, later quarters extrapolated. Top 0.1% is nested in top 1%.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/WFRBST01134",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/WFRBST01134",
+      "rights_evidence_url": "https://www.federalreserve.gov/disclaimer.htm"
+    },
+    {
+      "series_id": "WFRBSTP1300",
+      "definition_version": "1",
+      "source_key": "Board of Governors of the Federal Reserve System (US)",
+      "selector": "WFRBSTP1300",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed matched Q3 release facts as published; SCF/SHED latest report vintage. Preserve selected factual values only.",
+      "coverage_note": "DFA household wealth shares, modeled quarterly; 2025 SCF incorporated Dec 18, 2026; 2022Q3–2025Q3 interpolated, later quarters extrapolated. Top 0.1% is nested in top 1%.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/WFRBSTP1300",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/WFRBSTP1300",
+      "rights_evidence_url": "https://www.federalreserve.gov/disclaimer.htm"
+    },
+    {
+      "series_id": "ny_mortgage_balance",
+      "definition_version": "1",
+      "source_key": "Federal Reserve Bank of New York",
+      "selector": "Q3 debt table: mortgage",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "reference_only",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed matched Q3 release facts as published; SCF/SHED latest report vintage. Preserve selected factual values only.",
+      "coverage_note": "End-September credit-report debt; selected press-release facts as published; rounding varies. 2026 mortgage reporting gap/re-reporting affects quarter change.",
+      "definition_evidence_url": "https://www.newyorkfed.org/newsevents/news/research/2026/20261110",
+      "vintage_evidence_url": "https://www.newyorkfed.org/newsevents/news/research/2026/20261110",
+      "rights_evidence_url": "https://www.newyorkfed.org/privacy/termsofuse"
+    },
+    {
+      "series_id": "ny_mortgage_serious_flow",
+      "definition_version": "1",
+      "source_key": "Federal Reserve Bank of New York",
+      "selector": "Q3 serious delinquency table: mortgage",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "reference_only",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed matched Q3 release facts as published; SCF/SHED latest report vintage. Preserve selected factual values only.",
+      "coverage_note": "Annualized transition of previously <90-days-late balances to 90+ days late; not a stock delinquency rate. Student repayment/reporting disruptions 2020–24; resumption in 2025.",
+      "definition_evidence_url": "https://www.newyorkfed.org/newsevents/news/research/2026/20261110",
+      "vintage_evidence_url": "https://www.newyorkfed.org/newsevents/news/research/2026/20261110",
+      "rights_evidence_url": "https://www.newyorkfed.org/privacy/termsofuse"
+    },
+    {
+      "series_id": "ny_heloc_balance",
+      "definition_version": "1",
+      "source_key": "Federal Reserve Bank of New York",
+      "selector": "Q3 debt table: heloc",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "reference_only",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed matched Q3 release facts as published; SCF/SHED latest report vintage. Preserve selected factual values only.",
+      "coverage_note": "End-September credit-report debt; selected press-release facts as published; rounding varies. 2026 mortgage reporting gap/re-reporting affects quarter change.",
+      "definition_evidence_url": "https://www.newyorkfed.org/newsevents/news/research/2026/20261110",
+      "vintage_evidence_url": "https://www.newyorkfed.org/newsevents/news/research/2026/20261110",
+      "rights_evidence_url": "https://www.newyorkfed.org/privacy/termsofuse"
+    },
+    {
+      "series_id": "ny_heloc_serious_flow",
+      "definition_version": "1",
+      "source_key": "Federal Reserve Bank of New York",
+      "selector": "Q3 serious delinquency table: heloc",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "reference_only",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed matched Q3 release facts as published; SCF/SHED latest report vintage. Preserve selected factual values only.",
+      "coverage_note": "Annualized transition of previously <90-days-late balances to 90+ days late; not a stock delinquency rate. Student repayment/reporting disruptions 2020–24; resumption in 2025.",
+      "definition_evidence_url": "https://www.newyorkfed.org/newsevents/news/research/2026/20261110",
+      "vintage_evidence_url": "https://www.newyorkfed.org/newsevents/news/research/2026/20261110",
+      "rights_evidence_url": "https://www.newyorkfed.org/privacy/termsofuse"
+    },
+    {
+      "series_id": "ny_student_balance",
+      "definition_version": "1",
+      "source_key": "Federal Reserve Bank of New York",
+      "selector": "Q3 debt table: student",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "reference_only",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed matched Q3 release facts as published; SCF/SHED latest report vintage. Preserve selected factual values only.",
+      "coverage_note": "End-September credit-report debt; selected press-release facts as published; rounding varies. 2026 mortgage reporting gap/re-reporting affects quarter change.",
+      "definition_evidence_url": "https://www.newyorkfed.org/newsevents/news/research/2026/20261110",
+      "vintage_evidence_url": "https://www.newyorkfed.org/newsevents/news/research/2026/20261110",
+      "rights_evidence_url": "https://www.newyorkfed.org/privacy/termsofuse"
+    },
+    {
+      "series_id": "ny_student_serious_flow",
+      "definition_version": "1",
+      "source_key": "Federal Reserve Bank of New York",
+      "selector": "Q3 serious delinquency table: student",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "reference_only",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed matched Q3 release facts as published; SCF/SHED latest report vintage. Preserve selected factual values only.",
+      "coverage_note": "Annualized transition of previously <90-days-late balances to 90+ days late; not a stock delinquency rate. Student repayment/reporting disruptions 2020–24; resumption in 2025.",
+      "definition_evidence_url": "https://www.newyorkfed.org/newsevents/news/research/2026/20261110",
+      "vintage_evidence_url": "https://www.newyorkfed.org/newsevents/news/research/2026/20261110",
+      "rights_evidence_url": "https://www.newyorkfed.org/privacy/termsofuse"
+    },
+    {
+      "series_id": "ny_auto_balance",
+      "definition_version": "1",
+      "source_key": "Federal Reserve Bank of New York",
+      "selector": "Q3 debt table: auto",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "reference_only",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed matched Q3 release facts as published; SCF/SHED latest report vintage. Preserve selected factual values only.",
+      "coverage_note": "End-September credit-report debt; selected press-release facts as published; rounding varies. 2026 mortgage reporting gap/re-reporting affects quarter change.",
+      "definition_evidence_url": "https://www.newyorkfed.org/newsevents/news/research/2026/20261110",
+      "vintage_evidence_url": "https://www.newyorkfed.org/newsevents/news/research/2026/20261110",
+      "rights_evidence_url": "https://www.newyorkfed.org/privacy/termsofuse"
+    },
+    {
+      "series_id": "ny_auto_serious_flow",
+      "definition_version": "1",
+      "source_key": "Federal Reserve Bank of New York",
+      "selector": "Q3 serious delinquency table: auto",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "reference_only",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed matched Q3 release facts as published; SCF/SHED latest report vintage. Preserve selected factual values only.",
+      "coverage_note": "Annualized transition of previously <90-days-late balances to 90+ days late; not a stock delinquency rate. Student repayment/reporting disruptions 2020–24; resumption in 2025.",
+      "definition_evidence_url": "https://www.newyorkfed.org/newsevents/news/research/2026/20261110",
+      "vintage_evidence_url": "https://www.newyorkfed.org/newsevents/news/research/2026/20261110",
+      "rights_evidence_url": "https://www.newyorkfed.org/privacy/termsofuse"
+    },
+    {
+      "series_id": "ny_card_balance",
+      "definition_version": "1",
+      "source_key": "Federal Reserve Bank of New York",
+      "selector": "Q3 debt table: card",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "reference_only",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed matched Q3 release facts as published; SCF/SHED latest report vintage. Preserve selected factual values only.",
+      "coverage_note": "End-September credit-report debt; selected press-release facts as published; rounding varies. 2026 mortgage reporting gap/re-reporting affects quarter change.",
+      "definition_evidence_url": "https://www.newyorkfed.org/newsevents/news/research/2026/20261110",
+      "vintage_evidence_url": "https://www.newyorkfed.org/newsevents/news/research/2026/20261110",
+      "rights_evidence_url": "https://www.newyorkfed.org/privacy/termsofuse"
+    },
+    {
+      "series_id": "ny_card_serious_flow",
+      "definition_version": "1",
+      "source_key": "Federal Reserve Bank of New York",
+      "selector": "Q3 serious delinquency table: card",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "reference_only",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed matched Q3 release facts as published; SCF/SHED latest report vintage. Preserve selected factual values only.",
+      "coverage_note": "Annualized transition of previously <90-days-late balances to 90+ days late; not a stock delinquency rate. Student repayment/reporting disruptions 2020–24; resumption in 2025.",
+      "definition_evidence_url": "https://www.newyorkfed.org/newsevents/news/research/2026/20261110",
+      "vintage_evidence_url": "https://www.newyorkfed.org/newsevents/news/research/2026/20261110",
+      "rights_evidence_url": "https://www.newyorkfed.org/privacy/termsofuse"
+    },
+    {
+      "series_id": "ny_other_balance",
+      "definition_version": "1",
+      "source_key": "Federal Reserve Bank of New York",
+      "selector": "Q3 debt table: other",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "reference_only",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed matched Q3 release facts as published; SCF/SHED latest report vintage. Preserve selected factual values only.",
+      "coverage_note": "End-September credit-report debt; selected press-release facts as published; rounding varies. 2026 mortgage reporting gap/re-reporting affects quarter change.",
+      "definition_evidence_url": "https://www.newyorkfed.org/newsevents/news/research/2026/20261110",
+      "vintage_evidence_url": "https://www.newyorkfed.org/newsevents/news/research/2026/20261110",
+      "rights_evidence_url": "https://www.newyorkfed.org/privacy/termsofuse"
+    },
+    {
+      "series_id": "ny_other_serious_flow",
+      "definition_version": "1",
+      "source_key": "Federal Reserve Bank of New York",
+      "selector": "Q3 serious delinquency table: other",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "reference_only",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed matched Q3 release facts as published; SCF/SHED latest report vintage. Preserve selected factual values only.",
+      "coverage_note": "Annualized transition of previously <90-days-late balances to 90+ days late; not a stock delinquency rate. Student repayment/reporting disruptions 2020–24; resumption in 2025.",
+      "definition_evidence_url": "https://www.newyorkfed.org/newsevents/news/research/2026/20261110",
+      "vintage_evidence_url": "https://www.newyorkfed.org/newsevents/news/research/2026/20261110",
+      "rights_evidence_url": "https://www.newyorkfed.org/privacy/termsofuse"
+    },
+    {
+      "series_id": "ny_total_balance",
+      "definition_version": "1",
+      "source_key": "Federal Reserve Bank of New York",
+      "selector": "Q3 debt table: total",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "reference_only",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed matched Q3 release facts as published; SCF/SHED latest report vintage. Preserve selected factual values only.",
+      "coverage_note": "End-September credit-report debt; selected press-release facts as published; rounding varies. 2026 mortgage reporting gap/re-reporting affects quarter change.",
+      "definition_evidence_url": "https://www.newyorkfed.org/newsevents/news/research/2026/20261110",
+      "vintage_evidence_url": "https://www.newyorkfed.org/newsevents/news/research/2026/20261110",
+      "rights_evidence_url": "https://www.newyorkfed.org/privacy/termsofuse"
+    },
+    {
+      "series_id": "ny_total_serious_flow",
+      "definition_version": "1",
+      "source_key": "Federal Reserve Bank of New York",
+      "selector": "Q3 serious delinquency table: total",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "reference_only",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed matched Q3 release facts as published; SCF/SHED latest report vintage. Preserve selected factual values only.",
+      "coverage_note": "Annualized transition of previously <90-days-late balances to 90+ days late; not a stock delinquency rate. Student repayment/reporting disruptions 2020–24; resumption in 2025.",
+      "definition_evidence_url": "https://www.newyorkfed.org/newsevents/news/research/2026/20261110",
+      "vintage_evidence_url": "https://www.newyorkfed.org/newsevents/news/research/2026/20261110",
+      "rights_evidence_url": "https://www.newyorkfed.org/privacy/termsofuse"
+    },
+    {
+      "series_id": "ny_delinquent_stock",
+      "definition_version": "1",
+      "source_key": "Federal Reserve Bank of New York",
+      "selector": "Q3 summary: aggregate delinquency",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "reference_only",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed matched Q3 release facts as published; SCF/SHED latest report vintage. Preserve selected factual values only.",
+      "coverage_note": "Share of outstanding credit-report balances delinquent at quarter end; not annualized transition or fraction of borrowers.",
+      "definition_evidence_url": "https://www.newyorkfed.org/newsevents/news/research/2026/20261110",
+      "vintage_evidence_url": "https://www.newyorkfed.org/newsevents/news/research/2026/20261110",
+      "rights_evidence_url": "https://www.newyorkfed.org/privacy/termsofuse"
+    },
+    {
+      "series_id": "scf_networth_median",
+      "definition_version": "1",
+      "source_key": "Board of Governors of the Federal Reserve System (US)",
+      "selector": "Table 2: all families median",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed matched Q3 release facts as published; SCF/SHED latest report vintage. Preserve selected factual values only.",
+      "coverage_note": "Triennial SCF family survey; 2025-dollar estimates as restated in 2025 report; not Census household or Z.1 aggregate.",
+      "definition_evidence_url": "https://www.federalreserve.gov/publications/october-2026-changes-in-us-family-finances-from-2022-to-2025.htm",
+      "vintage_evidence_url": "https://www.federalreserve.gov/publications/october-2026-changes-in-us-family-finances-from-2022-to-2025.htm",
+      "rights_evidence_url": "https://www.federalreserve.gov/disclaimer.htm"
+    },
+    {
+      "series_id": "scf_networth_mean",
+      "definition_version": "1",
+      "source_key": "Board of Governors of the Federal Reserve System (US)",
+      "selector": "Table 2: all families mean",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed matched Q3 release facts as published; SCF/SHED latest report vintage. Preserve selected factual values only.",
+      "coverage_note": "Triennial SCF family survey; 2025-dollar estimates as restated in 2025 report; not Census household or Z.1 aggregate.",
+      "definition_evidence_url": "https://www.federalreserve.gov/publications/october-2026-changes-in-us-family-finances-from-2022-to-2025.htm",
+      "vintage_evidence_url": "https://www.federalreserve.gov/publications/october-2026-changes-in-us-family-finances-from-2022-to-2025.htm",
+      "rights_evidence_url": "https://www.federalreserve.gov/disclaimer.htm"
+    },
+    {
+      "series_id": "scf_owner_median",
+      "definition_version": "1",
+      "source_key": "Board of Governors of the Federal Reserve System (US)",
+      "selector": "Table 2: owner median",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed matched Q3 release facts as published; SCF/SHED latest report vintage. Preserve selected factual values only.",
+      "coverage_note": "Triennial SCF family survey; 2025-dollar estimates as restated in 2025 report; not Census household or Z.1 aggregate.",
+      "definition_evidence_url": "https://www.federalreserve.gov/publications/october-2026-changes-in-us-family-finances-from-2022-to-2025.htm",
+      "vintage_evidence_url": "https://www.federalreserve.gov/publications/october-2026-changes-in-us-family-finances-from-2022-to-2025.htm",
+      "rights_evidence_url": "https://www.federalreserve.gov/disclaimer.htm"
+    },
+    {
+      "series_id": "scf_renter_median",
+      "definition_version": "1",
+      "source_key": "Board of Governors of the Federal Reserve System (US)",
+      "selector": "Table 2: renter or other median",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed matched Q3 release facts as published; SCF/SHED latest report vintage. Preserve selected factual values only.",
+      "coverage_note": "Triennial SCF family survey; 2025-dollar estimates as restated in 2025 report; not Census household or Z.1 aggregate.",
+      "definition_evidence_url": "https://www.federalreserve.gov/publications/october-2026-changes-in-us-family-finances-from-2022-to-2025.htm",
+      "vintage_evidence_url": "https://www.federalreserve.gov/publications/october-2026-changes-in-us-family-finances-from-2022-to-2025.htm",
+      "rights_evidence_url": "https://www.federalreserve.gov/disclaimer.htm"
+    },
+    {
+      "series_id": "scf_high_dsr",
+      "definition_version": "1",
+      "source_key": "Board of Governors of the Federal Reserve System (US)",
+      "selector": "Table 5: fraction with payment to income >40%",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed matched Q3 release facts as published; SCF/SHED latest report vintage. Preserve selected factual values only.",
+      "coverage_note": "Triennial family survey; fraction of families, not aggregate debt service ratio.",
+      "definition_evidence_url": "https://www.federalreserve.gov/publications/october-2026-changes-in-us-family-finances-from-2022-to-2025.htm",
+      "vintage_evidence_url": "https://www.federalreserve.gov/publications/october-2026-changes-in-us-family-finances-from-2022-to-2025.htm",
+      "rights_evidence_url": "https://www.federalreserve.gov/disclaimer.htm"
+    },
+    {
+      "series_id": "shed_okay",
+      "definition_version": "1",
+      "source_key": "Board of Governors of the Federal Reserve System (US)",
+      "selector": "Figure 1",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed matched Q3 release facts as published; SCF/SHED latest report vintage. Preserve selected factual values only.",
+      "coverage_note": "Self-reported financial well-being, all adults. SHED 2025 report vintage; October 2025 survey.",
+      "definition_evidence_url": "https://www.federalreserve.gov/publications/2026-economic-well-being-of-us-households-in-2025-accessible-version.htm",
+      "vintage_evidence_url": "https://www.federalreserve.gov/publications/2026-economic-well-being-of-us-households-in-2025-accessible-version.htm",
+      "rights_evidence_url": "https://www.federalreserve.gov/disclaimer.htm"
+    },
+    {
+      "series_id": "shed_cash400",
+      "definition_version": "1",
+      "source_key": "Board of Governors of the Federal Reserve System (US)",
+      "selector": "Figure 24",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed matched Q3 release facts as published; SCF/SHED latest report vintage. Preserve selected factual values only.",
+      "coverage_note": "Cash or equivalent includes card paid in full at next statement; hypothetical would, not could. SHED 2025 report vintage; October 2025 survey.",
+      "definition_evidence_url": "https://www.federalreserve.gov/publications/2026-economic-well-being-of-us-households-in-2025-accessible-version.htm",
+      "vintage_evidence_url": "https://www.federalreserve.gov/publications/2026-economic-well-being-of-us-households-in-2025-accessible-version.htm",
+      "rights_evidence_url": "https://www.federalreserve.gov/disclaimer.htm"
+    },
+    {
+      "series_id": "shed_retirement",
+      "definition_version": "1",
+      "source_key": "Board of Governors of the Federal Reserve System (US)",
+      "selector": "Figure 26",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed matched Q3 release facts as published; SCF/SHED latest report vintage. Preserve selected factual values only.",
+      "coverage_note": "Self-reported status among nonretirees, not objective adequacy. SHED 2025 report vintage; October 2025 survey.",
+      "definition_evidence_url": "https://www.federalreserve.gov/publications/2026-economic-well-being-of-us-households-in-2025-accessible-version.htm",
+      "vintage_evidence_url": "https://www.federalreserve.gov/publications/2026-economic-well-being-of-us-households-in-2025-accessible-version.htm",
+      "rights_evidence_url": "https://www.federalreserve.gov/disclaimer.htm"
+    },
+    {
+      "series_id": "shed_skip_medical",
+      "definition_version": "1",
+      "source_key": "Board of Governors of the Federal Reserve System (US)",
+      "selector": "Figure 22",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed matched Q3 release facts as published; SCF/SHED latest report vintage. Preserve selected factual values only.",
+      "coverage_note": "All adults; treatment skipped because of cost in previous year. SHED 2025 report vintage; October 2025 survey.",
+      "definition_evidence_url": "https://www.federalreserve.gov/publications/2026-economic-well-being-of-us-households-in-2025-accessible-version.htm",
+      "vintage_evidence_url": "https://www.federalreserve.gov/publications/2026-economic-well-being-of-us-households-in-2025-accessible-version.htm",
+      "rights_evidence_url": "https://www.federalreserve.gov/disclaimer.htm"
+    },
+    {
+      "series_id": "poverty_official",
+      "definition_version": "1",
+      "source_key": "U.S. Census Bureau",
+      "selector": "Figure 2, Table 1",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed matched Q3 release facts as published; SCF/SHED latest report vintage. Preserve selected factual values only.",
+      "coverage_note": "CPS ASEC persons, money income before taxes; 2025 report vintage.",
+      "definition_evidence_url": "https://www.census.gov/library/publications/2026/demo/p60-290.html",
+      "vintage_evidence_url": "https://www.census.gov/library/publications/2026/demo/p60-290.html",
+      "rights_evidence_url": "https://www.census.gov/about/policies/citation.html"
+    },
+    {
+      "series_id": "poverty_spm",
+      "definition_version": "1",
+      "source_key": "U.S. Census Bureau",
+      "selector": "Figure 3, Table 4",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed matched Q3 release facts as published; SCF/SHED latest report vintage. Preserve selected factual values only.",
+      "coverage_note": "SPM accounts for selected noncash benefits, taxes, necessary expenses and geographically adjusted thresholds. 2025 estimate not statistically different from 2024.",
+      "definition_evidence_url": "https://www.census.gov/library/publications/2026/demo/p60-290.html",
+      "vintage_evidence_url": "https://www.census.gov/library/publications/2026/demo/p60-290.html",
+      "rights_evidence_url": "https://www.census.gov/about/policies/citation.html"
+    },
+    {
+      "series_id": "ce_income",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Labor Statistics",
+      "selector": "Table 1: Average pretax income",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed matched Q3 release facts as published; SCF/SHED latest report vintage. Preserve selected factual values only.",
+      "coverage_note": "BLS CE annual means, nominal. Rented dwellings averaged over all units, not rent paid by renter only. Mixed recent table vintages; 2025 geographic sample changed, Oct/Nov not collected, weights adjusted.",
+      "definition_evidence_url": "https://www.bls.gov/news.release/archives/cesan_10292026.htm",
+      "vintage_evidence_url": "https://www.bls.gov/news.release/archives/cesan_10292026.htm",
+      "rights_evidence_url": "https://www.bls.gov/bls/linksite.htm"
+    },
+    {
+      "series_id": "ce_spending",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Labor Statistics",
+      "selector": "Table 1: Average total expenditure",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed matched Q3 release facts as published; SCF/SHED latest report vintage. Preserve selected factual values only.",
+      "coverage_note": "BLS CE annual means, nominal. Rented dwellings averaged over all units, not rent paid by renter only. Mixed recent table vintages; 2025 geographic sample changed, Oct/Nov not collected, weights adjusted.",
+      "definition_evidence_url": "https://www.bls.gov/news.release/archives/cesan_10292026.htm",
+      "vintage_evidence_url": "https://www.bls.gov/news.release/archives/cesan_10292026.htm",
+      "rights_evidence_url": "https://www.bls.gov/bls/linksite.htm"
+    },
+    {
+      "series_id": "ce_food",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Labor Statistics",
+      "selector": "Table 1: Food",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed matched Q3 release facts as published; SCF/SHED latest report vintage. Preserve selected factual values only.",
+      "coverage_note": "BLS CE annual means, nominal. Rented dwellings averaged over all units, not rent paid by renter only. Mixed recent table vintages; 2025 geographic sample changed, Oct/Nov not collected, weights adjusted.",
+      "definition_evidence_url": "https://www.bls.gov/news.release/archives/cesan_10292026.htm",
+      "vintage_evidence_url": "https://www.bls.gov/news.release/archives/cesan_10292026.htm",
+      "rights_evidence_url": "https://www.bls.gov/bls/linksite.htm"
+    },
+    {
+      "series_id": "ce_housing",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Labor Statistics",
+      "selector": "Table 1: Housing",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed matched Q3 release facts as published; SCF/SHED latest report vintage. Preserve selected factual values only.",
+      "coverage_note": "BLS CE annual means, nominal. Rented dwellings averaged over all units, not rent paid by renter only. Mixed recent table vintages; 2025 geographic sample changed, Oct/Nov not collected, weights adjusted.",
+      "definition_evidence_url": "https://www.bls.gov/news.release/archives/cesan_10292026.htm",
+      "vintage_evidence_url": "https://www.bls.gov/news.release/archives/cesan_10292026.htm",
+      "rights_evidence_url": "https://www.bls.gov/bls/linksite.htm"
+    },
+    {
+      "series_id": "ce_transport",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Labor Statistics",
+      "selector": "Table 1: Transportation",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed matched Q3 release facts as published; SCF/SHED latest report vintage. Preserve selected factual values only.",
+      "coverage_note": "BLS CE annual means, nominal. Rented dwellings averaged over all units, not rent paid by renter only. Mixed recent table vintages; 2025 geographic sample changed, Oct/Nov not collected, weights adjusted.",
+      "definition_evidence_url": "https://www.bls.gov/news.release/archives/cesan_10292026.htm",
+      "vintage_evidence_url": "https://www.bls.gov/news.release/archives/cesan_10292026.htm",
+      "rights_evidence_url": "https://www.bls.gov/bls/linksite.htm"
+    },
+    {
+      "series_id": "ce_health",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Labor Statistics",
+      "selector": "Table 1: Healthcare",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed matched Q3 release facts as published; SCF/SHED latest report vintage. Preserve selected factual values only.",
+      "coverage_note": "BLS CE annual means, nominal. Rented dwellings averaged over all units, not rent paid by renter only. Mixed recent table vintages; 2025 geographic sample changed, Oct/Nov not collected, weights adjusted.",
+      "definition_evidence_url": "https://www.bls.gov/news.release/archives/cesan_10292026.htm",
+      "vintage_evidence_url": "https://www.bls.gov/news.release/archives/cesan_10292026.htm",
+      "rights_evidence_url": "https://www.bls.gov/bls/linksite.htm"
+    },
+    {
+      "series_id": "ce_health_ins",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Labor Statistics",
+      "selector": "Table 1: Health insurance",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed matched Q3 release facts as published; SCF/SHED latest report vintage. Preserve selected factual values only.",
+      "coverage_note": "BLS CE annual means, nominal. Rented dwellings averaged over all units, not rent paid by renter only. Mixed recent table vintages; 2025 geographic sample changed, Oct/Nov not collected, weights adjusted.",
+      "definition_evidence_url": "https://www.bls.gov/news.release/archives/cesan_10292026.htm",
+      "vintage_evidence_url": "https://www.bls.gov/news.release/archives/cesan_10292026.htm",
+      "rights_evidence_url": "https://www.bls.gov/bls/linksite.htm"
+    },
+    {
+      "series_id": "ce_rented",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Labor Statistics",
+      "selector": "Table 1: Rented dwellings",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed matched Q3 release facts as published; SCF/SHED latest report vintage. Preserve selected factual values only.",
+      "coverage_note": "BLS CE annual means, nominal. Rented dwellings averaged over all units, not rent paid by renter only. Mixed recent table vintages; 2025 geographic sample changed, Oct/Nov not collected, weights adjusted.",
+      "definition_evidence_url": "https://www.bls.gov/news.release/archives/cesan_10292026.htm",
+      "vintage_evidence_url": "https://www.bls.gov/news.release/archives/cesan_10292026.htm",
+      "rights_evidence_url": "https://www.bls.gov/bls/linksite.htm"
+    },
+    {
+      "series_id": "ce_utilities",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Labor Statistics",
+      "selector": "Table 1: Utilities, fuels and public services",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed matched Q3 release facts as published; SCF/SHED latest report vintage. Preserve selected factual values only.",
+      "coverage_note": "Subset of housing; average all units; expenditures not unit prices or consumption. 2025 weighted for missing Oct/Nov.",
+      "definition_evidence_url": "https://www.bls.gov/news.release/archives/cesan_10292026.htm",
+      "vintage_evidence_url": "https://www.bls.gov/news.release/archives/cesan_10292026.htm",
+      "rights_evidence_url": "https://www.bls.gov/bls/linksite.htm"
+    },
+    {
+      "series_id": "ce_q1_income",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Labor Statistics",
+      "selector": "Table 3: quintile 1 Mean pretax income",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed matched Q3 release facts as published; SCF/SHED latest report vintage. Preserve selected factual values only.",
+      "coverage_note": "Sorted by prior-tax income within quarter; age/composition, asset drawdowns, financing and measurement differ across groups. A difference of means is not personal saving.",
+      "definition_evidence_url": "https://www.bls.gov/news.release/archives/cesan_10292026.htm",
+      "vintage_evidence_url": "https://www.bls.gov/news.release/archives/cesan_10292026.htm",
+      "rights_evidence_url": "https://www.bls.gov/bls/linksite.htm"
+    },
+    {
+      "series_id": "ce_q1_spending",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Labor Statistics",
+      "selector": "Table 3: quintile 1 Mean total spending",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed matched Q3 release facts as published; SCF/SHED latest report vintage. Preserve selected factual values only.",
+      "coverage_note": "Sorted by prior-tax income within quarter; age/composition, asset drawdowns, financing and measurement differ across groups. A difference of means is not personal saving.",
+      "definition_evidence_url": "https://www.bls.gov/news.release/archives/cesan_10292026.htm",
+      "vintage_evidence_url": "https://www.bls.gov/news.release/archives/cesan_10292026.htm",
+      "rights_evidence_url": "https://www.bls.gov/bls/linksite.htm"
+    },
+    {
+      "series_id": "ce_q2_income",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Labor Statistics",
+      "selector": "Table 3: quintile 2 Mean pretax income",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed matched Q3 release facts as published; SCF/SHED latest report vintage. Preserve selected factual values only.",
+      "coverage_note": "Sorted by prior-tax income within quarter; age/composition, asset drawdowns, financing and measurement differ across groups. A difference of means is not personal saving.",
+      "definition_evidence_url": "https://www.bls.gov/news.release/archives/cesan_10292026.htm",
+      "vintage_evidence_url": "https://www.bls.gov/news.release/archives/cesan_10292026.htm",
+      "rights_evidence_url": "https://www.bls.gov/bls/linksite.htm"
+    },
+    {
+      "series_id": "ce_q2_spending",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Labor Statistics",
+      "selector": "Table 3: quintile 2 Mean total spending",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed matched Q3 release facts as published; SCF/SHED latest report vintage. Preserve selected factual values only.",
+      "coverage_note": "Sorted by prior-tax income within quarter; age/composition, asset drawdowns, financing and measurement differ across groups. A difference of means is not personal saving.",
+      "definition_evidence_url": "https://www.bls.gov/news.release/archives/cesan_10292026.htm",
+      "vintage_evidence_url": "https://www.bls.gov/news.release/archives/cesan_10292026.htm",
+      "rights_evidence_url": "https://www.bls.gov/bls/linksite.htm"
+    },
+    {
+      "series_id": "ce_q3_income",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Labor Statistics",
+      "selector": "Table 3: quintile 3 Mean pretax income",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed matched Q3 release facts as published; SCF/SHED latest report vintage. Preserve selected factual values only.",
+      "coverage_note": "Sorted by prior-tax income within quarter; age/composition, asset drawdowns, financing and measurement differ across groups. A difference of means is not personal saving.",
+      "definition_evidence_url": "https://www.bls.gov/news.release/archives/cesan_10292026.htm",
+      "vintage_evidence_url": "https://www.bls.gov/news.release/archives/cesan_10292026.htm",
+      "rights_evidence_url": "https://www.bls.gov/bls/linksite.htm"
+    },
+    {
+      "series_id": "ce_q3_spending",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Labor Statistics",
+      "selector": "Table 3: quintile 3 Mean total spending",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed matched Q3 release facts as published; SCF/SHED latest report vintage. Preserve selected factual values only.",
+      "coverage_note": "Sorted by prior-tax income within quarter; age/composition, asset drawdowns, financing and measurement differ across groups. A difference of means is not personal saving.",
+      "definition_evidence_url": "https://www.bls.gov/news.release/archives/cesan_10292026.htm",
+      "vintage_evidence_url": "https://www.bls.gov/news.release/archives/cesan_10292026.htm",
+      "rights_evidence_url": "https://www.bls.gov/bls/linksite.htm"
+    },
+    {
+      "series_id": "ce_q4_income",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Labor Statistics",
+      "selector": "Table 3: quintile 4 Mean pretax income",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed matched Q3 release facts as published; SCF/SHED latest report vintage. Preserve selected factual values only.",
+      "coverage_note": "Sorted by prior-tax income within quarter; age/composition, asset drawdowns, financing and measurement differ across groups. A difference of means is not personal saving.",
+      "definition_evidence_url": "https://www.bls.gov/news.release/archives/cesan_10292026.htm",
+      "vintage_evidence_url": "https://www.bls.gov/news.release/archives/cesan_10292026.htm",
+      "rights_evidence_url": "https://www.bls.gov/bls/linksite.htm"
+    },
+    {
+      "series_id": "ce_q4_spending",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Labor Statistics",
+      "selector": "Table 3: quintile 4 Mean total spending",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed matched Q3 release facts as published; SCF/SHED latest report vintage. Preserve selected factual values only.",
+      "coverage_note": "Sorted by prior-tax income within quarter; age/composition, asset drawdowns, financing and measurement differ across groups. A difference of means is not personal saving.",
+      "definition_evidence_url": "https://www.bls.gov/news.release/archives/cesan_10292026.htm",
+      "vintage_evidence_url": "https://www.bls.gov/news.release/archives/cesan_10292026.htm",
+      "rights_evidence_url": "https://www.bls.gov/bls/linksite.htm"
+    },
+    {
+      "series_id": "ce_q5_income",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Labor Statistics",
+      "selector": "Table 3: quintile 5 Mean pretax income",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed matched Q3 release facts as published; SCF/SHED latest report vintage. Preserve selected factual values only.",
+      "coverage_note": "Sorted by prior-tax income within quarter; age/composition, asset drawdowns, financing and measurement differ across groups. A difference of means is not personal saving.",
+      "definition_evidence_url": "https://www.bls.gov/news.release/archives/cesan_10292026.htm",
+      "vintage_evidence_url": "https://www.bls.gov/news.release/archives/cesan_10292026.htm",
+      "rights_evidence_url": "https://www.bls.gov/bls/linksite.htm"
+    },
+    {
+      "series_id": "ce_q5_spending",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Labor Statistics",
+      "selector": "Table 3: quintile 5 Mean total spending",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed matched Q3 release facts as published; SCF/SHED latest report vintage. Preserve selected factual values only.",
+      "coverage_note": "Sorted by prior-tax income within quarter; age/composition, asset drawdowns, financing and measurement differ across groups. A difference of means is not personal saving.",
+      "definition_evidence_url": "https://www.bls.gov/news.release/archives/cesan_10292026.htm",
+      "vintage_evidence_url": "https://www.bls.gov/news.release/archives/cesan_10292026.htm",
+      "rights_evidence_url": "https://www.bls.gov/bls/linksite.htm"
+    }
+  ]
+}

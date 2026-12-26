@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="786" viewBox="0 0 1000 786">
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="26.0" y="38.0" fill="#172b3a" font-size="25" font-weight="bold" text-anchor="start">Consumption growth and the saving buffer</text>
+<text x="26.0" y="62.0" fill="#172b3a" font-size="15" font-weight="normal" text-anchor="start">U.S. national accounts, monthly Jan 2019–Nov 2026; Q1 2019–Q3 2026 quarterly</text>
+<text x="26.0" y="90.0" fill="#172b3a" font-size="17" font-weight="bold" text-anchor="start">Real per-person consumption vs income, year-over-year</text>
+<text x="75.0" y="108.0" fill="#172b3a" font-size="12" font-weight="normal" text-anchor="start">percent</text>
+<line x1="75.0" x2="700.0" y1="321.0" y2="321.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="325.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">-20</text>
+<line x1="75.0" x2="700.0" y1="268.5" y2="268.5" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="272.5" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">-10</text>
+<line x1="75.0" x2="700.0" y1="216.0" y2="216.0" stroke="#8698a3" stroke-width="1"/>
+<text x="67.0" y="220.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">0</text>
+<line x1="75.0" x2="700.0" y1="163.5" y2="163.5" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="167.5" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">10</text>
+<line x1="75.0" x2="700.0" y1="111.0" y2="111.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="115.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">20</text>
+<line x1="75.0" x2="75.0" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="75.0" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2019</text>
+<line x1="158.3" x2="158.3" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="158.3" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2020</text>
+<line x1="241.7" x2="241.7" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="241.7" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2021</text>
+<line x1="325.0" x2="325.0" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="325.0" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2022</text>
+<line x1="408.3" x2="408.3" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="408.3" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2023</text>
+<line x1="491.7" x2="491.7" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="491.7" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2024</text>
+<line x1="575.0" x2="575.0" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="575.0" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2025</text>
+<line x1="658.3" x2="658.3" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="658.3" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2026</text>
+<polyline points="75.00,211.12 95.83,209.36 116.67,205.73 137.50,203.88 158.33,213.77 179.17,263.23 200.00,226.10 220.83,222.02 241.67,200.33 262.50,128.17 283.33,173.96 304.17,176.81 325.00,189.65 345.83,204.56 366.67,207.85 387.50,212.20 408.33,207.42 429.17,210.84 450.00,208.96 470.83,206.00 491.67,209.59 512.50,205.87 533.33,204.42 554.17,202.46 575.00,203.33 595.83,205.07 616.67,204.68 637.50,207.34 658.33,206.90 679.17,204.37 700.00,203.78" stroke="#C26727" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<circle cx="700.00" cy="203.78" r="3.3" fill="#C26727"/>
+<line x1="721.0" x2="741.0" y1="122.0" y2="122.0" stroke="#C26727" stroke-width="3"/>
+<text x="748.0" y="126.0" fill="#172b3a" font-size="13" font-weight="bold" text-anchor="start">Real PCE / person</text>
+<text x="748.0" y="141.0" fill="#C26727" font-size="12" font-weight="normal" text-anchor="start">2026 Q3: 2.3%</text>
+<polyline points="75.00,196.90 95.83,202.04 116.67,204.01 137.50,206.52 158.33,209.91 179.17,156.31 200.00,179.66 220.83,193.18 241.67,128.67 262.50,226.88 283.33,213.84 304.17,209.11 325.00,282.54 345.83,247.40 366.67,235.82 387.50,225.41 408.33,194.12 429.17,184.93 450.00,189.02 470.83,189.41 491.67,199.82 512.50,202.65 533.33,204.94 554.17,207.46 575.00,210.50 595.83,210.09 616.67,209.71 637.50,210.95 658.33,208.90 679.17,212.84 700.00,210.83" stroke="#364A91" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<circle cx="700.00" cy="210.83" r="3.3" fill="#364A91"/>
+<line x1="721.0" x2="741.0" y1="153.0" y2="153.0" stroke="#364A91" stroke-width="3"/>
+<text x="748.0" y="157.0" fill="#172b3a" font-size="13" font-weight="bold" text-anchor="start">Real DPI / person</text>
+<text x="748.0" y="172.0" fill="#364A91" font-size="12" font-weight="normal" text-anchor="start">2026 Q3: 1.0%</text>
+<text x="26.0" y="380.0" fill="#172b3a" font-size="17" font-weight="bold" text-anchor="start">Personal saving rate</text>
+<text x="75.0" y="398.0" fill="#172b3a" font-size="12" font-weight="normal" text-anchor="start">percent of DPI</text>
+<line x1="75.0" x2="700.0" y1="611.0" y2="611.0" stroke="#8698a3" stroke-width="1"/>
+<text x="67.0" y="615.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">0</text>
+<line x1="75.0" x2="700.0" y1="558.5" y2="558.5" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="562.5" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">10</text>
+<line x1="75.0" x2="700.0" y1="506.0" y2="506.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="510.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">20</text>
+<line x1="75.0" x2="700.0" y1="453.5" y2="453.5" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="457.5" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">30</text>
+<line x1="75.0" x2="700.0" y1="401.0" y2="401.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="405.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">40</text>
+<line x1="75.0" x2="75.0" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="75.0" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2019</text>
+<line x1="154.8" x2="154.8" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="154.8" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2020</text>
+<line x1="234.6" x2="234.6" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="234.6" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2021</text>
+<line x1="314.4" x2="314.4" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="314.4" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2022</text>
+<line x1="394.1" x2="394.1" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="394.1" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2023</text>
+<line x1="473.9" x2="473.9" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="473.9" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2024</text>
+<line x1="553.7" x2="553.7" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="553.7" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2025</text>
+<line x1="633.5" x2="633.5" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="633.5" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2026</text>
+<polyline points="75.00,566.90 81.65,566.38 88.30,569.52 94.95,571.10 101.60,572.67 108.24,573.73 114.89,575.30 121.54,574.77 128.19,574.25 134.84,573.73 141.49,574.77 148.14,578.45 154.79,575.30 161.44,571.62 168.09,545.90 174.73,444.05 181.38,492.35 188.03,514.92 194.68,517.02 201.33,538.02 207.98,541.17 214.63,543.80 221.28,548.00 227.93,549.05 234.57,508.62 241.22,542.75 247.87,473.45 254.52,546.42 261.17,559.02 267.82,565.33 274.47,561.12 281.12,564.27 287.77,570.05 294.41,573.20 301.06,574.77 307.71,575.30 314.36,588.42 321.01,588.95 327.66,593.67 334.31,596.83 340.96,597.35 347.61,598.40 354.26,593.15 360.90,593.15 367.55,592.10 374.20,592.10 380.85,590.00 387.50,587.90 394.15,584.75 400.80,581.60 407.45,578.98 414.10,578.98 420.74,577.40 427.39,577.92 434.04,578.45 440.69,577.92 447.34,579.50 453.99,578.45 460.64,577.40 467.29,576.35 473.94,573.20 480.59,574.77 487.23,575.83 493.88,575.83 500.53,576.35 507.18,576.35 513.83,578.45 520.48,578.45 527.13,581.08 533.78,580.55 540.43,581.08 547.07,584.23 553.72,581.08 560.37,581.08 567.02,581.08 573.67,578.45 580.32,581.08 586.97,582.12 593.62,583.17 600.27,583.70 606.91,584.23 613.56,585.27 620.21,585.27 626.86,584.75 633.51,581.60 640.16,583.17 646.81,584.23 653.46,587.90 660.11,588.42 666.76,588.95 673.40,587.38 680.05,590.00 686.70,591.58 693.35,588.42 700.00,588.95" stroke="#137C80" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<circle cx="700.00" cy="588.95" r="3.3" fill="#137C80"/>
+<line x1="721.0" x2="741.0" y1="412.0" y2="412.0" stroke="#137C80" stroke-width="3"/>
+<text x="748.0" y="416.0" fill="#172b3a" font-size="13" font-weight="bold" text-anchor="start">Monthly rate</text>
+<text x="748.0" y="431.0" fill="#137C80" font-size="12" font-weight="normal" text-anchor="start">2026-11: 4.2%</text>
+<polyline points="75.00,576.05 81.65,574.86 88.30,573.99 94.95,573.29 101.60,572.72 108.24,572.37 114.89,572.24 121.54,572.11 128.19,572.02 134.84,571.85 141.49,571.67 148.14,572.63 154.79,573.33 161.44,573.77 168.09,571.80 174.73,561.21 181.38,554.52 188.03,549.62 194.68,544.76 201.33,541.70 207.98,538.94 214.63,536.45 221.28,534.22 227.93,531.77 234.57,526.21 241.22,523.81 247.87,517.77 254.52,526.30 261.17,531.86 267.82,536.06 274.47,539.73 281.12,541.92 287.77,544.33 294.41,546.78 301.06,549.01 307.71,551.19 314.36,557.84 321.01,561.69 327.66,571.71 334.31,575.91 340.96,579.11 347.61,581.86 354.26,584.53 360.90,586.94 367.55,588.78 374.20,590.35 380.85,591.62 387.50,592.67 394.15,592.36 400.80,591.75 407.45,590.52 414.10,589.04 420.74,587.38 427.39,585.67 434.04,584.45 440.69,583.17 447.34,582.12 453.99,580.99 460.64,579.94 467.29,578.98 473.94,578.01 480.59,577.44 487.23,577.18 493.88,576.92 500.53,576.83 507.18,576.70 513.83,576.70 520.48,576.74 527.13,576.88 533.78,577.05 540.43,577.36 547.07,578.01 553.72,578.67 560.37,579.20 567.02,579.63 573.67,579.85 580.32,580.25 586.97,580.72 593.62,581.12 600.27,581.56 606.91,581.82 613.56,582.21 620.21,582.56 626.86,582.61 633.51,582.65 640.16,582.82 646.81,583.09 653.46,583.87 660.11,584.49 666.76,585.05 673.40,585.41 680.05,585.93 686.70,586.55 693.35,586.81 700.00,587.11" stroke="#C26727" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<circle cx="700.00" cy="587.11" r="3.3" fill="#C26727"/>
+<line x1="721.0" x2="741.0" y1="443.0" y2="443.0" stroke="#C26727" stroke-width="3"/>
+<text x="748.0" y="447.0" fill="#172b3a" font-size="13" font-weight="bold" text-anchor="start">Trailing 12-month mean</text>
+<text x="748.0" y="462.0" fill="#C26727" font-size="12" font-weight="normal" text-anchor="start">2026-11: 4.5%</text>
+<line x1="26.0" x2="974.0" y1="673.0" y2="673.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="26.0" y="691.0" fill="#526674" font-size="12" font-weight="normal" text-anchor="start">Source: BEA via FRED: A229RX0Q048SBEA, A794RX0Q048SBEA (quarterly per resident); PSAVERT (monthly).</text>
+<text x="26.0" y="710.0" fill="#526674" font-size="12" font-weight="normal" text-anchor="start">Quarterly growth is change vs same quarter one year earlier, not annualized quarter-over-quarter growth.</text>
+<text x="26.0" y="729.0" fill="#526674" font-size="12" font-weight="normal" text-anchor="start">Saving rate = personal saving / DPI. 12-month mean is arithmetic, not a ratio of annual totals or % of households.</text>
+<text x="26.0" y="748.0" fill="#526674" font-size="12" font-weight="normal" text-anchor="start">Cutoff: Dec 26, 2026 (Pacific). Latest BEA/Fed quarter or month subject to revision.</text>
+</g></svg>

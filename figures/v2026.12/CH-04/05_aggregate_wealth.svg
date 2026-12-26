@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1076" viewBox="0 0 1000 1076">
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="26.0" y="38.0" fill="#172b3a" font-size="25" font-weight="bold" text-anchor="start">Aggregate wealth: market values versus purchasing power</text>
+<text x="26.0" y="62.0" fill="#172b3a" font-size="15" font-weight="normal" text-anchor="start">U.S. quarterly end-period balances, Q1 2019–Q3 2026; not seasonally adjusted</text>
+<text x="26.0" y="90.0" fill="#172b3a" font-size="17" font-weight="bold" text-anchor="start">Net worth, nominal and PCE-adjusted proxy</text>
+<text x="75.0" y="108.0" fill="#172b3a" font-size="12" font-weight="normal" text-anchor="start">USD trillion</text>
+<line x1="75.0" x2="700.0" y1="321.0" y2="321.0" stroke="#8698a3" stroke-width="1"/>
+<text x="67.0" y="325.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">0</text>
+<line x1="75.0" x2="700.0" y1="268.5" y2="268.5" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="272.5" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">50</text>
+<line x1="75.0" x2="700.0" y1="216.0" y2="216.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="220.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">100</text>
+<line x1="75.0" x2="700.0" y1="163.5" y2="163.5" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="167.5" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">150</text>
+<line x1="75.0" x2="700.0" y1="111.0" y2="111.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="115.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">200</text>
+<line x1="75.0" x2="75.0" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="75.0" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2019</text>
+<line x1="158.3" x2="158.3" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="158.3" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2020</text>
+<line x1="241.7" x2="241.7" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="241.7" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2021</text>
+<line x1="325.0" x2="325.0" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="325.0" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2022</text>
+<line x1="408.3" x2="408.3" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="408.3" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2023</text>
+<line x1="491.7" x2="491.7" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="491.7" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2024</text>
+<line x1="575.0" x2="575.0" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="575.0" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2025</text>
+<line x1="658.3" x2="658.3" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="658.3" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2026</text>
+<polyline points="75.00,206.71 95.83,203.80 116.67,203.29 137.50,200.19 158.33,206.37 179.17,198.46 200.00,193.21 220.83,184.41 241.67,178.48 262.50,170.64 283.33,166.91 304.17,162.38 325.00,161.76 345.83,167.85 366.67,171.60 387.50,170.71 408.33,167.02 429.17,161.00 450.00,162.18 470.83,157.80 491.67,151.84 512.50,148.66 533.33,144.76 554.17,143.91 575.00,144.07 595.83,136.96 616.67,131.33 637.50,129.40 658.33,128.55 679.17,113.53 700.00,114.92" stroke="#137C80" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<circle cx="700.00" cy="114.92" r="3.3" fill="#137C80"/>
+<line x1="721.0" x2="741.0" y1="122.0" y2="122.0" stroke="#137C80" stroke-width="3"/>
+<text x="748.0" y="126.0" fill="#172b3a" font-size="13" font-weight="bold" text-anchor="start">Nominal USD</text>
+<text x="748.0" y="141.0" fill="#137C80" font-size="12" font-weight="normal" text-anchor="start">2026 Q3: $196.3tn</text>
+<polyline points="75.00,210.12 95.83,207.75 116.67,207.53 137.50,205.18 158.33,211.06 179.17,203.48 200.00,199.36 220.83,191.78 241.67,187.83 262.50,182.63 283.33,180.85 304.17,179.49 325.00,181.84 345.83,189.55 366.67,193.64 387.50,194.03 408.33,192.22 429.17,188.12 450.00,190.18 470.83,186.96 491.67,183.57 512.50,181.46 533.33,179.04 554.17,179.31 575.00,180.44 595.83,175.77 616.67,172.36 637.50,171.84 658.33,173.08 679.17,162.75 700.00,165.27" stroke="#C26727" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<circle cx="700.00" cy="165.27" r="3.3" fill="#C26727"/>
+<line x1="721.0" x2="741.0" y1="153.0" y2="153.0" stroke="#C26727" stroke-width="3"/>
+<text x="748.0" y="157.0" fill="#172b3a" font-size="13" font-weight="bold" text-anchor="start">2017 USD proxy</text>
+<text x="748.0" y="172.0" fill="#C26727" font-size="12" font-weight="normal" text-anchor="start">2026 Q3: $148.3tn</text>
+<text x="26.0" y="380.0" fill="#172b3a" font-size="17" font-weight="bold" text-anchor="start">Selected asset classes at market value</text>
+<text x="75.0" y="398.0" fill="#172b3a" font-size="12" font-weight="normal" text-anchor="start">USD trillion, nominal</text>
+<line x1="75.0" x2="700.0" y1="611.0" y2="611.0" stroke="#8698a3" stroke-width="1"/>
+<text x="67.0" y="615.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">0</text>
+<line x1="75.0" x2="700.0" y1="541.0" y2="541.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="545.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">20</text>
+<line x1="75.0" x2="700.0" y1="471.0" y2="471.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="475.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">40</text>
+<line x1="75.0" x2="700.0" y1="401.0" y2="401.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="405.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">60</text>
+<line x1="75.0" x2="75.0" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="75.0" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2019</text>
+<line x1="158.3" x2="158.3" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="158.3" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2020</text>
+<line x1="241.7" x2="241.7" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="241.7" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2021</text>
+<line x1="325.0" x2="325.0" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="325.0" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2022</text>
+<line x1="408.3" x2="408.3" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="408.3" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2023</text>
+<line x1="491.7" x2="491.7" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="491.7" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2024</text>
+<line x1="575.0" x2="575.0" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="575.0" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2025</text>
+<line x1="658.3" x2="658.3" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="658.3" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2026</text>
+<polyline points="75.00,548.13 95.83,546.61 116.67,546.83 137.50,542.05 158.33,558.32 179.17,545.77 200.00,538.80 220.83,525.32 241.67,516.97 262.50,508.24 283.33,506.48 304.17,501.60 325.00,505.57 345.83,523.39 366.67,527.00 387.50,522.53 408.33,516.81 429.17,510.92 450.00,514.24 470.83,504.85 491.67,495.08 512.50,491.81 533.33,483.07 554.17,480.47 575.00,483.06 595.83,471.75 616.67,459.92 637.50,454.94 658.33,455.85 679.17,422.83 700.00,425.71" stroke="#C26727" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<circle cx="700.00" cy="425.71" r="3.3" fill="#C26727"/>
+<line x1="721.0" x2="741.0" y1="412.0" y2="412.0" stroke="#C26727" stroke-width="3"/>
+<text x="748.0" y="416.0" fill="#172b3a" font-size="13" font-weight="bold" text-anchor="start">Corporate equities</text>
+<text x="748.0" y="431.0" fill="#C26727" font-size="12" font-weight="normal" text-anchor="start">2026 Q3: $52.9tn</text>
+<polyline points="75.00,502.38 95.83,498.29 116.67,498.11 137.50,498.67 158.33,495.15 179.17,493.48 200.00,489.21 220.83,485.15 241.67,479.38 262.50,468.66 283.33,461.72 304.17,459.10 325.00,449.43 345.83,441.19 366.67,445.73 387.50,449.41 408.33,448.62 429.17,439.58 450.00,437.98 470.83,440.11 491.67,436.52 512.50,430.30 533.33,431.76 554.17,432.81 575.00,430.86 595.83,426.93 616.67,427.56 637.50,428.83 658.33,425.53 679.17,421.47 700.00,421.54" stroke="#137C80" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<circle cx="700.00" cy="421.54" r="3.3" fill="#137C80"/>
+<line x1="721.0" x2="741.0" y1="443.0" y2="443.0" stroke="#137C80" stroke-width="3"/>
+<text x="748.0" y="447.0" fill="#172b3a" font-size="13" font-weight="bold" text-anchor="start">Real estate</text>
+<text x="748.0" y="462.0" fill="#137C80" font-size="12" font-weight="normal" text-anchor="start">2026 Q3: $54.1tn</text>
+<text x="26.0" y="670.0" fill="#172b3a" font-size="17" font-weight="bold" text-anchor="start">Total liabilities as share of total assets</text>
+<text x="75.0" y="688.0" fill="#172b3a" font-size="12" font-weight="normal" text-anchor="start">percent</text>
+<line x1="75.0" x2="700.0" y1="901.0" y2="901.0" stroke="#8698a3" stroke-width="1"/>
+<text x="67.0" y="905.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">0</text>
+<line x1="75.0" x2="700.0" y1="831.0" y2="831.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="835.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">5</text>
+<line x1="75.0" x2="700.0" y1="761.0" y2="761.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="765.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">10</text>
+<line x1="75.0" x2="700.0" y1="691.0" y2="691.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="695.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">15</text>
+<line x1="75.0" x2="75.0" y1="901.0" y2="906.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="75.0" y="920.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2019</text>
+<line x1="158.3" x2="158.3" y1="901.0" y2="906.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="158.3" y="920.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2020</text>
+<line x1="241.7" x2="241.7" y1="901.0" y2="906.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="241.7" y="920.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2021</text>
+<line x1="325.0" x2="325.0" y1="901.0" y2="906.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="325.0" y="920.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2022</text>
+<line x1="408.3" x2="408.3" y1="901.0" y2="906.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="408.3" y="920.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2023</text>
+<line x1="491.7" x2="491.7" y1="901.0" y2="906.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="491.7" y="920.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2024</text>
+<line x1="575.0" x2="575.0" y1="901.0" y2="906.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="575.0" y="920.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2025</text>
+<line x1="658.3" x2="658.3" y1="901.0" y2="906.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="658.3" y="920.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2026</text>
+<polyline points="75.00,723.76 95.83,725.73 116.67,724.46 137.50,726.67 158.33,718.30 179.17,728.48 200.00,732.76 220.83,740.52 241.67,745.42 262.50,747.20 283.33,747.97 304.17,749.03 325.00,747.38 345.83,738.85 366.67,732.69 387.50,731.40 408.33,734.74 429.17,739.09 450.00,736.72 470.83,739.37 491.67,744.16 512.50,745.74 533.33,747.66 554.17,747.27 575.00,746.65 595.83,750.81 616.67,753.44 637.50,753.37 658.33,753.27 679.17,761.38 700.00,759.22" stroke="#364A91" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<circle cx="700.00" cy="759.22" r="3.3" fill="#364A91"/>
+<line x1="721.0" x2="741.0" y1="702.0" y2="702.0" stroke="#364A91" stroke-width="3"/>
+<text x="748.0" y="706.0" fill="#172b3a" font-size="13" font-weight="bold" text-anchor="start">Liabilities / assets</text>
+<text x="748.0" y="721.0" fill="#364A91" font-size="12" font-weight="normal" text-anchor="start">2026 Q3: 10.1%</text>
+<line x1="26.0" x2="974.0" y1="963.0" y2="963.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="26.0" y="981.0" fill="#526674" font-size="12" font-weight="normal" text-anchor="start">Source: Federal Reserve Financial Accounts, Dec 10, 2026 (TNWBSHNO, TABSHNO, TLBSHNO, HNOCEA, HNOREMQ027S); BEA PCEPI.</text>
+<text x="26.0" y="1000.0" fill="#526674" font-size="12" font-weight="normal" text-anchor="start">Combined households and nonprofits. Real proxy = nominal stock / quarter-end PCE price index × 100 (2017 dollars).</text>
+<text x="26.0" y="1019.0" fill="#526674" font-size="12" font-weight="normal" text-anchor="start">Mark-to-market wealth is not spendable cash or median household wealth; liabilities/assets is a stock ratio.</text>
+<text x="26.0" y="1038.0" fill="#526674" font-size="12" font-weight="normal" text-anchor="start">Cutoff: Dec 26, 2026 (Pacific). Latest BEA/Fed quarter or month subject to revision.</text>
+</g></svg>

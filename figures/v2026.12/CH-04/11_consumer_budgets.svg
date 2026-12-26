@@ -1,0 +1,135 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1095" viewBox="0 0 1000 1095">
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="26.0" y="38.0" fill="#172b3a" font-size="25" font-weight="bold" text-anchor="start">Consumer budgets: actual spending by income group</text>
+<text x="26.0" y="62.0" fill="#172b3a" font-size="15" font-weight="normal" text-anchor="start">BLS Consumer Expenditure Surveys (CE), calendar years 2019–2025 • nominal dollars per consumer unit</text>
+<text x="26.0" y="90.0" fill="#172b3a" font-size="17" font-weight="bold" text-anchor="start">Average pretax income and annual spending</text>
+<text x="75.0" y="108.0" fill="#172b3a" font-size="12" font-weight="normal" text-anchor="start">thousand USD/year</text>
+<line x1="75.0" x2="700.0" y1="321.0" y2="321.0" stroke="#8698a3" stroke-width="1"/>
+<text x="67.0" y="325.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">0</text>
+<line x1="75.0" x2="700.0" y1="279.0" y2="279.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="283.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">25</text>
+<line x1="75.0" x2="700.0" y1="237.0" y2="237.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="241.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">50</text>
+<line x1="75.0" x2="700.0" y1="195.0" y2="195.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="199.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">75</text>
+<line x1="75.0" x2="700.0" y1="153.0" y2="153.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="157.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">100</text>
+<line x1="75.0" x2="700.0" y1="111.0" y2="111.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="115.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">125</text>
+<line x1="75.0" x2="75.0" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="75.0" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2019</text>
+<line x1="179.2" x2="179.2" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="179.2" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2020</text>
+<line x1="283.3" x2="283.3" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="283.3" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2021</text>
+<line x1="387.5" x2="387.5" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="387.5" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2022</text>
+<line x1="491.7" x2="491.7" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="491.7" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2023</text>
+<line x1="595.8" x2="595.8" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="595.8" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2024</text>
+<line x1="700.0" x2="700.0" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="700.0" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2025</text>
+<polyline points="75.00,181.81 179.17,179.29 283.33,174.11 387.50,163.07 491.67,149.97 595.83,145.93 700.00,134.78" stroke="#137C80" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<circle cx="700.00" cy="134.78" r="3.3" fill="#137C80"/>
+<line x1="721.0" x2="741.0" y1="122.0" y2="122.0" stroke="#137C80" stroke-width="3"/>
+<text x="748.0" y="126.0" fill="#172b3a" font-size="13" font-weight="bold" text-anchor="start">Pretax income</text>
+<text x="748.0" y="141.0" fill="#137C80" font-size="12" font-weight="normal" text-anchor="start">2025: $110.8k</text>
+<polyline points="75.00,215.10 179.17,217.96 283.33,208.56 387.50,198.41 491.67,191.37 595.83,189.07 700.00,183.40" stroke="#C26727" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<circle cx="700.00" cy="183.40" r="3.3" fill="#C26727"/>
+<line x1="721.0" x2="741.0" y1="153.0" y2="153.0" stroke="#C26727" stroke-width="3"/>
+<text x="748.0" y="157.0" fill="#172b3a" font-size="13" font-weight="bold" text-anchor="start">Total expenditure</text>
+<text x="748.0" y="172.0" fill="#C26727" font-size="12" font-weight="normal" text-anchor="start">2025: $81.9k</text>
+<text x="26.0" y="380.0" fill="#172b3a" font-size="17" font-weight="bold" text-anchor="start">Selected components of average expenditure</text>
+<text x="75.0" y="398.0" fill="#172b3a" font-size="12" font-weight="normal" text-anchor="start">thousand USD/year</text>
+<line x1="75.0" x2="700.0" y1="611.0" y2="611.0" stroke="#8698a3" stroke-width="1"/>
+<text x="67.0" y="615.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">0</text>
+<line x1="75.0" x2="700.0" y1="541.0" y2="541.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="545.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">10</text>
+<line x1="75.0" x2="700.0" y1="471.0" y2="471.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="475.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">20</text>
+<line x1="75.0" x2="700.0" y1="401.0" y2="401.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="405.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">30</text>
+<line x1="75.0" x2="75.0" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="75.0" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2019</text>
+<line x1="179.2" x2="179.2" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="179.2" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2020</text>
+<line x1="283.3" x2="283.3" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="283.3" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2021</text>
+<line x1="387.5" x2="387.5" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="387.5" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2022</text>
+<line x1="491.7" x2="491.7" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="491.7" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2023</text>
+<line x1="595.8" x2="595.8" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="595.8" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2024</text>
+<line x1="700.0" x2="700.0" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="700.0" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2025</text>
+<polyline points="75.00,466.25 179.17,461.08 283.33,452.63 387.50,440.91 491.67,432.95 595.83,427.14 700.00,416.47" stroke="#137C80" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<circle cx="700.00" cy="416.47" r="3.3" fill="#137C80"/>
+<line x1="721.0" x2="741.0" y1="412.0" y2="412.0" stroke="#137C80" stroke-width="3"/>
+<text x="748.0" y="416.0" fill="#172b3a" font-size="13" font-weight="bold" text-anchor="start">Housing</text>
+<text x="748.0" y="431.0" fill="#137C80" font-size="12" font-weight="normal" text-anchor="start">2025: $27.8k</text>
+<polyline points="75.00,535.81 179.17,542.22 283.33,534.27 387.50,524.93 491.67,518.78 595.83,517.77 700.00,516.56" stroke="#364A91" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<circle cx="700.00" cy="516.56" r="3.3" fill="#364A91"/>
+<line x1="721.0" x2="741.0" y1="443.0" y2="443.0" stroke="#364A91" stroke-width="3"/>
+<text x="748.0" y="447.0" fill="#172b3a" font-size="13" font-weight="bold" text-anchor="start">Transportation</text>
+<text x="748.0" y="462.0" fill="#364A91" font-size="12" font-weight="normal" text-anchor="start">2025: $13.5k</text>
+<polyline points="75.00,553.82 179.17,559.83 283.33,552.98 387.50,545.60 491.67,541.11 595.83,539.82 700.00,536.57" stroke="#C26727" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<circle cx="700.00" cy="536.57" r="3.3" fill="#C26727"/>
+<line x1="721.0" x2="741.0" y1="474.0" y2="474.0" stroke="#C26727" stroke-width="3"/>
+<text x="748.0" y="478.0" fill="#172b3a" font-size="13" font-weight="bold" text-anchor="start">Food</text>
+<text x="748.0" y="493.0" fill="#C26727" font-size="12" font-weight="normal" text-anchor="start">2025: $10.6k</text>
+<polyline points="75.00,574.65 179.17,574.76 283.33,572.84 387.50,570.01 491.67,567.89 595.83,567.62 700.00,565.71" stroke="#99648A" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<circle cx="700.00" cy="565.71" r="3.3" fill="#99648A"/>
+<line x1="721.0" x2="741.0" y1="505.0" y2="505.0" stroke="#99648A" stroke-width="3"/>
+<text x="748.0" y="509.0" fill="#172b3a" font-size="13" font-weight="bold" text-anchor="start">Healthcare</text>
+<text x="748.0" y="524.0" fill="#99648A" font-size="12" font-weight="normal" text-anchor="start">2025: $6.5k</text>
+<text x="26.0" y="670.0" fill="#172b3a" font-size="17" font-weight="bold" text-anchor="start">2025 mean income and expenditure by income quintile</text>
+<text x="304.0" y="688.0" fill="#172b3a" font-size="12" font-weight="normal" text-anchor="start">thousand USD/year</text>
+<line x1="378.7" x2="378.7" y1="691.0" y2="901.0" stroke="#8495a1" stroke-width="1.3"/>
+<line x1="378.7" x2="378.7" y1="901.0" y2="906.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="378.7" y="920.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">0</text>
+<line x1="541.7" x2="541.7" y1="901.0" y2="906.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="541.7" y="920.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">100</text>
+<line x1="704.8" x2="704.8" y1="901.0" y2="906.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="704.8" y="920.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">200</text>
+<line x1="867.9" x2="867.9" y1="901.0" y2="906.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="867.9" y="920.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">300</text>
+<text x="26.0" y="705.5" fill="#172b3a" font-size="13" font-weight="normal" text-anchor="start">Q1 income before taxes</text>
+<rect x="378.7" y="694.8" width="29.6" height="13.4" fill="#137C80"/>
+<text x="414.2" y="705.5" fill="#137C80" font-size="12" font-weight="bold" text-anchor="start">$18.1k</text>
+<text x="26.0" y="726.5" fill="#172b3a" font-size="13" font-weight="normal" text-anchor="start">Q1 expenditure</text>
+<rect x="378.7" y="715.8" width="61.9" height="13.4" fill="#C26727"/>
+<text x="446.5" y="726.5" fill="#C26727" font-size="12" font-weight="bold" text-anchor="start">$37.9k</text>
+<text x="26.0" y="747.5" fill="#172b3a" font-size="13" font-weight="normal" text-anchor="start">Q2 income before taxes</text>
+<rect x="378.7" y="736.8" width="75.1" height="13.4" fill="#137C80"/>
+<text x="459.8" y="747.5" fill="#137C80" font-size="12" font-weight="bold" text-anchor="start">$46.1k</text>
+<text x="26.0" y="768.5" fill="#172b3a" font-size="13" font-weight="normal" text-anchor="start">Q2 expenditure</text>
+<rect x="378.7" y="757.8" width="83.8" height="13.4" fill="#C26727"/>
+<text x="468.5" y="768.5" fill="#C26727" font-size="12" font-weight="bold" text-anchor="start">$51.4k</text>
+<text x="26.0" y="789.5" fill="#172b3a" font-size="13" font-weight="normal" text-anchor="start">Q3 income before taxes</text>
+<rect x="378.7" y="778.8" width="128.1" height="13.4" fill="#137C80"/>
+<text x="512.8" y="789.5" fill="#137C80" font-size="12" font-weight="bold" text-anchor="start">$78.6k</text>
+<text x="26.0" y="810.5" fill="#172b3a" font-size="13" font-weight="normal" text-anchor="start">Q3 expenditure</text>
+<rect x="378.7" y="799.8" width="112.5" height="13.4" fill="#C26727"/>
+<text x="497.2" y="810.5" fill="#C26727" font-size="12" font-weight="bold" text-anchor="start">$69.0k</text>
+<text x="26.0" y="831.5" fill="#172b3a" font-size="13" font-weight="normal" text-anchor="start">Q4 income before taxes</text>
+<rect x="378.7" y="820.8" width="206.0" height="13.4" fill="#137C80"/>
+<text x="590.7" y="831.5" fill="#137C80" font-size="12" font-weight="bold" text-anchor="start">$126.3k</text>
+<text x="26.0" y="852.5" fill="#172b3a" font-size="13" font-weight="normal" text-anchor="start">Q4 expenditure</text>
+<rect x="378.7" y="841.8" width="150.4" height="13.4" fill="#C26727"/>
+<text x="535.1" y="852.5" fill="#C26727" font-size="12" font-weight="bold" text-anchor="start">$92.2k</text>
+<text x="26.0" y="873.5" fill="#172b3a" font-size="13" font-weight="normal" text-anchor="start">Q5 income before taxes</text>
+<rect x="378.7" y="862.8" width="466.7" height="13.4" fill="#137C80"/>
+<text x="851.3" y="873.5" fill="#137C80" font-size="12" font-weight="bold" text-anchor="start">$286.2k</text>
+<text x="26.0" y="894.5" fill="#172b3a" font-size="13" font-weight="normal" text-anchor="start">Q5 expenditure</text>
+<rect x="378.7" y="883.8" width="260.1" height="13.4" fill="#C26727"/>
+<text x="644.8" y="894.5" fill="#C26727" font-size="12" font-weight="bold" text-anchor="start">$159.5k</text>
+<line x1="26.0" x2="974.0" y1="963.0" y2="963.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="26.0" y="981.0" fill="#526674" font-size="12" font-weight="normal" text-anchor="start">Source: BLS CE Table A releases Sep 8, 2022 and Dec 19, 2025; Table 1 and Table 3, Oct 29, 2026 (USDL-26-1619).</text>
+<text x="26.0" y="1000.0" fill="#526674" font-size="12" font-weight="normal" text-anchor="start">Mean estimates, not medians or matched households. 2025 geographic sample changed; Oct/Nov not collected;</text>
+<text x="26.0" y="1019.0" fill="#526674" font-size="12" font-weight="normal" text-anchor="start">BLS adjusted weights. Housing includes rent and owned dwelling expenses; not house prices or rent for renter only.</text>
+<text x="26.0" y="1038.0" fill="#526674" font-size="12" font-weight="normal" text-anchor="start">Pretax income differs from spendable income. Expenditures need not equal reported income; differences are not saving.</text>
+<text x="26.0" y="1057.0" fill="#526674" font-size="12" font-weight="normal" text-anchor="start">Quintiles are sorted by reported pretax income within each quarter; composition and financing vary by quintile.</text>
+</g></svg>
