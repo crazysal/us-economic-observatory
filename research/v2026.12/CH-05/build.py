@@ -339,7 +339,7 @@ def build(out):
     claim("cre_prices",f"Fed FSR selected CRE real transaction price index {at('cre_real_price',SEP):.2f} in September 2026 vs {at('cre_real_price','2022-09-01'):.2f} in Sep 2022; cap rate {at('cre_cap_rate','2026-08-01'):.2f}% Aug 2026 vs {at('cre_cap_rate','2022-08-01'):.2f}% Aug 2022.",
         [("cre_real_price",p) for p in (SEP,"2022-09-01")]+[("cre_cap_rate",p) for p in ("2026-08-01","2022-08-01")],None,"MSCI via Fed FSR, rounded selected anchors; Aug 2026 cap rate estimated. Aggregate masks property types.")
     claim("utilities",f"Electricity CPI {pct(at('CUSR0000SEHF01',NOV),at('CUSR0000SEHF01',base)):+.1f}% and piped gas CPI {pct(at('CUSR0000SEHF02',NOV),at('CUSR0000SEHF02',base)):+.1f}% vs Nov 2019.",
-        [(s,p) for s in ("CUSR0000SEHF01","CUSR0000SEHF02") for p in (NOV,base)],"matched-month change","Unit prices, not utility bills or physical consumption; CH-07 addresses energy supply.")
+        [(s,p) for s in ("CUSR0000SEHF01","CUSR0000SEHF02") for p in (NOV,base)],"matched-month change","Unit prices, not utility bills or physical consumption; CH-08 addresses energy supply.")
     write(bundle/"claims.csv",SCHEMAS["claims.csv"],claims);write(bundle/"transforms.csv",SCHEMAS["transforms.csv"],transforms)
     b=validate_bundle(bundle);snapshot=freeze(bundle,out/"snapshots");verify(snapshot)
     draw_charts(out,panel,monthly,quarterly,affordability)

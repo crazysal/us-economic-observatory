@@ -13,14 +13,14 @@ Source cross-checks
 - No independent ALFRED point-in-time historical snapshots or raw publisher file hashes available; no invented hashes.
 
 Execution
-python research/v2026.12/CH-05/build.py --out /tmp/ch05_ship
+python research/v2026.12/CH-05/build.py --out /tmp/ch05_crossref
 69 series; 6,887 observation/status rows; 15 claims; 10 transforms.
 Validated, frozen, and verified snapshot.
-python research/v2026.12/CH-05/build.py --out /tmp/ch05_replay
-diff -qr /tmp/ch05_ship /tmp/ch05_replay
+python research/v2026.12/CH-05/build.py --out /tmp/ch05_crossref_replay
+diff -qr /tmp/ch05_crossref /tmp/ch05_crossref_replay
 PASS: byte-identical bundles, manifests, derived tables and 13 SVGs.
 python -m unittest discover -s tests -v
 PASS: 15 existing shared-contract tests. No arithmetic-only chapter tests added.
-python tools/vintage.py verify /tmp/ch05_ship/snapshots/staged/v2026.12/CH-05
+python tools/vintage.py verify /tmp/ch05_crossref/snapshots/staged/v2026.12/CH-05
 VERIFIED v2026.12/CH-05.
 All 13 SVGs rendered in Inkscape and reviewed, including source footers, dates, units, legends and latest values. Text bounds checked.
