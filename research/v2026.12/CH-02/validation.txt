@@ -1,0 +1,18 @@
+v2026.12/CH-02 — author validation, 2026-12-26
+python -m unittest discover -s tests -v: 15 existing behavioral tests passed.
+python research/v2026.12/CH-02/build.py --out build/ch02/review5:
+76 series, 257 observations, 12 claims, 8 claim transforms; bundle validated,
+frozen and verified. Repeat review6: identical bundle files, manifest,
+rolling trajectory and six SVG figures (diff/cmp).
+python tools/vintage.py verify build/ch02/review6/snapshots/staged/v2026.12/CH-02:
+VERIFIED v2026.12/CH-02.
+Rendered every SVG via PyMuPDF, reviewed chart layouts and labels; no cropping.
+Publisher source spot-checks: Census 2026 change and component counts; CDC
+final 2025 births/deaths and historical Table 1; Open Doors total/new/OPT counts
+and sample status, 2025–26 changes; USCIS eligible registration table and
+unique beneficiary approximations; State Department FY2024 class codes;
+DOL Q4 FY2023/25/26 receipts/determinations and FLAG processing-time window.
+No new arithmetic-only tests. Primary tables inaccessible for some periods
+as noted in README, including exact master's/doctoral counts (secondary
+triangulation only). Frozen selected reported facts, not original file bytes.
+The author checks do not substitute for independent data review or approval.

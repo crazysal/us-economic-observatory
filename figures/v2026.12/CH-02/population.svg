@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="850" viewBox="0 0 1000 850">
+<rect width="1000" height="850" fill="white"/>
+<g font-family="Arial, sans-serif">
+<text x="32.00" y="36.00" font-size="25" fill="#172b3a" font-weight="700" text-anchor="start">U.S. population growth slowed to 0.15% in 2026</text>
+<text x="32.00" y="61.00" font-size="14" fill="#415b6a" font-weight="400" text-anchor="start">National resident population • 342.3 million on July 1, 2026 • +507,881 over the preceding year</text>
+<text x="32.00" y="89.00" font-size="17" fill="#172b3a" font-weight="700" text-anchor="start">What changed population?</text>
+<text x="32.00" y="108.00" font-size="12" fill="#415b6a" font-weight="400" text-anchor="start">Millions of people, July 1 prior year–June 30 indicated year</text>
+<line x1="84.00" y1="355.00" x2="943.00" y2="355.00" stroke="#dce4e8" stroke-width="1"/>
+<text x="75.00" y="359.00" font-size="12" fill="#415b6a" font-weight="400" text-anchor="end">-0.5</text>
+<line x1="84.00" y1="321.14" x2="943.00" y2="321.14" stroke="#82919a" stroke-width="1.3"/>
+<text x="75.00" y="325.14" font-size="12" fill="#415b6a" font-weight="400" text-anchor="end">0</text>
+<line x1="84.00" y1="287.29" x2="943.00" y2="287.29" stroke="#dce4e8" stroke-width="1"/>
+<text x="75.00" y="291.29" font-size="12" fill="#415b6a" font-weight="400" text-anchor="end">0.5</text>
+<line x1="84.00" y1="253.43" x2="943.00" y2="253.43" stroke="#dce4e8" stroke-width="1"/>
+<text x="75.00" y="257.43" font-size="12" fill="#415b6a" font-weight="400" text-anchor="end">1</text>
+<line x1="84.00" y1="219.57" x2="943.00" y2="219.57" stroke="#dce4e8" stroke-width="1"/>
+<text x="75.00" y="223.57" font-size="12" fill="#415b6a" font-weight="400" text-anchor="end">1.5</text>
+<line x1="84.00" y1="185.71" x2="943.00" y2="185.71" stroke="#dce4e8" stroke-width="1"/>
+<text x="75.00" y="189.71" font-size="12" fill="#415b6a" font-weight="400" text-anchor="end">2</text>
+<line x1="84.00" y1="151.86" x2="943.00" y2="151.86" stroke="#dce4e8" stroke-width="1"/>
+<text x="75.00" y="155.86" font-size="12" fill="#415b6a" font-weight="400" text-anchor="end">2.5</text>
+<line x1="84.00" y1="118.00" x2="943.00" y2="118.00" stroke="#dce4e8" stroke-width="1"/>
+<text x="75.00" y="122.00" font-size="12" fill="#415b6a" font-weight="400" text-anchor="end">3</text>
+<text x="155.58" y="375.00" font-size="12" fill="#172b3a" font-weight="400" text-anchor="middle">2021</text>
+<text x="298.75" y="375.00" font-size="12" fill="#172b3a" font-weight="400" text-anchor="middle">2022</text>
+<text x="441.92" y="375.00" font-size="12" fill="#172b3a" font-weight="400" text-anchor="middle">2023</text>
+<text x="585.08" y="375.00" font-size="12" fill="#172b3a" font-weight="400" text-anchor="middle">2024</text>
+<text x="728.25" y="375.00" font-size="12" fill="#172b3a" font-weight="400" text-anchor="middle">2025</text>
+<text x="871.42" y="375.00" font-size="12" fill="#172b3a" font-weight="400" text-anchor="middle">2026</text>
+<rect x="124.58" y="310.99" width="30.00" height="10.16" fill="#ba6027"/>
+<text x="139.58" y="304.99" font-size="11" fill="#ba6027" font-weight="700" text-anchor="middle">0.15</text>
+<rect x="267.75" y="306.25" width="30.00" height="14.90" fill="#ba6027"/>
+<text x="282.75" y="300.25" font-size="11" fill="#ba6027" font-weight="700" text-anchor="middle">0.22</text>
+<rect x="410.92" y="287.96" width="30.00" height="33.18" fill="#ba6027"/>
+<text x="425.92" y="281.96" font-size="11" fill="#ba6027" font-weight="700" text-anchor="middle">0.49</text>
+<rect x="554.08" y="286.61" width="30.00" height="34.53" fill="#ba6027"/>
+<text x="569.08" y="280.61" font-size="11" fill="#ba6027" font-weight="700" text-anchor="middle">0.51</text>
+<rect x="697.25" y="285.25" width="30.00" height="35.89" fill="#ba6027"/>
+<text x="712.25" y="279.25" font-size="11" fill="#ba6027" font-weight="700" text-anchor="middle">0.53</text>
+<rect x="840.42" y="284.58" width="30.00" height="36.57" fill="#ba6027"/>
+<text x="855.42" y="278.58" font-size="11" fill="#ba6027" font-weight="700" text-anchor="middle">0.54</text>
+<rect x="156.58" y="295.41" width="30.00" height="25.73" fill="#007c83"/>
+<text x="171.58" y="289.41" font-size="11" fill="#007c83" font-weight="700" text-anchor="middle">0.38</text>
+<rect x="299.75" y="208.06" width="30.00" height="113.08" fill="#007c83"/>
+<text x="314.75" y="202.06" font-size="11" fill="#007c83" font-weight="700" text-anchor="middle">1.67</text>
+<rect x="442.92" y="168.11" width="30.00" height="153.03" fill="#007c83"/>
+<text x="457.92" y="162.11" font-size="11" fill="#007c83" font-weight="700" text-anchor="middle">2.26</text>
+<rect x="586.08" y="136.28" width="30.00" height="184.86" fill="#007c83"/>
+<text x="601.08" y="130.28" font-size="11" fill="#007c83" font-weight="700" text-anchor="middle">2.73</text>
+<rect x="729.25" y="235.82" width="30.00" height="85.32" fill="#007c83"/>
+<text x="744.25" y="229.82" font-size="11" fill="#007c83" font-weight="700" text-anchor="middle">1.26</text>
+<rect x="872.42" y="321.14" width="30.00" height="2.03" fill="#007c83"/>
+<text x="887.42" y="339.17" font-size="11" fill="#007c83" font-weight="700" text-anchor="middle">-0.03</text>
+<rect x="236.00" y="381.00" width="15.00" height="11.00" fill="#ba6027"/>
+<text x="258.00" y="392.00" font-size="13" fill="#172b3a" font-weight="400" text-anchor="start">Births minus deaths</text>
+<rect x="396.80" y="381.00" width="15.00" height="11.00" fill="#007c83"/>
+<text x="418.80" y="392.00" font-size="13" fill="#172b3a" font-weight="400" text-anchor="start">Net international migration</text>
+<text x="32.00" y="420.00" font-size="14" fill="#172b3a" font-weight="700" text-anchor="start">Exact latest counts: +536,225 natural increase, −28,344 net international migration.</text>
+<text x="32.00" y="442.00" font-size="12" fill="#415b6a" font-weight="400" text-anchor="start">Migration includes both U.S.-born and foreign-born people. Earlier values shown as published, rounded to 0.01M.</text>
+<text x="32.00" y="480.00" font-size="17" fill="#172b3a" font-weight="700" text-anchor="start">Age structure: older population is growing fastest</text>
+<text x="32.00" y="501.00" font-size="12" fill="#415b6a" font-weight="400" text-anchor="start">Change in resident population by age group, April 1 2020 to July 1 2025 (Vintage 2025)</text>
+<text x="32.00" y="546.00" font-size="14" fill="#172b3a" font-weight="700" text-anchor="start">Under 18</text>
+<text x="116.00" y="546.00" font-size="13" fill="#415b6a" font-weight="400" text-anchor="start">73.8 → 72.0M</text>
+<rect x="271.38" y="529.00" width="75.62" height="22.00" fill="#ba6027"/>
+<text x="263.38" y="545.00" font-size="13" fill="#ba6027" font-weight="700" text-anchor="end">-2.4%</text>
+<text x="32.00" y="588.00" font-size="14" fill="#172b3a" font-weight="700" text-anchor="start">18–24</text>
+<text x="116.00" y="588.00" font-size="13" fill="#415b6a" font-weight="400" text-anchor="start">31.3 → 31.9M</text>
+<rect x="347.00" y="571.00" width="65.91" height="22.00" fill="#007c83"/>
+<text x="420.91" y="587.00" font-size="13" fill="#007c83" font-weight="700" text-anchor="start">+2.1%</text>
+<text x="32.00" y="630.00" font-size="14" fill="#172b3a" font-weight="700" text-anchor="start">25–44</text>
+<text x="116.00" y="630.00" font-size="13" fill="#415b6a" font-weight="400" text-anchor="start">86.8 → 91.9M</text>
+<rect x="347.00" y="613.00" width="182.02" height="22.00" fill="#007c83"/>
+<text x="537.02" y="629.00" font-size="13" fill="#007c83" font-weight="700" text-anchor="start">+5.9%</text>
+<text x="32.00" y="672.00" font-size="14" fill="#172b3a" font-weight="700" text-anchor="start">45–64</text>
+<text x="116.00" y="672.00" font-size="13" fill="#415b6a" font-weight="400" text-anchor="start">84.0 → 81.3M</text>
+<rect x="248.10" y="655.00" width="98.90" height="22.00" fill="#ba6027"/>
+<text x="240.10" y="671.00" font-size="13" fill="#ba6027" font-weight="700" text-anchor="end">-3.2%</text>
+<text x="32.00" y="714.00" font-size="14" fill="#172b3a" font-weight="700" text-anchor="start">65+</text>
+<text x="116.00" y="714.00" font-size="13" fill="#415b6a" font-weight="400" text-anchor="start">55.6 → 64.6M</text>
+<rect x="347.00" y="697.00" width="500.93" height="22.00" fill="#007c83"/>
+<text x="855.93" y="713.00" font-size="13" fill="#007c83" font-weight="700" text-anchor="start">+16.2%</text>
+<line x1="347.00" y1="526.00" x2="347.00" y2="720.00" stroke="#82919a" stroke-width="1.1"/>
+<line x1="32.00" y1="749.00" x2="968.00" y2="749.00" stroke="#dce4e8" stroke-width="1"/>
+<text x="32.00" y="766.00" font-size="12" fill="#415b6a" font-weight="400" text-anchor="start">Sources: U.S. Census Bureau, Vintage 2026 population estimates (Dec 17, 2026); Vintage 2025 age table (Jun 25, 2026).</text>
+<text x="32.00" y="784.00" font-size="12" fill="#415b6a" font-weight="400" text-anchor="start">Age comparison uses a single earlier vintage; do not combine its totals with Vintage 2026. No forecasts shown.</text>
+<text x="32.00" y="802.00" font-size="12" fill="#415b6a" font-weight="400" text-anchor="start">US Economic Observatory • v2026.12 • data cutoff Dec 26, 2026</text>
+</g></svg>

@@ -1,0 +1,1617 @@
+{
+  "retrieved_at": "2026-12-26T20:19:00+00:00",
+  "sources": {
+    "census26": {
+      "publisher": "Census",
+      "title": "Vintage 2026 population estimates, release and state tables",
+      "url": "https://www.census.gov/newsroom/press-releases/2026/net-international-migration-historic-low.html",
+      "date": "2026-12-17",
+      "vintage": "Vintage 2026",
+      "notes": "",
+      "status": "observed",
+      "available_at": null
+    },
+    "components26": {
+      "publisher": "Census",
+      "title": "Annual components of population change, 2020–2026",
+      "url": "https://cdn.www.census.gov/content/dam/Census/library/visualizations/2026/demo/natural-increase-sustains-growth.pdf",
+      "date": "2026-12-17",
+      "vintage": "Vintage 2026",
+      "notes": "Chart values as printed, rounded to 0.01 million; release provides exact latest counts.",
+      "status": "observed",
+      "available_at": null
+    },
+    "age25": {
+      "publisher": "Census",
+      "title": "Vintage 2025 estimates by age, Table 1",
+      "url": "https://www.census.gov/newsroom/press-releases/2026/vintage-2025-pop-estimates.html",
+      "date": "2026-06-25",
+      "vintage": "Vintage 2025",
+      "notes": "Age tables from distinct vintage; do not splice with Vintage 2026 totals.",
+      "status": "observed",
+      "available_at": null
+    },
+    "birth23": {
+      "publisher": "CDC/NCHS",
+      "title": "Births in the United States, 2023, Data Brief 507",
+      "url": "https://www.cdc.gov/nchs/products/databriefs/db507.htm",
+      "date": "2024-08-31",
+      "vintage": "Final 2023",
+      "notes": "Month of issue August 2024; conservative month-end bound.",
+      "status": "observed",
+      "available_at": null
+    },
+    "birth25": {
+      "publisher": "CDC/NCHS",
+      "title": "Births in the United States, 2025, Data Brief 571",
+      "url": "https://www.cdc.gov/nchs/products/databriefs/db571.htm",
+      "date": "2026-10-21",
+      "vintage": "Final 2025",
+      "notes": "",
+      "status": "observed",
+      "available_at": null
+    },
+    "death23": {
+      "publisher": "CDC/NCHS",
+      "title": "Deaths: Final Data for 2023, NVSR 75(8)",
+      "url": "https://www.cdc.gov/nchs/data/nvsr/nvsr75/nvsr75-08.pdf",
+      "date": "2026-11-12",
+      "vintage": "Final 2023",
+      "notes": "",
+      "status": "observed",
+      "available_at": null
+    },
+    "death25": {
+      "publisher": "CDC/NCHS",
+      "title": "Mortality in the United States, 2025, Data Brief 581",
+      "url": "https://www.cdc.gov/nchs/products/databriefs/db581.htm",
+      "date": "2026-12-26",
+      "vintage": "Final 2025",
+      "notes": "Publication day not verified; as-of retrieval bound, not publisher release date.",
+      "status": "observed",
+      "available_at": "2026-12-26T20:19:00+00:00"
+    },
+    "od26": {
+      "publisher": "IIE",
+      "title": "Open Doors 2026 Fast Facts",
+      "url": "https://opendoorsdata.org/wp-content/uploads/2026/11/OD26_Fast-Facts.pdf",
+      "date": "2026-11-16",
+      "vintage": "Open Doors 2026",
+      "notes": "Selected reported statistical facts only; no copies of publisher files. 2020/21–2022/23 include online from abroad.",
+      "status": "observed",
+      "available_at": null
+    },
+    "odhist": {
+      "publisher": "IIE",
+      "title": "Open Doors historical Fast Facts compilation, 2010–2025",
+      "url": "https://opendoorsdata.org/wp-content/uploads/2026/11/Fast-Facts_2010-2025.pdf",
+      "date": "2026-12-26",
+      "vintage": "Historical editions compiled 2026",
+      "notes": "2019–2021 historical editions, retrieved December 26; compilation day not established. Selected facts only.",
+      "status": "observed",
+      "available_at": "2026-12-26T20:19:00+00:00"
+    },
+    "odpress": {
+      "publisher": "IIE",
+      "title": "Open Doors 2026 national release",
+      "url": "https://opendoorsdata.org/wp-content/uploads/2026/11/Open-Doors-Data-Press-Release_2026.pdf",
+      "date": "2026-11-16",
+      "vintage": "Open Doors 2026",
+      "notes": "Rounded percentage changes for master's and doctoral levels; not exact counts.",
+      "status": "observed",
+      "available_at": null
+    },
+    "fall26": {
+      "publisher": "IIE",
+      "title": "Fall 2026 Snapshot, key findings",
+      "url": "https://opendoorsdata.org/wp-content/uploads/2026/11/IIE_Fall-Snapshot_2026_Key-Findings_2026.pdf",
+      "date": "2026-11-16",
+      "vintage": "Fall 2026 survey",
+      "notes": "809 responding institutions; preliminary survey changes, not national AY totals. Publication-date point label.",
+      "status": "preliminary",
+      "available_at": null
+    },
+    "nces24": {
+      "publisher": "NCES",
+      "title": "IPEDS Table 5, 2023–24 awards by award level and race/ethnicity",
+      "url": "https://nces.ed.gov/ipeds/search/viewtable?tableId=36519",
+      "date": "2026-12-26",
+      "vintage": "Fall 2024 provisional",
+      "notes": "Exact publication date unverified; as-of retrieval bound.",
+      "status": "preliminary",
+      "available_at": "2026-12-26T20:19:00+00:00"
+    },
+    "nces25": {
+      "publisher": "NCES",
+      "title": "IPEDS Table 5, 2024–25 awards by award level and race/ethnicity",
+      "url": "https://nces.ed.gov/ipeds/search/viewtable?tableId=36696",
+      "date": "2026-12-26",
+      "vintage": "Fall 2025 provisional",
+      "notes": "Exact publication date unverified; as-of retrieval bound.",
+      "status": "preliminary",
+      "available_at": "2026-12-26T20:19:00+00:00"
+    },
+    "visa24": {
+      "publisher": "State Department",
+      "title": "FY2024 visa annual report, Table XV(B)",
+      "url": "https://travel.state.gov/content/dam/visas/Statistics/AnnualReports/FY2024AnnualReport/Table%20XVB.pdf",
+      "date": "2026-12-26",
+      "vintage": "FY2024 report",
+      "notes": "Exact publication date unverified; as-of retrieval bound. FY2025–26 annual table inaccessible.",
+      "status": "observed",
+      "available_at": "2026-12-26T20:19:00+00:00"
+    },
+    "hcap": {
+      "publisher": "USCIS",
+      "title": "H-1B electronic registration process, FY2021–26 cap table",
+      "url": "https://www.uscis.gov/working-in-the-united-states/temporary-workers/h-1b-specialty-occupations-and-fashion-models/h-1b-electronic-registration-process",
+      "date": "2026-12-26",
+      "vintage": "FY2026 registration analysis, as retrieved",
+      "notes": "Table retrieved via indexed publisher excerpt; exact update date not verified. FY2025 beneficiary-centric selection break.",
+      "status": "observed",
+      "available_at": "2026-12-26T20:19:00+00:00"
+    },
+    "perm2023": {
+      "publisher": "DOL/OFLC",
+      "title": "Permanent Employment Program FY2023 Q4 selected statistics",
+      "url": "https://www.dol.gov/sites/dolgov/files/ETA/oflc/pdfs/PERM_Selected_Statistics_FY2023_Q4.pdf",
+      "date": "2023-11-15",
+      "vintage": "FY2023 Q4",
+      "notes": "DOL OFLC release announcement; FY Q4 statistics, as of September 30. Counts filed/certified/denied/withdrawn during FY.",
+      "status": "observed",
+      "available_at": null,
+      "availability_url": "https://www.dol.gov/agencies/eta/foreign-labor/news"
+    },
+    "perm2025": {
+      "publisher": "DOL/OFLC",
+      "title": "Permanent Employment Program FY2025 Q4 selected statistics",
+      "url": "https://www.dol.gov/sites/dolgov/files/ETA/oflc/pdfs/PERM_Selected_Statistics_FY2025_Q4.pdf",
+      "date": "2026-12-26",
+      "vintage": "FY2025 Q4",
+      "notes": "Exact publication day unverified; as-of retrieval bound. Counts filed/certified/denied/withdrawn during FY, ending pending as of Sep 30.",
+      "status": "observed",
+      "available_at": "2026-12-26T20:19:00+00:00"
+    },
+    "perm2026": {
+      "publisher": "DOL/OFLC",
+      "title": "Permanent Employment Program FY2026 Q4 selected statistics",
+      "url": "https://www.dol.gov/sites/dolgov/files/ETA/oflc/pdfs/FY26Q4/PERM_Selected_Statistics_FY2026_Q4.pdf",
+      "date": "2026-11-16",
+      "vintage": "FY2026 Q4",
+      "notes": "DOL OFLC release announcement; FY Q4 statistics, as of September 30. Counts filed/certified/denied/withdrawn during FY.",
+      "status": "observed",
+      "available_at": null,
+      "availability_url": "https://www.dol.gov/agencies/eta/foreign-labor/news"
+    },
+    "flag26": {
+      "publisher": "DOL/OFLC",
+      "title": "FLAG PERM average processing time, as of Nov 30 2026",
+      "url": "https://flag.dol.gov/processingtimes",
+      "date": "2026-12-26",
+      "vintage": "2026-11-30 snapshot",
+      "notes": "As-of date displayed; exact publication date unknown; observed on retrieval date.",
+      "status": "observed",
+      "available_at": "2026-12-26T20:19:00+00:00"
+    },
+    "ice24": {
+      "publisher": "ICE",
+      "title": "SEVIS by the Numbers 2024, practical training",
+      "url": "https://www.ice.gov/doclib/sevis/btn/25_0605_2024-sevis-btn.pdf",
+      "date": "2026-12-26",
+      "vintage": "Calendar 2024",
+      "notes": "As-of retrieval; publication day not verified. Different reporting universe than IIE.",
+      "status": "observed",
+      "available_at": "2026-12-26T20:19:00+00:00"
+    },
+    "vital23": {
+      "publisher": "CDC/NCHS",
+      "title": "Trends in Births and Deaths: United States, 2010–2023, NVSR 74(11), Table 1",
+      "url": "https://www.cdc.gov/nchs/data/nvsr/nvsr74/nvsr74-11.pdf",
+      "date": "2025-08-27",
+      "vintage": "Final 2010–2023",
+      "notes": "National counts; not July–June Census component estimates.",
+      "status": "observed",
+      "available_at": null
+    },
+    "birth21": {
+      "publisher": "CDC/NCHS",
+      "title": "Births in the United States, 2021, Data Brief 442",
+      "url": "https://www.cdc.gov/nchs/data/databriefs/db442-tables.pdf",
+      "date": "2022-08-31",
+      "vintage": "Final 2021",
+      "notes": "August 2022 month-end bound; 2020 fertility revised.",
+      "status": "observed",
+      "available_at": null
+    },
+    "od_pie": {
+      "publisher": "The PIE News",
+      "title": "11 charts that explain the latest US international student data",
+      "url": "https://thepienews.com/11-charts-that-explain-the-latest-us-international-student-data/",
+      "date": "2026-12-26",
+      "vintage": "Open Doors 2026 as reported by The PIE News",
+      "notes": "Secondary reported IIE counts and changes, corroborated by Higher Ed Dive; primary release confirms rounded changes, exact primary academic-level download inaccessible. Publication day not verified, as-of retrieval bound.",
+      "status": "observed",
+      "available_at": "2026-12-26T20:19:00+00:00",
+      "availability_url": "https://www.highereddive.com/news/international-student-enrollment-fell-27-in-2025-26/874661/"
+    },
+    "nces23": {
+      "publisher": "NCES",
+      "title": "NCES Fast Facts, educational attainment: 2022–23 degrees awarded",
+      "url": "https://nces.ed.gov/fastfacts/display.asp?id=372",
+      "date": "2026-12-26",
+      "vintage": "AY2022/23 published rounded totals",
+      "notes": "Exact publication day unverified; as-of retrieval bound. Rounded totals across U.S. postsecondary institutions, not same as unique people or nonresident degree counts.",
+      "status": "observed",
+      "available_at": "2026-12-26T20:19:00+00:00"
+    }
+  },
+  "metrics": {
+    "natural_change_m": {
+      "name": "Natural increase (births minus deaths)",
+      "selector": "Annual components chart: Natural increase (births minus deaths)",
+      "unit": "million persons",
+      "kind": "flow",
+      "frequency": "census_year",
+      "notes": "July 1 prior year–June 30; rounded publisher values; both foreign- and U.S.-born included in migration.",
+      "geography": "US",
+      "scale": 1,
+      "values": {
+        "components26": {
+          "2021": 0.15,
+          "2022": 0.22,
+          "2023": 0.49,
+          "2024": 0.51,
+          "2025": 0.53,
+          "2026": 0.54
+        }
+      }
+    },
+    "net_migration_m": {
+      "name": "Net international migration",
+      "selector": "Annual components chart: Net international migration",
+      "unit": "million persons",
+      "kind": "flow",
+      "frequency": "census_year",
+      "notes": "July 1 prior year–June 30; rounded publisher values; both foreign- and U.S.-born included in migration.",
+      "geography": "US",
+      "scale": 1,
+      "values": {
+        "components26": {
+          "2021": 0.38,
+          "2022": 1.67,
+          "2023": 2.26,
+          "2024": 2.73,
+          "2025": 1.26,
+          "2026": -0.03
+        }
+      }
+    },
+    "natural_change": {
+      "name": "Natural increase",
+      "selector": "National release: Natural increase",
+      "unit": "persons",
+      "kind": "flow",
+      "frequency": "census_year",
+      "notes": "Exact published counts or reported rounded percentages; years ending June 30.",
+      "geography": "US",
+      "scale": 1,
+      "values": {
+        "census26": {
+          "2021": 146036,
+          "2025": 526493,
+          "2026": 536225
+        }
+      }
+    },
+    "net_migration": {
+      "name": "Net international migration",
+      "selector": "National release: Net international migration",
+      "unit": "persons",
+      "kind": "flow",
+      "frequency": "census_year",
+      "notes": "Exact published counts or reported rounded percentages; years ending June 30.",
+      "geography": "US",
+      "scale": 1,
+      "values": {
+        "census26": {
+          "2026": -28344
+        }
+      }
+    },
+    "population_change": {
+      "name": "Annual resident population change",
+      "selector": "National release: Annual resident population change",
+      "unit": "persons",
+      "kind": "flow",
+      "frequency": "census_year",
+      "notes": "Exact published counts or reported rounded percentages; years ending June 30.",
+      "geography": "US",
+      "scale": 1,
+      "values": {
+        "census26": {
+          "2026": 507881
+        }
+      }
+    },
+    "population_growth": {
+      "name": "Annual resident population growth",
+      "selector": "National release: Annual resident population growth",
+      "unit": "percent",
+      "kind": "rate",
+      "frequency": "census_year",
+      "notes": "Exact published counts or reported rounded percentages; years ending June 30.",
+      "geography": "US",
+      "scale": 1,
+      "values": {
+        "census26": {
+          "2024": 1.0,
+          "2025": 0.52,
+          "2026": 0.15
+        }
+      }
+    },
+    "population_resident": {
+      "name": "U.S. resident population",
+      "selector": "National release: resident population",
+      "unit": "million persons",
+      "kind": "stock",
+      "frequency": "point",
+      "notes": "July 1; latest total rounded to 0.1 million.",
+      "geography": "US",
+      "scale": 1,
+      "values": {
+        "census26": {
+          "2026-07-01": 342.3
+        }
+      }
+    },
+    "population_ca": {
+      "name": "Resident population, CA",
+      "selector": "State table: CA resident population",
+      "unit": "persons",
+      "kind": "stock",
+      "frequency": "point",
+      "notes": "April 1 2020 estimates base; July 1 2025 and 2026 estimates. Selected states.",
+      "geography": "US-CA",
+      "scale": 1,
+      "values": {
+        "census26": {
+          "2020-04-01": 39555659,
+          "2025-07-01": 39319010,
+          "2026-07-01": 39190157
+        }
+      }
+    },
+    "population_tx": {
+      "name": "Resident population, TX",
+      "selector": "State table: TX resident population",
+      "unit": "persons",
+      "kind": "stock",
+      "frequency": "point",
+      "notes": "April 1 2020 estimates base; July 1 2025 and 2026 estimates. Selected states.",
+      "geography": "US-TX",
+      "scale": 1,
+      "values": {
+        "census26": {
+          "2020-04-01": 29149489,
+          "2025-07-01": 31742988,
+          "2026-07-01": 31931417
+        }
+      }
+    },
+    "population_fl": {
+      "name": "Resident population, FL",
+      "selector": "State table: FL resident population",
+      "unit": "persons",
+      "kind": "stock",
+      "frequency": "point",
+      "notes": "April 1 2020 estimates base; July 1 2025 and 2026 estimates. Selected states.",
+      "geography": "US-FL",
+      "scale": 1,
+      "values": {
+        "census26": {
+          "2020-04-01": 21538214,
+          "2025-07-01": 23585268,
+          "2026-07-01": 23663798
+        }
+      }
+    },
+    "population_ny": {
+      "name": "Resident population, NY",
+      "selector": "State table: NY resident population",
+      "unit": "persons",
+      "kind": "stock",
+      "frequency": "point",
+      "notes": "April 1 2020 estimates base; July 1 2025 and 2026 estimates. Selected states.",
+      "geography": "US-NY",
+      "scale": 1,
+      "values": {
+        "census26": {
+          "2020-04-01": 20203765,
+          "2025-07-01": 19947809,
+          "2026-07-01": 19900119
+        }
+      }
+    },
+    "population_wa": {
+      "name": "Resident population, WA",
+      "selector": "State table: WA resident population",
+      "unit": "persons",
+      "kind": "stock",
+      "frequency": "point",
+      "notes": "April 1 2020 estimates base; July 1 2025 and 2026 estimates. Selected states.",
+      "geography": "US-WA",
+      "scale": 1,
+      "values": {
+        "census26": {
+          "2020-04-01": 7707554,
+          "2025-07-01": 7994696,
+          "2026-07-01": 8023225
+        }
+      }
+    },
+    "population_az": {
+      "name": "Resident population, AZ",
+      "selector": "State table: AZ resident population",
+      "unit": "persons",
+      "kind": "stock",
+      "frequency": "point",
+      "notes": "April 1 2020 estimates base; July 1 2025 and 2026 estimates. Selected states.",
+      "geography": "US-AZ",
+      "scale": 1,
+      "values": {
+        "census26": {
+          "2020-04-01": 7158114,
+          "2025-07-01": 7618194,
+          "2026-07-01": 7641705
+        }
+      }
+    },
+    "age_total": {
+      "name": "Resident population, all ages",
+      "selector": "Table 1: nation, all ages",
+      "unit": "persons",
+      "kind": "stock",
+      "frequency": "point",
+      "notes": "April 1 2020 estimates base and July 1 2025; age is not labor force participation.",
+      "geography": "US",
+      "scale": 1,
+      "values": {
+        "age25": {
+          "2020-04-01": 331516113,
+          "2025-07-01": 341784857
+        }
+      }
+    },
+    "age_u18": {
+      "name": "Resident population, under 18",
+      "selector": "Table 1: nation, under 18",
+      "unit": "persons",
+      "kind": "stock",
+      "frequency": "point",
+      "notes": "April 1 2020 estimates base and July 1 2025; age is not labor force participation.",
+      "geography": "US",
+      "scale": 1,
+      "values": {
+        "age25": {
+          "2020-04-01": 73822227,
+          "2025-07-01": 72021348
+        }
+      }
+    },
+    "age_18_24": {
+      "name": "Resident population, 18–24",
+      "selector": "Table 1: nation, 18–24",
+      "unit": "persons",
+      "kind": "stock",
+      "frequency": "point",
+      "notes": "April 1 2020 estimates base and July 1 2025; age is not labor force participation.",
+      "geography": "US",
+      "scale": 1,
+      "values": {
+        "age25": {
+          "2020-04-01": 31271950,
+          "2025-07-01": 31936859
+        }
+      }
+    },
+    "age_25_44": {
+      "name": "Resident population, 25–44",
+      "selector": "Table 1: nation, 25–44",
+      "unit": "persons",
+      "kind": "stock",
+      "frequency": "point",
+      "notes": "April 1 2020 estimates base and July 1 2025; age is not labor force participation.",
+      "geography": "US",
+      "scale": 1,
+      "values": {
+        "age25": {
+          "2020-04-01": 86789265,
+          "2025-07-01": 91885062
+        }
+      }
+    },
+    "age_45_64": {
+      "name": "Resident population, 45–64",
+      "selector": "Table 1: nation, 45–64",
+      "unit": "persons",
+      "kind": "stock",
+      "frequency": "point",
+      "notes": "April 1 2020 estimates base and July 1 2025; age is not labor force participation.",
+      "geography": "US",
+      "scale": 1,
+      "values": {
+        "age25": {
+          "2020-04-01": 84004580,
+          "2025-07-01": 81324500
+        }
+      }
+    },
+    "age_65plus": {
+      "name": "Resident population, 65+",
+      "selector": "Table 1: nation, 65+",
+      "unit": "persons",
+      "kind": "stock",
+      "frequency": "point",
+      "notes": "April 1 2020 estimates base and July 1 2025; age is not labor force participation.",
+      "geography": "US",
+      "scale": 1,
+      "values": {
+        "age25": {
+          "2020-04-01": 55628091,
+          "2025-07-01": 64617088
+        }
+      }
+    },
+    "births": {
+      "name": "Registered live births",
+      "selector": "NVSS natality: births",
+      "unit": "persons",
+      "kind": "flow",
+      "frequency": "annual",
+      "notes": "Calendar year; final national records, not July–June estimates.",
+      "geography": "US",
+      "scale": 1,
+      "values": {
+        "birth25": {
+          "2024": 3628934,
+          "2025": 3612012
+        },
+        "vital23": {
+          "2010": 3999386,
+          "2011": 3953590,
+          "2012": 3952841,
+          "2013": 3932181,
+          "2014": 3988076,
+          "2015": 3978497,
+          "2016": 3945875,
+          "2017": 3855500,
+          "2018": 3791712,
+          "2019": 3747540,
+          "2020": 3613647,
+          "2021": 3664292,
+          "2022": 3667758,
+          "2023": 3596017
+        }
+      }
+    },
+    "fertility": {
+      "name": "General fertility rate",
+      "selector": "NVSS natality: general fertility rate",
+      "unit": "births per 1,000 females ages 15–44",
+      "kind": "rate",
+      "frequency": "annual",
+      "notes": "Calendar year; general fertility rate, not lifetime births per woman.",
+      "geography": "US",
+      "scale": 1,
+      "values": {
+        "birth23": {
+          "2021": 56.3,
+          "2022": 56.0,
+          "2023": 54.5
+        },
+        "birth25": {
+          "2024": 53.8,
+          "2025": 53.2
+        },
+        "birth21": {
+          "2019": 58.3,
+          "2020": 55.7
+        }
+      }
+    },
+    "deaths": {
+      "name": "Registered resident deaths",
+      "selector": "NVSS mortality: total deaths",
+      "unit": "persons",
+      "kind": "flow",
+      "frequency": "annual",
+      "notes": "Calendar year final data; separate from Census July–June components.",
+      "geography": "US",
+      "scale": 1,
+      "values": {
+        "death25": {
+          "2024": 3072666,
+          "2025": 3096843
+        },
+        "vital23": {
+          "2010": 2468435,
+          "2011": 2515458,
+          "2012": 2543279,
+          "2013": 2596993,
+          "2014": 2626418,
+          "2015": 2712630,
+          "2016": 2744248,
+          "2017": 2813503,
+          "2018": 2839205,
+          "2019": 2854838,
+          "2020": 3383729,
+          "2021": 3464231,
+          "2022": 3279857,
+          "2023": 3090964
+        }
+      }
+    },
+    "life_expectancy": {
+      "name": "Life expectancy at birth",
+      "selector": "NVSS mortality: total life expectancy",
+      "unit": "years",
+      "kind": "rate",
+      "frequency": "annual",
+      "notes": "Period life expectancy; not cohort survival forecast.",
+      "geography": "US",
+      "scale": 1,
+      "values": {
+        "death23": {
+          "2023": 78.4
+        },
+        "death25": {
+          "2024": 79.0,
+          "2025": 79.3
+        }
+      }
+    },
+    "od_total": {
+      "name": "International students including OPT",
+      "selector": "Open Doors national: International students including OPT",
+      "unit": "persons",
+      "kind": "stock",
+      "frequency": "ay_label",
+      "notes": "Academic-year survey label (July–June convention; not precise survey collection dates); 2020/21–2022/23 include online from abroad. New enrollment is not border entry; OPT not measured employment.",
+      "geography": "US",
+      "scale": 1,
+      "values": {
+        "odhist": {
+          "2019": 1095299,
+          "2020": 1075496,
+          "2021": 914095
+        },
+        "od26": {
+          "2022": 948519,
+          "2023": 1057188,
+          "2024": 1126690,
+          "2025": 1177766,
+          "2026": 1146163
+        }
+      }
+    },
+    "od_new": {
+      "name": "New international enrollment",
+      "selector": "Open Doors national: New international enrollment",
+      "unit": "persons",
+      "kind": "flow",
+      "frequency": "ay_label",
+      "notes": "Academic-year survey label (July–June convention; not precise survey collection dates); 2020/21–2022/23 include online from abroad. New enrollment is not border entry; OPT not measured employment.",
+      "geography": "US",
+      "scale": 1,
+      "values": {
+        "odhist": {
+          "2019": 269383,
+          "2020": 267712,
+          "2021": 145528
+        },
+        "od26": {
+          "2022": 261961,
+          "2023": 298523,
+          "2024": 298705,
+          "2025": 277118,
+          "2026": 228123
+        }
+      }
+    },
+    "od_ug": {
+      "name": "Undergraduate international enrollment",
+      "selector": "Open Doors national: Undergraduate international enrollment",
+      "unit": "persons",
+      "kind": "stock",
+      "frequency": "ay_label",
+      "notes": "Academic-year survey label (July–June convention; not precise survey collection dates); 2020/21–2022/23 include online from abroad. New enrollment is not border entry; OPT not measured employment.",
+      "geography": "US",
+      "scale": 1,
+      "values": {
+        "odhist": {
+          "2019": 431930,
+          "2020": 419321,
+          "2021": 359787
+        },
+        "od26": {
+          "2022": 344532,
+          "2023": 347602,
+          "2024": 342875,
+          "2025": 357231,
+          "2026": 356165
+        }
+      }
+    },
+    "od_grad": {
+      "name": "Graduate international enrollment",
+      "selector": "Open Doors national: Graduate international enrollment",
+      "unit": "persons",
+      "kind": "stock",
+      "frequency": "ay_label",
+      "notes": "Academic-year survey label (July–June convention; not precise survey collection dates); 2020/21–2022/23 include online from abroad. New enrollment is not border entry; OPT not measured employment.",
+      "geography": "US",
+      "scale": 1,
+      "values": {
+        "odhist": {
+          "2019": 377943,
+          "2020": 374435,
+          "2021": 329272
+        },
+        "od26": {
+          "2022": 385097,
+          "2023": 467027,
+          "2024": 502291,
+          "2025": 488481,
+          "2026": 423078
+        }
+      }
+    },
+    "od_nondegree": {
+      "name": "Nondegree international enrollment",
+      "selector": "Open Doors national: Nondegree international enrollment",
+      "unit": "persons",
+      "kind": "stock",
+      "frequency": "ay_label",
+      "notes": "Academic-year survey label (July–June convention; not precise survey collection dates); 2020/21–2022/23 include online from abroad. New enrollment is not border entry; OPT not measured employment.",
+      "geography": "US",
+      "scale": 1,
+      "values": {
+        "odhist": {
+          "2019": 62341,
+          "2020": 58201,
+          "2021": 21151
+        },
+        "od26": {
+          "2022": 34131,
+          "2023": 43766,
+          "2024": 38742,
+          "2025": 37801,
+          "2026": 31135
+        }
+      }
+    },
+    "od_opt": {
+      "name": "International students on Optional Practical Training",
+      "selector": "Open Doors national: International students on Optional Practical Training",
+      "unit": "persons",
+      "kind": "stock",
+      "frequency": "ay_label",
+      "notes": "Academic-year survey label (July–June convention; not precise survey collection dates); 2020/21–2022/23 include online from abroad. New enrollment is not border entry; OPT not measured employment.",
+      "geography": "US",
+      "scale": 1,
+      "values": {
+        "odhist": {
+          "2019": 223085,
+          "2020": 223539,
+          "2021": 203885
+        },
+        "od26": {
+          "2022": 184759,
+          "2023": 198793,
+          "2024": 242782,
+          "2025": 294253,
+          "2026": 335785
+        }
+      }
+    },
+    "od_india": {
+      "name": "International students: India",
+      "selector": "Open Doors places of origin or fields of study: India",
+      "unit": "persons",
+      "kind": "stock",
+      "frequency": "ay_label",
+      "notes": "Academic-year group; includes OPT. Country of origin is not citizenship/migration flow.",
+      "geography": "US",
+      "scale": 1,
+      "values": {
+        "od26": {
+          "2025": 363019,
+          "2026": 339435
+        },
+        "odhist": {
+          "2020": 193124,
+          "2021": 167582,
+          "2019": 202014,
+          "2022": 199182,
+          "2023": 268923,
+          "2024": 331602
+        }
+      }
+    },
+    "od_china": {
+      "name": "International students: China",
+      "selector": "Open Doors places of origin or fields of study: China",
+      "unit": "persons",
+      "kind": "stock",
+      "frequency": "ay_label",
+      "notes": "Academic-year group; includes OPT. Country of origin is not citizenship/migration flow.",
+      "geography": "US",
+      "scale": 1,
+      "values": {
+        "od26": {
+          "2025": 265919,
+          "2026": 254458
+        },
+        "odhist": {
+          "2020": 372532,
+          "2021": 317299,
+          "2019": 369548,
+          "2022": 290086,
+          "2023": 289526,
+          "2024": 277398
+        }
+      }
+    },
+    "od_nepal": {
+      "name": "International students: Nepal",
+      "selector": "Open Doors places of origin or fields of study: Nepal",
+      "unit": "persons",
+      "kind": "stock",
+      "frequency": "ay_label",
+      "notes": "Academic-year group; includes OPT. Country of origin is not citizenship/migration flow.",
+      "geography": "US",
+      "scale": 1,
+      "values": {
+        "od26": {
+          "2025": 24890,
+          "2026": 29058
+        }
+      }
+    },
+    "od_vietnam": {
+      "name": "International students: Vietnam",
+      "selector": "Open Doors places of origin or fields of study: Vietnam",
+      "unit": "persons",
+      "kind": "stock",
+      "frequency": "ay_label",
+      "notes": "Academic-year group; includes OPT. Country of origin is not citizenship/migration flow.",
+      "geography": "US",
+      "scale": 1,
+      "values": {
+        "od26": {
+          "2025": 25584,
+          "2026": 27257
+        }
+      }
+    },
+    "od_bangladesh": {
+      "name": "International students: Bangladesh",
+      "selector": "Open Doors places of origin or fields of study: Bangladesh",
+      "unit": "persons",
+      "kind": "stock",
+      "frequency": "ay_label",
+      "notes": "Academic-year group; includes OPT. Country of origin is not citizenship/migration flow.",
+      "geography": "US",
+      "scale": 1,
+      "values": {
+        "od26": {
+          "2025": 20156,
+          "2026": 22534
+        }
+      }
+    },
+    "od_math_cs": {
+      "name": "International students: Math and computer science",
+      "selector": "Open Doors places of origin or fields of study: Math and computer science",
+      "unit": "persons",
+      "kind": "stock",
+      "frequency": "ay_label",
+      "notes": "Academic-year group; includes OPT. Country of origin is not citizenship/migration flow.",
+      "geography": "US",
+      "scale": 1,
+      "values": {
+        "od26": {
+          "2025": 305377,
+          "2026": 286168
+        }
+      }
+    },
+    "od_engineering": {
+      "name": "International students: Engineering",
+      "selector": "Open Doors places of origin or fields of study: Engineering",
+      "unit": "persons",
+      "kind": "stock",
+      "frequency": "ay_label",
+      "notes": "Academic-year group; includes OPT. Country of origin is not citizenship/migration flow.",
+      "geography": "US",
+      "scale": 1,
+      "values": {
+        "od26": {
+          "2025": 217016,
+          "2026": 214193
+        }
+      }
+    },
+    "od_business": {
+      "name": "International students: Business and management",
+      "selector": "Open Doors places of origin or fields of study: Business and management",
+      "unit": "persons",
+      "kind": "stock",
+      "frequency": "ay_label",
+      "notes": "Academic-year group; includes OPT. Country of origin is not citizenship/migration flow.",
+      "geography": "US",
+      "scale": 1,
+      "values": {
+        "od26": {
+          "2025": 159857,
+          "2026": 160009
+        }
+      }
+    },
+    "od_health": {
+      "name": "International students: Health professions",
+      "selector": "Open Doors places of origin or fields of study: Health professions",
+      "unit": "persons",
+      "kind": "stock",
+      "frequency": "ay_label",
+      "notes": "Academic-year group; includes OPT. Country of origin is not citizenship/migration flow.",
+      "geography": "US",
+      "scale": 1,
+      "values": {
+        "od26": {
+          "2025": 40417,
+          "2026": 41952
+        }
+      }
+    },
+    "od_masters_change": {
+      "name": "Masters enrollment YoY",
+      "selector": "National release: masters rounded change",
+      "unit": "percent",
+      "kind": "rate",
+      "frequency": "ay_label",
+      "notes": "Rounded official year-over-year change; exact degree counts not verified from accessible primary table.",
+      "geography": "US",
+      "scale": 1,
+      "values": {
+        "odpress": {
+          "2026": -22
+        }
+      }
+    },
+    "od_doctoral_change": {
+      "name": "Doctoral enrollment YoY",
+      "selector": "National release: doctoral rounded change",
+      "unit": "percent",
+      "kind": "rate",
+      "frequency": "ay_label",
+      "notes": "Rounded official year-over-year change; exact degree counts not verified from accessible primary table.",
+      "geography": "US",
+      "scale": 1,
+      "values": {
+        "odpress": {
+          "2026": 3
+        }
+      }
+    },
+    "fall_total": {
+      "name": "Total survey enrollment YoY",
+      "selector": "Snapshot key findings: total",
+      "unit": "percent",
+      "kind": "rate",
+      "frequency": "point",
+      "notes": "Fall 2026 changes among survey respondents; 809 participating institutions overall, matched denominator may vary. Point is release date, not full AY.",
+      "geography": "US",
+      "scale": 1,
+      "values": {
+        "fall26": {
+          "2026-11-16": -9
+        }
+      }
+    },
+    "fall_new": {
+      "name": "New survey enrollment YoY",
+      "selector": "Snapshot key findings: new",
+      "unit": "percent",
+      "kind": "rate",
+      "frequency": "point",
+      "notes": "Fall 2026 changes among survey respondents; 809 participating institutions overall, matched denominator may vary. Point is release date, not full AY.",
+      "geography": "US",
+      "scale": 1,
+      "values": {
+        "fall26": {
+          "2026-11-16": -15
+        }
+      }
+    },
+    "fall_grad": {
+      "name": "Grad survey enrollment YoY",
+      "selector": "Snapshot key findings: grad",
+      "unit": "percent",
+      "kind": "rate",
+      "frequency": "point",
+      "notes": "Fall 2026 changes among survey respondents; 809 participating institutions overall, matched denominator may vary. Point is release date, not full AY.",
+      "geography": "US",
+      "scale": 1,
+      "values": {
+        "fall26": {
+          "2026-11-16": -15
+        }
+      }
+    },
+    "fall_ug": {
+      "name": "Ug survey enrollment YoY",
+      "selector": "Snapshot key findings: ug",
+      "unit": "percent",
+      "kind": "rate",
+      "frequency": "point",
+      "notes": "Fall 2026 changes among survey respondents; 809 participating institutions overall, matched denominator may vary. Point is release date, not full AY.",
+      "geography": "US",
+      "scale": 1,
+      "values": {
+        "fall26": {
+          "2026-11-16": -3
+        }
+      }
+    },
+    "fall_opt": {
+      "name": "Opt survey enrollment YoY",
+      "selector": "Snapshot key findings: opt",
+      "unit": "percent",
+      "kind": "rate",
+      "frequency": "point",
+      "notes": "Fall 2026 changes among survey respondents; 809 participating institutions overall, matched denominator may vary. Point is release date, not full AY.",
+      "geography": "US",
+      "scale": 1,
+      "values": {
+        "fall26": {
+          "2026-11-16": -6
+        }
+      }
+    },
+    "nces_awards": {
+      "name": "All Title IV awards",
+      "selector": "IPEDS Table 5: All Title IV awards",
+      "unit": "awards",
+      "kind": "flow",
+      "frequency": "academic_year",
+      "notes": "Award counts including certificates, not unique graduates; U.S. nonresident is temporary-status category.",
+      "geography": "US",
+      "scale": 1,
+      "values": {
+        "nces24": {
+          "2024": 5367633
+        },
+        "nces25": {
+          "2025": 5612257
+        }
+      }
+    },
+    "nces_nonresident": {
+      "name": "Awards to U.S. nonresidents",
+      "selector": "IPEDS Table 5: Awards to U.S. nonresidents",
+      "unit": "awards",
+      "kind": "flow",
+      "frequency": "academic_year",
+      "notes": "Award counts including certificates, not unique graduates; U.S. nonresident is temporary-status category.",
+      "geography": "US",
+      "scale": 1,
+      "values": {
+        "nces24": {
+          "2024": 341037
+        },
+        "nces25": {
+          "2025": 364491
+        }
+      }
+    },
+    "visa_f1": {
+      "name": "F-1 visas issued",
+      "selector": "Table XV(B): F-1",
+      "unit": "visas",
+      "kind": "flow",
+      "frequency": "fiscal_year",
+      "notes": "Consular visa issuances worldwide, not unique entrants, status changes or approvals; FY2020–24.",
+      "geography": "US",
+      "scale": 1,
+      "values": {
+        "visa24": {
+          "2020": 111387,
+          "2021": 357839,
+          "2022": 411131,
+          "2023": 445418,
+          "2024": 400737
+        }
+      }
+    },
+    "visa_j1": {
+      "name": "J-1 visas issued",
+      "selector": "Table XV(B): J-1",
+      "unit": "visas",
+      "kind": "flow",
+      "frequency": "fiscal_year",
+      "notes": "Consular visa issuances worldwide, not unique entrants, status changes or approvals; FY2020–24.",
+      "geography": "US",
+      "scale": 1,
+      "values": {
+        "visa24": {
+          "2020": 108510,
+          "2021": 129662,
+          "2022": 284486,
+          "2023": 316693,
+          "2024": 322820
+        }
+      }
+    },
+    "visa_h1b": {
+      "name": "H-1B visas issued",
+      "selector": "Table XV(B): H-1B",
+      "unit": "visas",
+      "kind": "flow",
+      "frequency": "fiscal_year",
+      "notes": "Consular visa issuances worldwide, not unique entrants, status changes or approvals; FY2020–24.",
+      "geography": "US",
+      "scale": 1,
+      "values": {
+        "visa24": {
+          "2020": 124983,
+          "2021": 61569,
+          "2022": 206002,
+          "2023": 265777,
+          "2024": 219659
+        }
+      }
+    },
+    "hcap_total": {
+      "name": "Total registrations",
+      "selector": "Electronic registration table: Total registrations",
+      "unit": "registrations",
+      "kind": "flow",
+      "frequency": "cap_year",
+      "notes": "Cap fiscal-year label, not filing interval; FY2025 beneficiary-centric change; registration is not a person, job or approved petition.",
+      "geography": "US",
+      "scale": 1,
+      "values": {
+        "hcap": {
+          "2021": 274237,
+          "2022": 308613,
+          "2023": 483927,
+          "2024": 780884,
+          "2025": 479953,
+          "2026": 358737
+        }
+      }
+    },
+    "hcap_eligible": {
+      "name": "Eligible registrations",
+      "selector": "Electronic registration table: Eligible registrations",
+      "unit": "registrations",
+      "kind": "flow",
+      "frequency": "cap_year",
+      "notes": "Cap fiscal-year label, not filing interval; FY2025 beneficiary-centric change; registration is not a person, job or approved petition.",
+      "geography": "US",
+      "scale": 1,
+      "values": {
+        "hcap": {
+          "2021": 269424,
+          "2022": 301447,
+          "2023": 474421,
+          "2024": 758994,
+          "2025": 470342,
+          "2026": 343981
+        }
+      }
+    },
+    "hcap_single": {
+      "name": "Eligible registrations for beneficiaries with no other registration",
+      "selector": "Electronic registration table: Eligible registrations for beneficiaries with no other registration",
+      "unit": "registrations",
+      "kind": "flow",
+      "frequency": "cap_year",
+      "notes": "Cap fiscal-year label, not filing interval; FY2025 beneficiary-centric change; registration is not a person, job or approved petition.",
+      "geography": "US",
+      "scale": 1,
+      "values": {
+        "hcap": {
+          "2021": 241299,
+          "2022": 211304,
+          "2023": 309241,
+          "2024": 350103,
+          "2025": 423028,
+          "2026": 336153
+        }
+      }
+    },
+    "hcap_multiple": {
+      "name": "Eligible registrations for beneficiaries with multiple registrations",
+      "selector": "Electronic registration table: Eligible registrations for beneficiaries with multiple registrations",
+      "unit": "registrations",
+      "kind": "flow",
+      "frequency": "cap_year",
+      "notes": "Cap fiscal-year label, not filing interval; FY2025 beneficiary-centric change; registration is not a person, job or approved petition.",
+      "geography": "US",
+      "scale": 1,
+      "values": {
+        "hcap": {
+          "2021": 28125,
+          "2022": 90143,
+          "2023": 165180,
+          "2024": 408891,
+          "2025": 47314,
+          "2026": 7828
+        }
+      }
+    },
+    "hcap_selected": {
+      "name": "Selected registrations",
+      "selector": "Electronic registration table: Selected registrations",
+      "unit": "registrations",
+      "kind": "flow",
+      "frequency": "cap_year",
+      "notes": "Cap fiscal-year label, not filing interval; FY2025 beneficiary-centric change; registration is not a person, job or approved petition.",
+      "geography": "US",
+      "scale": 1,
+      "values": {
+        "hcap": {
+          "2021": 124415,
+          "2022": 131924,
+          "2023": 127600,
+          "2024": 188400,
+          "2025": 135137,
+          "2026": 120141
+        }
+      }
+    },
+    "hcap_beneficiaries": {
+      "name": "Eligible unique beneficiaries (approx.)",
+      "selector": "FY2026 registration analysis: eligible unique beneficiaries",
+      "unit": "persons",
+      "kind": "flow",
+      "frequency": "cap_year",
+      "notes": "Rounded unique beneficiary counts; not selections/approvals.",
+      "geography": "US",
+      "scale": 1,
+      "values": {
+        "hcap": {
+          "2025": 442000,
+          "2026": 339000
+        }
+      }
+    },
+    "perm_received": {
+      "name": "Applications received",
+      "selector": "PERM selected statistics: Applications received",
+      "unit": "applications",
+      "kind": "flow",
+      "frequency": "fiscal_year",
+      "notes": "PERM applications, not individuals or permanent residency grants. Receipts and decisions are different cohorts.",
+      "geography": "US",
+      "scale": 1,
+      "values": {
+        "perm2023": {
+          "2023": 158987
+        },
+        "perm2025": {
+          "2025": 117849
+        },
+        "perm2026": {
+          "2026": 110809
+        }
+      }
+    },
+    "perm_certified": {
+      "name": "Applications certified",
+      "selector": "PERM selected statistics: Applications certified",
+      "unit": "applications",
+      "kind": "flow",
+      "frequency": "fiscal_year",
+      "notes": "PERM applications, not individuals or permanent residency grants. Receipts and decisions are different cohorts.",
+      "geography": "US",
+      "scale": 1,
+      "values": {
+        "perm2023": {
+          "2023": 102286
+        },
+        "perm2025": {
+          "2025": 138093
+        },
+        "perm2026": {
+          "2026": 159277
+        }
+      }
+    },
+    "perm_denied": {
+      "name": "Applications denied",
+      "selector": "PERM selected statistics: Applications denied",
+      "unit": "applications",
+      "kind": "flow",
+      "frequency": "fiscal_year",
+      "notes": "PERM applications, not individuals or permanent residency grants. Receipts and decisions are different cohorts.",
+      "geography": "US",
+      "scale": 1,
+      "values": {
+        "perm2023": {
+          "2023": 6364
+        },
+        "perm2025": {
+          "2025": 3404
+        },
+        "perm2026": {
+          "2026": 5615
+        }
+      }
+    },
+    "perm_withdrawn": {
+      "name": "Applications withdrawn",
+      "selector": "PERM selected statistics: Applications withdrawn",
+      "unit": "applications",
+      "kind": "flow",
+      "frequency": "fiscal_year",
+      "notes": "PERM applications, not individuals or permanent residency grants. Receipts and decisions are different cohorts.",
+      "geography": "US",
+      "scale": 1,
+      "values": {
+        "perm2023": {
+          "2023": 7777
+        },
+        "perm2025": {
+          "2025": 6730
+        },
+        "perm2026": {
+          "2026": 6187
+        }
+      }
+    },
+    "perm_pending": {
+      "name": "Applications remaining",
+      "selector": "PERM selected statistics: Applications remaining",
+      "unit": "applications",
+      "kind": "stock",
+      "frequency": "point",
+      "notes": "PERM applications, not individuals or permanent residency grants. Receipts and decisions are different cohorts.",
+      "geography": "US",
+      "scale": 1,
+      "values": {
+        "perm2026": {
+          "2026-09-30": 90121
+        }
+      }
+    },
+    "perm_pending_cms": {
+      "name": "Pending PERM applications in CMS",
+      "selector": "FY2023 processing status: CMS",
+      "unit": "applications",
+      "kind": "stock",
+      "frequency": "point",
+      "notes": "Separate legacy processing systems; do not add without deduplication evidence.",
+      "geography": "US",
+      "scale": 1,
+      "values": {
+        "perm2023": {
+          "2023-09-30": 93102
+        }
+      }
+    },
+    "perm_pending_flag": {
+      "name": "Pending PERM applications in FLAG",
+      "selector": "FY2023 processing status: FLAG",
+      "unit": "applications",
+      "kind": "stock",
+      "frequency": "point",
+      "notes": "Separate legacy processing systems; do not add without deduplication evidence.",
+      "geography": "US",
+      "scale": 1,
+      "values": {
+        "perm2023": {
+          "2023-09-30": 53077
+        }
+      }
+    },
+    "perm_days_30": {
+      "name": "PERM analyst review average, last 30 days",
+      "selector": "FLAG PERM Analyst Review, Last 30 Days",
+      "unit": "calendar days",
+      "kind": "duration",
+      "frequency": "point",
+      "notes": "Average completed analyst review cases; not end-to-end including prevailing wage or recruitment; point is reporting date.",
+      "geography": "US",
+      "scale": 1,
+      "values": {
+        "flag26": {
+          "2026-11-30": 300
+        }
+      }
+    },
+    "perm_days_90": {
+      "name": "PERM analyst review average, last 90 days",
+      "selector": "FLAG PERM Analyst Review, Last 90 Days",
+      "unit": "calendar days",
+      "kind": "duration",
+      "frequency": "point",
+      "notes": "Average completed analyst review cases; not end-to-end including prevailing wage or recruitment; point is reporting date.",
+      "geography": "US",
+      "scale": 1,
+      "values": {
+        "flag26": {
+          "2026-11-30": 315
+        }
+      }
+    },
+    "perm_days_180": {
+      "name": "PERM analyst review average, last 180 days",
+      "selector": "FLAG PERM Analyst Review, Last 180 Days",
+      "unit": "calendar days",
+      "kind": "duration",
+      "frequency": "point",
+      "notes": "Average completed analyst review cases; not end-to-end including prevailing wage or recruitment; point is reporting date.",
+      "geography": "US",
+      "scale": 1,
+      "values": {
+        "flag26": {
+          "2026-11-30": 360
+        }
+      }
+    },
+    "sevis_opt": {
+      "name": "OPT authorizations",
+      "selector": "SEVIS 2024 practical training: OPT authorizations",
+      "unit": "authorizations",
+      "kind": "flow",
+      "frequency": "annual",
+      "notes": "Calendar year; authorization counts may overlap; records are not payrolls.",
+      "geography": "US",
+      "scale": 1,
+      "values": {
+        "ice24": {
+          "2024": 194554
+        }
+      }
+    },
+    "sevis_stem": {
+      "name": "STEM OPT authorizations",
+      "selector": "SEVIS 2024 practical training: STEM OPT authorizations",
+      "unit": "authorizations",
+      "kind": "flow",
+      "frequency": "annual",
+      "notes": "Calendar year; authorization counts may overlap; records are not payrolls.",
+      "geography": "US",
+      "scale": 1,
+      "values": {
+        "ice24": {
+          "2024": 95384
+        }
+      }
+    },
+    "sevis_cpt": {
+      "name": "CPT authorizations",
+      "selector": "SEVIS 2024 practical training: CPT authorizations",
+      "unit": "authorizations",
+      "kind": "flow",
+      "frequency": "annual",
+      "notes": "Calendar year; authorization counts may overlap; records are not payrolls.",
+      "geography": "US",
+      "scale": 1,
+      "values": {
+        "ice24": {
+          "2024": 130586
+        }
+      }
+    },
+    "sevis_any": {
+      "name": "Unique SEVIS records with practical training",
+      "selector": "SEVIS 2024 practical training: Unique SEVIS records with practical training",
+      "unit": "records",
+      "kind": "flow",
+      "frequency": "annual",
+      "notes": "Calendar year; authorization counts may overlap; records are not payrolls.",
+      "geography": "US",
+      "scale": 1,
+      "values": {
+        "ice24": {
+          "2024": 381140
+        }
+      }
+    },
+    "od_masters": {
+      "name": "Master's enrollment",
+      "selector": "The PIE News report of Open Doors 2026: Master's enrollment",
+      "unit": "persons",
+      "kind": "stock",
+      "frequency": "ay_label",
+      "notes": "Secondary reporting cross-checked against Higher Ed Dive; exact primary table not retrieved; do not infer prior exact count from rounded rate.",
+      "geography": "US",
+      "scale": 1,
+      "values": {
+        "od_pie": {
+          "2026": 237655
+        }
+      }
+    },
+    "od_doctoral": {
+      "name": "Doctoral enrollment",
+      "selector": "The PIE News report of Open Doors 2026: Doctoral enrollment",
+      "unit": "persons",
+      "kind": "stock",
+      "frequency": "ay_label",
+      "notes": "Secondary reporting cross-checked against Higher Ed Dive; exact primary table not retrieved; do not infer prior exact count from rounded rate.",
+      "geography": "US",
+      "scale": 1,
+      "values": {
+        "od_pie": {
+          "2026": 158152
+        }
+      }
+    },
+    "nces_degree_associate": {
+      "name": "Associate degrees",
+      "selector": "NCES Fast Facts attainment: Associate degrees",
+      "unit": "awards",
+      "kind": "flow",
+      "frequency": "academic_year",
+      "notes": "Rounded publisher count to nearest thousand; degree-specific latest accessible Fast Facts benchmark, not unique graduates.",
+      "geography": "US",
+      "scale": 1,
+      "values": {
+        "nces23": {
+          "2023": 959000
+        }
+      }
+    },
+    "nces_degree_bachelor": {
+      "name": "Bachelor's degrees",
+      "selector": "NCES Fast Facts attainment: Bachelor's degrees",
+      "unit": "awards",
+      "kind": "flow",
+      "frequency": "academic_year",
+      "notes": "Rounded publisher count to nearest thousand; degree-specific latest accessible Fast Facts benchmark, not unique graduates.",
+      "geography": "US",
+      "scale": 1,
+      "values": {
+        "nces23": {
+          "2023": 1965000
+        }
+      }
+    },
+    "nces_degree_master": {
+      "name": "Master's degrees",
+      "selector": "NCES Fast Facts attainment: Master's degrees",
+      "unit": "awards",
+      "kind": "flow",
+      "frequency": "academic_year",
+      "notes": "Rounded publisher count to nearest thousand; degree-specific latest accessible Fast Facts benchmark, not unique graduates.",
+      "geography": "US",
+      "scale": 1,
+      "values": {
+        "nces23": {
+          "2023": 933000
+        }
+      }
+    },
+    "nces_degree_doctor": {
+      "name": "Doctor's degrees",
+      "selector": "NCES Fast Facts attainment: Doctor's degrees",
+      "unit": "awards",
+      "kind": "flow",
+      "frequency": "academic_year",
+      "notes": "Rounded publisher count to nearest thousand; degree-specific latest accessible Fast Facts benchmark, not unique graduates.",
+      "geography": "US",
+      "scale": 1,
+      "values": {
+        "nces23": {
+          "2023": 205000
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,1150 @@
+{
+  "schema_version": 1,
+  "release_id": "v2026.12",
+  "chapter": "CH-02",
+  "mode": "real",
+  "approval_status": "approved",
+  "approval_ref": "https://github.com/crazysal/us-economic-observatory/issues/5",
+  "series": [
+    {
+      "series_id": "natural_change_m",
+      "definition_version": "1",
+      "source_key": "Census",
+      "selector": "Annual components chart: Natural increase (births minus deaths)",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Publisher release or conservatively observed as-of retrieval; see each source row. Freeze selected facts, not raw publisher assets.",
+      "coverage_note": "July 1 prior year–June 30; rounded publisher values; both foreign- and U.S.-born included in migration.",
+      "definition_evidence_url": "https://cdn.www.census.gov/content/dam/Census/library/visualizations/2026/demo/natural-increase-sustains-growth.pdf",
+      "vintage_evidence_url": "https://cdn.www.census.gov/content/dam/Census/library/visualizations/2026/demo/natural-increase-sustains-growth.pdf",
+      "rights_evidence_url": "https://www.census.gov/about/policies/privacy/data_protection.html"
+    },
+    {
+      "series_id": "net_migration_m",
+      "definition_version": "1",
+      "source_key": "Census",
+      "selector": "Annual components chart: Net international migration",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Publisher release or conservatively observed as-of retrieval; see each source row. Freeze selected facts, not raw publisher assets.",
+      "coverage_note": "July 1 prior year–June 30; rounded publisher values; both foreign- and U.S.-born included in migration.",
+      "definition_evidence_url": "https://cdn.www.census.gov/content/dam/Census/library/visualizations/2026/demo/natural-increase-sustains-growth.pdf",
+      "vintage_evidence_url": "https://cdn.www.census.gov/content/dam/Census/library/visualizations/2026/demo/natural-increase-sustains-growth.pdf",
+      "rights_evidence_url": "https://www.census.gov/about/policies/privacy/data_protection.html"
+    },
+    {
+      "series_id": "natural_change",
+      "definition_version": "1",
+      "source_key": "Census",
+      "selector": "National release: Natural increase",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Publisher release or conservatively observed as-of retrieval; see each source row. Freeze selected facts, not raw publisher assets.",
+      "coverage_note": "Exact published counts or reported rounded percentages; years ending June 30.",
+      "definition_evidence_url": "https://www.census.gov/newsroom/press-releases/2026/net-international-migration-historic-low.html",
+      "vintage_evidence_url": "https://www.census.gov/newsroom/press-releases/2026/net-international-migration-historic-low.html",
+      "rights_evidence_url": "https://www.census.gov/about/policies/privacy/data_protection.html"
+    },
+    {
+      "series_id": "net_migration",
+      "definition_version": "1",
+      "source_key": "Census",
+      "selector": "National release: Net international migration",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Publisher release or conservatively observed as-of retrieval; see each source row. Freeze selected facts, not raw publisher assets.",
+      "coverage_note": "Exact published counts or reported rounded percentages; years ending June 30.",
+      "definition_evidence_url": "https://www.census.gov/newsroom/press-releases/2026/net-international-migration-historic-low.html",
+      "vintage_evidence_url": "https://www.census.gov/newsroom/press-releases/2026/net-international-migration-historic-low.html",
+      "rights_evidence_url": "https://www.census.gov/about/policies/privacy/data_protection.html"
+    },
+    {
+      "series_id": "population_change",
+      "definition_version": "1",
+      "source_key": "Census",
+      "selector": "National release: Annual resident population change",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Publisher release or conservatively observed as-of retrieval; see each source row. Freeze selected facts, not raw publisher assets.",
+      "coverage_note": "Exact published counts or reported rounded percentages; years ending June 30.",
+      "definition_evidence_url": "https://www.census.gov/newsroom/press-releases/2026/net-international-migration-historic-low.html",
+      "vintage_evidence_url": "https://www.census.gov/newsroom/press-releases/2026/net-international-migration-historic-low.html",
+      "rights_evidence_url": "https://www.census.gov/about/policies/privacy/data_protection.html"
+    },
+    {
+      "series_id": "population_growth",
+      "definition_version": "1",
+      "source_key": "Census",
+      "selector": "National release: Annual resident population growth",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Publisher release or conservatively observed as-of retrieval; see each source row. Freeze selected facts, not raw publisher assets.",
+      "coverage_note": "Exact published counts or reported rounded percentages; years ending June 30.",
+      "definition_evidence_url": "https://www.census.gov/newsroom/press-releases/2026/net-international-migration-historic-low.html",
+      "vintage_evidence_url": "https://www.census.gov/newsroom/press-releases/2026/net-international-migration-historic-low.html",
+      "rights_evidence_url": "https://www.census.gov/about/policies/privacy/data_protection.html"
+    },
+    {
+      "series_id": "population_resident",
+      "definition_version": "1",
+      "source_key": "Census",
+      "selector": "National release: resident population",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Publisher release or conservatively observed as-of retrieval; see each source row. Freeze selected facts, not raw publisher assets.",
+      "coverage_note": "July 1; latest total rounded to 0.1 million.",
+      "definition_evidence_url": "https://www.census.gov/newsroom/press-releases/2026/net-international-migration-historic-low.html",
+      "vintage_evidence_url": "https://www.census.gov/newsroom/press-releases/2026/net-international-migration-historic-low.html",
+      "rights_evidence_url": "https://www.census.gov/about/policies/privacy/data_protection.html"
+    },
+    {
+      "series_id": "population_ca",
+      "definition_version": "1",
+      "source_key": "Census",
+      "selector": "State table: CA resident population",
+      "geographies": [
+        "US-CA"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Publisher release or conservatively observed as-of retrieval; see each source row. Freeze selected facts, not raw publisher assets.",
+      "coverage_note": "April 1 2020 estimates base; July 1 2025 and 2026 estimates. Selected states.",
+      "definition_evidence_url": "https://www.census.gov/newsroom/press-releases/2026/net-international-migration-historic-low.html",
+      "vintage_evidence_url": "https://www.census.gov/newsroom/press-releases/2026/net-international-migration-historic-low.html",
+      "rights_evidence_url": "https://www.census.gov/about/policies/privacy/data_protection.html"
+    },
+    {
+      "series_id": "population_tx",
+      "definition_version": "1",
+      "source_key": "Census",
+      "selector": "State table: TX resident population",
+      "geographies": [
+        "US-TX"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Publisher release or conservatively observed as-of retrieval; see each source row. Freeze selected facts, not raw publisher assets.",
+      "coverage_note": "April 1 2020 estimates base; July 1 2025 and 2026 estimates. Selected states.",
+      "definition_evidence_url": "https://www.census.gov/newsroom/press-releases/2026/net-international-migration-historic-low.html",
+      "vintage_evidence_url": "https://www.census.gov/newsroom/press-releases/2026/net-international-migration-historic-low.html",
+      "rights_evidence_url": "https://www.census.gov/about/policies/privacy/data_protection.html"
+    },
+    {
+      "series_id": "population_fl",
+      "definition_version": "1",
+      "source_key": "Census",
+      "selector": "State table: FL resident population",
+      "geographies": [
+        "US-FL"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Publisher release or conservatively observed as-of retrieval; see each source row. Freeze selected facts, not raw publisher assets.",
+      "coverage_note": "April 1 2020 estimates base; July 1 2025 and 2026 estimates. Selected states.",
+      "definition_evidence_url": "https://www.census.gov/newsroom/press-releases/2026/net-international-migration-historic-low.html",
+      "vintage_evidence_url": "https://www.census.gov/newsroom/press-releases/2026/net-international-migration-historic-low.html",
+      "rights_evidence_url": "https://www.census.gov/about/policies/privacy/data_protection.html"
+    },
+    {
+      "series_id": "population_ny",
+      "definition_version": "1",
+      "source_key": "Census",
+      "selector": "State table: NY resident population",
+      "geographies": [
+        "US-NY"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Publisher release or conservatively observed as-of retrieval; see each source row. Freeze selected facts, not raw publisher assets.",
+      "coverage_note": "April 1 2020 estimates base; July 1 2025 and 2026 estimates. Selected states.",
+      "definition_evidence_url": "https://www.census.gov/newsroom/press-releases/2026/net-international-migration-historic-low.html",
+      "vintage_evidence_url": "https://www.census.gov/newsroom/press-releases/2026/net-international-migration-historic-low.html",
+      "rights_evidence_url": "https://www.census.gov/about/policies/privacy/data_protection.html"
+    },
+    {
+      "series_id": "population_wa",
+      "definition_version": "1",
+      "source_key": "Census",
+      "selector": "State table: WA resident population",
+      "geographies": [
+        "US-WA"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Publisher release or conservatively observed as-of retrieval; see each source row. Freeze selected facts, not raw publisher assets.",
+      "coverage_note": "April 1 2020 estimates base; July 1 2025 and 2026 estimates. Selected states.",
+      "definition_evidence_url": "https://www.census.gov/newsroom/press-releases/2026/net-international-migration-historic-low.html",
+      "vintage_evidence_url": "https://www.census.gov/newsroom/press-releases/2026/net-international-migration-historic-low.html",
+      "rights_evidence_url": "https://www.census.gov/about/policies/privacy/data_protection.html"
+    },
+    {
+      "series_id": "population_az",
+      "definition_version": "1",
+      "source_key": "Census",
+      "selector": "State table: AZ resident population",
+      "geographies": [
+        "US-AZ"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Publisher release or conservatively observed as-of retrieval; see each source row. Freeze selected facts, not raw publisher assets.",
+      "coverage_note": "April 1 2020 estimates base; July 1 2025 and 2026 estimates. Selected states.",
+      "definition_evidence_url": "https://www.census.gov/newsroom/press-releases/2026/net-international-migration-historic-low.html",
+      "vintage_evidence_url": "https://www.census.gov/newsroom/press-releases/2026/net-international-migration-historic-low.html",
+      "rights_evidence_url": "https://www.census.gov/about/policies/privacy/data_protection.html"
+    },
+    {
+      "series_id": "age_total",
+      "definition_version": "1",
+      "source_key": "Census",
+      "selector": "Table 1: nation, all ages",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Publisher release or conservatively observed as-of retrieval; see each source row. Freeze selected facts, not raw publisher assets.",
+      "coverage_note": "April 1 2020 estimates base and July 1 2025; age is not labor force participation.",
+      "definition_evidence_url": "https://www.census.gov/newsroom/press-releases/2026/vintage-2025-pop-estimates.html",
+      "vintage_evidence_url": "https://www.census.gov/newsroom/press-releases/2026/vintage-2025-pop-estimates.html",
+      "rights_evidence_url": "https://www.census.gov/about/policies/privacy/data_protection.html"
+    },
+    {
+      "series_id": "age_u18",
+      "definition_version": "1",
+      "source_key": "Census",
+      "selector": "Table 1: nation, under 18",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Publisher release or conservatively observed as-of retrieval; see each source row. Freeze selected facts, not raw publisher assets.",
+      "coverage_note": "April 1 2020 estimates base and July 1 2025; age is not labor force participation.",
+      "definition_evidence_url": "https://www.census.gov/newsroom/press-releases/2026/vintage-2025-pop-estimates.html",
+      "vintage_evidence_url": "https://www.census.gov/newsroom/press-releases/2026/vintage-2025-pop-estimates.html",
+      "rights_evidence_url": "https://www.census.gov/about/policies/privacy/data_protection.html"
+    },
+    {
+      "series_id": "age_18_24",
+      "definition_version": "1",
+      "source_key": "Census",
+      "selector": "Table 1: nation, 18–24",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Publisher release or conservatively observed as-of retrieval; see each source row. Freeze selected facts, not raw publisher assets.",
+      "coverage_note": "April 1 2020 estimates base and July 1 2025; age is not labor force participation.",
+      "definition_evidence_url": "https://www.census.gov/newsroom/press-releases/2026/vintage-2025-pop-estimates.html",
+      "vintage_evidence_url": "https://www.census.gov/newsroom/press-releases/2026/vintage-2025-pop-estimates.html",
+      "rights_evidence_url": "https://www.census.gov/about/policies/privacy/data_protection.html"
+    },
+    {
+      "series_id": "age_25_44",
+      "definition_version": "1",
+      "source_key": "Census",
+      "selector": "Table 1: nation, 25–44",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Publisher release or conservatively observed as-of retrieval; see each source row. Freeze selected facts, not raw publisher assets.",
+      "coverage_note": "April 1 2020 estimates base and July 1 2025; age is not labor force participation.",
+      "definition_evidence_url": "https://www.census.gov/newsroom/press-releases/2026/vintage-2025-pop-estimates.html",
+      "vintage_evidence_url": "https://www.census.gov/newsroom/press-releases/2026/vintage-2025-pop-estimates.html",
+      "rights_evidence_url": "https://www.census.gov/about/policies/privacy/data_protection.html"
+    },
+    {
+      "series_id": "age_45_64",
+      "definition_version": "1",
+      "source_key": "Census",
+      "selector": "Table 1: nation, 45–64",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Publisher release or conservatively observed as-of retrieval; see each source row. Freeze selected facts, not raw publisher assets.",
+      "coverage_note": "April 1 2020 estimates base and July 1 2025; age is not labor force participation.",
+      "definition_evidence_url": "https://www.census.gov/newsroom/press-releases/2026/vintage-2025-pop-estimates.html",
+      "vintage_evidence_url": "https://www.census.gov/newsroom/press-releases/2026/vintage-2025-pop-estimates.html",
+      "rights_evidence_url": "https://www.census.gov/about/policies/privacy/data_protection.html"
+    },
+    {
+      "series_id": "age_65plus",
+      "definition_version": "1",
+      "source_key": "Census",
+      "selector": "Table 1: nation, 65+",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Publisher release or conservatively observed as-of retrieval; see each source row. Freeze selected facts, not raw publisher assets.",
+      "coverage_note": "April 1 2020 estimates base and July 1 2025; age is not labor force participation.",
+      "definition_evidence_url": "https://www.census.gov/newsroom/press-releases/2026/vintage-2025-pop-estimates.html",
+      "vintage_evidence_url": "https://www.census.gov/newsroom/press-releases/2026/vintage-2025-pop-estimates.html",
+      "rights_evidence_url": "https://www.census.gov/about/policies/privacy/data_protection.html"
+    },
+    {
+      "series_id": "births",
+      "definition_version": "1",
+      "source_key": "CDC/NCHS",
+      "selector": "NVSS natality: births",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Publisher release or conservatively observed as-of retrieval; see each source row. Freeze selected facts, not raw publisher assets.",
+      "coverage_note": "Calendar year; final national records, not July–June estimates.",
+      "definition_evidence_url": "https://www.cdc.gov/nchs/data/nvsr/nvsr74/nvsr74-11.pdf",
+      "vintage_evidence_url": "https://www.cdc.gov/nchs/data/nvsr/nvsr74/nvsr74-11.pdf",
+      "rights_evidence_url": "https://www.cdc.gov/other/agencymaterials.html"
+    },
+    {
+      "series_id": "fertility",
+      "definition_version": "1",
+      "source_key": "CDC/NCHS",
+      "selector": "NVSS natality: general fertility rate",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Publisher release or conservatively observed as-of retrieval; see each source row. Freeze selected facts, not raw publisher assets.",
+      "coverage_note": "Calendar year; general fertility rate, not lifetime births per woman.",
+      "definition_evidence_url": "https://www.cdc.gov/nchs/data/databriefs/db442-tables.pdf",
+      "vintage_evidence_url": "https://www.cdc.gov/nchs/data/databriefs/db442-tables.pdf",
+      "rights_evidence_url": "https://www.cdc.gov/other/agencymaterials.html"
+    },
+    {
+      "series_id": "deaths",
+      "definition_version": "1",
+      "source_key": "CDC/NCHS",
+      "selector": "NVSS mortality: total deaths",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Publisher release or conservatively observed as-of retrieval; see each source row. Freeze selected facts, not raw publisher assets.",
+      "coverage_note": "Calendar year final data; separate from Census July–June components.",
+      "definition_evidence_url": "https://www.cdc.gov/nchs/data/nvsr/nvsr74/nvsr74-11.pdf",
+      "vintage_evidence_url": "https://www.cdc.gov/nchs/data/nvsr/nvsr74/nvsr74-11.pdf",
+      "rights_evidence_url": "https://www.cdc.gov/other/agencymaterials.html"
+    },
+    {
+      "series_id": "life_expectancy",
+      "definition_version": "1",
+      "source_key": "CDC/NCHS",
+      "selector": "NVSS mortality: total life expectancy",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Publisher release or conservatively observed as-of retrieval; see each source row. Freeze selected facts, not raw publisher assets.",
+      "coverage_note": "Period life expectancy; not cohort survival forecast.",
+      "definition_evidence_url": "https://www.cdc.gov/nchs/products/databriefs/db581.htm",
+      "vintage_evidence_url": "https://www.cdc.gov/nchs/products/databriefs/db581.htm",
+      "rights_evidence_url": "https://www.cdc.gov/other/agencymaterials.html"
+    },
+    {
+      "series_id": "od_total",
+      "definition_version": "1",
+      "source_key": "IIE",
+      "selector": "Open Doors national: International students including OPT",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "reference_only",
+      "vintage_strategy": "Publisher release or conservatively observed as-of retrieval; see each source row. Freeze selected facts, not raw publisher assets.",
+      "coverage_note": "Academic-year survey label (July–June convention; not precise survey collection dates); 2020/21–2022/23 include online from abroad. New enrollment is not border entry; OPT not measured employment.",
+      "definition_evidence_url": "https://opendoorsdata.org/wp-content/uploads/2026/11/OD26_Fast-Facts.pdf",
+      "vintage_evidence_url": "https://opendoorsdata.org/wp-content/uploads/2026/11/OD26_Fast-Facts.pdf",
+      "rights_evidence_url": "https://opendoorsdata.org/faq/"
+    },
+    {
+      "series_id": "od_new",
+      "definition_version": "1",
+      "source_key": "IIE",
+      "selector": "Open Doors national: New international enrollment",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "reference_only",
+      "vintage_strategy": "Publisher release or conservatively observed as-of retrieval; see each source row. Freeze selected facts, not raw publisher assets.",
+      "coverage_note": "Academic-year survey label (July–June convention; not precise survey collection dates); 2020/21–2022/23 include online from abroad. New enrollment is not border entry; OPT not measured employment.",
+      "definition_evidence_url": "https://opendoorsdata.org/wp-content/uploads/2026/11/OD26_Fast-Facts.pdf",
+      "vintage_evidence_url": "https://opendoorsdata.org/wp-content/uploads/2026/11/OD26_Fast-Facts.pdf",
+      "rights_evidence_url": "https://opendoorsdata.org/faq/"
+    },
+    {
+      "series_id": "od_ug",
+      "definition_version": "1",
+      "source_key": "IIE",
+      "selector": "Open Doors national: Undergraduate international enrollment",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "reference_only",
+      "vintage_strategy": "Publisher release or conservatively observed as-of retrieval; see each source row. Freeze selected facts, not raw publisher assets.",
+      "coverage_note": "Academic-year survey label (July–June convention; not precise survey collection dates); 2020/21–2022/23 include online from abroad. New enrollment is not border entry; OPT not measured employment.",
+      "definition_evidence_url": "https://opendoorsdata.org/wp-content/uploads/2026/11/OD26_Fast-Facts.pdf",
+      "vintage_evidence_url": "https://opendoorsdata.org/wp-content/uploads/2026/11/OD26_Fast-Facts.pdf",
+      "rights_evidence_url": "https://opendoorsdata.org/faq/"
+    },
+    {
+      "series_id": "od_grad",
+      "definition_version": "1",
+      "source_key": "IIE",
+      "selector": "Open Doors national: Graduate international enrollment",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "reference_only",
+      "vintage_strategy": "Publisher release or conservatively observed as-of retrieval; see each source row. Freeze selected facts, not raw publisher assets.",
+      "coverage_note": "Academic-year survey label (July–June convention; not precise survey collection dates); 2020/21–2022/23 include online from abroad. New enrollment is not border entry; OPT not measured employment.",
+      "definition_evidence_url": "https://opendoorsdata.org/wp-content/uploads/2026/11/OD26_Fast-Facts.pdf",
+      "vintage_evidence_url": "https://opendoorsdata.org/wp-content/uploads/2026/11/OD26_Fast-Facts.pdf",
+      "rights_evidence_url": "https://opendoorsdata.org/faq/"
+    },
+    {
+      "series_id": "od_nondegree",
+      "definition_version": "1",
+      "source_key": "IIE",
+      "selector": "Open Doors national: Nondegree international enrollment",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "reference_only",
+      "vintage_strategy": "Publisher release or conservatively observed as-of retrieval; see each source row. Freeze selected facts, not raw publisher assets.",
+      "coverage_note": "Academic-year survey label (July–June convention; not precise survey collection dates); 2020/21–2022/23 include online from abroad. New enrollment is not border entry; OPT not measured employment.",
+      "definition_evidence_url": "https://opendoorsdata.org/wp-content/uploads/2026/11/OD26_Fast-Facts.pdf",
+      "vintage_evidence_url": "https://opendoorsdata.org/wp-content/uploads/2026/11/OD26_Fast-Facts.pdf",
+      "rights_evidence_url": "https://opendoorsdata.org/faq/"
+    },
+    {
+      "series_id": "od_opt",
+      "definition_version": "1",
+      "source_key": "IIE",
+      "selector": "Open Doors national: International students on Optional Practical Training",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "reference_only",
+      "vintage_strategy": "Publisher release or conservatively observed as-of retrieval; see each source row. Freeze selected facts, not raw publisher assets.",
+      "coverage_note": "Academic-year survey label (July–June convention; not precise survey collection dates); 2020/21–2022/23 include online from abroad. New enrollment is not border entry; OPT not measured employment.",
+      "definition_evidence_url": "https://opendoorsdata.org/wp-content/uploads/2026/11/OD26_Fast-Facts.pdf",
+      "vintage_evidence_url": "https://opendoorsdata.org/wp-content/uploads/2026/11/OD26_Fast-Facts.pdf",
+      "rights_evidence_url": "https://opendoorsdata.org/faq/"
+    },
+    {
+      "series_id": "od_india",
+      "definition_version": "1",
+      "source_key": "IIE",
+      "selector": "Open Doors places of origin or fields of study: India",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "reference_only",
+      "vintage_strategy": "Publisher release or conservatively observed as-of retrieval; see each source row. Freeze selected facts, not raw publisher assets.",
+      "coverage_note": "Academic-year group; includes OPT. Country of origin is not citizenship/migration flow.",
+      "definition_evidence_url": "https://opendoorsdata.org/wp-content/uploads/2026/11/Fast-Facts_2010-2025.pdf",
+      "vintage_evidence_url": "https://opendoorsdata.org/wp-content/uploads/2026/11/Fast-Facts_2010-2025.pdf",
+      "rights_evidence_url": "https://opendoorsdata.org/faq/"
+    },
+    {
+      "series_id": "od_china",
+      "definition_version": "1",
+      "source_key": "IIE",
+      "selector": "Open Doors places of origin or fields of study: China",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "reference_only",
+      "vintage_strategy": "Publisher release or conservatively observed as-of retrieval; see each source row. Freeze selected facts, not raw publisher assets.",
+      "coverage_note": "Academic-year group; includes OPT. Country of origin is not citizenship/migration flow.",
+      "definition_evidence_url": "https://opendoorsdata.org/wp-content/uploads/2026/11/Fast-Facts_2010-2025.pdf",
+      "vintage_evidence_url": "https://opendoorsdata.org/wp-content/uploads/2026/11/Fast-Facts_2010-2025.pdf",
+      "rights_evidence_url": "https://opendoorsdata.org/faq/"
+    },
+    {
+      "series_id": "od_nepal",
+      "definition_version": "1",
+      "source_key": "IIE",
+      "selector": "Open Doors places of origin or fields of study: Nepal",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "reference_only",
+      "vintage_strategy": "Publisher release or conservatively observed as-of retrieval; see each source row. Freeze selected facts, not raw publisher assets.",
+      "coverage_note": "Academic-year group; includes OPT. Country of origin is not citizenship/migration flow.",
+      "definition_evidence_url": "https://opendoorsdata.org/wp-content/uploads/2026/11/OD26_Fast-Facts.pdf",
+      "vintage_evidence_url": "https://opendoorsdata.org/wp-content/uploads/2026/11/OD26_Fast-Facts.pdf",
+      "rights_evidence_url": "https://opendoorsdata.org/faq/"
+    },
+    {
+      "series_id": "od_vietnam",
+      "definition_version": "1",
+      "source_key": "IIE",
+      "selector": "Open Doors places of origin or fields of study: Vietnam",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "reference_only",
+      "vintage_strategy": "Publisher release or conservatively observed as-of retrieval; see each source row. Freeze selected facts, not raw publisher assets.",
+      "coverage_note": "Academic-year group; includes OPT. Country of origin is not citizenship/migration flow.",
+      "definition_evidence_url": "https://opendoorsdata.org/wp-content/uploads/2026/11/OD26_Fast-Facts.pdf",
+      "vintage_evidence_url": "https://opendoorsdata.org/wp-content/uploads/2026/11/OD26_Fast-Facts.pdf",
+      "rights_evidence_url": "https://opendoorsdata.org/faq/"
+    },
+    {
+      "series_id": "od_bangladesh",
+      "definition_version": "1",
+      "source_key": "IIE",
+      "selector": "Open Doors places of origin or fields of study: Bangladesh",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "reference_only",
+      "vintage_strategy": "Publisher release or conservatively observed as-of retrieval; see each source row. Freeze selected facts, not raw publisher assets.",
+      "coverage_note": "Academic-year group; includes OPT. Country of origin is not citizenship/migration flow.",
+      "definition_evidence_url": "https://opendoorsdata.org/wp-content/uploads/2026/11/OD26_Fast-Facts.pdf",
+      "vintage_evidence_url": "https://opendoorsdata.org/wp-content/uploads/2026/11/OD26_Fast-Facts.pdf",
+      "rights_evidence_url": "https://opendoorsdata.org/faq/"
+    },
+    {
+      "series_id": "od_math_cs",
+      "definition_version": "1",
+      "source_key": "IIE",
+      "selector": "Open Doors places of origin or fields of study: Math and computer science",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "reference_only",
+      "vintage_strategy": "Publisher release or conservatively observed as-of retrieval; see each source row. Freeze selected facts, not raw publisher assets.",
+      "coverage_note": "Academic-year group; includes OPT. Country of origin is not citizenship/migration flow.",
+      "definition_evidence_url": "https://opendoorsdata.org/wp-content/uploads/2026/11/OD26_Fast-Facts.pdf",
+      "vintage_evidence_url": "https://opendoorsdata.org/wp-content/uploads/2026/11/OD26_Fast-Facts.pdf",
+      "rights_evidence_url": "https://opendoorsdata.org/faq/"
+    },
+    {
+      "series_id": "od_engineering",
+      "definition_version": "1",
+      "source_key": "IIE",
+      "selector": "Open Doors places of origin or fields of study: Engineering",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "reference_only",
+      "vintage_strategy": "Publisher release or conservatively observed as-of retrieval; see each source row. Freeze selected facts, not raw publisher assets.",
+      "coverage_note": "Academic-year group; includes OPT. Country of origin is not citizenship/migration flow.",
+      "definition_evidence_url": "https://opendoorsdata.org/wp-content/uploads/2026/11/OD26_Fast-Facts.pdf",
+      "vintage_evidence_url": "https://opendoorsdata.org/wp-content/uploads/2026/11/OD26_Fast-Facts.pdf",
+      "rights_evidence_url": "https://opendoorsdata.org/faq/"
+    },
+    {
+      "series_id": "od_business",
+      "definition_version": "1",
+      "source_key": "IIE",
+      "selector": "Open Doors places of origin or fields of study: Business and management",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "reference_only",
+      "vintage_strategy": "Publisher release or conservatively observed as-of retrieval; see each source row. Freeze selected facts, not raw publisher assets.",
+      "coverage_note": "Academic-year group; includes OPT. Country of origin is not citizenship/migration flow.",
+      "definition_evidence_url": "https://opendoorsdata.org/wp-content/uploads/2026/11/OD26_Fast-Facts.pdf",
+      "vintage_evidence_url": "https://opendoorsdata.org/wp-content/uploads/2026/11/OD26_Fast-Facts.pdf",
+      "rights_evidence_url": "https://opendoorsdata.org/faq/"
+    },
+    {
+      "series_id": "od_health",
+      "definition_version": "1",
+      "source_key": "IIE",
+      "selector": "Open Doors places of origin or fields of study: Health professions",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "reference_only",
+      "vintage_strategy": "Publisher release or conservatively observed as-of retrieval; see each source row. Freeze selected facts, not raw publisher assets.",
+      "coverage_note": "Academic-year group; includes OPT. Country of origin is not citizenship/migration flow.",
+      "definition_evidence_url": "https://opendoorsdata.org/wp-content/uploads/2026/11/OD26_Fast-Facts.pdf",
+      "vintage_evidence_url": "https://opendoorsdata.org/wp-content/uploads/2026/11/OD26_Fast-Facts.pdf",
+      "rights_evidence_url": "https://opendoorsdata.org/faq/"
+    },
+    {
+      "series_id": "od_masters_change",
+      "definition_version": "1",
+      "source_key": "IIE",
+      "selector": "National release: masters rounded change",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "reference_only",
+      "vintage_strategy": "Publisher release or conservatively observed as-of retrieval; see each source row. Freeze selected facts, not raw publisher assets.",
+      "coverage_note": "Rounded official year-over-year change; exact degree counts not verified from accessible primary table.",
+      "definition_evidence_url": "https://opendoorsdata.org/wp-content/uploads/2026/11/Open-Doors-Data-Press-Release_2026.pdf",
+      "vintage_evidence_url": "https://opendoorsdata.org/wp-content/uploads/2026/11/Open-Doors-Data-Press-Release_2026.pdf",
+      "rights_evidence_url": "https://opendoorsdata.org/faq/"
+    },
+    {
+      "series_id": "od_doctoral_change",
+      "definition_version": "1",
+      "source_key": "IIE",
+      "selector": "National release: doctoral rounded change",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "reference_only",
+      "vintage_strategy": "Publisher release or conservatively observed as-of retrieval; see each source row. Freeze selected facts, not raw publisher assets.",
+      "coverage_note": "Rounded official year-over-year change; exact degree counts not verified from accessible primary table.",
+      "definition_evidence_url": "https://opendoorsdata.org/wp-content/uploads/2026/11/Open-Doors-Data-Press-Release_2026.pdf",
+      "vintage_evidence_url": "https://opendoorsdata.org/wp-content/uploads/2026/11/Open-Doors-Data-Press-Release_2026.pdf",
+      "rights_evidence_url": "https://opendoorsdata.org/faq/"
+    },
+    {
+      "series_id": "fall_total",
+      "definition_version": "1",
+      "source_key": "IIE",
+      "selector": "Snapshot key findings: total",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "reference_only",
+      "vintage_strategy": "Publisher release or conservatively observed as-of retrieval; see each source row. Freeze selected facts, not raw publisher assets.",
+      "coverage_note": "Fall 2026 changes among survey respondents; 809 participating institutions overall, matched denominator may vary. Point is release date, not full AY.",
+      "definition_evidence_url": "https://opendoorsdata.org/wp-content/uploads/2026/11/IIE_Fall-Snapshot_2026_Key-Findings_2026.pdf",
+      "vintage_evidence_url": "https://opendoorsdata.org/wp-content/uploads/2026/11/IIE_Fall-Snapshot_2026_Key-Findings_2026.pdf",
+      "rights_evidence_url": "https://opendoorsdata.org/faq/"
+    },
+    {
+      "series_id": "fall_new",
+      "definition_version": "1",
+      "source_key": "IIE",
+      "selector": "Snapshot key findings: new",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "reference_only",
+      "vintage_strategy": "Publisher release or conservatively observed as-of retrieval; see each source row. Freeze selected facts, not raw publisher assets.",
+      "coverage_note": "Fall 2026 changes among survey respondents; 809 participating institutions overall, matched denominator may vary. Point is release date, not full AY.",
+      "definition_evidence_url": "https://opendoorsdata.org/wp-content/uploads/2026/11/IIE_Fall-Snapshot_2026_Key-Findings_2026.pdf",
+      "vintage_evidence_url": "https://opendoorsdata.org/wp-content/uploads/2026/11/IIE_Fall-Snapshot_2026_Key-Findings_2026.pdf",
+      "rights_evidence_url": "https://opendoorsdata.org/faq/"
+    },
+    {
+      "series_id": "fall_grad",
+      "definition_version": "1",
+      "source_key": "IIE",
+      "selector": "Snapshot key findings: grad",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "reference_only",
+      "vintage_strategy": "Publisher release or conservatively observed as-of retrieval; see each source row. Freeze selected facts, not raw publisher assets.",
+      "coverage_note": "Fall 2026 changes among survey respondents; 809 participating institutions overall, matched denominator may vary. Point is release date, not full AY.",
+      "definition_evidence_url": "https://opendoorsdata.org/wp-content/uploads/2026/11/IIE_Fall-Snapshot_2026_Key-Findings_2026.pdf",
+      "vintage_evidence_url": "https://opendoorsdata.org/wp-content/uploads/2026/11/IIE_Fall-Snapshot_2026_Key-Findings_2026.pdf",
+      "rights_evidence_url": "https://opendoorsdata.org/faq/"
+    },
+    {
+      "series_id": "fall_ug",
+      "definition_version": "1",
+      "source_key": "IIE",
+      "selector": "Snapshot key findings: ug",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "reference_only",
+      "vintage_strategy": "Publisher release or conservatively observed as-of retrieval; see each source row. Freeze selected facts, not raw publisher assets.",
+      "coverage_note": "Fall 2026 changes among survey respondents; 809 participating institutions overall, matched denominator may vary. Point is release date, not full AY.",
+      "definition_evidence_url": "https://opendoorsdata.org/wp-content/uploads/2026/11/IIE_Fall-Snapshot_2026_Key-Findings_2026.pdf",
+      "vintage_evidence_url": "https://opendoorsdata.org/wp-content/uploads/2026/11/IIE_Fall-Snapshot_2026_Key-Findings_2026.pdf",
+      "rights_evidence_url": "https://opendoorsdata.org/faq/"
+    },
+    {
+      "series_id": "fall_opt",
+      "definition_version": "1",
+      "source_key": "IIE",
+      "selector": "Snapshot key findings: opt",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "reference_only",
+      "vintage_strategy": "Publisher release or conservatively observed as-of retrieval; see each source row. Freeze selected facts, not raw publisher assets.",
+      "coverage_note": "Fall 2026 changes among survey respondents; 809 participating institutions overall, matched denominator may vary. Point is release date, not full AY.",
+      "definition_evidence_url": "https://opendoorsdata.org/wp-content/uploads/2026/11/IIE_Fall-Snapshot_2026_Key-Findings_2026.pdf",
+      "vintage_evidence_url": "https://opendoorsdata.org/wp-content/uploads/2026/11/IIE_Fall-Snapshot_2026_Key-Findings_2026.pdf",
+      "rights_evidence_url": "https://opendoorsdata.org/faq/"
+    },
+    {
+      "series_id": "nces_awards",
+      "definition_version": "1",
+      "source_key": "NCES",
+      "selector": "IPEDS Table 5: All Title IV awards",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Publisher release or conservatively observed as-of retrieval; see each source row. Freeze selected facts, not raw publisher assets.",
+      "coverage_note": "Award counts including certificates, not unique graduates; U.S. nonresident is temporary-status category.",
+      "definition_evidence_url": "https://nces.ed.gov/ipeds/search/viewtable?tableId=36696",
+      "vintage_evidence_url": "https://nces.ed.gov/ipeds/search/viewtable?tableId=36696",
+      "rights_evidence_url": "https://nces.ed.gov/help/web_policies.asp"
+    },
+    {
+      "series_id": "nces_nonresident",
+      "definition_version": "1",
+      "source_key": "NCES",
+      "selector": "IPEDS Table 5: Awards to U.S. nonresidents",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Publisher release or conservatively observed as-of retrieval; see each source row. Freeze selected facts, not raw publisher assets.",
+      "coverage_note": "Award counts including certificates, not unique graduates; U.S. nonresident is temporary-status category.",
+      "definition_evidence_url": "https://nces.ed.gov/ipeds/search/viewtable?tableId=36696",
+      "vintage_evidence_url": "https://nces.ed.gov/ipeds/search/viewtable?tableId=36696",
+      "rights_evidence_url": "https://nces.ed.gov/help/web_policies.asp"
+    },
+    {
+      "series_id": "visa_f1",
+      "definition_version": "1",
+      "source_key": "State Department",
+      "selector": "Table XV(B): F-1",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Publisher release or conservatively observed as-of retrieval; see each source row. Freeze selected facts, not raw publisher assets.",
+      "coverage_note": "Consular visa issuances worldwide, not unique entrants, status changes or approvals; FY2020–24.",
+      "definition_evidence_url": "https://travel.state.gov/content/dam/visas/Statistics/AnnualReports/FY2024AnnualReport/Table%20XVB.pdf",
+      "vintage_evidence_url": "https://travel.state.gov/content/dam/visas/Statistics/AnnualReports/FY2024AnnualReport/Table%20XVB.pdf",
+      "rights_evidence_url": "https://www.state.gov/website-policies/"
+    },
+    {
+      "series_id": "visa_j1",
+      "definition_version": "1",
+      "source_key": "State Department",
+      "selector": "Table XV(B): J-1",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Publisher release or conservatively observed as-of retrieval; see each source row. Freeze selected facts, not raw publisher assets.",
+      "coverage_note": "Consular visa issuances worldwide, not unique entrants, status changes or approvals; FY2020–24.",
+      "definition_evidence_url": "https://travel.state.gov/content/dam/visas/Statistics/AnnualReports/FY2024AnnualReport/Table%20XVB.pdf",
+      "vintage_evidence_url": "https://travel.state.gov/content/dam/visas/Statistics/AnnualReports/FY2024AnnualReport/Table%20XVB.pdf",
+      "rights_evidence_url": "https://www.state.gov/website-policies/"
+    },
+    {
+      "series_id": "visa_h1b",
+      "definition_version": "1",
+      "source_key": "State Department",
+      "selector": "Table XV(B): H-1B",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Publisher release or conservatively observed as-of retrieval; see each source row. Freeze selected facts, not raw publisher assets.",
+      "coverage_note": "Consular visa issuances worldwide, not unique entrants, status changes or approvals; FY2020–24.",
+      "definition_evidence_url": "https://travel.state.gov/content/dam/visas/Statistics/AnnualReports/FY2024AnnualReport/Table%20XVB.pdf",
+      "vintage_evidence_url": "https://travel.state.gov/content/dam/visas/Statistics/AnnualReports/FY2024AnnualReport/Table%20XVB.pdf",
+      "rights_evidence_url": "https://www.state.gov/website-policies/"
+    },
+    {
+      "series_id": "hcap_total",
+      "definition_version": "1",
+      "source_key": "USCIS",
+      "selector": "Electronic registration table: Total registrations",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Publisher release or conservatively observed as-of retrieval; see each source row. Freeze selected facts, not raw publisher assets.",
+      "coverage_note": "Cap fiscal-year label, not filing interval; FY2025 beneficiary-centric change; registration is not a person, job or approved petition.",
+      "definition_evidence_url": "https://www.uscis.gov/working-in-the-united-states/temporary-workers/h-1b-specialty-occupations-and-fashion-models/h-1b-electronic-registration-process",
+      "vintage_evidence_url": "https://www.uscis.gov/working-in-the-united-states/temporary-workers/h-1b-specialty-occupations-and-fashion-models/h-1b-electronic-registration-process",
+      "rights_evidence_url": "https://www.uscis.gov/website-policies"
+    },
+    {
+      "series_id": "hcap_eligible",
+      "definition_version": "1",
+      "source_key": "USCIS",
+      "selector": "Electronic registration table: Eligible registrations",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Publisher release or conservatively observed as-of retrieval; see each source row. Freeze selected facts, not raw publisher assets.",
+      "coverage_note": "Cap fiscal-year label, not filing interval; FY2025 beneficiary-centric change; registration is not a person, job or approved petition.",
+      "definition_evidence_url": "https://www.uscis.gov/working-in-the-united-states/temporary-workers/h-1b-specialty-occupations-and-fashion-models/h-1b-electronic-registration-process",
+      "vintage_evidence_url": "https://www.uscis.gov/working-in-the-united-states/temporary-workers/h-1b-specialty-occupations-and-fashion-models/h-1b-electronic-registration-process",
+      "rights_evidence_url": "https://www.uscis.gov/website-policies"
+    },
+    {
+      "series_id": "hcap_single",
+      "definition_version": "1",
+      "source_key": "USCIS",
+      "selector": "Electronic registration table: Eligible registrations for beneficiaries with no other registration",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Publisher release or conservatively observed as-of retrieval; see each source row. Freeze selected facts, not raw publisher assets.",
+      "coverage_note": "Cap fiscal-year label, not filing interval; FY2025 beneficiary-centric change; registration is not a person, job or approved petition.",
+      "definition_evidence_url": "https://www.uscis.gov/working-in-the-united-states/temporary-workers/h-1b-specialty-occupations-and-fashion-models/h-1b-electronic-registration-process",
+      "vintage_evidence_url": "https://www.uscis.gov/working-in-the-united-states/temporary-workers/h-1b-specialty-occupations-and-fashion-models/h-1b-electronic-registration-process",
+      "rights_evidence_url": "https://www.uscis.gov/website-policies"
+    },
+    {
+      "series_id": "hcap_multiple",
+      "definition_version": "1",
+      "source_key": "USCIS",
+      "selector": "Electronic registration table: Eligible registrations for beneficiaries with multiple registrations",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Publisher release or conservatively observed as-of retrieval; see each source row. Freeze selected facts, not raw publisher assets.",
+      "coverage_note": "Cap fiscal-year label, not filing interval; FY2025 beneficiary-centric change; registration is not a person, job or approved petition.",
+      "definition_evidence_url": "https://www.uscis.gov/working-in-the-united-states/temporary-workers/h-1b-specialty-occupations-and-fashion-models/h-1b-electronic-registration-process",
+      "vintage_evidence_url": "https://www.uscis.gov/working-in-the-united-states/temporary-workers/h-1b-specialty-occupations-and-fashion-models/h-1b-electronic-registration-process",
+      "rights_evidence_url": "https://www.uscis.gov/website-policies"
+    },
+    {
+      "series_id": "hcap_selected",
+      "definition_version": "1",
+      "source_key": "USCIS",
+      "selector": "Electronic registration table: Selected registrations",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Publisher release or conservatively observed as-of retrieval; see each source row. Freeze selected facts, not raw publisher assets.",
+      "coverage_note": "Cap fiscal-year label, not filing interval; FY2025 beneficiary-centric change; registration is not a person, job or approved petition.",
+      "definition_evidence_url": "https://www.uscis.gov/working-in-the-united-states/temporary-workers/h-1b-specialty-occupations-and-fashion-models/h-1b-electronic-registration-process",
+      "vintage_evidence_url": "https://www.uscis.gov/working-in-the-united-states/temporary-workers/h-1b-specialty-occupations-and-fashion-models/h-1b-electronic-registration-process",
+      "rights_evidence_url": "https://www.uscis.gov/website-policies"
+    },
+    {
+      "series_id": "hcap_beneficiaries",
+      "definition_version": "1",
+      "source_key": "USCIS",
+      "selector": "FY2026 registration analysis: eligible unique beneficiaries",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Publisher release or conservatively observed as-of retrieval; see each source row. Freeze selected facts, not raw publisher assets.",
+      "coverage_note": "Rounded unique beneficiary counts; not selections/approvals.",
+      "definition_evidence_url": "https://www.uscis.gov/working-in-the-united-states/temporary-workers/h-1b-specialty-occupations-and-fashion-models/h-1b-electronic-registration-process",
+      "vintage_evidence_url": "https://www.uscis.gov/working-in-the-united-states/temporary-workers/h-1b-specialty-occupations-and-fashion-models/h-1b-electronic-registration-process",
+      "rights_evidence_url": "https://www.uscis.gov/website-policies"
+    },
+    {
+      "series_id": "perm_received",
+      "definition_version": "1",
+      "source_key": "DOL/OFLC",
+      "selector": "PERM selected statistics: Applications received",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Publisher release or conservatively observed as-of retrieval; see each source row. Freeze selected facts, not raw publisher assets.",
+      "coverage_note": "PERM applications, not individuals or permanent residency grants. Receipts and decisions are different cohorts.",
+      "definition_evidence_url": "https://www.dol.gov/sites/dolgov/files/ETA/oflc/pdfs/FY26Q4/PERM_Selected_Statistics_FY2026_Q4.pdf",
+      "vintage_evidence_url": "https://www.dol.gov/agencies/eta/foreign-labor/news",
+      "rights_evidence_url": "https://www.dol.gov/general/aboutdol/copyright"
+    },
+    {
+      "series_id": "perm_certified",
+      "definition_version": "1",
+      "source_key": "DOL/OFLC",
+      "selector": "PERM selected statistics: Applications certified",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Publisher release or conservatively observed as-of retrieval; see each source row. Freeze selected facts, not raw publisher assets.",
+      "coverage_note": "PERM applications, not individuals or permanent residency grants. Receipts and decisions are different cohorts.",
+      "definition_evidence_url": "https://www.dol.gov/sites/dolgov/files/ETA/oflc/pdfs/FY26Q4/PERM_Selected_Statistics_FY2026_Q4.pdf",
+      "vintage_evidence_url": "https://www.dol.gov/agencies/eta/foreign-labor/news",
+      "rights_evidence_url": "https://www.dol.gov/general/aboutdol/copyright"
+    },
+    {
+      "series_id": "perm_denied",
+      "definition_version": "1",
+      "source_key": "DOL/OFLC",
+      "selector": "PERM selected statistics: Applications denied",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Publisher release or conservatively observed as-of retrieval; see each source row. Freeze selected facts, not raw publisher assets.",
+      "coverage_note": "PERM applications, not individuals or permanent residency grants. Receipts and decisions are different cohorts.",
+      "definition_evidence_url": "https://www.dol.gov/sites/dolgov/files/ETA/oflc/pdfs/FY26Q4/PERM_Selected_Statistics_FY2026_Q4.pdf",
+      "vintage_evidence_url": "https://www.dol.gov/agencies/eta/foreign-labor/news",
+      "rights_evidence_url": "https://www.dol.gov/general/aboutdol/copyright"
+    },
+    {
+      "series_id": "perm_withdrawn",
+      "definition_version": "1",
+      "source_key": "DOL/OFLC",
+      "selector": "PERM selected statistics: Applications withdrawn",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Publisher release or conservatively observed as-of retrieval; see each source row. Freeze selected facts, not raw publisher assets.",
+      "coverage_note": "PERM applications, not individuals or permanent residency grants. Receipts and decisions are different cohorts.",
+      "definition_evidence_url": "https://www.dol.gov/sites/dolgov/files/ETA/oflc/pdfs/FY26Q4/PERM_Selected_Statistics_FY2026_Q4.pdf",
+      "vintage_evidence_url": "https://www.dol.gov/agencies/eta/foreign-labor/news",
+      "rights_evidence_url": "https://www.dol.gov/general/aboutdol/copyright"
+    },
+    {
+      "series_id": "perm_pending",
+      "definition_version": "1",
+      "source_key": "DOL/OFLC",
+      "selector": "PERM selected statistics: Applications remaining",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Publisher release or conservatively observed as-of retrieval; see each source row. Freeze selected facts, not raw publisher assets.",
+      "coverage_note": "PERM applications, not individuals or permanent residency grants. Receipts and decisions are different cohorts.",
+      "definition_evidence_url": "https://www.dol.gov/sites/dolgov/files/ETA/oflc/pdfs/FY26Q4/PERM_Selected_Statistics_FY2026_Q4.pdf",
+      "vintage_evidence_url": "https://www.dol.gov/agencies/eta/foreign-labor/news",
+      "rights_evidence_url": "https://www.dol.gov/general/aboutdol/copyright"
+    },
+    {
+      "series_id": "perm_pending_cms",
+      "definition_version": "1",
+      "source_key": "DOL/OFLC",
+      "selector": "FY2023 processing status: CMS",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Publisher release or conservatively observed as-of retrieval; see each source row. Freeze selected facts, not raw publisher assets.",
+      "coverage_note": "Separate legacy processing systems; do not add without deduplication evidence.",
+      "definition_evidence_url": "https://www.dol.gov/sites/dolgov/files/ETA/oflc/pdfs/PERM_Selected_Statistics_FY2023_Q4.pdf",
+      "vintage_evidence_url": "https://www.dol.gov/agencies/eta/foreign-labor/news",
+      "rights_evidence_url": "https://www.dol.gov/general/aboutdol/copyright"
+    },
+    {
+      "series_id": "perm_pending_flag",
+      "definition_version": "1",
+      "source_key": "DOL/OFLC",
+      "selector": "FY2023 processing status: FLAG",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Publisher release or conservatively observed as-of retrieval; see each source row. Freeze selected facts, not raw publisher assets.",
+      "coverage_note": "Separate legacy processing systems; do not add without deduplication evidence.",
+      "definition_evidence_url": "https://www.dol.gov/sites/dolgov/files/ETA/oflc/pdfs/PERM_Selected_Statistics_FY2023_Q4.pdf",
+      "vintage_evidence_url": "https://www.dol.gov/agencies/eta/foreign-labor/news",
+      "rights_evidence_url": "https://www.dol.gov/general/aboutdol/copyright"
+    },
+    {
+      "series_id": "perm_days_30",
+      "definition_version": "1",
+      "source_key": "DOL/OFLC",
+      "selector": "FLAG PERM Analyst Review, Last 30 Days",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Publisher release or conservatively observed as-of retrieval; see each source row. Freeze selected facts, not raw publisher assets.",
+      "coverage_note": "Average completed analyst review cases; not end-to-end including prevailing wage or recruitment; point is reporting date.",
+      "definition_evidence_url": "https://flag.dol.gov/processingtimes",
+      "vintage_evidence_url": "https://flag.dol.gov/processingtimes",
+      "rights_evidence_url": "https://www.dol.gov/general/aboutdol/copyright"
+    },
+    {
+      "series_id": "perm_days_90",
+      "definition_version": "1",
+      "source_key": "DOL/OFLC",
+      "selector": "FLAG PERM Analyst Review, Last 90 Days",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Publisher release or conservatively observed as-of retrieval; see each source row. Freeze selected facts, not raw publisher assets.",
+      "coverage_note": "Average completed analyst review cases; not end-to-end including prevailing wage or recruitment; point is reporting date.",
+      "definition_evidence_url": "https://flag.dol.gov/processingtimes",
+      "vintage_evidence_url": "https://flag.dol.gov/processingtimes",
+      "rights_evidence_url": "https://www.dol.gov/general/aboutdol/copyright"
+    },
+    {
+      "series_id": "perm_days_180",
+      "definition_version": "1",
+      "source_key": "DOL/OFLC",
+      "selector": "FLAG PERM Analyst Review, Last 180 Days",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Publisher release or conservatively observed as-of retrieval; see each source row. Freeze selected facts, not raw publisher assets.",
+      "coverage_note": "Average completed analyst review cases; not end-to-end including prevailing wage or recruitment; point is reporting date.",
+      "definition_evidence_url": "https://flag.dol.gov/processingtimes",
+      "vintage_evidence_url": "https://flag.dol.gov/processingtimes",
+      "rights_evidence_url": "https://www.dol.gov/general/aboutdol/copyright"
+    },
+    {
+      "series_id": "sevis_opt",
+      "definition_version": "1",
+      "source_key": "ICE",
+      "selector": "SEVIS 2024 practical training: OPT authorizations",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Publisher release or conservatively observed as-of retrieval; see each source row. Freeze selected facts, not raw publisher assets.",
+      "coverage_note": "Calendar year; authorization counts may overlap; records are not payrolls.",
+      "definition_evidence_url": "https://www.ice.gov/doclib/sevis/btn/25_0605_2024-sevis-btn.pdf",
+      "vintage_evidence_url": "https://www.ice.gov/doclib/sevis/btn/25_0605_2024-sevis-btn.pdf",
+      "rights_evidence_url": "https://www.ice.gov/about-ice/website-policies"
+    },
+    {
+      "series_id": "sevis_stem",
+      "definition_version": "1",
+      "source_key": "ICE",
+      "selector": "SEVIS 2024 practical training: STEM OPT authorizations",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Publisher release or conservatively observed as-of retrieval; see each source row. Freeze selected facts, not raw publisher assets.",
+      "coverage_note": "Calendar year; authorization counts may overlap; records are not payrolls.",
+      "definition_evidence_url": "https://www.ice.gov/doclib/sevis/btn/25_0605_2024-sevis-btn.pdf",
+      "vintage_evidence_url": "https://www.ice.gov/doclib/sevis/btn/25_0605_2024-sevis-btn.pdf",
+      "rights_evidence_url": "https://www.ice.gov/about-ice/website-policies"
+    },
+    {
+      "series_id": "sevis_cpt",
+      "definition_version": "1",
+      "source_key": "ICE",
+      "selector": "SEVIS 2024 practical training: CPT authorizations",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Publisher release or conservatively observed as-of retrieval; see each source row. Freeze selected facts, not raw publisher assets.",
+      "coverage_note": "Calendar year; authorization counts may overlap; records are not payrolls.",
+      "definition_evidence_url": "https://www.ice.gov/doclib/sevis/btn/25_0605_2024-sevis-btn.pdf",
+      "vintage_evidence_url": "https://www.ice.gov/doclib/sevis/btn/25_0605_2024-sevis-btn.pdf",
+      "rights_evidence_url": "https://www.ice.gov/about-ice/website-policies"
+    },
+    {
+      "series_id": "sevis_any",
+      "definition_version": "1",
+      "source_key": "ICE",
+      "selector": "SEVIS 2024 practical training: Unique SEVIS records with practical training",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Publisher release or conservatively observed as-of retrieval; see each source row. Freeze selected facts, not raw publisher assets.",
+      "coverage_note": "Calendar year; authorization counts may overlap; records are not payrolls.",
+      "definition_evidence_url": "https://www.ice.gov/doclib/sevis/btn/25_0605_2024-sevis-btn.pdf",
+      "vintage_evidence_url": "https://www.ice.gov/doclib/sevis/btn/25_0605_2024-sevis-btn.pdf",
+      "rights_evidence_url": "https://www.ice.gov/about-ice/website-policies"
+    },
+    {
+      "series_id": "od_masters",
+      "definition_version": "1",
+      "source_key": "The PIE News",
+      "selector": "The PIE News report of Open Doors 2026: Master's enrollment",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "reference_only",
+      "vintage_strategy": "Publisher release or conservatively observed as-of retrieval; see each source row. Freeze selected facts, not raw publisher assets.",
+      "coverage_note": "Secondary reporting cross-checked against Higher Ed Dive; exact primary table not retrieved; do not infer prior exact count from rounded rate.",
+      "definition_evidence_url": "https://thepienews.com/11-charts-that-explain-the-latest-us-international-student-data/",
+      "vintage_evidence_url": "https://www.highereddive.com/news/international-student-enrollment-fell-27-in-2025-26/874661/",
+      "rights_evidence_url": "https://thepienews.com/11-charts-that-explain-the-latest-us-international-student-data/"
+    },
+    {
+      "series_id": "od_doctoral",
+      "definition_version": "1",
+      "source_key": "The PIE News",
+      "selector": "The PIE News report of Open Doors 2026: Doctoral enrollment",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "reference_only",
+      "vintage_strategy": "Publisher release or conservatively observed as-of retrieval; see each source row. Freeze selected facts, not raw publisher assets.",
+      "coverage_note": "Secondary reporting cross-checked against Higher Ed Dive; exact primary table not retrieved; do not infer prior exact count from rounded rate.",
+      "definition_evidence_url": "https://thepienews.com/11-charts-that-explain-the-latest-us-international-student-data/",
+      "vintage_evidence_url": "https://www.highereddive.com/news/international-student-enrollment-fell-27-in-2025-26/874661/",
+      "rights_evidence_url": "https://thepienews.com/11-charts-that-explain-the-latest-us-international-student-data/"
+    },
+    {
+      "series_id": "nces_degree_associate",
+      "definition_version": "1",
+      "source_key": "NCES",
+      "selector": "NCES Fast Facts attainment: Associate degrees",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Publisher release or conservatively observed as-of retrieval; see each source row. Freeze selected facts, not raw publisher assets.",
+      "coverage_note": "Rounded publisher count to nearest thousand; degree-specific latest accessible Fast Facts benchmark, not unique graduates.",
+      "definition_evidence_url": "https://nces.ed.gov/fastfacts/display.asp?id=372",
+      "vintage_evidence_url": "https://nces.ed.gov/fastfacts/display.asp?id=372",
+      "rights_evidence_url": "https://nces.ed.gov/help/web_policies.asp"
+    },
+    {
+      "series_id": "nces_degree_bachelor",
+      "definition_version": "1",
+      "source_key": "NCES",
+      "selector": "NCES Fast Facts attainment: Bachelor's degrees",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Publisher release or conservatively observed as-of retrieval; see each source row. Freeze selected facts, not raw publisher assets.",
+      "coverage_note": "Rounded publisher count to nearest thousand; degree-specific latest accessible Fast Facts benchmark, not unique graduates.",
+      "definition_evidence_url": "https://nces.ed.gov/fastfacts/display.asp?id=372",
+      "vintage_evidence_url": "https://nces.ed.gov/fastfacts/display.asp?id=372",
+      "rights_evidence_url": "https://nces.ed.gov/help/web_policies.asp"
+    },
+    {
+      "series_id": "nces_degree_master",
+      "definition_version": "1",
+      "source_key": "NCES",
+      "selector": "NCES Fast Facts attainment: Master's degrees",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Publisher release or conservatively observed as-of retrieval; see each source row. Freeze selected facts, not raw publisher assets.",
+      "coverage_note": "Rounded publisher count to nearest thousand; degree-specific latest accessible Fast Facts benchmark, not unique graduates.",
+      "definition_evidence_url": "https://nces.ed.gov/fastfacts/display.asp?id=372",
+      "vintage_evidence_url": "https://nces.ed.gov/fastfacts/display.asp?id=372",
+      "rights_evidence_url": "https://nces.ed.gov/help/web_policies.asp"
+    },
+    {
+      "series_id": "nces_degree_doctor",
+      "definition_version": "1",
+      "source_key": "NCES",
+      "selector": "NCES Fast Facts attainment: Doctor's degrees",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Publisher release or conservatively observed as-of retrieval; see each source row. Freeze selected facts, not raw publisher assets.",
+      "coverage_note": "Rounded publisher count to nearest thousand; degree-specific latest accessible Fast Facts benchmark, not unique graduates.",
+      "definition_evidence_url": "https://nces.ed.gov/fastfacts/display.asp?id=372",
+      "vintage_evidence_url": "https://nces.ed.gov/fastfacts/display.asp?id=372",
+      "rights_evidence_url": "https://nces.ed.gov/help/web_policies.asp"
+    }
+  ]
+}
