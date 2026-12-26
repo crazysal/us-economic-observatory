@@ -1,0 +1,26 @@
+v2026.12/CH-01 — author validation, 2026-12-26
+Python 3.12.16.
+python -m unittest discover -s tests -v: 15 passed (existing behavioral tests).
+python research/v2026.12/CH-01/build.py --out build/ch01/review3:
+43 series; 4215 observations; 8 claims; 6 claim transforms.
+106 quarters reconciled against BEA published top-level GDP contribution series:
+max absolute residual 0.0192 percentage points (tolerance 0.08).
+Bundle validated, frozen and verified.
+Repeat in a fresh directory review4: byte-identical bundle manifest, rolling_q3,
+annual_windows, output_work.svg, claims and transforms (cmp).
+python tools/vintage.py verify build/ch01/review4/snapshots/staged/v2026.12/CH-01:
+VERIFIED v2026.12/CH-01.
+Chart rendered with PyMuPDF (900x650), inspected; source endpoints and labels match panel.
+Source spot checks against the dated official releases:
+- BEA Dec 23: Q3 GDP 4.3% SAAR, GDI 4.6%, private final sales 5.5%;
+  FRED level ratios reproduce these rounded rates. CPROFIT Q3 less Q2 = $200.883B,
+  rounds to BEA's $200.9B at an annual rate.
+- BLS Dec 8, Table A1: 4.9% productivity, 4.9% output, 0.0% hours,
+  -2.0% unit labor costs, 1.0% real hourly compensation (q/q annualized).
+  FRED indices reproduce the reported one-decimal growth rates within 0.1 pp
+  (rounding of indexed level inputs).
+- FRED metadata dates match Dec 23 national/regional BEA and Dec 8 BLS release dates.
+These are same-publisher cross-checks and structural/replay checks, not independent
+statistical verification or a separate reviewer sign-off. No ALFRED or original
+publisher-file byte hash available; frozen recorded numerical panel and its
+generated bundle checksums preserve the selected historical vintage.

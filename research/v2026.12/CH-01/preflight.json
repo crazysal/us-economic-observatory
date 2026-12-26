@@ -1,0 +1,655 @@
+{
+  "schema_version": 1,
+  "release_id": "v2026.12",
+  "chapter": "CH-01",
+  "mode": "real",
+  "approval_status": "approved",
+  "approval_ref": "https://github.com/crazysal/us-economic-observatory/issues/8",
+  "series": [
+    {
+      "series_id": "gdp_real",
+      "definition_version": "1",
+      "source_key": "BEA_NIPA",
+      "selector": "GDPC1",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Published 2026-12-23 vintage verified from displayed update and dated publisher release; freeze values and metadata locally.",
+      "coverage_note": "2000-01-01 to 2026Q3; 107 observations. Chain-weighted real series: components are not additive.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/GDPC1",
+      "vintage_evidence_url": "https://bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd",
+      "rights_evidence_url": "https://www.bea.gov/about/policies-and-information/linking"
+    },
+    {
+      "series_id": "gdp_nominal",
+      "definition_version": "1",
+      "source_key": "BEA_NIPA",
+      "selector": "GDP",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Published 2026-12-23 vintage verified from displayed update and dated publisher release; freeze values and metadata locally.",
+      "coverage_note": "2000-01-01 to 2026Q3; 107 observations. Current-dollar annualized level.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/GDP",
+      "vintage_evidence_url": "https://bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd",
+      "rights_evidence_url": "https://www.bea.gov/about/policies-and-information/linking"
+    },
+    {
+      "series_id": "gdp_real_pc",
+      "definition_version": "1",
+      "source_key": "BEA_NIPA",
+      "selector": "A939RX0Q048SBEA",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Published 2026-12-23 vintage verified from displayed update and dated publisher release; freeze values and metadata locally.",
+      "coverage_note": "2000-01-01 to 2026Q3; 107 observations. Chain-weighted real series: components are not additive. Official BEA per-capita denominator; not median household income.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/A939RX0Q048SBEA",
+      "vintage_evidence_url": "https://bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd",
+      "rights_evidence_url": "https://www.bea.gov/about/policies-and-information/linking"
+    },
+    {
+      "series_id": "gdi_real",
+      "definition_version": "1",
+      "source_key": "BEA_NIPA",
+      "selector": "A261RX1Q020SBEA",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Published 2026-12-23 vintage verified from displayed update and dated publisher release; freeze values and metadata locally.",
+      "coverage_note": "2000-01-01 to 2026Q3; 107 observations. Chain-weighted real series: components are not additive.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/A261RX1Q020SBEA",
+      "vintage_evidence_url": "https://bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd",
+      "rights_evidence_url": "https://www.bea.gov/about/policies-and-information/linking"
+    },
+    {
+      "series_id": "gdi_nominal",
+      "definition_version": "1",
+      "source_key": "BEA_NIPA",
+      "selector": "GDI",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Published 2026-12-23 vintage verified from displayed update and dated publisher release; freeze values and metadata locally.",
+      "coverage_note": "2000-01-01 to 2026Q3; 107 observations. Current-dollar annualized level.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/GDI",
+      "vintage_evidence_url": "https://bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd",
+      "rights_evidence_url": "https://www.bea.gov/about/policies-and-information/linking"
+    },
+    {
+      "series_id": "pce_real",
+      "definition_version": "1",
+      "source_key": "BEA_NIPA",
+      "selector": "PCECC96",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Published 2026-12-23 vintage verified from displayed update and dated publisher release; freeze values and metadata locally.",
+      "coverage_note": "2000-01-01 to 2026Q3; 107 observations. Chain-weighted real series: components are not additive.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/PCECC96",
+      "vintage_evidence_url": "https://bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd",
+      "rights_evidence_url": "https://www.bea.gov/about/policies-and-information/linking"
+    },
+    {
+      "series_id": "private_investment_real",
+      "definition_version": "1",
+      "source_key": "BEA_NIPA",
+      "selector": "GPDIC1",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Published 2026-12-23 vintage verified from displayed update and dated publisher release; freeze values and metadata locally.",
+      "coverage_note": "2000-01-01 to 2026Q3; 107 observations. Chain-weighted real series: components are not additive.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/GPDIC1",
+      "vintage_evidence_url": "https://bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd",
+      "rights_evidence_url": "https://www.bea.gov/about/policies-and-information/linking"
+    },
+    {
+      "series_id": "government_real",
+      "definition_version": "1",
+      "source_key": "BEA_NIPA",
+      "selector": "GCEC1",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Published 2026-12-23 vintage verified from displayed update and dated publisher release; freeze values and metadata locally.",
+      "coverage_note": "2000-01-01 to 2026Q3; 107 observations. Chain-weighted real series: components are not additive.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/GCEC1",
+      "vintage_evidence_url": "https://bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd",
+      "rights_evidence_url": "https://www.bea.gov/about/policies-and-information/linking"
+    },
+    {
+      "series_id": "exports_real",
+      "definition_version": "1",
+      "source_key": "BEA_NIPA",
+      "selector": "EXPGSC1",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Published 2026-12-23 vintage verified from displayed update and dated publisher release; freeze values and metadata locally.",
+      "coverage_note": "2000-01-01 to 2026Q3; 107 observations. Chain-weighted real series: components are not additive.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/EXPGSC1",
+      "vintage_evidence_url": "https://bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd",
+      "rights_evidence_url": "https://www.bea.gov/about/policies-and-information/linking"
+    },
+    {
+      "series_id": "imports_real",
+      "definition_version": "1",
+      "source_key": "BEA_NIPA",
+      "selector": "IMPGSC1",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Published 2026-12-23 vintage verified from displayed update and dated publisher release; freeze values and metadata locally.",
+      "coverage_note": "2000-01-01 to 2026Q3; 107 observations. Chain-weighted real series: components are not additive.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/IMPGSC1",
+      "vintage_evidence_url": "https://bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd",
+      "rights_evidence_url": "https://www.bea.gov/about/policies-and-information/linking"
+    },
+    {
+      "series_id": "corporate_profits_after_tax",
+      "definition_version": "1",
+      "source_key": "BEA_NIPA",
+      "selector": "CPATAX",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Published 2026-12-23 vintage verified from displayed update and dated publisher release; freeze values and metadata locally.",
+      "coverage_note": "2000-01-01 to 2026Q3; 107 observations. Current-dollar annualized level. IVA and CCAdj; national-income profits, not equity-index earnings.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/CPATAX",
+      "vintage_evidence_url": "https://bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd",
+      "rights_evidence_url": "https://www.bea.gov/about/policies-and-information/linking"
+    },
+    {
+      "series_id": "productivity",
+      "definition_version": "1",
+      "source_key": "BLS_PROD",
+      "selector": "OPHNFB",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Published 2026-12-08 vintage verified from displayed update and dated publisher release; freeze values and metadata locally.",
+      "coverage_note": "2000-01-01 to 2026Q3; 107 observations. BLS sector-specific index; not an economy-wide GDP or payroll measure.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/OPHNFB",
+      "vintage_evidence_url": "https://www.bls.gov/news.release/archives/prod2_12082026.htm",
+      "rights_evidence_url": "https://www.bls.gov/opub/copyright-information.htm"
+    },
+    {
+      "series_id": "hours_worked",
+      "definition_version": "1",
+      "source_key": "BLS_PROD",
+      "selector": "HOANBS",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Published 2026-12-08 vintage verified from displayed update and dated publisher release; freeze values and metadata locally.",
+      "coverage_note": "2000-01-01 to 2026Q3; 107 observations. BLS sector-specific index; not an economy-wide GDP or payroll measure.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/HOANBS",
+      "vintage_evidence_url": "https://www.bls.gov/news.release/archives/prod2_12082026.htm",
+      "rights_evidence_url": "https://www.bls.gov/opub/copyright-information.htm"
+    },
+    {
+      "series_id": "nonfarm_output",
+      "definition_version": "1",
+      "source_key": "BLS_PROD",
+      "selector": "OUTNFB",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Published 2026-12-08 vintage verified from displayed update and dated publisher release; freeze values and metadata locally.",
+      "coverage_note": "2000-01-01 to 2026Q3; 107 observations. BLS sector-specific index; not an economy-wide GDP or payroll measure.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/OUTNFB",
+      "vintage_evidence_url": "https://www.bls.gov/news.release/archives/prod2_12082026.htm",
+      "rights_evidence_url": "https://www.bls.gov/opub/copyright-information.htm"
+    },
+    {
+      "series_id": "unit_labor_cost",
+      "definition_version": "1",
+      "source_key": "BLS_PROD",
+      "selector": "ULCNFB",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Published 2026-12-08 vintage verified from displayed update and dated publisher release; freeze values and metadata locally.",
+      "coverage_note": "2000-01-01 to 2026Q3; 107 observations. BLS sector-specific index; not an economy-wide GDP or payroll measure.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/ULCNFB",
+      "vintage_evidence_url": "https://www.bls.gov/news.release/archives/prod2_12082026.htm",
+      "rights_evidence_url": "https://www.bls.gov/opub/copyright-information.htm"
+    },
+    {
+      "series_id": "labor_share",
+      "definition_version": "1",
+      "source_key": "BLS_PROD",
+      "selector": "PRS85006173",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Published 2026-12-08 vintage verified from displayed update and dated publisher release; freeze values and metadata locally.",
+      "coverage_note": "2000-01-01 to 2026Q3; 107 observations. BLS sector-specific index; not an economy-wide GDP or payroll measure. Index, not percentage share.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/PRS85006173",
+      "vintage_evidence_url": "https://www.bls.gov/news.release/archives/prod2_12082026.htm",
+      "rights_evidence_url": "https://www.bls.gov/opub/copyright-information.htm"
+    },
+    {
+      "series_id": "gdp_state_real_ca",
+      "definition_version": "1",
+      "source_key": "BEA_REG",
+      "selector": "CARQGSP",
+      "geographies": [
+        "CA"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Published 2026-12-23 vintage verified from displayed update and dated publisher release; freeze values and metadata locally.",
+      "coverage_note": "2005-01-01 to 2026Q3; 87 observations. Chain-weighted real series: components are not additive. State totals; not metro GDP.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/CARQGSP",
+      "vintage_evidence_url": "https://bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd",
+      "rights_evidence_url": "https://www.bea.gov/about/policies-and-information/linking"
+    },
+    {
+      "series_id": "gdp_state_real_tx",
+      "definition_version": "1",
+      "source_key": "BEA_REG",
+      "selector": "TXRQGSP",
+      "geographies": [
+        "TX"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Published 2026-12-23 vintage verified from displayed update and dated publisher release; freeze values and metadata locally.",
+      "coverage_note": "2005-01-01 to 2026Q3; 87 observations. Chain-weighted real series: components are not additive. State totals; not metro GDP.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/TXRQGSP",
+      "vintage_evidence_url": "https://bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd",
+      "rights_evidence_url": "https://www.bea.gov/about/policies-and-information/linking"
+    },
+    {
+      "series_id": "gdp_state_real_ny",
+      "definition_version": "1",
+      "source_key": "BEA_REG",
+      "selector": "NYRQGSP",
+      "geographies": [
+        "NY"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Published 2026-12-23 vintage verified from displayed update and dated publisher release; freeze values and metadata locally.",
+      "coverage_note": "2005-01-01 to 2026Q3; 87 observations. Chain-weighted real series: components are not additive. State totals; not metro GDP.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/NYRQGSP",
+      "vintage_evidence_url": "https://bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd",
+      "rights_evidence_url": "https://www.bea.gov/about/policies-and-information/linking"
+    },
+    {
+      "series_id": "gdp_state_real_wa",
+      "definition_version": "1",
+      "source_key": "BEA_REG",
+      "selector": "WARQGSP",
+      "geographies": [
+        "WA"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Published 2026-12-23 vintage verified from displayed update and dated publisher release; freeze values and metadata locally.",
+      "coverage_note": "2005-01-01 to 2026Q3; 87 observations. Chain-weighted real series: components are not additive. State totals; not metro GDP.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/WARQGSP",
+      "vintage_evidence_url": "https://bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd",
+      "rights_evidence_url": "https://www.bea.gov/about/policies-and-information/linking"
+    },
+    {
+      "series_id": "gdp_state_real_fl",
+      "definition_version": "1",
+      "source_key": "BEA_REG",
+      "selector": "FLRQGSP",
+      "geographies": [
+        "FL"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Published 2026-12-23 vintage verified from displayed update and dated publisher release; freeze values and metadata locally.",
+      "coverage_note": "2005-01-01 to 2026Q3; 87 observations. Chain-weighted real series: components are not additive. State totals; not metro GDP.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/FLRQGSP",
+      "vintage_evidence_url": "https://bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd",
+      "rights_evidence_url": "https://www.bea.gov/about/policies-and-information/linking"
+    },
+    {
+      "series_id": "corporate_profits",
+      "definition_version": "1",
+      "source_key": "BEA_NIPA",
+      "selector": "CPROFIT",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Published 2026-12-23 vintage verified from displayed update and dated publisher release; freeze values and metadata locally.",
+      "coverage_note": "2000-01-01 to 2026Q3; 107 observations. Current-dollar annualized level. IVA and CCAdj; national-income profits, not equity-index earnings.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/CPROFIT",
+      "vintage_evidence_url": "https://bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd",
+      "rights_evidence_url": "https://www.bea.gov/about/policies-and-information/linking"
+    },
+    {
+      "series_id": "private_final_sales_real",
+      "definition_version": "1",
+      "source_key": "BEA_NIPA",
+      "selector": "LB0000031Q020SBEA",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Published 2026-12-23 vintage verified from displayed update and dated publisher release; freeze values and metadata locally.",
+      "coverage_note": "2000-01-01 to 2026Q3; 107 observations. Chain-weighted real series: components are not additive.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/LB0000031Q020SBEA",
+      "vintage_evidence_url": "https://bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd",
+      "rights_evidence_url": "https://www.bea.gov/about/policies-and-information/linking"
+    },
+    {
+      "series_id": "contrib_pce",
+      "definition_version": "1",
+      "source_key": "BEA_NIPA",
+      "selector": "DPCERY2Q224SBEA",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Published 2026-12-23 vintage verified from displayed update and dated publisher release; freeze values and metadata locally.",
+      "coverage_note": "2000-01-01 to 2026Q3; 107 observations. Published BEA contribution; signed imports subtract. Do not average or compound percentage-point contributions.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/DPCERY2Q224SBEA",
+      "vintage_evidence_url": "https://bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd",
+      "rights_evidence_url": "https://www.bea.gov/about/policies-and-information/linking"
+    },
+    {
+      "series_id": "contrib_investment",
+      "definition_version": "1",
+      "source_key": "BEA_NIPA",
+      "selector": "A006RY2Q224SBEA",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Published 2026-12-23 vintage verified from displayed update and dated publisher release; freeze values and metadata locally.",
+      "coverage_note": "2000-01-01 to 2026Q3; 107 observations. Published BEA contribution; signed imports subtract. Do not average or compound percentage-point contributions.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/A006RY2Q224SBEA",
+      "vintage_evidence_url": "https://bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd",
+      "rights_evidence_url": "https://www.bea.gov/about/policies-and-information/linking"
+    },
+    {
+      "series_id": "contrib_net_exports",
+      "definition_version": "1",
+      "source_key": "BEA_NIPA",
+      "selector": "A019RY2Q224SBEA",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Published 2026-12-23 vintage verified from displayed update and dated publisher release; freeze values and metadata locally.",
+      "coverage_note": "2000-01-01 to 2026Q3; 107 observations. Published BEA contribution; signed imports subtract. Do not average or compound percentage-point contributions.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/A019RY2Q224SBEA",
+      "vintage_evidence_url": "https://bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd",
+      "rights_evidence_url": "https://www.bea.gov/about/policies-and-information/linking"
+    },
+    {
+      "series_id": "contrib_government",
+      "definition_version": "1",
+      "source_key": "BEA_NIPA",
+      "selector": "A822RY2Q224SBEA",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Published 2026-12-23 vintage verified from displayed update and dated publisher release; freeze values and metadata locally.",
+      "coverage_note": "2000-01-01 to 2026Q3; 107 observations. Published BEA contribution; signed imports subtract. Do not average or compound percentage-point contributions.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/A822RY2Q224SBEA",
+      "vintage_evidence_url": "https://bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd",
+      "rights_evidence_url": "https://www.bea.gov/about/policies-and-information/linking"
+    },
+    {
+      "series_id": "contrib_imports",
+      "definition_version": "1",
+      "source_key": "BEA_NIPA",
+      "selector": "A021RY2Q224SBEA",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Published 2026-12-23 vintage verified from displayed update and dated publisher release; freeze values and metadata locally.",
+      "coverage_note": "2000-01-01 to 2026Q3; 107 observations. Published BEA contribution; signed imports subtract. Do not average or compound percentage-point contributions.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/A021RY2Q224SBEA",
+      "vintage_evidence_url": "https://bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd",
+      "rights_evidence_url": "https://www.bea.gov/about/policies-and-information/linking"
+    },
+    {
+      "series_id": "gdp_state_real_az",
+      "definition_version": "1",
+      "source_key": "BEA_REG",
+      "selector": "AZRQGSP",
+      "geographies": [
+        "AZ"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Published 2026-12-23 vintage verified from displayed update and dated publisher release; freeze values and metadata locally.",
+      "coverage_note": "2005-01-01 to 2026Q3; 87 observations. Chain-weighted real series: components are not additive. State totals; not metro GDP.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/AZRQGSP",
+      "vintage_evidence_url": "https://bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd",
+      "rights_evidence_url": "https://www.bea.gov/about/policies-and-information/linking"
+    },
+    {
+      "series_id": "gdp_state_real_nv",
+      "definition_version": "1",
+      "source_key": "BEA_REG",
+      "selector": "NVRQGSP",
+      "geographies": [
+        "NV"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Published 2026-12-23 vintage verified from displayed update and dated publisher release; freeze values and metadata locally.",
+      "coverage_note": "2005-01-01 to 2026Q3; 87 observations. Chain-weighted real series: components are not additive. State totals; not metro GDP.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/NVRQGSP",
+      "vintage_evidence_url": "https://bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd",
+      "rights_evidence_url": "https://www.bea.gov/about/policies-and-information/linking"
+    },
+    {
+      "series_id": "contrib_fixed_investment",
+      "definition_version": "1",
+      "source_key": "BEA_NIPA",
+      "selector": "A007RY2Q224SBEA",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Published 2026-12-23 vintage verified from displayed update and dated publisher release; freeze values and metadata locally.",
+      "coverage_note": "2000-01-01 to 2026Q3; 107 observations. Published BEA contribution; signed imports subtract. Do not average or compound percentage-point contributions.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/A007RY2Q224SBEA",
+      "vintage_evidence_url": "https://bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd",
+      "rights_evidence_url": "https://www.bea.gov/about/policies-and-information/linking"
+    },
+    {
+      "series_id": "contrib_inventories",
+      "definition_version": "1",
+      "source_key": "BEA_NIPA",
+      "selector": "A014RY2Q224SBEA",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Published 2026-12-23 vintage verified from displayed update and dated publisher release; freeze values and metadata locally.",
+      "coverage_note": "2000-01-01 to 2026Q3; 107 observations. Published BEA contribution; signed imports subtract. Do not average or compound percentage-point contributions.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/A014RY2Q224SBEA",
+      "vintage_evidence_url": "https://bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd",
+      "rights_evidence_url": "https://www.bea.gov/about/policies-and-information/linking"
+    },
+    {
+      "series_id": "contrib_exports",
+      "definition_version": "1",
+      "source_key": "BEA_NIPA",
+      "selector": "A020RY2Q224SBEA",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Published 2026-12-23 vintage verified from displayed update and dated publisher release; freeze values and metadata locally.",
+      "coverage_note": "2000-01-01 to 2026Q3; 107 observations. Published BEA contribution; signed imports subtract. Do not average or compound percentage-point contributions.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/A020RY2Q224SBEA",
+      "vintage_evidence_url": "https://bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd",
+      "rights_evidence_url": "https://www.bea.gov/about/policies-and-information/linking"
+    },
+    {
+      "series_id": "real_hourly_compensation",
+      "definition_version": "1",
+      "source_key": "BLS_PROD",
+      "selector": "COMPRNFB",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Published 2026-12-08 vintage verified from displayed update and dated publisher release; freeze values and metadata locally.",
+      "coverage_note": "2000-01-01 to 2026Q3; 107 observations. BLS sector-specific index; not an economy-wide GDP or payroll measure.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/COMPRNFB",
+      "vintage_evidence_url": "https://www.bls.gov/news.release/archives/prod2_12082026.htm",
+      "rights_evidence_url": "https://www.bls.gov/opub/copyright-information.htm"
+    },
+    {
+      "series_id": "manufacturing_productivity",
+      "definition_version": "1",
+      "source_key": "BLS_PROD",
+      "selector": "OPHMFG",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Published 2026-12-08 vintage verified from displayed update and dated publisher release; freeze values and metadata locally.",
+      "coverage_note": "2000-01-01 to 2026Q3; 107 observations. BLS sector-specific index; not an economy-wide GDP or payroll measure.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/OPHMFG",
+      "vintage_evidence_url": "https://www.bls.gov/news.release/archives/prod2_12082026.htm",
+      "rights_evidence_url": "https://www.bls.gov/opub/copyright-information.htm"
+    },
+    {
+      "series_id": "gdp_state_nominal_ca",
+      "definition_version": "1",
+      "source_key": "BEA_REG",
+      "selector": "CANQGSP",
+      "geographies": [
+        "CA"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Published 2026-12-23 vintage verified from displayed update and dated publisher release; freeze values and metadata locally.",
+      "coverage_note": "2005-01-01 to 2026Q3; 87 observations. Current-dollar annualized level. State totals; not metro GDP.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/CANQGSP",
+      "vintage_evidence_url": "https://bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd",
+      "rights_evidence_url": "https://www.bea.gov/about/policies-and-information/linking"
+    },
+    {
+      "series_id": "gdp_state_nominal_tx",
+      "definition_version": "1",
+      "source_key": "BEA_REG",
+      "selector": "TXNQGSP",
+      "geographies": [
+        "TX"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Published 2026-12-23 vintage verified from displayed update and dated publisher release; freeze values and metadata locally.",
+      "coverage_note": "2005-01-01 to 2026Q3; 87 observations. Current-dollar annualized level. State totals; not metro GDP.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/TXNQGSP",
+      "vintage_evidence_url": "https://bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd",
+      "rights_evidence_url": "https://www.bea.gov/about/policies-and-information/linking"
+    },
+    {
+      "series_id": "gdp_state_nominal_ny",
+      "definition_version": "1",
+      "source_key": "BEA_REG",
+      "selector": "NYNQGSP",
+      "geographies": [
+        "NY"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Published 2026-12-23 vintage verified from displayed update and dated publisher release; freeze values and metadata locally.",
+      "coverage_note": "2005-01-01 to 2026Q3; 87 observations. Current-dollar annualized level. State totals; not metro GDP.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/NYNQGSP",
+      "vintage_evidence_url": "https://bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd",
+      "rights_evidence_url": "https://www.bea.gov/about/policies-and-information/linking"
+    },
+    {
+      "series_id": "gdp_state_nominal_wa",
+      "definition_version": "1",
+      "source_key": "BEA_REG",
+      "selector": "WANQGSP",
+      "geographies": [
+        "WA"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Published 2026-12-23 vintage verified from displayed update and dated publisher release; freeze values and metadata locally.",
+      "coverage_note": "2005-01-01 to 2026Q3; 87 observations. Current-dollar annualized level. State totals; not metro GDP.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/WANQGSP",
+      "vintage_evidence_url": "https://bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd",
+      "rights_evidence_url": "https://www.bea.gov/about/policies-and-information/linking"
+    },
+    {
+      "series_id": "gdp_state_nominal_fl",
+      "definition_version": "1",
+      "source_key": "BEA_REG",
+      "selector": "FLNQGSP",
+      "geographies": [
+        "FL"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Published 2026-12-23 vintage verified from displayed update and dated publisher release; freeze values and metadata locally.",
+      "coverage_note": "2005-01-01 to 2026Q3; 87 observations. Current-dollar annualized level. State totals; not metro GDP.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/FLNQGSP",
+      "vintage_evidence_url": "https://bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd",
+      "rights_evidence_url": "https://www.bea.gov/about/policies-and-information/linking"
+    },
+    {
+      "series_id": "gdp_state_nominal_az",
+      "definition_version": "1",
+      "source_key": "BEA_REG",
+      "selector": "AZNQGSP",
+      "geographies": [
+        "AZ"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Published 2026-12-23 vintage verified from displayed update and dated publisher release; freeze values and metadata locally.",
+      "coverage_note": "2005-01-01 to 2026Q3; 87 observations. Current-dollar annualized level. State totals; not metro GDP.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/AZNQGSP",
+      "vintage_evidence_url": "https://bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd",
+      "rights_evidence_url": "https://www.bea.gov/about/policies-and-information/linking"
+    },
+    {
+      "series_id": "gdp_state_nominal_nv",
+      "definition_version": "1",
+      "source_key": "BEA_REG",
+      "selector": "NVNQGSP",
+      "geographies": [
+        "NV"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Published 2026-12-23 vintage verified from displayed update and dated publisher release; freeze values and metadata locally.",
+      "coverage_note": "2005-01-01 to 2026Q3; 87 observations. Current-dollar annualized level. State totals; not metro GDP.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/NVNQGSP",
+      "vintage_evidence_url": "https://bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd",
+      "rights_evidence_url": "https://www.bea.gov/about/policies-and-information/linking"
+    },
+    {
+      "series_id": "labor_share_pct",
+      "definition_version": "1",
+      "source_key": "BLS_PROD",
+      "selector": "USDL 26-1763; labor share, nonfarm business, text",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Published 2026-12-08 vintage verified from displayed update and dated publisher release; freeze values and metadata locally.",
+      "coverage_note": "2026-07-01 to 2026Q3; 1 observations. Only Q3 2026 percentage level collected from dated release; history available as separate labor-share index. Other quarters not collected.",
+      "definition_evidence_url": "https://www.bls.gov/news.release/archives/prod2_12082026.htm",
+      "vintage_evidence_url": "https://www.bls.gov/news.release/archives/prod2_12082026.htm",
+      "rights_evidence_url": "https://www.bls.gov/opub/copyright-information.htm"
+    }
+  ]
+}
