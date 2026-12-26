@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "release_id": "v2026.12",
+  "cutoff": "2026-12-26T23:59:59-08:00",
+  "timezone": "America/Los_Angeles",
+  "previous_release": null,
+  "run_kind": "inaugural",
+  "cadence_proposal": "quarterly_or_on_demand; annual deep review",
+  "comparison_anchors": [2019, 2022],
+  "historical_context_start_year": 2000,
+  "pre_pandemic_baseline": [2010, 2019],
+  "rolling_years": 5,
+  "scenario_horizon_year": 2030,
+  "comparison_modes": ["as_published", "restated"],
+  "methodology_version": "bootstrap-proposal-v0",
+  "gate": "HOLD",
+  "notes": "Initial administrative proposal. No collection or execution until explicit maintainer approval. Subsequent runs use independent configs and freeze prior releases."
+}

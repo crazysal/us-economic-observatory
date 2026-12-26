@@ -1,0 +1,20 @@
+# Credentials and private local data
+.env
+.env.*
+*.pem
+*.key
+credentials*
+secrets/
+private/
+# Python / build
+__pycache__/
+.pytest_cache/
+.venv/
+build/
+dist/
+# Snapshots and generated binaries; commit only reviewed, licensed manifests/approved small data
+data/raw/**
+!data/raw/README.md
+report/output/
+*.zip
+*.tar.gz
