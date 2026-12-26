@@ -5,7 +5,7 @@
 2. Clearly documented research institute or industry datasets (e.g. IIE, Challenger, index providers) only for concepts their data actually measures.
 3. Secondary reporting as triangulation or leads, not unsupported authority.
 
-Source inventory is intentionally not populated at bootstrap. FND-01 validates each proposed endpoint, series code, release lag, licensing, point-in-time availability, and definitions before collection.
+FND-01 inventories source families and proposed series; the maintainer accepted this as discovery, not ingestible metadata. Each chapter owns exact selector, unit/scale, coverage, release/vintage, rights and comparability resolution in a localized preflight; review that preflight before real collection. See [chapter bundle workflow](CHAPTER_PREFLIGHT.md).
 
 ## Methodological minimum
 1. Define question, numerator, denominator, observation universe, frequency, geography, seasonality, and exact unit.
