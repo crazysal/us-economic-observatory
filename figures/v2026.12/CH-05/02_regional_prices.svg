@@ -1,0 +1,152 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1076" viewBox="0 0 1000 1076">
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="26.0" y="38.0" fill="#172b3a" font-size="25" font-weight="bold" text-anchor="start">Housing markets have diverged geographically</text>
+<text x="26.0" y="62.0" fill="#172b3a" font-size="15" font-weight="normal" text-anchor="start">FHFA all-transactions repeat-transaction indexes, Q1 2019–Q3 2026 (NSA)</text>
+<text x="26.0" y="90.0" fill="#172b3a" font-size="17" font-weight="bold" text-anchor="start">Selected states: cumulative price change</text>
+<text x="75.0" y="108.0" fill="#172b3a" font-size="12" font-weight="normal" text-anchor="start">Index, Q3 2019 = 100</text>
+<line x1="75.0" x2="700.0" y1="321.0" y2="321.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="325.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">80</text>
+<line x1="75.0" x2="700.0" y1="279.0" y2="279.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="283.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">100</text>
+<line x1="75.0" x2="700.0" y1="237.0" y2="237.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="241.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">120</text>
+<line x1="75.0" x2="700.0" y1="195.0" y2="195.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="199.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">140</text>
+<line x1="75.0" x2="700.0" y1="153.0" y2="153.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="157.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">160</text>
+<line x1="75.0" x2="700.0" y1="111.0" y2="111.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="115.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">180</text>
+<line x1="75.0" x2="75.0" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="75.0" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2019</text>
+<line x1="158.3" x2="158.3" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="158.3" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2020</text>
+<line x1="241.7" x2="241.7" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="241.7" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2021</text>
+<line x1="325.0" x2="325.0" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="325.0" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2022</text>
+<line x1="408.3" x2="408.3" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="408.3" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2023</text>
+<line x1="491.7" x2="491.7" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="491.7" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2024</text>
+<line x1="575.0" x2="575.0" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="575.0" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2025</text>
+<line x1="658.3" x2="658.3" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="658.3" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2026</text>
+<polyline points="75.00,285.06 95.83,281.64 116.67,279.00 137.50,277.18 158.33,274.68 179.17,272.51 200.00,268.69 220.83,263.87 241.67,258.41 262.50,245.61 283.33,232.08 304.17,223.32 325.00,213.68 345.83,195.98 366.67,191.59 387.50,194.80 408.33,193.12 429.17,184.45 450.00,179.56 470.83,179.49 491.67,175.14 512.50,167.78 533.33,164.58 554.17,162.83 575.00,160.56 595.83,155.72 616.67,153.63 637.50,151.37 658.33,149.21 679.17,145.34 700.00,143.81" stroke="#137C80" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<circle cx="700.00" cy="143.81" r="3.3" fill="#137C80"/>
+<line x1="721.0" x2="741.0" y1="122.0" y2="122.0" stroke="#137C80" stroke-width="3"/>
+<text x="748.0" y="126.0" fill="#172b3a" font-size="13" font-weight="bold" text-anchor="start">United States</text>
+<text x="748.0" y="141.0" fill="#137C80" font-size="12" font-weight="normal" text-anchor="start">2026 Q3: 164.4</text>
+<polyline points="75.00,283.29 95.83,281.20 116.67,279.00 137.50,277.63 158.33,275.64 179.17,273.19 200.00,270.66 220.83,266.15 241.67,259.90 262.50,246.31 283.33,233.64 304.17,223.32 325.00,212.61 345.83,195.88 366.67,197.90 387.50,206.28 408.33,207.22 429.17,200.41 450.00,197.11 470.83,197.23 491.67,192.45 512.50,187.69 533.33,184.99 554.17,184.17 575.00,183.81 595.83,181.28 616.67,181.32 637.50,180.22 658.33,178.30 679.17,178.34 700.00,179.47" stroke="#364A91" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<circle cx="700.00" cy="179.47" r="3.3" fill="#364A91"/>
+<line x1="721.0" x2="741.0" y1="153.0" y2="153.0" stroke="#364A91" stroke-width="3"/>
+<text x="748.0" y="157.0" fill="#172b3a" font-size="13" font-weight="bold" text-anchor="start">California</text>
+<text x="748.0" y="172.0" fill="#364A91" font-size="12" font-weight="normal" text-anchor="start">2026 Q3: 147.4</text>
+<polyline points="75.00,285.03 95.83,281.45 116.67,279.00 137.50,277.44 158.33,275.15 179.17,273.53 200.00,270.21 220.83,265.28 241.67,259.93 262.50,246.58 283.33,231.21 304.17,220.66 325.00,208.27 345.83,189.28 366.67,182.57 387.50,186.61 408.33,185.73 429.17,182.57 450.00,179.27 470.83,181.67 491.67,177.69 512.50,174.03 533.33,172.74 554.17,170.80 575.00,170.20 595.83,168.97 616.67,167.95 637.50,166.87 658.33,165.33 679.17,163.86 700.00,163.44" stroke="#C26727" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<circle cx="700.00" cy="163.44" r="3.3" fill="#C26727"/>
+<line x1="721.0" x2="741.0" y1="184.0" y2="184.0" stroke="#C26727" stroke-width="3"/>
+<text x="748.0" y="188.0" fill="#172b3a" font-size="13" font-weight="bold" text-anchor="start">Texas</text>
+<text x="748.0" y="203.0" fill="#C26727" font-size="12" font-weight="normal" text-anchor="start">2026 Q3: 155.0</text>
+<polyline points="75.00,285.39 95.83,282.00 116.67,279.00 137.50,276.77 158.33,274.79 179.17,273.00 200.00,269.46 220.83,264.64 241.67,259.31 262.50,251.12 283.33,239.17 304.17,233.63 325.00,227.10 345.83,212.73 366.67,207.15 387.50,208.51 408.33,208.55 429.17,197.73 450.00,188.19 470.83,187.89 491.67,184.70 512.50,173.42 533.33,167.30 554.17,164.36 575.00,161.99 595.83,151.02 616.67,145.68 637.50,143.70 658.33,140.82 679.17,132.11 700.00,126.96" stroke="#99648A" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<circle cx="700.00" cy="126.96" r="3.3" fill="#99648A"/>
+<line x1="721.0" x2="741.0" y1="215.0" y2="215.0" stroke="#99648A" stroke-width="3"/>
+<text x="748.0" y="219.0" fill="#172b3a" font-size="13" font-weight="bold" text-anchor="start">New York</text>
+<text x="748.0" y="234.0" fill="#99648A" font-size="12" font-weight="normal" text-anchor="start">2026 Q3: 172.4</text>
+<polyline points="75.00,285.07 95.83,282.39 116.67,279.00 137.50,276.30 158.33,273.06 179.17,270.30 200.00,266.48 220.83,260.52 241.67,253.12 262.50,237.64 283.33,219.12 304.17,203.95 325.00,187.87 345.83,163.67 366.67,151.28 387.50,153.24 408.33,151.60 429.17,145.03 450.00,137.62 470.83,138.51 491.67,133.85 512.50,131.28 533.33,128.99 554.17,125.26 575.00,129.48 595.83,127.73 616.67,128.43 637.50,124.95 658.33,122.40 679.17,122.71 700.00,123.53" stroke="#607284" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<circle cx="700.00" cy="123.53" r="3.3" fill="#607284"/>
+<line x1="721.0" x2="741.0" y1="246.0" y2="246.0" stroke="#607284" stroke-width="3"/>
+<text x="748.0" y="250.0" fill="#172b3a" font-size="13" font-weight="bold" text-anchor="start">Florida</text>
+<text x="748.0" y="265.0" fill="#607284" font-size="12" font-weight="normal" text-anchor="start">2026 Q3: 174.0</text>
+<text x="26.0" y="380.0" fill="#172b3a" font-size="17" font-weight="bold" text-anchor="start">Selected tech metros: cumulative price change</text>
+<text x="75.0" y="398.0" fill="#172b3a" font-size="12" font-weight="normal" text-anchor="start">Index, Q3 2019 = 100</text>
+<line x1="75.0" x2="700.0" y1="611.0" y2="611.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="615.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">80</text>
+<line x1="75.0" x2="700.0" y1="569.0" y2="569.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="573.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">100</text>
+<line x1="75.0" x2="700.0" y1="527.0" y2="527.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="531.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">120</text>
+<line x1="75.0" x2="700.0" y1="485.0" y2="485.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="489.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">140</text>
+<line x1="75.0" x2="700.0" y1="443.0" y2="443.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="447.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">160</text>
+<line x1="75.0" x2="700.0" y1="401.0" y2="401.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="405.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">180</text>
+<line x1="75.0" x2="75.0" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="75.0" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2019</text>
+<line x1="158.3" x2="158.3" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="158.3" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2020</text>
+<line x1="241.7" x2="241.7" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="241.7" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2021</text>
+<line x1="325.0" x2="325.0" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="325.0" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2022</text>
+<line x1="408.3" x2="408.3" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="408.3" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2023</text>
+<line x1="491.7" x2="491.7" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="491.7" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2024</text>
+<line x1="575.0" x2="575.0" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="575.0" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2025</text>
+<line x1="658.3" x2="658.3" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="658.3" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2026</text>
+<polyline points="75.00,575.06 95.83,571.64 116.67,569.00 137.50,567.18 158.33,564.68 179.17,562.51 200.00,558.69 220.83,553.87 241.67,548.41 262.50,535.61 283.33,522.08 304.17,513.32 325.00,503.68 345.83,485.98 366.67,481.59 387.50,484.80 408.33,483.12 429.17,474.45 450.00,469.56 470.83,469.49 491.67,465.14 512.50,457.78 533.33,454.58 554.17,452.83 575.00,450.56 595.83,445.72 616.67,443.63 637.50,441.37 658.33,439.21 679.17,435.34 700.00,433.81" stroke="#137C80" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<circle cx="700.00" cy="433.81" r="3.3" fill="#137C80"/>
+<line x1="721.0" x2="741.0" y1="412.0" y2="412.0" stroke="#137C80" stroke-width="3"/>
+<text x="748.0" y="416.0" fill="#172b3a" font-size="13" font-weight="bold" text-anchor="start">United States</text>
+<text x="748.0" y="431.0" fill="#137C80" font-size="12" font-weight="normal" text-anchor="start">2026 Q3: 164.4</text>
+<polyline points="75.00,569.03 95.83,567.97 116.67,569.00 137.50,570.89 158.33,570.32 179.17,569.93 200.00,570.03 220.83,568.60 241.67,566.20 262.50,559.18 283.33,555.48 304.17,546.57 325.00,534.56 345.83,512.28 366.67,522.84 387.50,523.27 408.33,525.42 429.17,514.99 450.00,511.29 470.83,505.16 491.67,505.18 512.50,498.59 533.33,498.33 554.17,499.11 575.00,498.68 595.83,496.35 616.67,499.56 637.50,498.44 658.33,494.87 679.17,498.60 700.00,505.55" stroke="#364A91" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<circle cx="700.00" cy="505.55" r="3.3" fill="#364A91"/>
+<line x1="721.0" x2="741.0" y1="443.0" y2="443.0" stroke="#364A91" stroke-width="3"/>
+<text x="748.0" y="447.0" fill="#172b3a" font-size="13" font-weight="bold" text-anchor="start">San Jose MSA</text>
+<text x="748.0" y="462.0" fill="#364A91" font-size="12" font-weight="normal" text-anchor="start">2026 Q3: 130.2</text>
+<polyline points="75.00,576.47 95.83,572.02 116.67,569.00 137.50,567.09 158.33,563.46 179.17,560.06 200.00,555.80 220.83,547.83 241.67,537.76 262.50,509.74 283.33,482.02 304.17,472.13 325.00,457.36 345.83,429.07 366.67,431.15 387.50,451.36 408.33,456.65 429.17,460.81 450.00,463.50 470.83,472.45 491.67,466.55 512.50,468.66 533.33,468.42 554.17,473.21 575.00,469.23 595.83,469.47 616.67,469.81 637.50,471.22 658.33,471.62 679.17,469.04 700.00,476.64" stroke="#C26727" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<circle cx="700.00" cy="476.64" r="3.3" fill="#C26727"/>
+<line x1="721.0" x2="741.0" y1="474.0" y2="474.0" stroke="#C26727" stroke-width="3"/>
+<text x="748.0" y="478.0" fill="#172b3a" font-size="13" font-weight="bold" text-anchor="start">Austin MSA</text>
+<text x="748.0" y="493.0" fill="#C26727" font-size="12" font-weight="normal" text-anchor="start">2026 Q3: 144.0</text>
+<text x="26.0" y="670.0" fill="#172b3a" font-size="17" font-weight="bold" text-anchor="start">Latest year-over-year change (Q3 2026 vs Q3 2025)</text>
+<text x="304.0" y="688.0" fill="#172b3a" font-size="12" font-weight="normal" text-anchor="start">percent</text>
+<line x1="646.2" x2="646.2" y1="691.0" y2="901.0" stroke="#8495a1" stroke-width="1.3"/>
+<line x1="304.0" x2="304.0" y1="901.0" y2="906.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="304.0" y="920.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">-10</text>
+<line x1="475.1" x2="475.1" y1="901.0" y2="906.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="475.1" y="920.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">-5</text>
+<line x1="646.2" x2="646.2" y1="901.0" y2="906.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="646.2" y="920.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">0</text>
+<line x1="817.3" x2="817.3" y1="901.0" y2="906.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="817.3" y="920.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">5</text>
+<text x="26.0" y="705.5" fill="#172b3a" font-size="13" font-weight="normal" text-anchor="start">New York</text>
+<rect x="646.2" y="694.8" width="186.5" height="13.4" fill="#137C80"/>
+<text x="838.7" y="705.5" fill="#137C80" font-size="12" font-weight="bold" text-anchor="start">+5.5%</text>
+<text x="26.0" y="726.5" fill="#172b3a" font-size="13" font-weight="normal" text-anchor="start">United States</text>
+<rect x="646.2" y="715.8" width="100.2" height="13.4" fill="#137C80"/>
+<text x="752.4" y="726.5" fill="#137C80" font-size="12" font-weight="bold" text-anchor="start">+2.9%</text>
+<text x="26.0" y="747.5" fill="#172b3a" font-size="13" font-weight="normal" text-anchor="start">Texas</text>
+<rect x="646.2" y="736.8" width="48.1" height="13.4" fill="#137C80"/>
+<text x="700.3" y="747.5" fill="#137C80" font-size="12" font-weight="bold" text-anchor="start">+1.4%</text>
+<text x="26.0" y="768.5" fill="#172b3a" font-size="13" font-weight="normal" text-anchor="start">Florida</text>
+<rect x="646.2" y="757.8" width="46.5" height="13.4" fill="#137C80"/>
+<text x="698.7" y="768.5" fill="#137C80" font-size="12" font-weight="bold" text-anchor="start">+1.4%</text>
+<text x="26.0" y="789.5" fill="#172b3a" font-size="13" font-weight="normal" text-anchor="start">Arizona</text>
+<rect x="646.2" y="778.8" width="22.8" height="13.4" fill="#137C80"/>
+<text x="675.0" y="789.5" fill="#137C80" font-size="12" font-weight="bold" text-anchor="start">+0.7%</text>
+<text x="26.0" y="810.5" fill="#172b3a" font-size="13" font-weight="normal" text-anchor="start">California</text>
+<rect x="646.2" y="799.8" width="20.5" height="13.4" fill="#137C80"/>
+<text x="672.7" y="810.5" fill="#137C80" font-size="12" font-weight="bold" text-anchor="start">+0.6%</text>
+<text x="26.0" y="831.5" fill="#172b3a" font-size="13" font-weight="normal" text-anchor="start">Washington</text>
+<rect x="646.2" y="820.8" width="19.5" height="13.4" fill="#137C80"/>
+<text x="671.7" y="831.5" fill="#137C80" font-size="12" font-weight="bold" text-anchor="start">+0.6%</text>
+<text x="26.0" y="852.5" fill="#172b3a" font-size="13" font-weight="normal" text-anchor="start">San Jose MSA</text>
+<rect x="572.8" y="841.8" width="73.4" height="13.4" fill="#C26727"/>
+<text x="566.8" y="852.5" fill="#C26727" font-size="12" font-weight="bold" text-anchor="end">-2.1%</text>
+<text x="26.0" y="873.5" fill="#172b3a" font-size="13" font-weight="normal" text-anchor="start">Austin MSA</text>
+<rect x="570.6" y="862.8" width="75.7" height="13.4" fill="#C26727"/>
+<text x="564.6" y="873.5" fill="#C26727" font-size="12" font-weight="bold" text-anchor="end">-2.2%</text>
+<text x="26.0" y="894.5" fill="#172b3a" font-size="13" font-weight="normal" text-anchor="start">Nevada</text>
+<rect x="385.5" y="883.8" width="260.7" height="13.4" fill="#C26727"/>
+<text x="379.5" y="894.5" fill="#C26727" font-size="12" font-weight="bold" text-anchor="end">-7.6%</text>
+<line x1="26.0" x2="974.0" y1="963.0" y2="963.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="26.0" y="981.0" fill="#526674" font-size="12" font-weight="normal" text-anchor="start">Source: FHFA Nov 24, 2026 via FRED USSTHPI, CASTHPI, TXSTHPI, NYSTHPI, FLSTHPI, WASTHPI, AZSTHPI, NVSTHPI,</text>
+<text x="26.0" y="1000.0" fill="#526674" font-size="12" font-weight="normal" text-anchor="start">ATNHPIUS41940Q (San Jose-Sunnyvale-Santa Clara), ATNHPIUS12420Q (Austin-Round Rock-Georgetown).</text>
+<text x="26.0" y="1019.0" fill="#526674" font-size="12" font-weight="normal" text-anchor="start">All-transactions includes refinancing appraisals, unlike national purchase-only HPI; equal base, not price levels.</text>
+<text x="26.0" y="1038.0" fill="#526674" font-size="12" font-weight="normal" text-anchor="start">Data available by December 26, 2026 (Pacific); latest observations may be revised.</text>
+</g></svg>

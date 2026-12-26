@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1095" viewBox="0 0 1000 1095">
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="26.0" y="38.0" fill="#172b3a" font-size="25" font-weight="bold" text-anchor="start">Mortgage financing: buying a home costs more</text>
+<text x="26.0" y="62.0" fill="#172b3a" font-size="15" font-weight="normal" text-anchor="start">U.S., last weekly Freddie Mac 30-year fixed mortgage quote each November, 2019–2026</text>
+<text x="26.0" y="90.0" fill="#172b3a" font-size="17" font-weight="bold" text-anchor="start">Quoted mortgage rate, last November week</text>
+<text x="75.0" y="108.0" fill="#172b3a" font-size="12" font-weight="normal" text-anchor="start">percent</text>
+<line x1="75.0" x2="700.0" y1="321.0" y2="321.0" stroke="#8698a3" stroke-width="1"/>
+<text x="67.0" y="325.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">0</text>
+<line x1="75.0" x2="700.0" y1="268.5" y2="268.5" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="272.5" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">2</text>
+<line x1="75.0" x2="700.0" y1="216.0" y2="216.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="220.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">4</text>
+<line x1="75.0" x2="700.0" y1="163.5" y2="163.5" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="167.5" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">6</text>
+<line x1="75.0" x2="700.0" y1="111.0" y2="111.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="115.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">8</text>
+<line x1="75.0" x2="75.0" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="75.0" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2019</text>
+<line x1="164.3" x2="164.3" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="164.3" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2020</text>
+<line x1="253.6" x2="253.6" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="253.6" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2021</text>
+<line x1="342.9" x2="342.9" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="342.9" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2022</text>
+<line x1="432.1" x2="432.1" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="432.1" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2023</text>
+<line x1="521.4" x2="521.4" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="521.4" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2024</text>
+<line x1="610.7" x2="610.7" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="610.7" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2025</text>
+<line x1="700.0" x2="700.0" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="700.0" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2026</text>
+<polyline points="75.00,224.40 164.29,249.60 253.57,239.62 342.86,148.28 432.14,131.47 521.43,142.24 610.71,157.46 700.00,131.74" stroke="#137C80" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<circle cx="700.00" cy="131.74" r="3.3" fill="#137C80"/>
+<line x1="721.0" x2="741.0" y1="122.0" y2="122.0" stroke="#137C80" stroke-width="3"/>
+<text x="748.0" y="126.0" fill="#172b3a" font-size="13" font-weight="bold" text-anchor="start">30-year fixed</text>
+<text x="748.0" y="141.0" fill="#137C80" font-size="12" font-weight="normal" text-anchor="start">2026: 7.21%</text>
+<text x="26.0" y="380.0" fill="#172b3a" font-size="17" font-weight="bold" text-anchor="start">Illustrative monthly principal and interest</text>
+<text x="75.0" y="398.0" fill="#172b3a" font-size="12" font-weight="normal" text-anchor="start">nominal USD/month</text>
+<line x1="75.0" x2="700.0" y1="611.0" y2="611.0" stroke="#8698a3" stroke-width="1"/>
+<text x="67.0" y="615.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">0</text>
+<line x1="75.0" x2="700.0" y1="569.0" y2="569.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="573.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">500</text>
+<line x1="75.0" x2="700.0" y1="527.0" y2="527.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="531.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">1000</text>
+<line x1="75.0" x2="700.0" y1="485.0" y2="485.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="489.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">1500</text>
+<line x1="75.0" x2="700.0" y1="443.0" y2="443.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="447.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">2000</text>
+<line x1="75.0" x2="700.0" y1="401.0" y2="401.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="405.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">2500</text>
+<line x1="75.0" x2="75.0" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="75.0" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2019</text>
+<line x1="164.3" x2="164.3" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="164.3" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2020</text>
+<line x1="253.6" x2="253.6" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="253.6" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2021</text>
+<line x1="342.9" x2="342.9" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="342.9" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2022</text>
+<line x1="432.1" x2="432.1" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="432.1" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2023</text>
+<line x1="521.4" x2="521.4" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="521.4" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2024</text>
+<line x1="610.7" x2="610.7" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="610.7" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2025</text>
+<line x1="700.0" x2="700.0" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="700.0" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2026</text>
+<polyline points="75.00,487.58 164.29,501.69 253.57,496.22 342.86,439.68 432.14,428.18 521.43,435.58 610.71,445.84 700.00,428.36" stroke="#364A91" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<circle cx="700.00" cy="428.36" r="3.3" fill="#364A91"/>
+<line x1="721.0" x2="741.0" y1="412.0" y2="412.0" stroke="#364A91" stroke-width="3"/>
+<text x="748.0" y="416.0" fill="#172b3a" font-size="13" font-weight="bold" text-anchor="start">Fixed $400k home</text>
+<text x="748.0" y="431.0" fill="#364A91" font-size="12" font-weight="normal" text-anchor="start">2026: $2,174</text>
+<polyline points="75.00,509.80 164.29,519.84 253.57,490.59 342.86,427.82 432.14,414.65 521.43,436.64 610.71,444.81 700.00,422.97" stroke="#C26727" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<circle cx="700.00" cy="422.97" r="3.3" fill="#C26727"/>
+<line x1="721.0" x2="741.0" y1="443.0" y2="443.0" stroke="#C26727" stroke-width="3"/>
+<text x="748.0" y="447.0" fill="#172b3a" font-size="13" font-weight="bold" text-anchor="start">Median new-home sale</text>
+<text x="748.0" y="462.0" fill="#C26727" font-size="12" font-weight="normal" text-anchor="start">2026: $2,238</text>
+<text x="26.0" y="670.0" fill="#172b3a" font-size="17" font-weight="bold" text-anchor="start">Payment growth versus income growth</text>
+<text x="75.0" y="688.0" fill="#172b3a" font-size="12" font-weight="normal" text-anchor="start">Index, Nov 2019 = 100</text>
+<line x1="75.0" x2="700.0" y1="901.0" y2="901.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="905.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">75</text>
+<line x1="75.0" x2="700.0" y1="859.0" y2="859.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="863.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">100</text>
+<line x1="75.0" x2="700.0" y1="817.0" y2="817.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="821.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">125</text>
+<line x1="75.0" x2="700.0" y1="775.0" y2="775.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="779.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">150</text>
+<line x1="75.0" x2="700.0" y1="733.0" y2="733.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="737.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">175</text>
+<line x1="75.0" x2="700.0" y1="691.0" y2="691.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="695.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">200</text>
+<line x1="75.0" x2="75.0" y1="901.0" y2="906.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="75.0" y="920.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2019</text>
+<line x1="164.3" x2="164.3" y1="901.0" y2="906.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="164.3" y="920.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2020</text>
+<line x1="253.6" x2="253.6" y1="901.0" y2="906.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="253.6" y="920.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2021</text>
+<line x1="342.9" x2="342.9" y1="901.0" y2="906.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="342.9" y="920.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2022</text>
+<line x1="432.1" x2="432.1" y1="901.0" y2="906.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="432.1" y="920.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2023</text>
+<line x1="521.4" x2="521.4" y1="901.0" y2="906.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="521.4" y="920.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2024</text>
+<line x1="610.7" x2="610.7" y1="901.0" y2="906.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="610.7" y="920.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2025</text>
+<line x1="700.0" x2="700.0" y1="901.0" y2="906.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="700.0" y="920.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2026</text>
+<polyline points="75.00,859.00 164.29,875.67 253.57,827.13 342.86,722.92 432.14,701.06 521.43,737.55 610.71,751.13 700.00,714.87" stroke="#C26727" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<circle cx="700.00" cy="714.87" r="3.3" fill="#C26727"/>
+<line x1="721.0" x2="741.0" y1="702.0" y2="702.0" stroke="#C26727" stroke-width="3"/>
+<text x="748.0" y="706.0" fill="#172b3a" font-size="13" font-weight="bold" text-anchor="start">Median new-home P&amp;I</text>
+<text x="748.0" y="721.0" fill="#C26727" font-size="12" font-weight="normal" text-anchor="start">2026: 185.8</text>
+<polyline points="75.00,859.00 164.29,850.89 253.57,837.19 342.86,829.52 432.14,813.22 521.43,804.31 610.71,796.10 700.00,783.98" stroke="#137C80" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<circle cx="700.00" cy="783.98" r="3.3" fill="#137C80"/>
+<line x1="721.0" x2="741.0" y1="733.0" y2="733.0" stroke="#137C80" stroke-width="3"/>
+<text x="748.0" y="737.0" fill="#172b3a" font-size="13" font-weight="bold" text-anchor="start">Nominal DPI per person</text>
+<text x="748.0" y="752.0" fill="#137C80" font-size="12" font-weight="normal" text-anchor="start">2026: 144.7</text>
+<line x1="26.0" x2="974.0" y1="963.0" y2="963.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="26.0" y="981.0" fill="#526674" font-size="12" font-weight="normal" text-anchor="start">Sources: Freddie Mac PMMS annual archives (selected rates); Census/HUD MSPNHSUS; BEA A229RC0; Census CPS MEHOINUSA646N.</text>
+<text x="26.0" y="1000.0" fill="#526674" font-size="12" font-weight="normal" text-anchor="start">Illustrative monthly principal + interest, 30 years, 20% down, no taxes, insurance, HOA, closing costs or points.</text>
+<text x="26.0" y="1019.0" fill="#526674" font-size="12" font-weight="normal" text-anchor="start">Median new sale price is composition-sensitive. DPI per person is a mean after tax, not median household income.</text>
+<text x="26.0" y="1038.0" fill="#526674" font-size="12" font-weight="normal" text-anchor="start">PMMS methodology changed Nov 2022; weekly rates are not monthly averages. 2026 household income not yet observed.</text>
+<text x="26.0" y="1057.0" fill="#526674" font-size="12" font-weight="normal" text-anchor="start">Data available by December 26, 2026 (Pacific); latest observations may be revised.</text>
+</g></svg>

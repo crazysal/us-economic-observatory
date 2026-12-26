@@ -1,0 +1,26 @@
+v2026.12 CH-05 | December 26, 2026 cutoff (Pacific)
+
+Source cross-checks
+- FHFA November 24 Q3 report: purchase-only September YoY +2.5%; separate all-transactions Q3 US/state/MSA panel. No mixing of index definitions or base levels.
+- Census/HUD Dec 17 construction release: preliminary permits 1.191m, starts 1.191m, completions 1.109m SAAR. Dec 23 revised permit schedule and FRED permit data: 1.214m; preserve newer cutoff-valid vintage explicitly. Jan 2027 sample redesign noted.
+- Census/HUD Dec 23 sales: 562k SAAR, 471k inventory, $411,800 median and 10.1 months supply; matches FRED. November YoY sales decline -25.8% exceeds published sampling margin; monthly change does not.
+- NAR Dec 9 2026 report and FRED same-vintage November 2025/26: 3.49m/4.09m sales, 1.50m/1.44m inventory, $409,400/$410,000 median. 2024 separately sourced. Selected facts only.
+- Freddie Mac annual archives: last November weekly releases 2019–26 and Dec 24 2026, quoted 30-year rates. November 2022 methodology break recorded; no bulk weekly series. Mortgage example fixed 80% loan-to-value and 30-year term; no tax/insurance or other fees.
+- BLS October 2025 unavailable across six CPI series; blanks preserved. BLS new-tenant research release pause verified, Zillow Dec 14 listing statistics used only as separate reference-only indicator.
+- ACS B25064 and B25088 national table figures and annual release dates checked; 2024 B25070 counts verified (noncomputed excluded); standard 2020 ACS unavailable, 2025 rent burden not verified. Source rights limited to public federal data or selected attributed published facts.
+- Census HVS Q3: rental vacancy 7.6%, homeownership 65.5%, estimates subject to survey uncertainty. Population denominator from CH-04, used with September stock timing and caveat.
+- Fed FSR accessibility tables 1.13/1.14: rounded selected real CRE price and cap rate anchors, Aug 2026 estimated. H.8 and delinquency series are separate scopes. Census construction definitions include data centers under office.
+- No independent ALFRED point-in-time historical snapshots or raw publisher file hashes available; no invented hashes.
+
+Execution
+python research/v2026.12/CH-05/build.py --out /tmp/ch05_ship
+69 series; 6,887 observation/status rows; 15 claims; 10 transforms.
+Validated, frozen, and verified snapshot.
+python research/v2026.12/CH-05/build.py --out /tmp/ch05_replay
+diff -qr /tmp/ch05_ship /tmp/ch05_replay
+PASS: byte-identical bundles, manifests, derived tables and 13 SVGs.
+python -m unittest discover -s tests -v
+PASS: 15 existing shared-contract tests. No arithmetic-only chapter tests added.
+python tools/vintage.py verify /tmp/ch05_ship/snapshots/staged/v2026.12/CH-05
+VERIFIED v2026.12/CH-05.
+All 13 SVGs rendered in Inkscape and reviewed, including source footers, dates, units, legends and latest values. Text bounds checked.

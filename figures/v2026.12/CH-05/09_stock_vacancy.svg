@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1095" viewBox="0 0 1000 1095">
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="26.0" y="38.0" fill="#172b3a" font-size="25" font-weight="bold" text-anchor="start">Housing stock, occupancy and vacancy</text>
+<text x="26.0" y="62.0" fill="#172b3a" font-size="15" font-weight="normal" text-anchor="start">U.S. Census Housing Vacancy Survey, Q1 2019–Q3 2026, not seasonally adjusted</text>
+<text x="26.0" y="90.0" fill="#172b3a" font-size="17" font-weight="bold" text-anchor="start">Housing inventory by occupancy</text>
+<text x="75.0" y="108.0" fill="#172b3a" font-size="12" font-weight="normal" text-anchor="start">million housing units</text>
+<line x1="75.0" x2="700.0" y1="321.0" y2="321.0" stroke="#8698a3" stroke-width="1"/>
+<text x="67.0" y="325.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">0</text>
+<line x1="75.0" x2="700.0" y1="251.0" y2="251.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="255.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">50</text>
+<line x1="75.0" x2="700.0" y1="181.0" y2="181.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="185.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">100</text>
+<line x1="75.0" x2="700.0" y1="111.0" y2="111.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="115.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">150</text>
+<line x1="75.0" x2="75.0" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="75.0" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2019</text>
+<line x1="158.3" x2="158.3" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="158.3" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2020</text>
+<line x1="241.7" x2="241.7" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="241.7" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2021</text>
+<line x1="325.0" x2="325.0" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="325.0" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2022</text>
+<line x1="408.3" x2="408.3" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="408.3" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2023</text>
+<line x1="491.7" x2="491.7" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="491.7" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2024</text>
+<line x1="575.0" x2="575.0" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="575.0" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2025</text>
+<line x1="658.3" x2="658.3" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="658.3" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2026</text>
+<polyline points="75.00,126.30 95.83,125.90 116.67,125.48 137.50,125.05 158.33,124.63 179.17,124.16 200.00,123.70 220.83,123.23 241.67,122.75 262.50,122.28 283.33,121.77 304.17,121.20 325.00,120.63 345.83,120.06 366.67,119.50 387.50,118.95 408.33,118.41 429.17,117.86 450.00,117.33 470.83,116.84 491.67,116.34 512.50,115.85 533.33,115.36 554.17,114.86 575.00,114.37 595.83,113.87 616.67,113.38 637.50,112.80 658.33,112.39 679.17,111.76 700.00,111.26" stroke="#137C80" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<circle cx="700.00" cy="111.26" r="3.3" fill="#137C80"/>
+<line x1="721.0" x2="741.0" y1="122.0" y2="122.0" stroke="#137C80" stroke-width="3"/>
+<text x="748.0" y="126.0" fill="#172b3a" font-size="13" font-weight="bold" text-anchor="start">All units</text>
+<text x="748.0" y="141.0" fill="#137C80" font-size="12" font-weight="normal" text-anchor="start">2026 Q3: 149.8</text>
+<polyline points="75.00,211.06 95.83,211.18 116.67,209.81 137.50,208.14 158.33,207.31 179.17,200.62 200.00,201.42 220.83,205.06 241.67,205.34 262.50,205.38 283.33,204.72 304.17,203.89 325.00,203.89 345.83,202.89 366.67,202.11 387.50,201.38 408.33,201.32 429.17,200.95 450.00,200.64 470.83,200.40 491.67,200.68 512.50,200.32 533.33,199.85 554.17,199.43 575.00,200.65 595.83,200.38 616.67,199.31 637.50,198.07 658.33,198.83 679.17,199.22 700.00,198.15" stroke="#364A91" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<circle cx="700.00" cy="198.15" r="3.3" fill="#364A91"/>
+<line x1="721.0" x2="741.0" y1="153.0" y2="153.0" stroke="#364A91" stroke-width="3"/>
+<text x="748.0" y="157.0" fill="#172b3a" font-size="13" font-weight="bold" text-anchor="start">Owner occupied</text>
+<text x="748.0" y="172.0" fill="#364A91" font-size="12" font-weight="normal" text-anchor="start">2026 Q3: 87.7</text>
+<polyline points="75.00,259.79 95.83,259.56 116.67,260.53 137.50,260.47 158.33,260.67 179.17,263.97 200.00,263.24 220.83,260.79 241.67,260.26 262.50,259.82 283.33,259.34 304.17,259.32 325.00,259.00 345.83,259.61 366.67,259.86 387.50,259.00 408.33,259.23 429.17,258.97 450.00,258.91 470.83,258.08 491.67,258.03 512.50,257.83 533.33,257.37 554.17,257.43 575.00,256.48 595.83,256.10 616.67,256.38 637.50,256.79 658.33,255.99 679.17,255.44 700.00,256.25" stroke="#C26727" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<circle cx="700.00" cy="256.25" r="3.3" fill="#C26727"/>
+<line x1="721.0" x2="741.0" y1="184.0" y2="184.0" stroke="#C26727" stroke-width="3"/>
+<text x="748.0" y="188.0" fill="#172b3a" font-size="13" font-weight="bold" text-anchor="start">Renter occupied</text>
+<text x="748.0" y="203.0" fill="#C26727" font-size="12" font-weight="normal" text-anchor="start">2026 Q3: 46.3</text>
+<text x="26.0" y="380.0" fill="#172b3a" font-size="17" font-weight="bold" text-anchor="start">Rental and homeowner vacancy rates</text>
+<text x="75.0" y="398.0" fill="#172b3a" font-size="12" font-weight="normal" text-anchor="start">percent</text>
+<line x1="75.0" x2="700.0" y1="611.0" y2="611.0" stroke="#8698a3" stroke-width="1"/>
+<text x="67.0" y="615.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">0</text>
+<line x1="75.0" x2="700.0" y1="558.5" y2="558.5" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="562.5" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">2</text>
+<line x1="75.0" x2="700.0" y1="506.0" y2="506.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="510.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">4</text>
+<line x1="75.0" x2="700.0" y1="453.5" y2="453.5" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="457.5" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">6</text>
+<line x1="75.0" x2="700.0" y1="401.0" y2="401.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="405.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">8</text>
+<line x1="75.0" x2="75.0" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="75.0" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2019</text>
+<line x1="158.3" x2="158.3" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="158.3" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2020</text>
+<line x1="241.7" x2="241.7" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="241.7" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2021</text>
+<line x1="325.0" x2="325.0" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="325.0" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2022</text>
+<line x1="408.3" x2="408.3" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="408.3" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2023</text>
+<line x1="491.7" x2="491.7" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="491.7" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2024</text>
+<line x1="575.0" x2="575.0" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="575.0" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2025</text>
+<line x1="658.3" x2="658.3" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="658.3" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2026</text>
+<polyline points="75.00,427.25 95.83,432.50 116.67,432.50 137.50,443.00 158.33,437.75 179.17,461.38 200.00,443.00 220.83,440.38 241.67,432.50 262.50,448.25 283.33,458.75 304.17,464.00 325.00,458.75 345.83,464.00 366.67,453.50 387.50,458.75 408.33,443.00 429.17,445.62 450.00,437.75 470.83,437.75 491.67,437.75 512.50,437.75 533.33,429.88 554.17,429.88 575.00,424.62 595.83,427.25 616.67,424.62 637.50,422.00 658.33,419.38 679.17,419.38 700.00,411.50" stroke="#C26727" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<circle cx="700.00" cy="411.50" r="3.3" fill="#C26727"/>
+<line x1="721.0" x2="741.0" y1="412.0" y2="412.0" stroke="#C26727" stroke-width="3"/>
+<text x="748.0" y="416.0" fill="#172b3a" font-size="13" font-weight="bold" text-anchor="start">Rental vacancy</text>
+<text x="748.0" y="431.0" fill="#C26727" font-size="12" font-weight="normal" text-anchor="start">2026 Q3: 7.6%</text>
+<polyline points="75.00,574.25 95.83,576.88 116.67,574.25 137.50,574.25 158.33,582.12 179.17,587.38 200.00,587.38 220.83,584.75 241.67,587.38 262.50,587.38 283.33,587.38 304.17,587.38 325.00,590.00 345.83,590.00 366.67,587.38 387.50,590.00 408.33,590.00 429.17,592.62 450.00,590.00 470.83,587.38 491.67,590.00 512.50,587.38 533.33,584.75 554.17,582.12 575.00,582.12 595.83,582.12 616.67,579.50 637.50,579.50 658.33,582.12 679.17,579.50 700.00,579.50" stroke="#364A91" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<circle cx="700.00" cy="579.50" r="3.3" fill="#364A91"/>
+<line x1="721.0" x2="741.0" y1="443.0" y2="443.0" stroke="#364A91" stroke-width="3"/>
+<text x="748.0" y="447.0" fill="#172b3a" font-size="13" font-weight="bold" text-anchor="start">Homeowner vacancy</text>
+<text x="748.0" y="462.0" fill="#364A91" font-size="12" font-weight="normal" text-anchor="start">2026 Q3: 1.2%</text>
+<text x="26.0" y="670.0" fill="#172b3a" font-size="17" font-weight="bold" text-anchor="start">Homeownership rate</text>
+<text x="75.0" y="688.0" fill="#172b3a" font-size="12" font-weight="normal" text-anchor="start">percent of occupied units</text>
+<line x1="75.0" x2="700.0" y1="901.0" y2="901.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="905.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">64</text>
+<line x1="75.0" x2="700.0" y1="848.5" y2="848.5" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="852.5" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">65</text>
+<line x1="75.0" x2="700.0" y1="796.0" y2="796.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="800.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">66</text>
+<line x1="75.0" x2="700.0" y1="743.5" y2="743.5" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="747.5" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">67</text>
+<line x1="75.0" x2="700.0" y1="691.0" y2="691.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="695.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">68</text>
+<line x1="75.0" x2="75.0" y1="901.0" y2="906.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="75.0" y="920.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2019</text>
+<line x1="158.3" x2="158.3" y1="901.0" y2="906.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="158.3" y="920.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2020</text>
+<line x1="241.7" x2="241.7" y1="901.0" y2="906.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="241.7" y="920.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2021</text>
+<line x1="325.0" x2="325.0" y1="901.0" y2="906.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="325.0" y="920.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2022</text>
+<line x1="408.3" x2="408.3" y1="901.0" y2="906.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="408.3" y="920.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2023</text>
+<line x1="491.7" x2="491.7" y1="901.0" y2="906.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="491.7" y="920.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2024</text>
+<line x1="575.0" x2="575.0" y1="901.0" y2="906.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="575.0" y="920.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2025</text>
+<line x1="658.3" x2="658.3" y1="901.0" y2="906.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="658.3" y="920.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2026</text>
+<polyline points="75.00,890.50 95.83,895.75 116.67,859.00 137.50,843.25 158.33,832.75 179.17,696.25 200.00,722.50 220.83,806.50 241.67,817.00 262.50,827.50 283.33,827.50 304.17,822.25 325.00,827.50 345.83,806.50 366.67,796.00 387.50,801.25 408.33,796.00 429.17,801.25 450.00,796.00 470.83,811.75 491.67,817.00 512.50,817.00 533.33,817.00 554.17,811.75 575.00,843.25 595.83,848.50 616.67,832.75 637.50,811.75 658.33,832.75 679.17,848.50 700.00,822.25" stroke="#137C80" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<circle cx="700.00" cy="822.25" r="3.3" fill="#137C80"/>
+<line x1="721.0" x2="741.0" y1="702.0" y2="702.0" stroke="#137C80" stroke-width="3"/>
+<text x="748.0" y="706.0" fill="#172b3a" font-size="13" font-weight="bold" text-anchor="start">Homeownership</text>
+<text x="748.0" y="721.0" fill="#137C80" font-size="12" font-weight="normal" text-anchor="start">2026 Q3: 65.5%</text>
+<line x1="26.0" x2="974.0" y1="963.0" y2="963.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="26.0" y="981.0" fill="#526674" font-size="12" font-weight="normal" text-anchor="start">Source: Census HVS Oct 28 via FRED ETOTALUSQ176N, EOWNOCCUSQ176N, ERNTOCCUSQ176N,</text>
+<text x="26.0" y="1000.0" fill="#526674" font-size="12" font-weight="normal" text-anchor="start">RRVRUSQ156N, RHVRUSQ156N, RHORUSQ156N.</text>
+<text x="26.0" y="1019.0" fill="#526674" font-size="12" font-weight="normal" text-anchor="start">Rental and homeowner vacancy denominators differ; neither is the share of all homes vacant. Housing stock includes vacant units.</text>
+<text x="26.0" y="1038.0" fill="#526674" font-size="12" font-weight="normal" text-anchor="start">Survey pandemic collection disruption; quarter-to-quarter movement may be sampling noise. Rate changes are percentage points.</text>
+<text x="26.0" y="1057.0" fill="#526674" font-size="12" font-weight="normal" text-anchor="start">Data available by December 26, 2026 (Pacific); latest observations may be revised.</text>
+</g></svg>

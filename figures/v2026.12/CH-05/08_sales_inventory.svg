@@ -1,0 +1,146 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1366" viewBox="0 0 1000 1366">
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="26.0" y="38.0" fill="#172b3a" font-size="25" font-weight="bold" text-anchor="start">Homes are selling more slowly as supply accumulates</text>
+<text x="26.0" y="62.0" fill="#172b3a" font-size="15" font-weight="normal" text-anchor="start">U.S. new one-family home sales (monthly) and existing-home matched November anchors</text>
+<text x="26.0" y="90.0" fill="#172b3a" font-size="17" font-weight="bold" text-anchor="start">New one-family sales and trailing mean</text>
+<text x="75.0" y="108.0" fill="#172b3a" font-size="12" font-weight="normal" text-anchor="start">million sales/year (SAAR)</text>
+<line x1="75.0" x2="700.0" y1="321.0" y2="321.0" stroke="#8698a3" stroke-width="1"/>
+<text x="67.0" y="325.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">0</text>
+<line x1="75.0" x2="700.0" y1="279.0" y2="279.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="283.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">0.25</text>
+<line x1="75.0" x2="700.0" y1="237.0" y2="237.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="241.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">0.5</text>
+<line x1="75.0" x2="700.0" y1="195.0" y2="195.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="199.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">0.75</text>
+<line x1="75.0" x2="700.0" y1="153.0" y2="153.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="157.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">1</text>
+<line x1="75.0" x2="700.0" y1="111.0" y2="111.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="115.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">1.25</text>
+<line x1="75.0" x2="75.0" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="75.0" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2019</text>
+<line x1="154.8" x2="154.8" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="154.8" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2020</text>
+<line x1="234.6" x2="234.6" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="234.6" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2021</text>
+<line x1="314.4" x2="314.4" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="314.4" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2022</text>
+<line x1="394.1" x2="394.1" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="394.1" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2023</text>
+<line x1="473.9" x2="473.9" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="473.9" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2024</text>
+<line x1="553.7" x2="553.7" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="553.7" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2025</text>
+<line x1="633.5" x2="633.5" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="633.5" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2026</text>
+<polyline points="75.00,221.04 81.65,212.14 88.30,200.38 94.95,203.06 101.60,217.18 108.24,198.53 114.89,212.14 121.54,201.38 128.19,201.38 134.84,199.70 141.49,201.22 148.14,203.40 154.79,205.25 161.44,202.22 168.09,215.83 174.73,224.23 181.38,202.22 188.03,169.63 194.68,156.19 201.33,150.31 207.98,156.53 214.63,147.79 221.28,173.66 227.93,174.17 234.57,169.97 241.22,191.30 247.87,177.86 254.52,183.74 261.17,200.54 267.82,201.05 274.47,195.84 281.12,205.42 287.77,197.86 294.41,205.25 301.06,189.62 307.71,183.91 314.36,185.09 321.01,189.29 327.66,201.72 334.31,218.18 340.96,213.65 347.61,226.25 354.26,231.12 360.90,214.49 367.55,228.26 374.20,222.55 380.85,221.54 387.50,217.68 394.15,211.30 400.80,214.66 407.45,213.65 414.10,210.79 420.74,197.35 427.39,205.58 434.04,198.86 440.69,212.64 447.34,206.42 453.99,205.25 460.64,219.02 467.29,214.49 473.94,206.26 480.59,211.30 487.23,206.59 493.88,202.39 500.53,208.44 507.18,206.26 513.83,198.02 520.48,205.58 527.13,200.88 533.78,214.82 540.43,208.61 547.07,203.06 553.72,209.28 560.37,213.31 567.02,210.79 573.67,203.23 580.32,216.50 586.97,209.28 593.62,212.14 600.27,203.74 606.91,201.05 613.56,211.46 620.21,193.82 626.86,199.54 633.51,224.23 640.16,215.16 646.81,210.29 653.46,213.31 660.11,214.15 666.76,206.76 673.40,212.81 680.05,209.28 686.70,217.68 693.35,214.82 700.00,226.58" stroke="#137C80" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<circle cx="700.00" cy="226.58" r="3.3" fill="#137C80"/>
+<line x1="721.0" x2="741.0" y1="122.0" y2="122.0" stroke="#137C80" stroke-width="3"/>
+<text x="748.0" y="126.0" fill="#172b3a" font-size="13" font-weight="bold" text-anchor="start">New sales</text>
+<text x="748.0" y="141.0" fill="#137C80" font-size="12" font-weight="normal" text-anchor="start">2026-11: 0.56</text>
+<polyline points="75.00,217.78 81.65,217.36 88.30,216.81 94.95,215.97 101.60,216.59 108.24,215.29 114.89,215.01 121.54,213.34 128.19,211.70 134.84,209.35 141.49,208.12 148.14,205.96 154.79,204.65 161.44,203.82 168.09,205.11 174.73,206.87 181.38,205.63 188.03,203.22 194.68,198.56 201.33,194.30 207.98,190.56 214.63,186.24 221.28,183.94 227.93,181.50 234.57,178.56 241.22,177.65 247.87,174.49 254.52,171.12 261.17,170.98 267.82,173.59 274.47,176.90 281.12,181.49 287.77,184.93 294.41,189.72 301.06,191.05 307.71,191.86 314.36,193.12 321.01,192.96 327.66,194.94 334.31,197.81 340.96,198.91 347.61,201.01 354.26,203.95 360.90,204.70 367.55,207.24 374.20,208.68 380.85,211.34 387.50,214.15 394.15,216.34 400.80,218.45 407.45,219.44 414.10,218.83 420.74,217.47 427.39,215.75 434.04,213.06 440.69,212.91 447.34,211.09 453.99,209.64 460.64,209.43 467.29,209.17 473.94,208.75 480.59,208.47 487.23,207.88 493.88,207.18 500.53,208.10 507.18,208.16 513.83,208.09 520.48,207.50 527.13,207.04 533.78,207.84 540.43,206.97 547.07,206.02 553.72,206.27 560.37,206.44 567.02,206.79 573.67,206.86 580.32,207.53 586.97,207.78 593.62,208.96 600.27,208.80 606.91,208.82 613.56,208.54 620.21,207.31 626.86,207.01 633.51,208.26 640.16,208.41 646.81,208.37 653.46,209.21 660.11,209.01 666.76,208.80 673.40,208.86 680.05,209.32 686.70,210.71 693.35,210.99 700.00,213.72" stroke="#364A91" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<circle cx="700.00" cy="213.72" r="3.3" fill="#364A91"/>
+<line x1="721.0" x2="741.0" y1="153.0" y2="153.0" stroke="#364A91" stroke-width="3"/>
+<text x="748.0" y="157.0" fill="#172b3a" font-size="13" font-weight="bold" text-anchor="start">12-month mean</text>
+<text x="748.0" y="172.0" fill="#364A91" font-size="12" font-weight="normal" text-anchor="start">2026-11: 0.64</text>
+<text x="26.0" y="380.0" fill="#172b3a" font-size="17" font-weight="bold" text-anchor="start">New homes: months of supply</text>
+<text x="75.0" y="398.0" fill="#172b3a" font-size="12" font-weight="normal" text-anchor="start">months (SA)</text>
+<line x1="75.0" x2="700.0" y1="611.0" y2="611.0" stroke="#8698a3" stroke-width="1"/>
+<text x="67.0" y="615.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">0</text>
+<line x1="75.0" x2="700.0" y1="569.0" y2="569.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="573.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">2.5</text>
+<line x1="75.0" x2="700.0" y1="527.0" y2="527.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="531.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">5</text>
+<line x1="75.0" x2="700.0" y1="485.0" y2="485.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="489.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">7.5</text>
+<line x1="75.0" x2="700.0" y1="443.0" y2="443.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="447.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">10</text>
+<line x1="75.0" x2="700.0" y1="401.0" y2="401.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="405.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">12.5</text>
+<line x1="75.0" x2="75.0" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="75.0" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2019</text>
+<line x1="154.8" x2="154.8" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="154.8" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2020</text>
+<line x1="234.6" x2="234.6" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="234.6" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2021</text>
+<line x1="314.4" x2="314.4" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="314.4" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2022</text>
+<line x1="394.1" x2="394.1" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="394.1" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2023</text>
+<line x1="473.9" x2="473.9" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="473.9" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2024</text>
+<line x1="553.7" x2="553.7" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="553.7" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2025</text>
+<line x1="633.5" x2="633.5" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="633.5" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2026</text>
+<polyline points="75.00,493.40 81.65,505.16 88.30,516.92 94.95,515.24 101.60,501.80 108.24,520.28 114.89,508.52 121.54,518.60 128.19,520.28 134.84,521.96 141.49,520.28 148.14,518.60 154.79,515.24 161.44,516.92 168.09,503.48 174.73,496.76 181.38,521.96 188.03,543.80 194.68,552.20 201.33,553.88 207.98,552.20 214.63,555.56 221.28,545.48 227.93,542.12 234.57,543.80 241.22,530.36 247.87,537.08 254.52,532.04 261.17,518.60 267.82,511.88 274.47,513.56 281.12,500.12 287.77,508.52 294.41,498.44 301.06,510.20 307.71,515.24 314.36,511.88 321.01,510.20 327.66,495.08 334.31,468.20 340.96,473.24 347.61,453.08 354.26,437.96 360.90,463.16 367.55,441.32 374.20,449.72 380.85,454.76 387.50,463.16 394.15,474.92 400.80,471.56 407.45,474.92 414.10,479.96 420.74,495.08 427.39,485.00 434.04,493.40 440.69,476.60 447.34,481.64 453.99,481.64 460.64,461.48 467.29,466.52 473.94,474.92 480.59,468.20 487.23,473.24 493.88,478.28 500.53,471.56 507.18,473.24 513.83,483.32 520.48,473.24 527.13,478.28 533.78,458.12 540.43,463.16 547.07,469.88 553.72,459.80 560.37,453.08 567.02,454.76 573.67,466.52 580.32,448.04 586.97,459.80 593.62,456.44 600.27,468.20 606.91,473.24 613.56,459.80 620.21,481.64 626.86,478.28 633.51,444.68 640.16,454.76 646.81,464.84 653.46,459.80 660.11,456.44 666.76,468.20 673.40,459.80 680.05,466.52 686.70,454.76 693.35,461.48 700.00,441.32" stroke="#C26727" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<circle cx="700.00" cy="441.32" r="3.3" fill="#C26727"/>
+<line x1="721.0" x2="741.0" y1="412.0" y2="412.0" stroke="#C26727" stroke-width="3"/>
+<text x="748.0" y="416.0" fill="#172b3a" font-size="13" font-weight="bold" text-anchor="start">New months supply</text>
+<text x="748.0" y="431.0" fill="#C26727" font-size="12" font-weight="normal" text-anchor="start">2026-11: 10.1</text>
+<text x="26.0" y="670.0" fill="#172b3a" font-size="17" font-weight="bold" text-anchor="start">Existing-home sales at matched November anchors</text>
+<text x="75.0" y="688.0" fill="#172b3a" font-size="12" font-weight="normal" text-anchor="start">million sales/year (SAAR)</text>
+<line x1="75.0" x2="700.0" y1="901.0" y2="901.0" stroke="#8698a3" stroke-width="1"/>
+<text x="67.0" y="905.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">0</text>
+<line x1="75.0" x2="700.0" y1="859.0" y2="859.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="863.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">1</text>
+<line x1="75.0" x2="700.0" y1="817.0" y2="817.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="821.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">2</text>
+<line x1="75.0" x2="700.0" y1="775.0" y2="775.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="779.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">3</text>
+<line x1="75.0" x2="700.0" y1="733.0" y2="733.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="737.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">4</text>
+<line x1="75.0" x2="700.0" y1="691.0" y2="691.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="695.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">5</text>
+<line x1="75.0" x2="75.0" y1="901.0" y2="906.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="75.0" y="920.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2024</text>
+<line x1="387.5" x2="387.5" y1="901.0" y2="906.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="387.5" y="920.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2025</text>
+<line x1="700.0" x2="700.0" y1="901.0" y2="906.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="700.0" y="920.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2026</text>
+<polyline points="75.00,725.86 387.50,729.22 700.00,754.42" stroke="#137C80" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<circle cx="700.00" cy="754.42" r="3.3" fill="#137C80"/>
+<line x1="721.0" x2="741.0" y1="702.0" y2="702.0" stroke="#137C80" stroke-width="3"/>
+<text x="748.0" y="706.0" fill="#172b3a" font-size="13" font-weight="bold" text-anchor="start">Existing sales</text>
+<text x="748.0" y="721.0" fill="#137C80" font-size="12" font-weight="normal" text-anchor="start">2026: 3.49</text>
+<polyline points="75.00,872.90 387.50,869.21 700.00,877.40" stroke="#364A91" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<circle cx="700.00" cy="877.40" r="3.3" fill="#364A91"/>
+<line x1="721.0" x2="741.0" y1="733.0" y2="733.0" stroke="#364A91" stroke-width="3"/>
+<text x="748.0" y="737.0" fill="#172b3a" font-size="13" font-weight="bold" text-anchor="start">New sales</text>
+<text x="748.0" y="752.0" fill="#364A91" font-size="12" font-weight="normal" text-anchor="start">2026: 0.56</text>
+<text x="26.0" y="960.0" fill="#172b3a" font-size="17" font-weight="bold" text-anchor="start">Months of unsold supply at matched November anchors</text>
+<text x="75.0" y="978.0" fill="#172b3a" font-size="12" font-weight="normal" text-anchor="start">months</text>
+<line x1="75.0" x2="700.0" y1="1191.0" y2="1191.0" stroke="#8698a3" stroke-width="1"/>
+<text x="67.0" y="1195.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">0</text>
+<line x1="75.0" x2="700.0" y1="1149.0" y2="1149.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="1153.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">2.5</text>
+<line x1="75.0" x2="700.0" y1="1107.0" y2="1107.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="1111.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">5</text>
+<line x1="75.0" x2="700.0" y1="1065.0" y2="1065.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="1069.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">7.5</text>
+<line x1="75.0" x2="700.0" y1="1023.0" y2="1023.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="1027.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">10</text>
+<line x1="75.0" x2="700.0" y1="981.0" y2="981.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="985.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">12.5</text>
+<line x1="75.0" x2="75.0" y1="1191.0" y2="1196.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="75.0" y="1210.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2024</text>
+<line x1="387.5" x2="387.5" y1="1191.0" y2="1196.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="387.5" y="1210.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2025</text>
+<line x1="700.0" x2="700.0" y1="1191.0" y2="1196.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="700.0" y="1210.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2026</text>
+<polyline points="75.00,1127.16 387.50,1120.44 700.00,1103.64" stroke="#137C80" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<circle cx="700.00" cy="1103.64" r="3.3" fill="#137C80"/>
+<line x1="721.0" x2="741.0" y1="992.0" y2="992.0" stroke="#137C80" stroke-width="3"/>
+<text x="748.0" y="996.0" fill="#172b3a" font-size="13" font-weight="bold" text-anchor="start">Existing supply</text>
+<text x="748.0" y="1011.0" fill="#137C80" font-size="12" font-weight="normal" text-anchor="start">2026: 5.2</text>
+<polyline points="75.00,1043.16 387.50,1061.64 700.00,1021.32" stroke="#364A91" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<circle cx="700.00" cy="1021.32" r="3.3" fill="#364A91"/>
+<line x1="721.0" x2="741.0" y1="1023.0" y2="1023.0" stroke="#364A91" stroke-width="3"/>
+<text x="748.0" y="1027.0" fill="#172b3a" font-size="13" font-weight="bold" text-anchor="start">New supply</text>
+<text x="748.0" y="1042.0" fill="#364A91" font-size="12" font-weight="normal" text-anchor="start">2026: 10.1</text>
+<line x1="26.0" x2="974.0" y1="1253.0" y2="1253.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="26.0" y="1271.0" fill="#526674" font-size="12" font-weight="normal" text-anchor="start">New: Census/HUD Dec 23 release (HSN1F, HNFSEPUSSA, MSACSR); existing: NAR Nov 2024–26 selected published facts.</text>
+<text x="26.0" y="1290.0" fill="#526674" font-size="12" font-weight="normal" text-anchor="start">New sales = contracts/ deposits, existing = closings, all existing housing types. Inventory: new SA, existing NSA.</text>
+<text x="26.0" y="1309.0" fill="#526674" font-size="12" font-weight="normal" text-anchor="start">Months supply is inventory relative to current sales pace, not months until any individual home sells; scopes differ.</text>
+<text x="26.0" y="1328.0" fill="#526674" font-size="12" font-weight="normal" text-anchor="start">Data available by December 26, 2026 (Pacific); latest observations may be revised.</text>
+</g></svg>
