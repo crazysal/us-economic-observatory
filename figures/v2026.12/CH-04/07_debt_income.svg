@@ -1,0 +1,137 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1076" viewBox="0 0 1000 1076">
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="26.0" y="38.0" fill="#172b3a" font-size="25" font-weight="bold" text-anchor="start">Debt growth: balances versus income</text>
+<text x="26.0" y="62.0" fill="#172b3a" font-size="15" font-weight="normal" text-anchor="start">U.S. Consumer Credit Panel, matched third quarters 2019–2026 (as originally published)</text>
+<text x="26.0" y="90.0" fill="#172b3a" font-size="17" font-weight="bold" text-anchor="start">Total and mortgage balances</text>
+<text x="75.0" y="108.0" fill="#172b3a" font-size="12" font-weight="normal" text-anchor="start">USD trillion, nominal</text>
+<line x1="75.0" x2="700.0" y1="321.0" y2="321.0" stroke="#8698a3" stroke-width="1"/>
+<text x="67.0" y="325.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">0</text>
+<line x1="75.0" x2="700.0" y1="268.5" y2="268.5" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="272.5" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">5</text>
+<line x1="75.0" x2="700.0" y1="216.0" y2="216.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="220.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">10</text>
+<line x1="75.0" x2="700.0" y1="163.5" y2="163.5" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="167.5" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">15</text>
+<line x1="75.0" x2="700.0" y1="111.0" y2="111.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="115.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">20</text>
+<line x1="75.0" x2="75.0" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="75.0" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2019</text>
+<line x1="164.3" x2="164.3" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="164.3" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2020</text>
+<line x1="253.6" x2="253.6" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="253.6" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2021</text>
+<line x1="342.9" x2="342.9" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="342.9" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2022</text>
+<line x1="432.1" x2="432.1" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="432.1" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2023</text>
+<line x1="521.4" x2="521.4" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="521.4" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2024</text>
+<line x1="610.7" x2="610.7" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="610.7" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2025</text>
+<line x1="700.0" x2="700.0" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="700.0" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2026</text>
+<polyline points="75.00,174.53 164.29,170.32 253.57,160.98 342.86,147.64 432.14,139.44 521.43,132.60 610.71,125.86 700.00,120.40" stroke="#137C80" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<circle cx="700.00" cy="120.40" r="3.3" fill="#137C80"/>
+<line x1="721.0" x2="741.0" y1="122.0" y2="122.0" stroke="#137C80" stroke-width="3"/>
+<text x="748.0" y="126.0" fill="#172b3a" font-size="13" font-weight="bold" text-anchor="start">Total</text>
+<text x="748.0" y="141.0" fill="#137C80" font-size="12" font-weight="normal" text-anchor="start">2026: $19.11tn</text>
+<polyline points="75.00,221.88 164.29,217.47 253.57,208.97 342.86,198.47 432.14,193.53 521.43,188.76 610.71,183.76 700.00,180.57" stroke="#364A91" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<circle cx="700.00" cy="180.57" r="3.3" fill="#364A91"/>
+<line x1="721.0" x2="741.0" y1="153.0" y2="153.0" stroke="#364A91" stroke-width="3"/>
+<text x="748.0" y="157.0" fill="#172b3a" font-size="13" font-weight="bold" text-anchor="start">Mortgage</text>
+<text x="748.0" y="172.0" fill="#364A91" font-size="12" font-weight="normal" text-anchor="start">2026: $13.37tn</text>
+<text x="26.0" y="380.0" fill="#172b3a" font-size="17" font-weight="bold" text-anchor="start">Other major balances (separate scale)</text>
+<text x="75.0" y="398.0" fill="#172b3a" font-size="12" font-weight="normal" text-anchor="start">USD trillion, nominal</text>
+<line x1="75.0" x2="700.0" y1="611.0" y2="611.0" stroke="#8698a3" stroke-width="1"/>
+<text x="67.0" y="615.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">0</text>
+<line x1="75.0" x2="700.0" y1="558.5" y2="558.5" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="562.5" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">0.5</text>
+<line x1="75.0" x2="700.0" y1="506.0" y2="506.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="510.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">1</text>
+<line x1="75.0" x2="700.0" y1="453.5" y2="453.5" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="457.5" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">1.5</text>
+<line x1="75.0" x2="700.0" y1="401.0" y2="401.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="405.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">2</text>
+<line x1="75.0" x2="75.0" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="75.0" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2019</text>
+<line x1="164.3" x2="164.3" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="164.3" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2020</text>
+<line x1="253.6" x2="253.6" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="253.6" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2021</text>
+<line x1="342.9" x2="342.9" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="342.9" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2022</text>
+<line x1="432.1" x2="432.1" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="432.1" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2023</text>
+<line x1="521.4" x2="521.4" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="521.4" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2024</text>
+<line x1="610.7" x2="610.7" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="610.7" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2025</text>
+<line x1="700.0" x2="700.0" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="700.0" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2026</text>
+<polyline points="75.00,472.40 164.29,468.20 253.57,459.80 342.86,451.40 432.14,443.52 521.43,438.38 610.71,437.23 700.00,428.93" stroke="#C26727" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<circle cx="700.00" cy="428.93" r="3.3" fill="#C26727"/>
+<line x1="721.0" x2="741.0" y1="412.0" y2="412.0" stroke="#C26727" stroke-width="3"/>
+<text x="748.0" y="416.0" fill="#172b3a" font-size="13" font-weight="bold" text-anchor="start">Auto</text>
+<text x="748.0" y="431.0" fill="#C26727" font-size="12" font-weight="normal" text-anchor="start">2026: $1.73tn</text>
+<polyline points="75.00,518.60 164.29,525.95 253.57,527.00 342.86,513.35 432.14,497.70 521.43,488.57 610.71,481.53 700.00,476.08" stroke="#99648A" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<circle cx="700.00" cy="476.08" r="3.3" fill="#99648A"/>
+<line x1="721.0" x2="741.0" y1="443.0" y2="443.0" stroke="#99648A" stroke-width="3"/>
+<text x="748.0" y="447.0" fill="#172b3a" font-size="13" font-weight="bold" text-anchor="start">Credit card</text>
+<text x="748.0" y="462.0" fill="#99648A" font-size="12" font-weight="normal" text-anchor="start">2026: $1.28tn</text>
+<polyline points="75.00,453.50 164.29,448.25 253.57,445.10 342.86,446.15 432.14,443.11 521.43,442.37 610.71,437.44 700.00,437.12" stroke="#607284" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<circle cx="700.00" cy="437.12" r="3.3" fill="#607284"/>
+<line x1="721.0" x2="741.0" y1="474.0" y2="474.0" stroke="#607284" stroke-width="3"/>
+<text x="748.0" y="478.0" fill="#172b3a" font-size="13" font-weight="bold" text-anchor="start">Student</text>
+<text x="748.0" y="493.0" fill="#607284" font-size="12" font-weight="normal" text-anchor="start">2026: $1.66tn</text>
+<polyline points="75.00,569.00 164.29,573.20 253.57,577.40 342.86,577.40 432.14,574.36 521.43,570.37 610.71,566.69 700.00,560.50" stroke="#2D875C" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<circle cx="700.00" cy="560.50" r="3.3" fill="#2D875C"/>
+<line x1="721.0" x2="741.0" y1="505.0" y2="505.0" stroke="#2D875C" stroke-width="3"/>
+<text x="748.0" y="509.0" fill="#172b3a" font-size="13" font-weight="bold" text-anchor="start">HELOC</text>
+<text x="748.0" y="524.0" fill="#2D875C" font-size="12" font-weight="normal" text-anchor="start">2026: $0.48tn</text>
+<polyline points="75.00,565.85 164.29,566.90 253.57,566.90 342.86,559.55 432.14,555.46 521.43,553.67 610.71,553.25 700.00,550.62" stroke="#364A91" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<circle cx="700.00" cy="550.62" r="3.3" fill="#364A91"/>
+<line x1="721.0" x2="741.0" y1="536.0" y2="536.0" stroke="#364A91" stroke-width="3"/>
+<text x="748.0" y="540.0" fill="#172b3a" font-size="13" font-weight="bold" text-anchor="start">Other</text>
+<text x="748.0" y="555.0" fill="#364A91" font-size="12" font-weight="normal" text-anchor="start">2026: $0.57tn</text>
+<text x="26.0" y="670.0" fill="#172b3a" font-size="17" font-weight="bold" text-anchor="start">Total credit-report debt / annualized disposable income</text>
+<text x="75.0" y="688.0" fill="#172b3a" font-size="12" font-weight="normal" text-anchor="start">percent</text>
+<line x1="75.0" x2="700.0" y1="901.0" y2="901.0" stroke="#8698a3" stroke-width="1"/>
+<text x="67.0" y="905.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">0</text>
+<line x1="75.0" x2="700.0" y1="859.0" y2="859.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="863.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">20</text>
+<line x1="75.0" x2="700.0" y1="817.0" y2="817.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="821.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">40</text>
+<line x1="75.0" x2="700.0" y1="775.0" y2="775.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="779.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">60</text>
+<line x1="75.0" x2="700.0" y1="733.0" y2="733.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="737.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">80</text>
+<line x1="75.0" x2="700.0" y1="691.0" y2="691.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="695.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">100</text>
+<line x1="75.0" x2="75.0" y1="901.0" y2="906.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="75.0" y="920.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2019</text>
+<line x1="164.3" x2="164.3" y1="901.0" y2="906.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="164.3" y="920.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2020</text>
+<line x1="253.6" x2="253.6" y1="901.0" y2="906.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="253.6" y="920.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2021</text>
+<line x1="342.9" x2="342.9" y1="901.0" y2="906.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="342.9" y="920.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2022</text>
+<line x1="432.1" x2="432.1" y1="901.0" y2="906.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="432.1" y="920.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2023</text>
+<line x1="521.4" x2="521.4" y1="901.0" y2="906.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="521.4" y="920.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2024</text>
+<line x1="610.7" x2="610.7" y1="901.0" y2="906.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="610.7" y="920.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2025</text>
+<line x1="700.0" x2="700.0" y1="901.0" y2="906.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="700.0" y="920.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2026</text>
+<polyline points="75.00,720.41 164.29,729.79 253.57,728.07 342.86,719.75 432.14,727.90 521.43,730.80 610.71,732.19 700.00,735.39" stroke="#137C80" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<circle cx="700.00" cy="735.39" r="3.3" fill="#137C80"/>
+<line x1="721.0" x2="741.0" y1="702.0" y2="702.0" stroke="#137C80" stroke-width="3"/>
+<text x="748.0" y="706.0" fill="#172b3a" font-size="13" font-weight="bold" text-anchor="start">Debt / annualized DPI</text>
+<text x="748.0" y="721.0" fill="#137C80" font-size="12" font-weight="normal" text-anchor="start">2026: 78.9%</text>
+<line x1="26.0" x2="974.0" y1="963.0" y2="963.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="26.0" y="981.0" fill="#526674" font-size="12" font-weight="normal" text-anchor="start">Source: NY Fed Quarterly Report on Household Debt and Credit, Q3 press releases 2019–2026; BEA DSPI, Dec 23, 2026.</text>
+<text x="26.0" y="1000.0" fill="#526674" font-size="12" font-weight="normal" text-anchor="start">© 2019–2026 Federal Reserve Bank of New York. Source facts subject to terms at newyorkfed.org/privacy/termsofuse.</text>
+<text x="26.0" y="1019.0" fill="#526674" font-size="12" font-weight="normal" text-anchor="start">Observatory-derived debt/DPI = end-Q3 credit-report balances / mean of July–September nominal DPI (SAAR).</text>
+<text x="26.0" y="1038.0" fill="#526674" font-size="12" font-weight="normal" text-anchor="start">Mixed universe benchmark; not borrower debt-to-income. 2026 mortgage reporting gap / re-reporting affects Q3 growth.</text>
+</g></svg>

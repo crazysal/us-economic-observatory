@@ -1,0 +1,23 @@
+v2026.12 CH-04 | December 26, 2026 cutoff (Pacific)
+Source cross-checks
+- BEA Dec 23 November release: 4.2% saving rate, $1.04tn annualized saving; real DPI +0.3% month, real PCE +0.3%; matches displayed FRED values at reported precision.
+- Census Sept 15: median 2025 real household income $87,460, +2.6% from $85,210; poverty 10.2%, SPM 13.1%.
+- Fed Z.1 Dec 10: $196.3tn combined net worth, down $1.3tn from Q2; published net worth/DPI ~8.11x; matches FRED.
+- Fed DFA Dec 18 announcement: 2025 SCF incorporated; post-2025Q3 model estimates, not direct survey.
+- SCF Oct 9 Tables 2/5: median wealth $215,900, mean $1,241,500, high payment burden 8.6%; SHED May 13 accessible figures 1, 22, 24, 26: selected historic observations.
+- NY Fed Q3 2019–26 period-specific releases: compared table values against source, including $19.105tn, +$520bn YoY and distinct annualized serious transitions; prevalence from releases or full report summaries. No adjustment to source totals for component rounding.
+- BLS CE Table A (Sep 8, 2022; Dec 19, 2025), Tables 1/3 (Oct 29, 2026): overlapping table vintages recorded, 2024 corrected down to $78,527; 2025 $81,905 expenditure, $110,847 income, income-quintile means matched.
+- FRED metadata, period coverage and explicit October 2025 CPI blank checked; no missing value imputed. No independent ALFRED vintage snapshots or raw publisher file hashes available; no invented hashes.
+
+Execution
+python research/v2026.12/CH-04/build.py --out /tmp/ch04_final
+94 series; 5,856 observation/status rows; 16 claims; 10 transforms.
+Validated, frozen, and verified staged snapshot.
+python research/v2026.12/CH-04/build.py --out /tmp/ch04_replay
+diff -qr /tmp/ch04_final /tmp/ch04_replay
+PASS: byte-identical bundles, manifests, tables and 11 SVGs.
+python -m unittest discover -s tests -v
+PASS: 15 existing shared-contract tests. No chapter-specific arithmetic-only tests.
+python tools/vintage.py verify /tmp/ch04_final/snapshots/staged/v2026.12/CH-04
+VERIFIED v2026.12/CH-04.
+All 11 SVGs rendered in Inkscape and visually reviewed, including updated 3-panel wealth/debt/budget charts; sources, dates, axes, units and last values in figures.
