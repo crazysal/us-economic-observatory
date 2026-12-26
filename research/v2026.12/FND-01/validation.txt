@@ -1,0 +1,14 @@
+FND-01 author-side validation UTC: 2026-12-26T18:10:05Z
+
+$ python tools/check_bootstrap.py
+PASS: 19 held work packages; dependency DAG acyclic; administrative files and header-only templates present.
+
+$ python tools/check_fnd01.py
+PASS catalog: 82 unique source families; 160 proposed metric rows; 12 chapters; all source references valid
+Selector types: {'atomic_proposal': 62, 'family': 89, 'derived_spec': 9}
+Locator status: {'alternate_id_title_checked': 43, 'table_selector_pending': 102, 'specific_release_locator_checked': 15}
+PASS audit: 35 claim groups; 18 open gaps; 58 direct metadata checks
+Claim dispositions: {'supported': 4, 'supported_with_correction': 14, 'partial': 9, 'unverified': 3, 'hypothesis': 4, 'contradicted': 1}
+PASS spot arithmetic: IIE totals, non-OPT YoY, new-enrollment YoY, calendarized cash CapEx
+PASS run/ingestion HOLD, no observation or source-register template rows, citation-only redistribution
+LIMIT: offline structure/arithmetic only; no URL uptime, full selector, rights, source vintage or independent review certification
