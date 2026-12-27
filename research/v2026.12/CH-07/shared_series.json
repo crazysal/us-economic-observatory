@@ -1,0 +1,5 @@
+{
+  "CH-01": ["gdp_real", "gdp_nominal", "private_investment_real", "contrib_fixed_investment", "contrib_inventories", "corporate_profits", "manufacturing_productivity"],
+  "CH-03": ["PAYEMS", "USINFO", "MANEMP", "USCONS", "CES6054150001"],
+  "CH-05": ["TLRESCONS", "TLOFCONS", "TLCOMCONS"]
+}

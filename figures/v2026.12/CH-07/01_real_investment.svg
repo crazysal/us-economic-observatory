@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="767" viewBox="0 0 1000 767">
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="26.0" y="38.0" fill="#172b3a" font-size="25" font-weight="bold" text-anchor="start">Where U.S. private investment is growing</text>
+<text x="26.0" y="62.0" fill="#172b3a" font-size="15" font-weight="normal" text-anchor="start">BEA real fixed investment · quarterly 2019–2026 Q3 · chained 2017 dollars at SA annual rates</text>
+<text x="26.0" y="90.0" fill="#172b3a" font-size="17" font-weight="bold" text-anchor="start">Total real GDP and private fixed investment</text>
+<text x="75.0" y="108.0" fill="#172b3a" font-size="12" font-weight="normal" text-anchor="start">2019 Q3 = 100</text>
+<line x1="75.0" x2="700.0" y1="321.0" y2="321.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="325.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">80</text>
+<line x1="75.0" x2="700.0" y1="286.0" y2="286.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="290.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">90</text>
+<line x1="75.0" x2="700.0" y1="251.0" y2="251.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="255.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">100</text>
+<line x1="75.0" x2="700.0" y1="216.0" y2="216.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="220.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">110</text>
+<line x1="75.0" x2="700.0" y1="181.0" y2="181.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="185.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">120</text>
+<line x1="75.0" x2="700.0" y1="146.0" y2="146.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="150.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">130</text>
+<line x1="75.0" x2="700.0" y1="111.0" y2="111.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="115.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">140</text>
+<line x1="75.0" x2="75.0" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="75.0" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2019</text>
+<line x1="158.3" x2="158.3" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="158.3" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2020</text>
+<line x1="241.7" x2="241.7" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="241.7" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2021</text>
+<line x1="325.0" x2="325.0" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="325.0" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2022</text>
+<line x1="408.3" x2="408.3" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="408.3" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2023</text>
+<line x1="491.7" x2="491.7" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="491.7" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2024</text>
+<line x1="575.0" x2="575.0" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="575.0" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2025</text>
+<line x1="658.3" x2="658.3" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="658.3" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2026</text>
+<polyline points="75.00,257.91 95.83,255.05 116.67,251.00 137.50,248.61 158.33,253.25 179.17,280.64 200.00,255.78 220.83,251.86 241.67,246.58 262.50,240.41 283.33,237.59 304.17,231.55 325.00,232.49 345.83,231.98 366.67,229.49 387.50,227.00 408.33,223.90 429.17,221.88 450.00,217.66 470.83,214.23 491.67,212.84 512.50,209.41 533.33,206.36 554.17,204.01 575.00,203.87 595.83,199.93 616.67,196.10 637.50,195.89 658.33,193.39 679.17,191.14 700.00,186.85" stroke="#607284" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<circle cx="700.00" cy="186.85" r="3.3" fill="#607284"/>
+<line x1="721.0" x2="741.0" y1="122.0" y2="122.0" stroke="#607284" stroke-width="3"/>
+<text x="748.0" y="126.0" fill="#172b3a" font-size="13" font-weight="bold" text-anchor="start">Real GDP</text>
+<text x="748.0" y="141.0" fill="#607284" font-size="12" font-weight="normal" text-anchor="start">2026 Q3: 118.3</text>
+<polyline points="75.00,260.81 95.83,254.34 116.67,251.00 137.50,252.55 158.33,258.67 179.17,286.48 200.00,272.92 220.83,263.68 241.67,255.73 262.50,247.60 283.33,249.10 304.17,246.08 325.00,236.26 345.83,230.30 366.67,224.34 387.50,217.06 408.33,208.43 429.17,198.34 450.00,196.30 470.83,190.38 491.67,187.45 512.50,184.83 533.33,178.75 554.17,179.45 575.00,168.56 595.83,160.56 616.67,156.42 637.50,154.06 658.33,143.37 679.17,133.43 700.00,116.36" stroke="#137C80" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<circle cx="700.00" cy="116.36" r="3.3" fill="#137C80"/>
+<line x1="721.0" x2="741.0" y1="153.0" y2="153.0" stroke="#137C80" stroke-width="3"/>
+<text x="748.0" y="157.0" fill="#172b3a" font-size="13" font-weight="bold" text-anchor="start">Nonresidential</text>
+<text x="748.0" y="172.0" fill="#137C80" font-size="12" font-weight="normal" text-anchor="start">2026 Q3: 138.5</text>
+<polyline points="75.00,261.70 95.83,255.95 116.67,251.00 137.50,249.89 158.33,239.94 179.17,264.97 200.00,218.84 220.83,191.88 241.67,185.21 262.50,190.37 283.33,191.86 304.17,189.57 325.00,195.41 345.83,207.97 366.67,233.21 387.50,255.68 408.33,260.64 429.17,258.06 450.00,248.69 470.83,247.87 491.67,239.40 512.50,242.00 533.33,246.09 554.17,243.73 575.00,246.18 595.83,250.09 616.67,255.77 637.50,257.31 658.33,264.01 679.17,261.67 700.00,265.38" stroke="#C26727" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<circle cx="700.00" cy="265.38" r="3.3" fill="#C26727"/>
+<line x1="721.0" x2="741.0" y1="184.0" y2="184.0" stroke="#C26727" stroke-width="3"/>
+<text x="748.0" y="188.0" fill="#172b3a" font-size="13" font-weight="bold" text-anchor="start">Residential</text>
+<text x="748.0" y="203.0" fill="#C26727" font-size="12" font-weight="normal" text-anchor="start">2026 Q3: 95.9</text>
+<text x="26.0" y="380.0" fill="#172b3a" font-size="17" font-weight="bold" text-anchor="start">Nonresidential components (overlapping)</text>
+<text x="75.0" y="398.0" fill="#172b3a" font-size="12" font-weight="normal" text-anchor="start">2019 Q3 = 100</text>
+<line x1="75.0" x2="700.0" y1="611.0" y2="611.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="615.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">50</text>
+<line x1="75.0" x2="700.0" y1="558.5" y2="558.5" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="562.5" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">100</text>
+<line x1="75.0" x2="700.0" y1="506.0" y2="506.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="510.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">150</text>
+<line x1="75.0" x2="700.0" y1="453.5" y2="453.5" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="457.5" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">200</text>
+<line x1="75.0" x2="700.0" y1="401.0" y2="401.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="405.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">250</text>
+<line x1="75.0" x2="75.0" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="75.0" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2019</text>
+<line x1="158.3" x2="158.3" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="158.3" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2020</text>
+<line x1="241.7" x2="241.7" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="241.7" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2021</text>
+<line x1="325.0" x2="325.0" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="325.0" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2022</text>
+<line x1="408.3" x2="408.3" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="408.3" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2023</text>
+<line x1="491.7" x2="491.7" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="491.7" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2024</text>
+<line x1="575.0" x2="575.0" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="575.0" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2025</text>
+<line x1="658.3" x2="658.3" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="658.3" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2026</text>
+<polyline points="75.00,565.66 95.83,562.50 116.67,558.50 137.50,560.28 158.33,561.84 179.17,573.56 200.00,574.87 220.83,574.24 241.67,572.81 262.50,572.70 283.33,573.56 304.17,575.50 325.00,573.85 345.83,571.83 366.67,569.62 387.50,567.12 408.33,560.66 429.17,555.90 450.00,554.30 470.83,551.63 491.67,551.47 512.50,552.14 533.33,551.20 554.17,551.30 575.00,551.04 595.83,552.57 616.67,554.77 637.50,557.53 658.33,560.12 679.17,560.09 700.00,557.55" stroke="#C26727" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<circle cx="700.00" cy="557.55" r="3.3" fill="#C26727"/>
+<line x1="721.0" x2="741.0" y1="412.0" y2="412.0" stroke="#C26727" stroke-width="3"/>
+<text x="748.0" y="416.0" fill="#172b3a" font-size="13" font-weight="bold" text-anchor="start">Structures</text>
+<text x="748.0" y="431.0" fill="#C26727" font-size="12" font-weight="normal" text-anchor="start">2026 Q3: 100.9</text>
+<polyline points="75.00,557.99 95.83,556.91 116.67,558.50 137.50,560.88 158.33,566.01 179.17,577.27 200.00,568.25 220.83,564.20 241.67,562.59 262.50,559.87 283.33,563.07 304.17,562.98 325.00,560.27 345.83,560.31 366.67,559.03 387.50,557.55 408.33,556.61 429.17,553.48 450.00,553.88 470.83,552.73 491.67,553.04 512.50,551.31 533.33,548.55 554.17,549.42 575.00,544.02 595.83,541.93 616.67,539.30 637.50,537.21 658.33,532.56 679.17,528.37 700.00,521.48" stroke="#137C80" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<circle cx="700.00" cy="521.48" r="3.3" fill="#137C80"/>
+<line x1="721.0" x2="741.0" y1="443.0" y2="443.0" stroke="#137C80" stroke-width="3"/>
+<text x="748.0" y="447.0" fill="#172b3a" font-size="13" font-weight="bold" text-anchor="start">Equipment</text>
+<text x="748.0" y="462.0" fill="#137C80" font-size="12" font-weight="normal" text-anchor="start">2026 Q3: 135.3</text>
+<polyline points="75.00,562.69 95.83,560.52 116.67,558.50 137.50,555.96 158.33,554.26 179.17,557.09 200.00,555.16 220.83,552.42 241.67,548.54 262.50,544.88 283.33,541.95 304.17,538.13 325.00,533.97 345.83,530.20 366.67,528.13 387.50,525.38 408.33,523.94 429.17,522.51 450.00,521.45 470.83,519.68 491.67,516.77 512.50,516.01 533.33,514.71 554.17,514.18 575.00,511.26 595.83,505.42 616.67,503.20 637.50,501.48 658.33,495.51 679.17,491.77 700.00,487.06" stroke="#364A91" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<circle cx="700.00" cy="487.06" r="3.3" fill="#364A91"/>
+<line x1="721.0" x2="741.0" y1="474.0" y2="474.0" stroke="#364A91" stroke-width="3"/>
+<text x="748.0" y="478.0" fill="#172b3a" font-size="13" font-weight="bold" text-anchor="start">IP products</text>
+<text x="748.0" y="493.0" fill="#364A91" font-size="12" font-weight="normal" text-anchor="start">2026 Q3: 168.0</text>
+<polyline points="75.00,561.02 95.83,559.00 116.67,558.50 137.50,556.97 158.33,557.27 179.17,556.10 200.00,551.80 220.83,548.00 241.67,542.95 262.50,540.06 283.33,538.89 304.17,533.22 325.00,527.89 345.83,525.85 366.67,523.06 387.50,522.69 408.33,522.74 429.17,522.69 450.00,521.48 470.83,517.65 491.67,516.33 512.50,513.97 533.33,510.11 554.17,509.45 575.00,497.01 595.83,487.65 616.67,483.98 637.50,476.95 658.33,463.25 679.17,458.08 700.00,443.46" stroke="#99648A" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<circle cx="700.00" cy="443.46" r="3.3" fill="#99648A"/>
+<line x1="721.0" x2="741.0" y1="505.0" y2="505.0" stroke="#99648A" stroke-width="3"/>
+<text x="748.0" y="509.0" fill="#172b3a" font-size="13" font-weight="bold" text-anchor="start">Info equip. + software</text>
+<text x="748.0" y="524.0" fill="#99648A" font-size="12" font-weight="normal" text-anchor="start">2026 Q3: 209.6</text>
+<line x1="26.0" x2="974.0" y1="673.0" y2="673.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="26.0" y="691.0" fill="#526674" font-size="12" font-weight="normal" text-anchor="start">Source: BEA December 23, 2026 GDP third estimate, via FRED; GDP reused from CH-01.</text>
+<text x="26.0" y="710.0" fill="#526674" font-size="12" font-weight="normal" text-anchor="start">Each series independently indexed to 2019 Q3. Chained-dollar components do not add.</text>
+<text x="26.0" y="729.0" fill="#526674" font-size="12" font-weight="normal" text-anchor="start">Information-processing equipment and software overlaps equipment and IP products; no AI-specific allocation.</text>
+</g></svg>

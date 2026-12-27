@@ -1,0 +1,47 @@
+issuer,filing,period_end,metric,value,selector,note
+AMZN,AMZN,2026-09-30,finance_lease_liabilities,12286,Note 4 Leases: present value of finance lease liabilities,Liability stock; not CapEx
+AMZN,AMZN_IR19,2019-09-30,headcount,750000,Supplemental financial information: Employees,Full-time and part-time; excludes contractors and temporary personnel
+AMZN,AMZN_IR21,2020-09-30,headcount,1125300,Supplemental financial information: Employees,Full-time and part-time; excludes contractors and temporary personnel
+AMZN,AMZN_IR21,2021-09-30,headcount,1468000,Supplemental financial information: Employees,Full-time and part-time; excludes contractors and temporary personnel
+AMZN,AMZN_IR22,2022-09-30,headcount,1544000,Supplemental financial information: Employees,Full-time and part-time; excludes contractors and temporary personnel
+AMZN,AMZN_IR24,2023-09-30,headcount,1500000,Supplemental financial information: Employees,Full-time and part-time; excludes contractors and temporary personnel
+AMZN,AMZN_IR25,2024-09-30,headcount,1551000,Supplemental financial information: Employees,Full-time and part-time; excludes contractors and temporary personnel
+AMZN,AMZN_IR26,2025-09-30,headcount,1578000,Supplemental financial information: Employees,Full-time and part-time; excludes contractors and temporary personnel
+AMZN,AMZN_IR26,2026-09-30,headcount,1638000,Supplemental financial information: Employees,Full-time and part-time; excludes contractors and temporary personnel
+GOOG,GOOG,2026-09-30,finance_lease_liabilities,3705,Note 4 Leases: total finance lease liabilities,Liability stock; not CapEx
+GOOG,GOOG_IR19,2019-09-30,headcount,114096,Supplemental financial information: Number of employees,Worldwide employees
+GOOG,GOOG_2020,2020-09-30,headcount,132121,MD&A Employees,Worldwide employees
+GOOG,GOOG_2022,2021-09-30,headcount,150028,MD&A Employees,Worldwide employees
+GOOG,GOOG_2022,2022-09-30,headcount,186779,MD&A Employees,Worldwide employees
+GOOG,GOOG_2023,2023-09-30,headcount,182381,MD&A Employees,Worldwide employees
+GOOG,GOOG_2024,2024-09-30,headcount,181269,MD&A Employees,Worldwide employees
+GOOG,GOOG_2025,2025-09-30,headcount,190167,MD&A Employees,Worldwide employees
+GOOG,GOOG,2026-09-30,headcount,204757,MD&A Employees,Worldwide employees
+META,META,2025-12-31,finance_lease_rou_gross,8187,Note 6 Property and Equipment: finance lease right-of-use assets,Gross asset stock; not additions
+META,META,2026-09-30,finance_lease_rou_gross,11704,Note 6 Property and Equipment: finance lease right-of-use assets,Gross asset stock; not additions
+META,META_IR19,2019-09-30,headcount,43030,Third-quarter operational highlights: Headcount,Worldwide employees
+META,META_2020,2020-09-30,headcount,56653,MD&A Headcount,Worldwide employees
+META,META_2021,2021-09-30,headcount,68177,MD&A Headcount,Worldwide employees
+META,META_2022,2022-09-30,headcount,87314,MD&A Headcount,Worldwide employees
+META,META_2023,2023-09-30,headcount,66185,MD&A Headcount,Worldwide employees
+META,META_IR24,2024-09-30,headcount,72404,Third-quarter operational highlights: Headcount,Worldwide employees
+META,META_2025,2025-09-30,headcount,78450,MD&A Headcount,Worldwide employees
+META,META,2026-09-30,headcount,66775,MD&A Headcount,Worldwide employees
+META,META,2026-09-30,uncommenced_lease_obligations,355730,MD&A Leases and contractual commitments,Approximate future obligations for operating and finance leases not commenced; not CapEx or recognized liabilities
+MSFT,MSFT,2026-09-30,finance_lease_liabilities,70973,Leases note: total finance lease liabilities,Liability stock; not CapEx
+MSFT,MSFT_FY19,2019-06-30,headcount,144000,Human capital resources,Approximate full-time people
+MSFT,MSFT_20200630,2020-06-30,headcount,163000,Human capital resources,Approximate full-time people
+MSFT,MSFT_20210630,2021-06-30,headcount,181000,Human capital resources,Approximate full-time people
+MSFT,MSFT_FY22,2022-06-30,headcount,221000,Human capital resources,Approximate full-time people
+MSFT,MSFT_FY23,2023-06-30,headcount,221000,Human capital resources,Approximate full-time people
+MSFT,MSFT_20240630,2024-06-30,headcount,228000,Human capital resources,Approximate full-time people
+MSFT,MSFT_FY25,2025-06-30,headcount,228000,Human capital resources,Approximate full-time people
+MSFT,MSFT_FY26,2026-06-30,headcount,223000,Human capital resources,Approximate full-time people
+MSFT,MSFT_FY19,2019-06-30,headcount_us,85000,Human capital resources,Approximate full-time people in the United States
+MSFT,MSFT_20200630,2020-06-30,headcount_us,96000,Human capital resources,Approximate full-time people in the United States
+MSFT,MSFT_20210630,2021-06-30,headcount_us,103000,Human capital resources,Approximate full-time people in the United States
+MSFT,MSFT_FY22,2022-06-30,headcount_us,122000,Human capital resources,Approximate full-time people in the United States
+MSFT,MSFT_FY23,2023-06-30,headcount_us,120000,Human capital resources,Approximate full-time people in the United States
+MSFT,MSFT_20240630,2024-06-30,headcount_us,126000,Human capital resources,Approximate full-time people in the United States
+MSFT,MSFT_FY25,2025-06-30,headcount_us,125000,Human capital resources,Approximate full-time people in the United States
+MSFT,MSFT_FY26,2026-06-30,headcount_us,121000,Human capital resources,Approximate full-time people in the United States

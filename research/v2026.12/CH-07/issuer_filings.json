@@ -1,0 +1,276 @@
+{
+  "retrieved_at": "2026-12-27T03:24:37Z",
+  "filings": {
+    "AMZN_2020": {
+      "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872420000030/amzn-20200930.htm",
+      "index": "https://www.sec.gov/Archives/edgar/data/1018724/000101872420000030/0001018724-20-000030-index.htm",
+      "filing_date": "2020-10-30",
+      "accepted_et": "2020-10-29 19:08:00"
+    },
+    "AMZN_2023": {
+      "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872423000018/amzn-20230930.htm",
+      "index": "https://www.sec.gov/Archives/edgar/data/1018724/000101872423000018/0001018724-23-000018-index.htm",
+      "filing_date": "2023-10-27",
+      "accepted_et": "2023-10-26 18:36:51"
+    },
+    "AMZN_2025": {
+      "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872425000123/amzn-20250930.htm",
+      "index": "https://www.sec.gov/Archives/edgar/data/1018724/000101872425000123/0001018724-25-000123-index.htm",
+      "filing_date": "2025-10-31",
+      "accepted_et": "2025-10-30 18:18:21"
+    },
+    "GOOG_2020": {
+      "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204420000050/goog-20200930.htm",
+      "index": "https://www.sec.gov/Archives/edgar/data/1652044/000165204420000050/0001652044-20-000050-index.htm",
+      "filing_date": "2020-10-30",
+      "accepted_et": "2020-10-29 19:30:04"
+    },
+    "GOOG_2023": {
+      "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204423000094/goog-20230930.htm",
+      "index": "https://www.sec.gov/Archives/edgar/data/1652044/000165204423000094/0001652044-23-000094-index.htm",
+      "filing_date": "2023-10-25",
+      "accepted_et": "2023-10-24 18:39:13"
+    },
+    "GOOG_2025": {
+      "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204425000091/goog-20250930.htm",
+      "index": "https://www.sec.gov/Archives/edgar/data/1652044/000165204425000091/0001652044-25-000091-index.htm",
+      "filing_date": "2025-10-30",
+      "accepted_et": "2025-10-29 21:55:01"
+    },
+    "META_2020": {
+      "url": "https://www.sec.gov/Archives/edgar/data/1326801/000132680120000084/fb-09302020x10q.htm",
+      "index": "https://www.sec.gov/Archives/edgar/data/1326801/000132680120000084/0001326801-20-000084-index.htm",
+      "filing_date": "2020-10-30",
+      "accepted_et": "2020-10-29 21:29:56"
+    },
+    "META_2023": {
+      "url": "https://www.sec.gov/Archives/edgar/data/1326801/000132680123000103/meta-20230930.htm",
+      "index": "https://www.sec.gov/Archives/edgar/data/1326801/000132680123000103/0001326801-23-000103-index.htm",
+      "filing_date": "2023-10-26",
+      "accepted_et": "2023-10-25 20:07:27"
+    },
+    "META_2025": {
+      "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828025047240/meta-20250930.htm",
+      "index": "https://www.sec.gov/Archives/edgar/data/1326801/000162828025047240/0001628280-25-047240-index.htm",
+      "filing_date": "2025-10-30",
+      "accepted_et": "2025-10-29 18:50:26"
+    },
+    "MSFT_20240630": {
+      "url": "https://www.sec.gov/Archives/edgar/data/789019/000095017024087843/msft-20240630.htm",
+      "index": "https://www.sec.gov/Archives/edgar/data/789019/000095017024087843/0000950170-24-087843-index.htm",
+      "filing_date": "2024-07-30",
+      "accepted_et": "2024-07-30 16:06:22"
+    },
+    "MSFT_20200630": {
+      "url": "https://www.sec.gov/Archives/edgar/data/789019/000156459020034944/msft-10k_20200630.htm",
+      "index": "https://www.sec.gov/Archives/edgar/data/789019/000156459020034944/0001564590-20-034944-index.htm",
+      "filing_date": "2020-07-30",
+      "accepted_et": "2020-07-30 20:44:46"
+    },
+    "MSFT_20191231": {
+      "url": "https://www.sec.gov/Archives/edgar/data/789019/000156459020002450/msft-10q_20191231.htm",
+      "index": "https://www.sec.gov/Archives/edgar/data/789019/000156459020002450/0001564590-20-002450-index.htm",
+      "filing_date": "2020-01-29",
+      "accepted_et": "2020-01-29 16:08:43"
+    },
+    "MSFT_20221231": {
+      "url": "https://www.sec.gov/Archives/edgar/data/789019/000156459023000733/msft-10q_20221231.htm",
+      "index": "https://www.sec.gov/Archives/edgar/data/789019/000156459023000733/0001564590-23-000733-index.htm",
+      "filing_date": "2023-01-24",
+      "accepted_et": "2023-01-24 16:34:20"
+    },
+    "MSFT_20241231": {
+      "url": "https://www.sec.gov/Archives/edgar/data/789019/000095017025010491/msft-20241231.htm",
+      "index": "https://www.sec.gov/Archives/edgar/data/789019/000095017025010491/0000950170-25-010491-index.htm",
+      "filing_date": "2025-01-29",
+      "accepted_et": "2025-01-29 16:11:54"
+    },
+    "MSFT_20200930": {
+      "url": "https://www.sec.gov/Archives/edgar/data/789019/000156459020047996/msft-10q_20200930.htm",
+      "index": "https://www.sec.gov/Archives/edgar/data/789019/000156459020047996/0001564590-20-047996-index.htm",
+      "filing_date": "2020-10-27",
+      "accepted_et": "2020-10-27 16:21:58"
+    },
+    "MSFT_20230930": {
+      "url": "https://www.sec.gov/Archives/edgar/data/789019/000095017023054855/msft-20230930.htm",
+      "index": "https://www.sec.gov/Archives/edgar/data/789019/000095017023054855/0000950170-23-054855-index.htm",
+      "filing_date": "2023-10-24",
+      "accepted_et": "2023-10-24 16:07:40"
+    },
+    "MSFT_20250930": {
+      "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312525256321/msft-20250930.htm",
+      "index": "https://www.sec.gov/Archives/edgar/data/789019/000119312525256321/0001193125-25-256321-index.htm",
+      "filing_date": "2025-10-29",
+      "accepted_et": "2025-10-29 16:10:48"
+    },
+    "AMZN": {
+      "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm",
+      "index": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/0001018724-26-000040-index.htm",
+      "filing_date": "2026-10-30",
+      "accepted_et": "2026-10-29 18:20:46"
+    },
+    "GOOG": {
+      "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/goog-20260930.htm",
+      "index": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/0001652044-26-000084-index.htm",
+      "filing_date": "2026-10-29",
+      "accepted_et": "2026-10-28 20:29:06"
+    },
+    "META": {
+      "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026066773/meta-20260930.htm",
+      "index": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026066773/0001628280-26-066773-index.htm",
+      "filing_date": "2026-10-22",
+      "accepted_et": "2026-10-21 20:00:08"
+    },
+    "MSFT": {
+      "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/msft-20260930.htm",
+      "index": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/0001193125-26-436133-index.htm",
+      "filing_date": "2026-10-28",
+      "accepted_et": "2026-10-28 16:07:39"
+    },
+    "MSFT_FY26": {
+      "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/msft-20260630.htm",
+      "index": "https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/0001193125-26-323660-index.htm",
+      "filing_date": "2026-07-29",
+      "accepted_et": "2026-07-29 16:08:01"
+    },
+    "MSFT_H1_26": {
+      "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526027207/msft-20251231.htm",
+      "index": "https://www.sec.gov/Archives/edgar/data/789019/000119312526027207/0001193125-26-027207-index.htm",
+      "filing_date": "2026-01-28",
+      "accepted_et": "2026-01-28 16:07:34"
+    },
+    "AMZN_2022": {
+      "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872422000023/amzn-20220930.htm",
+      "index": "https://www.sec.gov/Archives/edgar/data/1018724/000101872422000023/0001018724-22-000023-index.htm",
+      "filing_date": "2022-10-28",
+      "accepted_et": "2022-10-27 18:23:57"
+    },
+    "GOOG_2022": {
+      "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204422000090/goog-20220930.htm",
+      "index": "https://www.sec.gov/Archives/edgar/data/1652044/000165204422000090/0001652044-22-000090-index.htm",
+      "filing_date": "2022-10-26",
+      "accepted_et": "2022-10-25 21:32:59"
+    },
+    "META_2022": {
+      "url": "https://www.sec.gov/Archives/edgar/data/1326801/000132680122000108/meta-20220930.htm",
+      "index": "https://www.sec.gov/Archives/edgar/data/1326801/000132680122000108/0001326801-22-000108-index.htm",
+      "filing_date": "2022-10-27",
+      "accepted_et": "2022-10-26 20:26:36"
+    },
+    "MSFT_20210630": {
+      "url": "https://www.sec.gov/Archives/edgar/data/789019/000156459021039151/msft-10k_20210630.htm",
+      "index": "https://www.sec.gov/Archives/edgar/data/789019/000156459021039151/0001564590-21-039151-index.htm",
+      "filing_date": "2021-07-29",
+      "accepted_et": "2021-07-29 16:21:55"
+    },
+    "MSFT_20201231": {
+      "url": "https://www.sec.gov/Archives/edgar/data/789019/000156459021002316/msft-10q_20201231.htm",
+      "index": "https://www.sec.gov/Archives/edgar/data/789019/000156459021002316/0001564590-21-002316-index.htm",
+      "filing_date": "2021-01-26",
+      "accepted_et": "2021-01-26 16:09:34"
+    },
+    "MSFT_20210930": {
+      "url": "https://www.sec.gov/Archives/edgar/data/789019/000156459021051992/msft-10q_20210930.htm",
+      "index": "https://www.sec.gov/Archives/edgar/data/789019/000156459021051992/0001564590-21-051992-index.htm",
+      "filing_date": "2021-10-26",
+      "accepted_et": "2021-10-26 16:11:30"
+    },
+    "AMZN_IR25": {
+      "url": "https://ir.aboutamazon.com/news-release/news-release-details/2025/Amazon-com-Announces-Third-Quarter-Results/",
+      "index": "https://ir.aboutamazon.com/news-release/news-release-details/2025/Amazon-com-Announces-Third-Quarter-Results/",
+      "filing_date": "2025-10-30",
+      "accepted_et": null,
+      "note": "Dated issuer press release; use next midnight ET as conservative availability bound"
+    },
+    "AMZN_IR26": {
+      "url": "https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-Third-Quarter-Results/",
+      "index": "https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-Third-Quarter-Results/",
+      "filing_date": "2026-10-29",
+      "accepted_et": null,
+      "note": "Dated issuer press release; use next midnight ET as conservative availability bound"
+    },
+    "MSFT_FY25": {
+      "url": "https://www.sec.gov/Archives/edgar/data/789019/000095017025100235/msft-20250630.htm",
+      "index": "https://www.sec.gov/Archives/edgar/data/789019/000095017025100235/0000950170-25-100235-index.html",
+      "filing_date": "2025-07-30",
+      "accepted_et": "2025-07-30 16:11:40"
+    },
+    "GOOG_IR19": {
+      "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204419000030/googexhibit991q32019.htm",
+      "index": "https://www.sec.gov/Archives/edgar/data/1652044/000165204419000030/0001652044-19-000030-index.htm",
+      "filing_date": "2019-10-28",
+      "accepted_et": "2019-10-28 16:03:38"
+    },
+    "GOOG_2024": {
+      "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204424000118/goog-20240930.htm",
+      "index": "https://www.sec.gov/Archives/edgar/data/1652044/000165204424000118/0001652044-24-000118-index.htm",
+      "filing_date": "2024-10-30",
+      "accepted_et": "2024-10-29 19:33:10"
+    },
+    "META_2021": {
+      "url": "https://www.sec.gov/Archives/edgar/data/1326801/000132680121000065/fb-20210930.htm",
+      "index": "https://www.sec.gov/Archives/edgar/data/1326801/000132680121000065/0001326801-21-000065-index.htm",
+      "filing_date": "2021-10-26",
+      "accepted_et": "2021-10-25 20:44:20"
+    },
+    "MSFT_FY19": {
+      "url": "https://www.sec.gov/Archives/edgar/data/789019/000156459019027952/msft-10k_20190630.htm",
+      "index": "https://www.sec.gov/Archives/edgar/data/789019/000156459019027952/0001564590-19-027952-index.htm",
+      "filing_date": "2019-08-01",
+      "accepted_et": "2019-08-01 16:09:55"
+    },
+    "MSFT_FY22": {
+      "url": "https://www.sec.gov/Archives/edgar/data/789019/000156459022026876/msft-10k_20220630.htm",
+      "index": "https://www.sec.gov/Archives/edgar/data/789019/000156459022026876/0001564590-22-026876-index.htm",
+      "filing_date": "2022-07-28",
+      "accepted_et": "2022-07-28 16:06:19"
+    },
+    "MSFT_FY23": {
+      "url": "https://www.sec.gov/Archives/edgar/data/789019/000095017023035122/msft-20230630.htm",
+      "index": "https://www.sec.gov/Archives/edgar/data/789019/000095017023035122/0000950170-23-035122-index.htm",
+      "filing_date": "2023-07-27",
+      "accepted_et": "2023-07-27 16:01:56"
+    },
+    "AMZN_IR19": {
+      "url": "https://ir.aboutamazon.com/news-release/news-release-details/2019/Amazoncom-Announces-Third-Quarter-Sales-up-24-to-700-Billion/default.aspx",
+      "index": "https://ir.aboutamazon.com/news-release/news-release-details/2019/Amazoncom-Announces-Third-Quarter-Sales-up-24-to-700-Billion/default.aspx",
+      "filing_date": "2019-10-24",
+      "accepted_et": null,
+      "note": "Dated issuer press release; use next midnight ET as conservative availability bound"
+    },
+    "AMZN_IR21": {
+      "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872421000026/amzn-20210930xex991.htm",
+      "index": "https://www.sec.gov/Archives/edgar/data/1018724/000101872421000026/0001018724-21-000026-index.htm",
+      "filing_date": "2021-10-28",
+      "accepted_et": "2021-10-28 16:07:09"
+    },
+    "AMZN_IR22": {
+      "url": "https://ir.aboutamazon.com/news-release/news-release-details/2022/Amazon-com-Announces-Third-Quarter-Results/",
+      "index": "https://ir.aboutamazon.com/news-release/news-release-details/2022/Amazon-com-Announces-Third-Quarter-Results/",
+      "filing_date": "2022-10-27",
+      "accepted_et": null,
+      "note": "Dated issuer press release; use next midnight ET as conservative availability bound"
+    },
+    "AMZN_IR24": {
+      "url": "https://ir.aboutamazon.com/news-release/news-release-details/2024/Amazon-com-Announces-Third-Quarter-Results/",
+      "index": "https://ir.aboutamazon.com/news-release/news-release-details/2024/Amazon-com-Announces-Third-Quarter-Results/",
+      "filing_date": "2024-10-31",
+      "accepted_et": null,
+      "note": "Dated issuer press release; use next midnight ET as conservative availability bound"
+    },
+    "META_IR19": {
+      "url": "https://investor.atmeta.com/investor-news/press-release-details/2019/Facebook-Reports-Third-Quarter-2019-Results/default.aspx",
+      "index": "https://investor.atmeta.com/investor-news/press-release-details/2019/Facebook-Reports-Third-Quarter-2019-Results/default.aspx",
+      "filing_date": "2019-10-30",
+      "accepted_et": null,
+      "note": "Dated issuer press release; use next midnight ET as conservative availability bound"
+    },
+    "META_IR24": {
+      "url": "https://investor.atmeta.com/investor-news/press-release-details/2024/Meta-Reports-Third-Quarter-2024-Results/",
+      "index": "https://investor.atmeta.com/investor-news/press-release-details/2024/Meta-Reports-Third-Quarter-2024-Results/",
+      "filing_date": "2024-10-30",
+      "accepted_et": null,
+      "note": "Dated issuer press release; use next midnight ET as conservative availability bound"
+    }
+  }
+}

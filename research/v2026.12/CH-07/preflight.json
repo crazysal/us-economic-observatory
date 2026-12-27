@@ -1,0 +1,1390 @@
+{
+  "schema_version": 1,
+  "release_id": "v2026.12",
+  "chapter": "CH-07",
+  "mode": "real",
+  "approval_status": "approved",
+  "approval_ref": "https://github.com/crazysal/us-economic-observatory/issues/12",
+  "series": [
+    {
+      "series_id": "gdp_real",
+      "definition_version": "1",
+      "source_key": "BEA_NIPA",
+      "selector": "GDPC1",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Published 2026-12-23 vintage verified from displayed update and dated publisher release; freeze values and metadata locally.",
+      "coverage_note": "2000-01-01 to 2026Q3; 107 observations. Chain-weighted real series: components are not additive. Exact accepted CH-01 bundle reused; original observation/source IDs retained.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/GDPC1",
+      "vintage_evidence_url": "https://bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd",
+      "rights_evidence_url": "https://www.bea.gov/about/policies-and-information/linking"
+    },
+    {
+      "series_id": "gdp_nominal",
+      "definition_version": "1",
+      "source_key": "BEA_NIPA",
+      "selector": "GDP",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Published 2026-12-23 vintage verified from displayed update and dated publisher release; freeze values and metadata locally.",
+      "coverage_note": "2000-01-01 to 2026Q3; 107 observations. Current-dollar annualized level. Exact accepted CH-01 bundle reused; original observation/source IDs retained.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/GDP",
+      "vintage_evidence_url": "https://bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd",
+      "rights_evidence_url": "https://www.bea.gov/about/policies-and-information/linking"
+    },
+    {
+      "series_id": "private_investment_real",
+      "definition_version": "1",
+      "source_key": "BEA_NIPA",
+      "selector": "GPDIC1",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Published 2026-12-23 vintage verified from displayed update and dated publisher release; freeze values and metadata locally.",
+      "coverage_note": "2000-01-01 to 2026Q3; 107 observations. Chain-weighted real series: components are not additive. Exact accepted CH-01 bundle reused; original observation/source IDs retained.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/GPDIC1",
+      "vintage_evidence_url": "https://bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd",
+      "rights_evidence_url": "https://www.bea.gov/about/policies-and-information/linking"
+    },
+    {
+      "series_id": "corporate_profits",
+      "definition_version": "1",
+      "source_key": "BEA_NIPA",
+      "selector": "CPROFIT",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Published 2026-12-23 vintage verified from displayed update and dated publisher release; freeze values and metadata locally.",
+      "coverage_note": "2000-01-01 to 2026Q3; 107 observations. Current-dollar annualized level. IVA and CCAdj; national-income profits, not equity-index earnings. Exact accepted CH-01 bundle reused; original observation/source IDs retained.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/CPROFIT",
+      "vintage_evidence_url": "https://bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd",
+      "rights_evidence_url": "https://www.bea.gov/about/policies-and-information/linking"
+    },
+    {
+      "series_id": "contrib_fixed_investment",
+      "definition_version": "1",
+      "source_key": "BEA_NIPA",
+      "selector": "A007RY2Q224SBEA",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Published 2026-12-23 vintage verified from displayed update and dated publisher release; freeze values and metadata locally.",
+      "coverage_note": "2000-01-01 to 2026Q3; 107 observations. Published BEA contribution; signed imports subtract. Do not average or compound percentage-point contributions. Exact accepted CH-01 bundle reused; original observation/source IDs retained.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/A007RY2Q224SBEA",
+      "vintage_evidence_url": "https://bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd",
+      "rights_evidence_url": "https://www.bea.gov/about/policies-and-information/linking"
+    },
+    {
+      "series_id": "contrib_inventories",
+      "definition_version": "1",
+      "source_key": "BEA_NIPA",
+      "selector": "A014RY2Q224SBEA",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Published 2026-12-23 vintage verified from displayed update and dated publisher release; freeze values and metadata locally.",
+      "coverage_note": "2000-01-01 to 2026Q3; 107 observations. Published BEA contribution; signed imports subtract. Do not average or compound percentage-point contributions. Exact accepted CH-01 bundle reused; original observation/source IDs retained.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/A014RY2Q224SBEA",
+      "vintage_evidence_url": "https://bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd",
+      "rights_evidence_url": "https://www.bea.gov/about/policies-and-information/linking"
+    },
+    {
+      "series_id": "manufacturing_productivity",
+      "definition_version": "1",
+      "source_key": "BLS_PROD",
+      "selector": "OPHMFG",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Published 2026-12-08 vintage verified from displayed update and dated publisher release; freeze values and metadata locally.",
+      "coverage_note": "2000-01-01 to 2026Q3; 107 observations. BLS sector-specific index; not an economy-wide GDP or payroll measure. Exact accepted CH-01 bundle reused; original observation/source IDs retained.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/OPHMFG",
+      "vintage_evidence_url": "https://www.bls.gov/news.release/archives/prod2_12082026.htm",
+      "rights_evidence_url": "https://www.bls.gov/opub/copyright-information.htm"
+    },
+    {
+      "series_id": "CES6054150001",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Labor Statistics",
+      "selector": "CES6054150001",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed snapshot observed on retrieval. Preserve selected factual values only.",
+      "coverage_note": "CES establishment payroll jobs, not unique employed people; benchmarked/revised. Subset of professional and business services, not Information; do not add to supersector total. Exact accepted CH-03 bundle reused; original observation/source IDs retained.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/CES6054150001",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/CES6054150001",
+      "rights_evidence_url": "https://www.bls.gov/bls/linksite.htm"
+    },
+    {
+      "series_id": "MANEMP",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Labor Statistics",
+      "selector": "MANEMP",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed snapshot observed on retrieval. Preserve selected factual values only.",
+      "coverage_note": "CES establishment payroll jobs, not unique employed people; benchmarked/revised. Exact accepted CH-03 bundle reused; original observation/source IDs retained.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/MANEMP",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/MANEMP",
+      "rights_evidence_url": "https://www.bls.gov/bls/linksite.htm"
+    },
+    {
+      "series_id": "PAYEMS",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Labor Statistics",
+      "selector": "PAYEMS",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed snapshot observed on retrieval. Preserve selected factual values only.",
+      "coverage_note": "CES establishment payroll jobs, not unique employed people; benchmarked/revised. Exact accepted CH-03 bundle reused; original observation/source IDs retained.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/PAYEMS",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/PAYEMS",
+      "rights_evidence_url": "https://www.bls.gov/bls/linksite.htm"
+    },
+    {
+      "series_id": "USCONS",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Labor Statistics",
+      "selector": "USCONS",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed snapshot observed on retrieval. Preserve selected factual values only.",
+      "coverage_note": "CES establishment payroll jobs, not unique employed people; benchmarked/revised. Exact accepted CH-03 bundle reused; original observation/source IDs retained.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/USCONS",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/USCONS",
+      "rights_evidence_url": "https://www.bls.gov/bls/linksite.htm"
+    },
+    {
+      "series_id": "USINFO",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Labor Statistics",
+      "selector": "USINFO",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed snapshot observed on retrieval. Preserve selected factual values only.",
+      "coverage_note": "CES establishment payroll jobs, not unique employed people; benchmarked/revised. Exact accepted CH-03 bundle reused; original observation/source IDs retained.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/USINFO",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/USINFO",
+      "rights_evidence_url": "https://www.bls.gov/bls/linksite.htm"
+    },
+    {
+      "series_id": "TLRESCONS",
+      "definition_version": "1",
+      "source_key": "U.S. Census Bureau",
+      "selector": "TLRESCONS",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; Selected PMMS, ACS, NAR, FSR and Zillow factual observations as published; no bulk proprietary dataset.",
+      "coverage_note": "Value of construction put in place, nominal SAAR, includes applicable public/private spending; not property values or physical starts. Office classification includes data centers; commercial category is retail/wholesale and selected service buildings, not all CRE. Exact accepted CH-05 bundle reused; original observation/source IDs retained.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/TLRESCONS",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/TLRESCONS",
+      "rights_evidence_url": "https://www.census.gov/about/policies/citation.html"
+    },
+    {
+      "series_id": "TLCOMCONS",
+      "definition_version": "1",
+      "source_key": "U.S. Census Bureau",
+      "selector": "TLCOMCONS",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; Selected PMMS, ACS, NAR, FSR and Zillow factual observations as published; no bulk proprietary dataset.",
+      "coverage_note": "Value of construction put in place, nominal SAAR, includes applicable public/private spending; not property values or physical starts. Office classification includes data centers; commercial category is retail/wholesale and selected service buildings, not all CRE. Exact accepted CH-05 bundle reused; original observation/source IDs retained.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/TLCOMCONS",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/TLCOMCONS",
+      "rights_evidence_url": "https://www.census.gov/about/policies/citation.html"
+    },
+    {
+      "series_id": "TLOFCONS",
+      "definition_version": "1",
+      "source_key": "U.S. Census Bureau",
+      "selector": "TLOFCONS",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; Selected PMMS, ACS, NAR, FSR and Zillow factual observations as published; no bulk proprietary dataset.",
+      "coverage_note": "Value of construction put in place, nominal SAAR, includes applicable public/private spending; not property values or physical starts. Office classification includes data centers; commercial category is retail/wholesale and selected service buildings, not all CRE. Exact accepted CH-05 bundle reused; original observation/source IDs retained.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/TLOFCONS",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/TLOFCONS",
+      "rights_evidence_url": "https://www.census.gov/about/policies/citation.html"
+    },
+    {
+      "series_id": "PNFIC1",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Economic Analysis",
+      "selector": "PNFIC1",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher release/display or SEC filing index; reference only for issuer documents",
+      "coverage_note": "BEA domestic private fixed investment, annualized quarterly level. Chained-dollar components are not additive. Information processing equipment and software overlaps equipment and IP products.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/PNFIC1",
+      "vintage_evidence_url": "https://www.bea.gov/index.php/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd",
+      "rights_evidence_url": "https://www.bea.gov/help/faq/145"
+    },
+    {
+      "series_id": "PNFI",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Economic Analysis",
+      "selector": "PNFI",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher release/display or SEC filing index; reference only for issuer documents",
+      "coverage_note": "BEA domestic private fixed investment, annualized quarterly level. Chained-dollar components are not additive. Information processing equipment and software overlaps equipment and IP products.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/PNFI",
+      "vintage_evidence_url": "https://www.bea.gov/index.php/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd",
+      "rights_evidence_url": "https://www.bea.gov/help/faq/145"
+    },
+    {
+      "series_id": "PRFIC1",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Economic Analysis",
+      "selector": "PRFIC1",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher release/display or SEC filing index; reference only for issuer documents",
+      "coverage_note": "BEA domestic private fixed investment, annualized quarterly level. Chained-dollar components are not additive. Information processing equipment and software overlaps equipment and IP products.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/PRFIC1",
+      "vintage_evidence_url": "https://www.bea.gov/index.php/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd",
+      "rights_evidence_url": "https://www.bea.gov/help/faq/145"
+    },
+    {
+      "series_id": "B009RX1Q020SBEA",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Economic Analysis",
+      "selector": "B009RX1Q020SBEA",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher release/display or SEC filing index; reference only for issuer documents",
+      "coverage_note": "BEA domestic private fixed investment, annualized quarterly level. Chained-dollar components are not additive. Information processing equipment and software overlaps equipment and IP products.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/B009RX1Q020SBEA",
+      "vintage_evidence_url": "https://www.bea.gov/index.php/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd",
+      "rights_evidence_url": "https://www.bea.gov/help/faq/145"
+    },
+    {
+      "series_id": "Y033RX1Q020SBEA",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Economic Analysis",
+      "selector": "Y033RX1Q020SBEA",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher release/display or SEC filing index; reference only for issuer documents",
+      "coverage_note": "BEA domestic private fixed investment, annualized quarterly level. Chained-dollar components are not additive. Information processing equipment and software overlaps equipment and IP products.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/Y033RX1Q020SBEA",
+      "vintage_evidence_url": "https://www.bea.gov/index.php/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd",
+      "rights_evidence_url": "https://www.bea.gov/help/faq/145"
+    },
+    {
+      "series_id": "Y001RX1Q020SBEA",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Economic Analysis",
+      "selector": "Y001RX1Q020SBEA",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher release/display or SEC filing index; reference only for issuer documents",
+      "coverage_note": "BEA domestic private fixed investment, annualized quarterly level. Chained-dollar components are not additive. Information processing equipment and software overlaps equipment and IP products.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/Y001RX1Q020SBEA",
+      "vintage_evidence_url": "https://www.bea.gov/index.php/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd",
+      "rights_evidence_url": "https://www.bea.gov/help/faq/145"
+    },
+    {
+      "series_id": "A679RX1Q020SBEA",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Economic Analysis",
+      "selector": "A679RX1Q020SBEA",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher release/display or SEC filing index; reference only for issuer documents",
+      "coverage_note": "BEA domestic private fixed investment, annualized quarterly level. Chained-dollar components are not additive. Information processing equipment and software overlaps equipment and IP products.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/A679RX1Q020SBEA",
+      "vintage_evidence_url": "https://www.bea.gov/index.php/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd",
+      "rights_evidence_url": "https://www.bea.gov/help/faq/145"
+    },
+    {
+      "series_id": "B985RX1Q020SBEA",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Economic Analysis",
+      "selector": "B985RX1Q020SBEA",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher release/display or SEC filing index; reference only for issuer documents",
+      "coverage_note": "BEA domestic private fixed investment, annualized quarterly level. Chained-dollar components are not additive. Information processing equipment and software overlaps equipment and IP products.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/B985RX1Q020SBEA",
+      "vintage_evidence_url": "https://www.bea.gov/index.php/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd",
+      "rights_evidence_url": "https://www.bea.gov/help/faq/145"
+    },
+    {
+      "series_id": "INDPRO",
+      "definition_version": "1",
+      "source_key": "Board of Governors of the Federal Reserve System (US)",
+      "selector": "INDPRO",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher release/display or SEC filing index; reference only for issuer documents",
+      "coverage_note": "Federal Reserve G.17 physical output index (2022 output=100), capacity in corresponding output-index units or utilization rate. Capacity utilization is output relative to estimated capacity; not payroll or nominal sales.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/INDPRO",
+      "vintage_evidence_url": "https://www.federalreserve.gov/releases/G17/20261216/g17.pdf",
+      "rights_evidence_url": "https://www.federalreserve.gov/disclaimer.htm"
+    },
+    {
+      "series_id": "IPMAN",
+      "definition_version": "1",
+      "source_key": "Board of Governors of the Federal Reserve System (US)",
+      "selector": "IPMAN",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher release/display or SEC filing index; reference only for issuer documents",
+      "coverage_note": "Federal Reserve G.17 physical output index (2022 output=100), capacity in corresponding output-index units or utilization rate. Capacity utilization is output relative to estimated capacity; not payroll or nominal sales.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/IPMAN",
+      "vintage_evidence_url": "https://www.federalreserve.gov/releases/G17/20261216/g17.pdf",
+      "rights_evidence_url": "https://www.federalreserve.gov/disclaimer.htm"
+    },
+    {
+      "series_id": "TCU",
+      "definition_version": "1",
+      "source_key": "Board of Governors of the Federal Reserve System (US)",
+      "selector": "TCU",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher release/display or SEC filing index; reference only for issuer documents",
+      "coverage_note": "Federal Reserve G.17 physical output index (2022 output=100), capacity in corresponding output-index units or utilization rate. Capacity utilization is output relative to estimated capacity; not payroll or nominal sales.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/TCU",
+      "vintage_evidence_url": "https://www.federalreserve.gov/releases/G17/20261216/g17.pdf",
+      "rights_evidence_url": "https://www.federalreserve.gov/disclaimer.htm"
+    },
+    {
+      "series_id": "MCUMFN",
+      "definition_version": "1",
+      "source_key": "Board of Governors of the Federal Reserve System (US)",
+      "selector": "MCUMFN",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher release/display or SEC filing index; reference only for issuer documents",
+      "coverage_note": "Federal Reserve G.17 physical output index (2022 output=100), capacity in corresponding output-index units or utilization rate. Capacity utilization is output relative to estimated capacity; not payroll or nominal sales.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/MCUMFN",
+      "vintage_evidence_url": "https://www.federalreserve.gov/releases/G17/20261216/g17.pdf",
+      "rights_evidence_url": "https://www.federalreserve.gov/disclaimer.htm"
+    },
+    {
+      "series_id": "CAPGMFS",
+      "definition_version": "1",
+      "source_key": "Board of Governors of the Federal Reserve System (US)",
+      "selector": "CAPGMFS",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher release/display or SEC filing index; reference only for issuer documents",
+      "coverage_note": "Federal Reserve G.17 physical output index (2022 output=100), capacity in corresponding output-index units or utilization rate. Capacity utilization is output relative to estimated capacity; not payroll or nominal sales.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/CAPGMFS",
+      "vintage_evidence_url": "https://www.federalreserve.gov/releases/G17/20261216/g17.pdf",
+      "rights_evidence_url": "https://www.federalreserve.gov/disclaimer.htm"
+    },
+    {
+      "series_id": "IPG334S",
+      "definition_version": "1",
+      "source_key": "Board of Governors of the Federal Reserve System (US)",
+      "selector": "IPG334S",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher release/display or SEC filing index; reference only for issuer documents",
+      "coverage_note": "Federal Reserve G.17 physical output index (2022 output=100), capacity in corresponding output-index units or utilization rate. Capacity utilization is output relative to estimated capacity; not payroll or nominal sales.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/IPG334S",
+      "vintage_evidence_url": "https://www.federalreserve.gov/releases/G17/20261216/g17.pdf",
+      "rights_evidence_url": "https://www.federalreserve.gov/disclaimer.htm"
+    },
+    {
+      "series_id": "PRMFGCONS",
+      "definition_version": "1",
+      "source_key": "U.S. Census Bureau",
+      "selector": "PRMFGCONS",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher release/display or SEC filing index; reference only for issuer documents",
+      "coverage_note": "Value of construction put in place, nominal SAAR; not actual monthly spending, equipment purchases, starts or asset values. Private manufacturing is inside private nonresidential and total.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/PRMFGCONS",
+      "vintage_evidence_url": "https://www.census.gov/construction/c30/current/",
+      "rights_evidence_url": "https://www.census.gov/about/policies/citation.html"
+    },
+    {
+      "series_id": "DGORDER",
+      "definition_version": "1",
+      "source_key": "U.S. Census Bureau",
+      "selector": "DGORDER",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher release/display or SEC filing index; reference only for issuer documents",
+      "coverage_note": "Manufacturers' new orders, actual monthly nominal flow SA, not shipments, fixed investment or annualized rate; core capital goods exclude defense and aircraft.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/DGORDER",
+      "vintage_evidence_url": "https://www.census.gov/manufacturing/m3/adv/current/index.html",
+      "rights_evidence_url": "https://www.census.gov/about/policies/citation.html"
+    },
+    {
+      "series_id": "NEWORDER",
+      "definition_version": "1",
+      "source_key": "U.S. Census Bureau",
+      "selector": "NEWORDER",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher release/display or SEC filing index; reference only for issuer documents",
+      "coverage_note": "Manufacturers' new orders, actual monthly nominal flow SA, not shipments, fixed investment or annualized rate; core capital goods exclude defense and aircraft.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/NEWORDER",
+      "vintage_evidence_url": "https://www.census.gov/manufacturing/m3/adv/current/index.html",
+      "rights_evidence_url": "https://www.census.gov/about/policies/citation.html"
+    },
+    {
+      "series_id": "BABATOTALSAUS",
+      "definition_version": "1",
+      "source_key": "U.S. Census Bureau",
+      "selector": "BABATOTALSAUS",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher release/display or SEC filing index; reference only for issuer documents",
+      "coverage_note": "EIN applications; high-propensity subset indicates likelihood of payroll formation, not actual business births. Information is a subset.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/BABATOTALSAUS",
+      "vintage_evidence_url": "https://www.census.gov/newsroom/press-releases/2026/business-formation-statistics-dec11.html",
+      "rights_evidence_url": "https://www.census.gov/about/policies/citation.html"
+    },
+    {
+      "series_id": "BAHBATOTALSAUS",
+      "definition_version": "1",
+      "source_key": "U.S. Census Bureau",
+      "selector": "BAHBATOTALSAUS",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher release/display or SEC filing index; reference only for issuer documents",
+      "coverage_note": "EIN applications; high-propensity subset indicates likelihood of payroll formation, not actual business births. Information is a subset.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/BAHBATOTALSAUS",
+      "vintage_evidence_url": "https://www.census.gov/newsroom/press-releases/2026/business-formation-statistics-dec11.html",
+      "rights_evidence_url": "https://www.census.gov/about/policies/citation.html"
+    },
+    {
+      "series_id": "BAHBANAICS51SAUS",
+      "definition_version": "1",
+      "source_key": "U.S. Census Bureau",
+      "selector": "BAHBANAICS51SAUS",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher release/display or SEC filing index; reference only for issuer documents",
+      "coverage_note": "EIN applications; high-propensity subset indicates likelihood of payroll formation, not actual business births. Information is a subset.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/BAHBANAICS51SAUS",
+      "vintage_evidence_url": "https://www.census.gov/newsroom/press-releases/2026/business-formation-statistics-dec11.html",
+      "rights_evidence_url": "https://www.census.gov/about/policies/citation.html"
+    },
+    {
+      "series_id": "TTLCONS",
+      "definition_version": "1",
+      "source_key": "U.S. Census Bureau",
+      "selector": "TTLCONS",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher release/display or SEC filing index; reference only for issuer documents",
+      "coverage_note": "Value of construction put in place, nominal SAAR; not actual monthly spending, equipment purchases, starts or asset values. Private manufacturing is inside private nonresidential and total.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/TTLCONS",
+      "vintage_evidence_url": "https://www.census.gov/construction/c30/current/",
+      "rights_evidence_url": "https://www.census.gov/about/policies/citation.html"
+    },
+    {
+      "series_id": "PNRESCONS",
+      "definition_version": "1",
+      "source_key": "U.S. Census Bureau",
+      "selector": "PNRESCONS",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher release/display or SEC filing index; reference only for issuer documents",
+      "coverage_note": "Value of construction put in place, nominal SAAR; not actual monthly spending, equipment purchases, starts or asset values. Private manufacturing is inside private nonresidential and total.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/PNRESCONS",
+      "vintage_evidence_url": "https://www.census.gov/construction/c30/current/",
+      "rights_evidence_url": "https://www.census.gov/about/policies/citation.html"
+    },
+    {
+      "series_id": "IPG3344S",
+      "definition_version": "1",
+      "source_key": "Board of Governors of the Federal Reserve System (US)",
+      "selector": "IPG3344S",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher release/display or SEC filing index; reference only for issuer documents",
+      "coverage_note": "Federal Reserve G.17 physical output index (2022 output=100), capacity in corresponding output-index units or utilization rate. Capacity utilization is output relative to estimated capacity; not payroll or nominal sales.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/IPG3344S",
+      "vintage_evidence_url": "https://www.federalreserve.gov/releases/G17/20261216/g17.pdf",
+      "rights_evidence_url": "https://www.federalreserve.gov/disclaimer.htm"
+    },
+    {
+      "series_id": "IPG3341S",
+      "definition_version": "1",
+      "source_key": "Board of Governors of the Federal Reserve System (US)",
+      "selector": "IPG3341S",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher release/display or SEC filing index; reference only for issuer documents",
+      "coverage_note": "Federal Reserve G.17 physical output index (2022 output=100), capacity in corresponding output-index units or utilization rate. Capacity utilization is output relative to estimated capacity; not payroll or nominal sales.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/IPG3341S",
+      "vintage_evidence_url": "https://www.federalreserve.gov/releases/G17/20261216/g17.pdf",
+      "rights_evidence_url": "https://www.federalreserve.gov/disclaimer.htm"
+    },
+    {
+      "series_id": "private_office",
+      "definition_version": "1",
+      "source_key": "U.S. Census Bureau",
+      "selector": "VIP private SA table: Office",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher release/display or SEC filing index; reference only for issuer documents",
+      "coverage_note": "Census detailed private construction, December 1 October 2026 table (USD million SAAR). Only six displayed dates; intervening months not available in captured table. Data center and other office subtypes nested within private office. Buildings/infrastructure, not servers and equipment.",
+      "definition_evidence_url": "https://www.census.gov/construction/c30/pdf/privsa.pdf",
+      "vintage_evidence_url": "https://www.census.gov/construction/c30/current/",
+      "rights_evidence_url": "https://www.census.gov/about/policies/citation.html"
+    },
+    {
+      "series_id": "private_general_office",
+      "definition_version": "1",
+      "source_key": "U.S. Census Bureau",
+      "selector": "VIP private SA table: Office: General",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher release/display or SEC filing index; reference only for issuer documents",
+      "coverage_note": "Census detailed private construction, December 1 October 2026 table (USD million SAAR). Only six displayed dates; intervening months not available in captured table. Data center and other office subtypes nested within private office. Buildings/infrastructure, not servers and equipment.",
+      "definition_evidence_url": "https://www.census.gov/construction/c30/pdf/privsa.pdf",
+      "vintage_evidence_url": "https://www.census.gov/construction/c30/current/",
+      "rights_evidence_url": "https://www.census.gov/about/policies/citation.html"
+    },
+    {
+      "series_id": "private_data_center",
+      "definition_version": "1",
+      "source_key": "U.S. Census Bureau",
+      "selector": "VIP private SA table: Office: Data center",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher release/display or SEC filing index; reference only for issuer documents",
+      "coverage_note": "Census detailed private construction, December 1 October 2026 table (USD million SAAR). Only six displayed dates; intervening months not available in captured table. Data center and other office subtypes nested within private office. Buildings/infrastructure, not servers and equipment.",
+      "definition_evidence_url": "https://www.census.gov/construction/c30/pdf/privsa.pdf",
+      "vintage_evidence_url": "https://www.census.gov/construction/c30/current/",
+      "rights_evidence_url": "https://www.census.gov/about/policies/citation.html"
+    },
+    {
+      "series_id": "private_financial_office",
+      "definition_version": "1",
+      "source_key": "U.S. Census Bureau",
+      "selector": "VIP private SA table: Office: Financial",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher release/display or SEC filing index; reference only for issuer documents",
+      "coverage_note": "Census detailed private construction, December 1 October 2026 table (USD million SAAR). Only six displayed dates; intervening months not available in captured table. Data center and other office subtypes nested within private office. Buildings/infrastructure, not servers and equipment.",
+      "definition_evidence_url": "https://www.census.gov/construction/c30/pdf/privsa.pdf",
+      "vintage_evidence_url": "https://www.census.gov/construction/c30/current/",
+      "rights_evidence_url": "https://www.census.gov/about/policies/citation.html"
+    },
+    {
+      "series_id": "private_computer_electronic_electrical_manufacturing",
+      "definition_version": "1",
+      "source_key": "U.S. Census Bureau",
+      "selector": "VIP private SA table: Manufacturing: Computer/electronic/electrical",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher release/display or SEC filing index; reference only for issuer documents",
+      "coverage_note": "Census detailed private construction, December 1 October 2026 table (USD million SAAR). Only six displayed dates; intervening months not available in captured table. Data center and other office subtypes nested within private office. Buildings/infrastructure, not servers and equipment.",
+      "definition_evidence_url": "https://www.census.gov/construction/c30/pdf/privsa.pdf",
+      "vintage_evidence_url": "https://www.census.gov/construction/c30/current/",
+      "rights_evidence_url": "https://www.census.gov/about/policies/citation.html"
+    },
+    {
+      "series_id": "private_power",
+      "definition_version": "1",
+      "source_key": "U.S. Census Bureau",
+      "selector": "VIP private SA table: Power (inc. Gas and Oil)",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher release/display or SEC filing index; reference only for issuer documents",
+      "coverage_note": "Census detailed private construction, December 1 October 2026 table (USD million SAAR). Only six displayed dates; intervening months not available in captured table. Data center and other office subtypes nested within private office. Buildings/infrastructure, not servers and equipment.",
+      "definition_evidence_url": "https://www.census.gov/construction/c30/pdf/privsa.pdf",
+      "vintage_evidence_url": "https://www.census.gov/construction/c30/current/",
+      "rights_evidence_url": "https://www.census.gov/about/policies/citation.html"
+    },
+    {
+      "series_id": "private_electric",
+      "definition_version": "1",
+      "source_key": "U.S. Census Bureau",
+      "selector": "VIP private SA table: Power: Electric",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher release/display or SEC filing index; reference only for issuer documents",
+      "coverage_note": "Census detailed private construction, December 1 October 2026 table (USD million SAAR). Only six displayed dates; intervening months not available in captured table. Data center and other office subtypes nested within private office. Buildings/infrastructure, not servers and equipment.",
+      "definition_evidence_url": "https://www.census.gov/construction/c30/pdf/privsa.pdf",
+      "vintage_evidence_url": "https://www.census.gov/construction/c30/current/",
+      "rights_evidence_url": "https://www.census.gov/about/policies/citation.html"
+    },
+    {
+      "series_id": "bed_births_thousands",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Labor Statistics",
+      "selector": "BED table 8 Number of establishments: births",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher release/display or SEC filing index; reference only for issuer documents",
+      "coverage_note": "BLS BED table 8, private-sector establishments; births/deaths are longitudinal payroll-based not EIN applications. Deaths unavailable latest three quarters by design. Thousands, seasonally adjusted.",
+      "definition_evidence_url": "https://www.bls.gov/news.release/archives/cewbd_10282026.htm",
+      "vintage_evidence_url": "https://www.bls.gov/news.release/archives/cewbd_10282026.htm",
+      "rights_evidence_url": "https://www.bls.gov/bls/linksite.htm"
+    },
+    {
+      "series_id": "bed_deaths_thousands",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Labor Statistics",
+      "selector": "BED table 8 Number of establishments: deaths",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher release/display or SEC filing index; reference only for issuer documents",
+      "coverage_note": "BLS BED table 8, private-sector establishments; births/deaths are longitudinal payroll-based not EIN applications. Deaths unavailable latest three quarters by design. Thousands, seasonally adjusted.",
+      "definition_evidence_url": "https://www.bls.gov/news.release/archives/cewbd_10282026.htm",
+      "vintage_evidence_url": "https://www.bls.gov/news.release/archives/cewbd_10282026.htm",
+      "rights_evidence_url": "https://www.bls.gov/bls/linksite.htm"
+    },
+    {
+      "series_id": "bed_jobs_births_thousands",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Labor Statistics",
+      "selector": "BED table 8 Employment: births",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher release/display or SEC filing index; reference only for issuer documents",
+      "coverage_note": "BLS BED table 8, private-sector establishments; births/deaths are longitudinal payroll-based not EIN applications. Deaths unavailable latest three quarters by design. Thousands, seasonally adjusted.",
+      "definition_evidence_url": "https://www.bls.gov/news.release/archives/cewbd_10282026.htm",
+      "vintage_evidence_url": "https://www.bls.gov/news.release/archives/cewbd_10282026.htm",
+      "rights_evidence_url": "https://www.bls.gov/bls/linksite.htm"
+    },
+    {
+      "series_id": "bed_jobs_deaths_thousands",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Labor Statistics",
+      "selector": "BED table 8 Employment: deaths",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher release/display or SEC filing index; reference only for issuer documents",
+      "coverage_note": "BLS BED table 8, private-sector establishments; births/deaths are longitudinal payroll-based not EIN applications. Deaths unavailable latest three quarters by design. Thousands, seasonally adjusted.",
+      "definition_evidence_url": "https://www.bls.gov/news.release/archives/cewbd_10282026.htm",
+      "vintage_evidence_url": "https://www.bls.gov/news.release/archives/cewbd_10282026.htm",
+      "rights_evidence_url": "https://www.bls.gov/bls/linksite.htm"
+    },
+    {
+      "series_id": "issuer_amzn_capex",
+      "definition_version": "1",
+      "source_key": "Amazon.com, Inc.",
+      "selector": "Cash flow statement: purchases/additions of property and equipment (positive outflow magnitude)",
+      "geographies": [
+        "global consolidated"
+      ],
+      "redistribution_status": "reference_only",
+      "vintage_strategy": "Dated publisher release/display or SEC filing index; reference only for issuer documents",
+      "coverage_note": "Worldwide consolidated company values; not US domestic investment, US payrolls or AI-only spend. Finance lease principal is cash settlement; noncash assets are different from cash purchases.",
+      "definition_evidence_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm",
+      "vintage_evidence_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/0001018724-26-000040-index.htm",
+      "rights_evidence_url": "https://www.sec.gov/files/about/webmaster-faq.htm"
+    },
+    {
+      "series_id": "issuer_amzn_depreciation",
+      "definition_version": "1",
+      "source_key": "Amazon.com, Inc.",
+      "selector": "Cash flow statement: disclosed depreciation-related reconciliation line",
+      "geographies": [
+        "global consolidated"
+      ],
+      "redistribution_status": "reference_only",
+      "vintage_strategy": "Dated publisher release/display or SEC filing index; reference only for issuer documents",
+      "coverage_note": "D&A of PP&E and capitalized content costs, operating lease assets and other (broader than PP&E depreciation).",
+      "definition_evidence_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm",
+      "vintage_evidence_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/0001018724-26-000040-index.htm",
+      "rights_evidence_url": "https://www.sec.gov/files/about/webmaster-faq.htm"
+    },
+    {
+      "series_id": "issuer_amzn_finance_lease_assets",
+      "definition_version": "1",
+      "source_key": "Amazon.com, Inc.",
+      "selector": "Lease note/supplemental cash flow: assets obtained under finance leases (noncash additions; Amazon net of remeasurements/modifications)",
+      "geographies": [
+        "global consolidated"
+      ],
+      "redistribution_status": "reference_only",
+      "vintage_strategy": "Dated publisher release/display or SEC filing index; reference only for issuer documents",
+      "coverage_note": "Worldwide consolidated company values; not US domestic investment, US payrolls or AI-only spend. Finance lease principal is cash settlement; noncash assets are different from cash purchases.",
+      "definition_evidence_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm",
+      "vintage_evidence_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/0001018724-26-000040-index.htm",
+      "rights_evidence_url": "https://www.sec.gov/files/about/webmaster-faq.htm"
+    },
+    {
+      "series_id": "issuer_amzn_finance_lease_liabilities",
+      "definition_version": "1",
+      "source_key": "Amazon.com, Inc.",
+      "selector": "Note 4 Leases: present value of finance lease liabilities",
+      "geographies": [
+        "global consolidated"
+      ],
+      "redistribution_status": "reference_only",
+      "vintage_strategy": "Dated publisher release/display or SEC filing index; reference only for issuer documents",
+      "coverage_note": "Issuer reported stock at exact period end; not a flow. Refer to observation notes for exact selector and worker/asset definition.",
+      "definition_evidence_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm",
+      "vintage_evidence_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/0001018724-26-000040-index.htm",
+      "rights_evidence_url": "https://www.sec.gov/files/about/webmaster-faq.htm"
+    },
+    {
+      "series_id": "issuer_amzn_finance_lease_principal",
+      "definition_version": "1",
+      "source_key": "Amazon.com, Inc.",
+      "selector": "Cash flow statement or lease note: financing cash flows / principal payments on finance leases (positive magnitude)",
+      "geographies": [
+        "global consolidated"
+      ],
+      "redistribution_status": "reference_only",
+      "vintage_strategy": "Dated publisher release/display or SEC filing index; reference only for issuer documents",
+      "coverage_note": "Worldwide consolidated company values; not US domestic investment, US payrolls or AI-only spend. Finance lease principal is cash settlement; noncash assets are different from cash purchases.",
+      "definition_evidence_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm",
+      "vintage_evidence_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/0001018724-26-000040-index.htm",
+      "rights_evidence_url": "https://www.sec.gov/files/about/webmaster-faq.htm"
+    },
+    {
+      "series_id": "issuer_amzn_headcount",
+      "definition_version": "1",
+      "source_key": "Amazon.com, Inc.",
+      "selector": "Supplemental financial information: Employees",
+      "geographies": [
+        "global consolidated"
+      ],
+      "redistribution_status": "reference_only",
+      "vintage_strategy": "Dated publisher release/display or SEC filing index; reference only for issuer documents",
+      "coverage_note": "Issuer reported stock at exact period end; not a flow. Refer to observation notes for exact selector and worker/asset definition.",
+      "definition_evidence_url": "https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-Third-Quarter-Results/",
+      "vintage_evidence_url": "https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-Third-Quarter-Results/",
+      "rights_evidence_url": "https://www.sec.gov/files/about/webmaster-faq.htm"
+    },
+    {
+      "series_id": "issuer_amzn_net_income",
+      "definition_version": "1",
+      "source_key": "Amazon.com, Inc.",
+      "selector": "Income statement: consolidated net income (loss)",
+      "geographies": [
+        "global consolidated"
+      ],
+      "redistribution_status": "reference_only",
+      "vintage_strategy": "Dated publisher release/display or SEC filing index; reference only for issuer documents",
+      "coverage_note": "Worldwide consolidated company values; not US domestic investment, US payrolls or AI-only spend. Finance lease principal is cash settlement; noncash assets are different from cash purchases.",
+      "definition_evidence_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm",
+      "vintage_evidence_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/0001018724-26-000040-index.htm",
+      "rights_evidence_url": "https://www.sec.gov/files/about/webmaster-faq.htm"
+    },
+    {
+      "series_id": "issuer_amzn_ocf",
+      "definition_version": "1",
+      "source_key": "Amazon.com, Inc.",
+      "selector": "Cash flow statement: net cash from operating activities",
+      "geographies": [
+        "global consolidated"
+      ],
+      "redistribution_status": "reference_only",
+      "vintage_strategy": "Dated publisher release/display or SEC filing index; reference only for issuer documents",
+      "coverage_note": "Worldwide consolidated company values; not US domestic investment, US payrolls or AI-only spend. Finance lease principal is cash settlement; noncash assets are different from cash purchases.",
+      "definition_evidence_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm",
+      "vintage_evidence_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/0001018724-26-000040-index.htm",
+      "rights_evidence_url": "https://www.sec.gov/files/about/webmaster-faq.htm"
+    },
+    {
+      "series_id": "issuer_amzn_operating_income",
+      "definition_version": "1",
+      "source_key": "Amazon.com, Inc.",
+      "selector": "Income statement: consolidated operating income",
+      "geographies": [
+        "global consolidated"
+      ],
+      "redistribution_status": "reference_only",
+      "vintage_strategy": "Dated publisher release/display or SEC filing index; reference only for issuer documents",
+      "coverage_note": "Worldwide consolidated company values; not US domestic investment, US payrolls or AI-only spend. Finance lease principal is cash settlement; noncash assets are different from cash purchases.",
+      "definition_evidence_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm",
+      "vintage_evidence_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/0001018724-26-000040-index.htm",
+      "rights_evidence_url": "https://www.sec.gov/files/about/webmaster-faq.htm"
+    },
+    {
+      "series_id": "issuer_amzn_revenue",
+      "definition_version": "1",
+      "source_key": "Amazon.com, Inc.",
+      "selector": "Income statement: consolidated total revenue/net sales",
+      "geographies": [
+        "global consolidated"
+      ],
+      "redistribution_status": "reference_only",
+      "vintage_strategy": "Dated publisher release/display or SEC filing index; reference only for issuer documents",
+      "coverage_note": "Worldwide consolidated company values; not US domestic investment, US payrolls or AI-only spend. Finance lease principal is cash settlement; noncash assets are different from cash purchases.",
+      "definition_evidence_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm",
+      "vintage_evidence_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/0001018724-26-000040-index.htm",
+      "rights_evidence_url": "https://www.sec.gov/files/about/webmaster-faq.htm"
+    },
+    {
+      "series_id": "issuer_goog_capex",
+      "definition_version": "1",
+      "source_key": "Alphabet Inc.",
+      "selector": "Cash flow statement: purchases/additions of property and equipment (positive outflow magnitude)",
+      "geographies": [
+        "global consolidated"
+      ],
+      "redistribution_status": "reference_only",
+      "vintage_strategy": "Dated publisher release/display or SEC filing index; reference only for issuer documents",
+      "coverage_note": "Worldwide consolidated company values; not US domestic investment, US payrolls or AI-only spend. Finance lease principal is cash settlement; noncash assets are different from cash purchases.",
+      "definition_evidence_url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/goog-20260930.htm",
+      "vintage_evidence_url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/0001652044-26-000084-index.htm",
+      "rights_evidence_url": "https://www.sec.gov/files/about/webmaster-faq.htm"
+    },
+    {
+      "series_id": "issuer_goog_depreciation",
+      "definition_version": "1",
+      "source_key": "Alphabet Inc.",
+      "selector": "Cash flow statement: disclosed depreciation-related reconciliation line",
+      "geographies": [
+        "global consolidated"
+      ],
+      "redistribution_status": "reference_only",
+      "vintage_strategy": "Dated publisher release/display or SEC filing index; reference only for issuer documents",
+      "coverage_note": "Depreciation and impairment of PP&E through 2023; depreciation of PP&E 2024 onward.",
+      "definition_evidence_url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/goog-20260930.htm",
+      "vintage_evidence_url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/0001652044-26-000084-index.htm",
+      "rights_evidence_url": "https://www.sec.gov/files/about/webmaster-faq.htm"
+    },
+    {
+      "series_id": "issuer_goog_finance_lease_assets",
+      "definition_version": "1",
+      "source_key": "Alphabet Inc.",
+      "selector": "Lease note/supplemental cash flow: assets obtained under finance leases (noncash additions; Amazon net of remeasurements/modifications)",
+      "geographies": [
+        "global consolidated"
+      ],
+      "redistribution_status": "reference_only",
+      "vintage_strategy": "Dated publisher release/display or SEC filing index; reference only for issuer documents",
+      "coverage_note": "Worldwide consolidated company values; not US domestic investment, US payrolls or AI-only spend. Finance lease principal is cash settlement; noncash assets are different from cash purchases.",
+      "definition_evidence_url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/goog-20260930.htm",
+      "vintage_evidence_url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/0001652044-26-000084-index.htm",
+      "rights_evidence_url": "https://www.sec.gov/files/about/webmaster-faq.htm"
+    },
+    {
+      "series_id": "issuer_goog_finance_lease_liabilities",
+      "definition_version": "1",
+      "source_key": "Alphabet Inc.",
+      "selector": "Note 4 Leases: total finance lease liabilities",
+      "geographies": [
+        "global consolidated"
+      ],
+      "redistribution_status": "reference_only",
+      "vintage_strategy": "Dated publisher release/display or SEC filing index; reference only for issuer documents",
+      "coverage_note": "Issuer reported stock at exact period end; not a flow. Refer to observation notes for exact selector and worker/asset definition.",
+      "definition_evidence_url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/goog-20260930.htm",
+      "vintage_evidence_url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/0001652044-26-000084-index.htm",
+      "rights_evidence_url": "https://www.sec.gov/files/about/webmaster-faq.htm"
+    },
+    {
+      "series_id": "issuer_goog_finance_lease_principal",
+      "definition_version": "1",
+      "source_key": "Alphabet Inc.",
+      "selector": "Cash flow statement or lease note: financing cash flows / principal payments on finance leases (positive magnitude)",
+      "geographies": [
+        "global consolidated"
+      ],
+      "redistribution_status": "reference_only",
+      "vintage_strategy": "Dated publisher release/display or SEC filing index; reference only for issuer documents",
+      "coverage_note": "Worldwide consolidated company values; not US domestic investment, US payrolls or AI-only spend. Finance lease principal is cash settlement; noncash assets are different from cash purchases.",
+      "definition_evidence_url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/goog-20260930.htm",
+      "vintage_evidence_url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/0001652044-26-000084-index.htm",
+      "rights_evidence_url": "https://www.sec.gov/files/about/webmaster-faq.htm"
+    },
+    {
+      "series_id": "issuer_goog_headcount",
+      "definition_version": "1",
+      "source_key": "Alphabet Inc.",
+      "selector": "Supplemental financial information: Number of employees",
+      "geographies": [
+        "global consolidated"
+      ],
+      "redistribution_status": "reference_only",
+      "vintage_strategy": "Dated publisher release/display or SEC filing index; reference only for issuer documents",
+      "coverage_note": "Issuer reported stock at exact period end; not a flow. Refer to observation notes for exact selector and worker/asset definition.",
+      "definition_evidence_url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/goog-20260930.htm",
+      "vintage_evidence_url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/0001652044-26-000084-index.htm",
+      "rights_evidence_url": "https://www.sec.gov/files/about/webmaster-faq.htm"
+    },
+    {
+      "series_id": "issuer_goog_net_income",
+      "definition_version": "1",
+      "source_key": "Alphabet Inc.",
+      "selector": "Income statement: consolidated net income (loss)",
+      "geographies": [
+        "global consolidated"
+      ],
+      "redistribution_status": "reference_only",
+      "vintage_strategy": "Dated publisher release/display or SEC filing index; reference only for issuer documents",
+      "coverage_note": "Worldwide consolidated company values; not US domestic investment, US payrolls or AI-only spend. Finance lease principal is cash settlement; noncash assets are different from cash purchases.",
+      "definition_evidence_url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/goog-20260930.htm",
+      "vintage_evidence_url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/0001652044-26-000084-index.htm",
+      "rights_evidence_url": "https://www.sec.gov/files/about/webmaster-faq.htm"
+    },
+    {
+      "series_id": "issuer_goog_ocf",
+      "definition_version": "1",
+      "source_key": "Alphabet Inc.",
+      "selector": "Cash flow statement: net cash from operating activities",
+      "geographies": [
+        "global consolidated"
+      ],
+      "redistribution_status": "reference_only",
+      "vintage_strategy": "Dated publisher release/display or SEC filing index; reference only for issuer documents",
+      "coverage_note": "Worldwide consolidated company values; not US domestic investment, US payrolls or AI-only spend. Finance lease principal is cash settlement; noncash assets are different from cash purchases.",
+      "definition_evidence_url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/goog-20260930.htm",
+      "vintage_evidence_url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/0001652044-26-000084-index.htm",
+      "rights_evidence_url": "https://www.sec.gov/files/about/webmaster-faq.htm"
+    },
+    {
+      "series_id": "issuer_goog_operating_income",
+      "definition_version": "1",
+      "source_key": "Alphabet Inc.",
+      "selector": "Income statement: consolidated operating income",
+      "geographies": [
+        "global consolidated"
+      ],
+      "redistribution_status": "reference_only",
+      "vintage_strategy": "Dated publisher release/display or SEC filing index; reference only for issuer documents",
+      "coverage_note": "Worldwide consolidated company values; not US domestic investment, US payrolls or AI-only spend. Finance lease principal is cash settlement; noncash assets are different from cash purchases.",
+      "definition_evidence_url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/goog-20260930.htm",
+      "vintage_evidence_url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/0001652044-26-000084-index.htm",
+      "rights_evidence_url": "https://www.sec.gov/files/about/webmaster-faq.htm"
+    },
+    {
+      "series_id": "issuer_goog_revenue",
+      "definition_version": "1",
+      "source_key": "Alphabet Inc.",
+      "selector": "Income statement: consolidated total revenue/net sales",
+      "geographies": [
+        "global consolidated"
+      ],
+      "redistribution_status": "reference_only",
+      "vintage_strategy": "Dated publisher release/display or SEC filing index; reference only for issuer documents",
+      "coverage_note": "Worldwide consolidated company values; not US domestic investment, US payrolls or AI-only spend. Finance lease principal is cash settlement; noncash assets are different from cash purchases.",
+      "definition_evidence_url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/goog-20260930.htm",
+      "vintage_evidence_url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/0001652044-26-000084-index.htm",
+      "rights_evidence_url": "https://www.sec.gov/files/about/webmaster-faq.htm"
+    },
+    {
+      "series_id": "issuer_meta_capex",
+      "definition_version": "1",
+      "source_key": "Meta Platforms, Inc. (formerly Facebook)",
+      "selector": "Cash flow statement: purchases/additions of property and equipment (positive outflow magnitude)",
+      "geographies": [
+        "global consolidated"
+      ],
+      "redistribution_status": "reference_only",
+      "vintage_strategy": "Dated publisher release/display or SEC filing index; reference only for issuer documents",
+      "coverage_note": "Worldwide consolidated company values; not US domestic investment, US payrolls or AI-only spend. Finance lease principal is cash settlement; noncash assets are different from cash purchases.",
+      "definition_evidence_url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026066773/meta-20260930.htm",
+      "vintage_evidence_url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026066773/0001628280-26-066773-index.htm",
+      "rights_evidence_url": "https://www.sec.gov/files/about/webmaster-faq.htm"
+    },
+    {
+      "series_id": "issuer_meta_capex_net_legacy",
+      "definition_version": "1",
+      "source_key": "Meta Platforms, Inc. (formerly Facebook)",
+      "selector": "Cash flow statement: purchases of property and equipment, net (positive outflow magnitude)",
+      "geographies": [
+        "global consolidated"
+      ],
+      "redistribution_status": "reference_only",
+      "vintage_strategy": "Dated publisher release/display or SEC filing index; reference only for issuer documents",
+      "coverage_note": "Legacy Meta filing labels purchases net; not strictly gross; never relabel as gross.",
+      "definition_evidence_url": "https://www.sec.gov/Archives/edgar/data/1326801/000132680120000084/fb-09302020x10q.htm",
+      "vintage_evidence_url": "https://www.sec.gov/Archives/edgar/data/1326801/000132680120000084/0001326801-20-000084-index.htm",
+      "rights_evidence_url": "https://www.sec.gov/files/about/webmaster-faq.htm"
+    },
+    {
+      "series_id": "issuer_meta_depreciation",
+      "definition_version": "1",
+      "source_key": "Meta Platforms, Inc. (formerly Facebook)",
+      "selector": "Cash flow statement: disclosed depreciation-related reconciliation line",
+      "geographies": [
+        "global consolidated"
+      ],
+      "redistribution_status": "reference_only",
+      "vintage_strategy": "Dated publisher release/display or SEC filing index; reference only for issuer documents",
+      "coverage_note": "Cash flow reconciliation depreciation and amortization.",
+      "definition_evidence_url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026066773/meta-20260930.htm",
+      "vintage_evidence_url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026066773/0001628280-26-066773-index.htm",
+      "rights_evidence_url": "https://www.sec.gov/files/about/webmaster-faq.htm"
+    },
+    {
+      "series_id": "issuer_meta_finance_lease_principal",
+      "definition_version": "1",
+      "source_key": "Meta Platforms, Inc. (formerly Facebook)",
+      "selector": "Cash flow statement or lease note: financing cash flows / principal payments on finance leases (positive magnitude)",
+      "geographies": [
+        "global consolidated"
+      ],
+      "redistribution_status": "reference_only",
+      "vintage_strategy": "Dated publisher release/display or SEC filing index; reference only for issuer documents",
+      "coverage_note": "Worldwide consolidated company values; not US domestic investment, US payrolls or AI-only spend. Finance lease principal is cash settlement; noncash assets are different from cash purchases.",
+      "definition_evidence_url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026066773/meta-20260930.htm",
+      "vintage_evidence_url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026066773/0001628280-26-066773-index.htm",
+      "rights_evidence_url": "https://www.sec.gov/files/about/webmaster-faq.htm"
+    },
+    {
+      "series_id": "issuer_meta_finance_lease_rou_gross",
+      "definition_version": "1",
+      "source_key": "Meta Platforms, Inc. (formerly Facebook)",
+      "selector": "Note 6 Property and Equipment: finance lease right-of-use assets",
+      "geographies": [
+        "global consolidated"
+      ],
+      "redistribution_status": "reference_only",
+      "vintage_strategy": "Dated publisher release/display or SEC filing index; reference only for issuer documents",
+      "coverage_note": "Issuer reported stock at exact period end; not a flow. Refer to observation notes for exact selector and worker/asset definition.",
+      "definition_evidence_url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026066773/meta-20260930.htm",
+      "vintage_evidence_url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026066773/0001628280-26-066773-index.htm",
+      "rights_evidence_url": "https://www.sec.gov/files/about/webmaster-faq.htm"
+    },
+    {
+      "series_id": "issuer_meta_headcount",
+      "definition_version": "1",
+      "source_key": "Meta Platforms, Inc. (formerly Facebook)",
+      "selector": "Third-quarter operational highlights: Headcount",
+      "geographies": [
+        "global consolidated"
+      ],
+      "redistribution_status": "reference_only",
+      "vintage_strategy": "Dated publisher release/display or SEC filing index; reference only for issuer documents",
+      "coverage_note": "Issuer reported stock at exact period end; not a flow. Refer to observation notes for exact selector and worker/asset definition.",
+      "definition_evidence_url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026066773/meta-20260930.htm",
+      "vintage_evidence_url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026066773/0001628280-26-066773-index.htm",
+      "rights_evidence_url": "https://www.sec.gov/files/about/webmaster-faq.htm"
+    },
+    {
+      "series_id": "issuer_meta_net_income",
+      "definition_version": "1",
+      "source_key": "Meta Platforms, Inc. (formerly Facebook)",
+      "selector": "Income statement: consolidated net income (loss)",
+      "geographies": [
+        "global consolidated"
+      ],
+      "redistribution_status": "reference_only",
+      "vintage_strategy": "Dated publisher release/display or SEC filing index; reference only for issuer documents",
+      "coverage_note": "Worldwide consolidated company values; not US domestic investment, US payrolls or AI-only spend. Finance lease principal is cash settlement; noncash assets are different from cash purchases.",
+      "definition_evidence_url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026066773/meta-20260930.htm",
+      "vintage_evidence_url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026066773/0001628280-26-066773-index.htm",
+      "rights_evidence_url": "https://www.sec.gov/files/about/webmaster-faq.htm"
+    },
+    {
+      "series_id": "issuer_meta_ocf",
+      "definition_version": "1",
+      "source_key": "Meta Platforms, Inc. (formerly Facebook)",
+      "selector": "Cash flow statement: net cash from operating activities",
+      "geographies": [
+        "global consolidated"
+      ],
+      "redistribution_status": "reference_only",
+      "vintage_strategy": "Dated publisher release/display or SEC filing index; reference only for issuer documents",
+      "coverage_note": "Worldwide consolidated company values; not US domestic investment, US payrolls or AI-only spend. Finance lease principal is cash settlement; noncash assets are different from cash purchases.",
+      "definition_evidence_url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026066773/meta-20260930.htm",
+      "vintage_evidence_url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026066773/0001628280-26-066773-index.htm",
+      "rights_evidence_url": "https://www.sec.gov/files/about/webmaster-faq.htm"
+    },
+    {
+      "series_id": "issuer_meta_operating_income",
+      "definition_version": "1",
+      "source_key": "Meta Platforms, Inc. (formerly Facebook)",
+      "selector": "Income statement: consolidated operating income",
+      "geographies": [
+        "global consolidated"
+      ],
+      "redistribution_status": "reference_only",
+      "vintage_strategy": "Dated publisher release/display or SEC filing index; reference only for issuer documents",
+      "coverage_note": "Worldwide consolidated company values; not US domestic investment, US payrolls or AI-only spend. Finance lease principal is cash settlement; noncash assets are different from cash purchases.",
+      "definition_evidence_url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026066773/meta-20260930.htm",
+      "vintage_evidence_url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026066773/0001628280-26-066773-index.htm",
+      "rights_evidence_url": "https://www.sec.gov/files/about/webmaster-faq.htm"
+    },
+    {
+      "series_id": "issuer_meta_revenue",
+      "definition_version": "1",
+      "source_key": "Meta Platforms, Inc. (formerly Facebook)",
+      "selector": "Income statement: consolidated total revenue/net sales",
+      "geographies": [
+        "global consolidated"
+      ],
+      "redistribution_status": "reference_only",
+      "vintage_strategy": "Dated publisher release/display or SEC filing index; reference only for issuer documents",
+      "coverage_note": "Worldwide consolidated company values; not US domestic investment, US payrolls or AI-only spend. Finance lease principal is cash settlement; noncash assets are different from cash purchases.",
+      "definition_evidence_url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026066773/meta-20260930.htm",
+      "vintage_evidence_url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026066773/0001628280-26-066773-index.htm",
+      "rights_evidence_url": "https://www.sec.gov/files/about/webmaster-faq.htm"
+    },
+    {
+      "series_id": "issuer_meta_uncommenced_lease_obligations",
+      "definition_version": "1",
+      "source_key": "Meta Platforms, Inc. (formerly Facebook)",
+      "selector": "MD&A Leases and contractual commitments",
+      "geographies": [
+        "global consolidated"
+      ],
+      "redistribution_status": "reference_only",
+      "vintage_strategy": "Dated publisher release/display or SEC filing index; reference only for issuer documents",
+      "coverage_note": "Issuer reported stock at exact period end; not a flow. Refer to observation notes for exact selector and worker/asset definition.",
+      "definition_evidence_url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026066773/meta-20260930.htm",
+      "vintage_evidence_url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026066773/0001628280-26-066773-index.htm",
+      "rights_evidence_url": "https://www.sec.gov/files/about/webmaster-faq.htm"
+    },
+    {
+      "series_id": "issuer_msft_capex",
+      "definition_version": "1",
+      "source_key": "Microsoft Corporation",
+      "selector": "Cash flow statement: purchases/additions of property and equipment (positive outflow magnitude)",
+      "geographies": [
+        "global consolidated"
+      ],
+      "redistribution_status": "reference_only",
+      "vintage_strategy": "Dated publisher release/display or SEC filing index; reference only for issuer documents",
+      "coverage_note": "Worldwide consolidated company values; not US domestic investment, US payrolls or AI-only spend. Finance lease principal is cash settlement; noncash assets are different from cash purchases.",
+      "definition_evidence_url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/msft-20260930.htm",
+      "vintage_evidence_url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/0001193125-26-436133-index.htm",
+      "rights_evidence_url": "https://www.sec.gov/files/about/webmaster-faq.htm"
+    },
+    {
+      "series_id": "issuer_msft_depreciation",
+      "definition_version": "1",
+      "source_key": "Microsoft Corporation",
+      "selector": "Cash flow statement: disclosed depreciation-related reconciliation line",
+      "geographies": [
+        "global consolidated"
+      ],
+      "redistribution_status": "reference_only",
+      "vintage_strategy": "Dated publisher release/display or SEC filing index; reference only for issuer documents",
+      "coverage_note": "Depreciation, amortization and other. Later comparative reclassifications: FY24/FY25 and Sep 2025 lines may differ by vintage; not a pure physical depreciation measure.",
+      "definition_evidence_url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/msft-20260930.htm",
+      "vintage_evidence_url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/0001193125-26-436133-index.htm",
+      "rights_evidence_url": "https://www.sec.gov/files/about/webmaster-faq.htm"
+    },
+    {
+      "series_id": "issuer_msft_finance_lease_assets",
+      "definition_version": "1",
+      "source_key": "Microsoft Corporation",
+      "selector": "Lease note/supplemental cash flow: assets obtained under finance leases (noncash additions; Amazon net of remeasurements/modifications)",
+      "geographies": [
+        "global consolidated"
+      ],
+      "redistribution_status": "reference_only",
+      "vintage_strategy": "Dated publisher release/display or SEC filing index; reference only for issuer documents",
+      "coverage_note": "Worldwide consolidated company values; not US domestic investment, US payrolls or AI-only spend. Finance lease principal is cash settlement; noncash assets are different from cash purchases.",
+      "definition_evidence_url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/msft-20260930.htm",
+      "vintage_evidence_url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/0001193125-26-436133-index.htm",
+      "rights_evidence_url": "https://www.sec.gov/files/about/webmaster-faq.htm"
+    },
+    {
+      "series_id": "issuer_msft_finance_lease_liabilities",
+      "definition_version": "1",
+      "source_key": "Microsoft Corporation",
+      "selector": "Leases note: total finance lease liabilities",
+      "geographies": [
+        "global consolidated"
+      ],
+      "redistribution_status": "reference_only",
+      "vintage_strategy": "Dated publisher release/display or SEC filing index; reference only for issuer documents",
+      "coverage_note": "Issuer reported stock at exact period end; not a flow. Refer to observation notes for exact selector and worker/asset definition.",
+      "definition_evidence_url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/msft-20260930.htm",
+      "vintage_evidence_url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/0001193125-26-436133-index.htm",
+      "rights_evidence_url": "https://www.sec.gov/files/about/webmaster-faq.htm"
+    },
+    {
+      "series_id": "issuer_msft_finance_lease_principal",
+      "definition_version": "1",
+      "source_key": "Microsoft Corporation",
+      "selector": "Cash flow statement or lease note: financing cash flows / principal payments on finance leases (positive magnitude)",
+      "geographies": [
+        "global consolidated"
+      ],
+      "redistribution_status": "reference_only",
+      "vintage_strategy": "Dated publisher release/display or SEC filing index; reference only for issuer documents",
+      "coverage_note": "Worldwide consolidated company values; not US domestic investment, US payrolls or AI-only spend. Finance lease principal is cash settlement; noncash assets are different from cash purchases.",
+      "definition_evidence_url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/msft-20260930.htm",
+      "vintage_evidence_url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/0001193125-26-436133-index.htm",
+      "rights_evidence_url": "https://www.sec.gov/files/about/webmaster-faq.htm"
+    },
+    {
+      "series_id": "issuer_msft_headcount",
+      "definition_version": "1",
+      "source_key": "Microsoft Corporation",
+      "selector": "Human capital resources",
+      "geographies": [
+        "global consolidated"
+      ],
+      "redistribution_status": "reference_only",
+      "vintage_strategy": "Dated publisher release/display or SEC filing index; reference only for issuer documents",
+      "coverage_note": "Issuer reported stock at exact period end; not a flow. Refer to observation notes for exact selector and worker/asset definition.",
+      "definition_evidence_url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/msft-20260630.htm",
+      "vintage_evidence_url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/0001193125-26-323660-index.htm",
+      "rights_evidence_url": "https://www.sec.gov/files/about/webmaster-faq.htm"
+    },
+    {
+      "series_id": "issuer_msft_headcount_us",
+      "definition_version": "1",
+      "source_key": "Microsoft Corporation",
+      "selector": "Human capital resources",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "reference_only",
+      "vintage_strategy": "Dated publisher release/display or SEC filing index; reference only for issuer documents",
+      "coverage_note": "Issuer reported stock at exact period end; not a flow. Refer to observation notes for exact selector and worker/asset definition.",
+      "definition_evidence_url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/msft-20260630.htm",
+      "vintage_evidence_url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/0001193125-26-323660-index.htm",
+      "rights_evidence_url": "https://www.sec.gov/files/about/webmaster-faq.htm"
+    },
+    {
+      "series_id": "issuer_msft_net_income",
+      "definition_version": "1",
+      "source_key": "Microsoft Corporation",
+      "selector": "Income statement: consolidated net income (loss)",
+      "geographies": [
+        "global consolidated"
+      ],
+      "redistribution_status": "reference_only",
+      "vintage_strategy": "Dated publisher release/display or SEC filing index; reference only for issuer documents",
+      "coverage_note": "Worldwide consolidated company values; not US domestic investment, US payrolls or AI-only spend. Finance lease principal is cash settlement; noncash assets are different from cash purchases.",
+      "definition_evidence_url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/msft-20260930.htm",
+      "vintage_evidence_url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/0001193125-26-436133-index.htm",
+      "rights_evidence_url": "https://www.sec.gov/files/about/webmaster-faq.htm"
+    },
+    {
+      "series_id": "issuer_msft_ocf",
+      "definition_version": "1",
+      "source_key": "Microsoft Corporation",
+      "selector": "Cash flow statement: net cash from operating activities",
+      "geographies": [
+        "global consolidated"
+      ],
+      "redistribution_status": "reference_only",
+      "vintage_strategy": "Dated publisher release/display or SEC filing index; reference only for issuer documents",
+      "coverage_note": "Worldwide consolidated company values; not US domestic investment, US payrolls or AI-only spend. Finance lease principal is cash settlement; noncash assets are different from cash purchases.",
+      "definition_evidence_url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/msft-20260930.htm",
+      "vintage_evidence_url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/0001193125-26-436133-index.htm",
+      "rights_evidence_url": "https://www.sec.gov/files/about/webmaster-faq.htm"
+    },
+    {
+      "series_id": "issuer_msft_operating_income",
+      "definition_version": "1",
+      "source_key": "Microsoft Corporation",
+      "selector": "Income statement: consolidated operating income",
+      "geographies": [
+        "global consolidated"
+      ],
+      "redistribution_status": "reference_only",
+      "vintage_strategy": "Dated publisher release/display or SEC filing index; reference only for issuer documents",
+      "coverage_note": "Worldwide consolidated company values; not US domestic investment, US payrolls or AI-only spend. Finance lease principal is cash settlement; noncash assets are different from cash purchases.",
+      "definition_evidence_url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/msft-20260930.htm",
+      "vintage_evidence_url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/0001193125-26-436133-index.htm",
+      "rights_evidence_url": "https://www.sec.gov/files/about/webmaster-faq.htm"
+    },
+    {
+      "series_id": "issuer_msft_revenue",
+      "definition_version": "1",
+      "source_key": "Microsoft Corporation",
+      "selector": "Income statement: consolidated total revenue/net sales",
+      "geographies": [
+        "global consolidated"
+      ],
+      "redistribution_status": "reference_only",
+      "vintage_strategy": "Dated publisher release/display or SEC filing index; reference only for issuer documents",
+      "coverage_note": "Worldwide consolidated company values; not US domestic investment, US payrolls or AI-only spend. Finance lease principal is cash settlement; noncash assets are different from cash purchases.",
+      "definition_evidence_url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/msft-20260930.htm",
+      "vintage_evidence_url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/0001193125-26-436133-index.htm",
+      "rights_evidence_url": "https://www.sec.gov/files/about/webmaster-faq.htm"
+    }
+  ]
+}
