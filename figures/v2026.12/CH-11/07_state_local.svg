@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="767" viewBox="0 0 1000 767">
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="26.0" y="38.0" fill="#172b3a" font-size="25" font-weight="bold" text-anchor="start">State and local expenditure outran current receipts</text>
+<text x="26.0" y="62.0" fill="#172b3a" font-size="15" font-weight="normal" text-anchor="start">United States combined state/local national accounts · Q1 2019–Q3 2026 · SAAR</text>
+<text x="26.0" y="90.0" fill="#172b3a" font-size="17" font-weight="bold" text-anchor="start">Current receipts, current expenditure, taxes and federal grants</text>
+<text x="75.0" y="108.0" fill="#172b3a" font-size="12" font-weight="normal" text-anchor="start">Nominal USD trillion, SAAR</text>
+<line x1="75.0" x2="700.0" y1="321.0" y2="321.0" stroke="#8698a3" stroke-width="1"/>
+<text x="67.0" y="325.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">0</text>
+<line x1="75.0" x2="700.0" y1="279.0" y2="279.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="283.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">1</text>
+<line x1="75.0" x2="700.0" y1="237.0" y2="237.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="241.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">2</text>
+<line x1="75.0" x2="700.0" y1="195.0" y2="195.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="199.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">3</text>
+<line x1="75.0" x2="700.0" y1="153.0" y2="153.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="157.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">4</text>
+<line x1="75.0" x2="700.0" y1="111.0" y2="111.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="115.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">5</text>
+<line x1="75.0" x2="75.0" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="75.0" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2019</text>
+<line x1="158.3" x2="158.3" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="158.3" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2020</text>
+<line x1="241.7" x2="241.7" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="241.7" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2021</text>
+<line x1="325.0" x2="325.0" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="325.0" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2022</text>
+<line x1="408.3" x2="408.3" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="408.3" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2023</text>
+<line x1="491.7" x2="491.7" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="491.7" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2024</text>
+<line x1="575.0" x2="575.0" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="575.0" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2025</text>
+<line x1="658.3" x2="658.3" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="658.3" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2026</text>
+<polyline points="75.00,198.51 95.83,195.97 116.67,194.05 137.50,192.44 158.33,191.46 179.17,190.41 200.00,188.06 220.83,188.20 241.67,184.82 262.50,181.21 283.33,177.61 304.17,176.73 325.00,174.98 345.83,170.43 366.67,169.00 387.50,164.22 408.33,163.31 429.17,161.00 450.00,158.93 470.83,157.73 491.67,153.68 512.50,151.31 533.33,149.12 554.17,147.22 575.00,145.43 595.83,142.67 616.67,138.44 637.50,137.21 658.33,135.32 679.17,128.67 700.00,125.94" stroke="#364A91" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<circle cx="700.00" cy="125.94" r="3.3" fill="#364A91"/>
+<line x1="721.0" x2="741.0" y1="122.0" y2="122.0" stroke="#364A91" stroke-width="3"/>
+<text x="748.0" y="126.0" fill="#172b3a" font-size="13" font-weight="bold" text-anchor="start">Current expenditures</text>
+<text x="748.0" y="141.0" fill="#364A91" font-size="12" font-weight="normal" text-anchor="start">2026 Q3: $4.64T</text>
+<polyline points="75.00,242.09 95.83,238.73 116.67,239.25 137.50,239.78 158.33,239.85 179.17,243.44 200.00,237.58 220.83,236.18 241.67,233.95 262.50,228.50 283.33,227.29 304.17,222.37 325.00,218.20 345.83,215.95 366.67,219.38 387.50,219.33 408.33,220.46 429.17,220.57 450.00,219.36 470.83,218.09 491.67,216.91 512.50,215.01 533.33,213.13 554.17,212.12 575.00,210.83 595.83,209.80 616.67,208.63 637.50,206.55 658.33,205.77 679.17,203.67 700.00,202.66" stroke="#137C80" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<circle cx="700.00" cy="202.66" r="3.3" fill="#137C80"/>
+<line x1="721.0" x2="741.0" y1="153.0" y2="153.0" stroke="#137C80" stroke-width="3"/>
+<text x="748.0" y="157.0" fill="#172b3a" font-size="13" font-weight="bold" text-anchor="start">Current taxes</text>
+<text x="748.0" y="172.0" fill="#137C80" font-size="12" font-weight="normal" text-anchor="start">2026 Q3: $2.82T</text>
+<polyline points="75.00,296.17 95.83,295.35 116.67,295.43 137.50,294.75 158.33,294.32 179.17,262.65 200.00,290.06 220.83,289.35 241.67,288.33 262.50,251.78 283.33,275.41 304.17,281.98 325.00,281.89 345.83,280.51 366.67,281.10 387.50,281.20 408.33,279.80 429.17,279.57 450.00,283.06 470.83,281.77 491.67,281.63 512.50,281.35 533.33,280.30 554.17,279.61 575.00,281.09 595.83,279.66 616.67,278.99 637.50,279.60 658.33,279.53 679.17,277.90 700.00,278.00" stroke="#C26727" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<circle cx="700.00" cy="278.00" r="3.3" fill="#C26727"/>
+<line x1="721.0" x2="741.0" y1="184.0" y2="184.0" stroke="#C26727" stroke-width="3"/>
+<text x="748.0" y="188.0" fill="#172b3a" font-size="13" font-weight="bold" text-anchor="start">Federal grants</text>
+<text x="748.0" y="203.0" fill="#C26727" font-size="12" font-weight="normal" text-anchor="start">2026 Q3: $1.02T</text>
+<polyline points="75.00,206.89 95.83,202.61 116.67,203.20 137.50,202.84 158.33,202.26 179.17,174.19 200.00,196.00 220.83,193.61 241.67,190.59 262.50,148.78 283.33,171.02 304.17,172.40 325.00,167.79 345.83,163.45 366.67,167.53 387.50,166.19 408.33,166.41 429.17,165.56 450.00,167.07 470.83,163.57 491.67,159.36 512.50,158.41 533.33,154.73 554.17,152.94 575.00,153.01 595.83,150.35 616.67,148.62 637.50,147.27 658.33,146.45 679.17,142.69 700.00,141.32" stroke="#99648A" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<circle cx="700.00" cy="141.32" r="3.3" fill="#99648A"/>
+<line x1="721.0" x2="741.0" y1="215.0" y2="215.0" stroke="#99648A" stroke-width="3"/>
+<text x="748.0" y="219.0" fill="#172b3a" font-size="13" font-weight="bold" text-anchor="start">Current receipts</text>
+<text x="748.0" y="234.0" fill="#99648A" font-size="12" font-weight="normal" text-anchor="start">2026 Q3: $4.28T</text>
+<text x="26.0" y="380.0" fill="#172b3a" font-size="17" font-weight="bold" text-anchor="start">Net state/local government saving</text>
+<text x="75.0" y="398.0" fill="#172b3a" font-size="12" font-weight="normal" text-anchor="start">Nominal USD billion, SAAR</text>
+<line x1="75.0" x2="700.0" y1="611.0" y2="611.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="615.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">-500</text>
+<line x1="75.0" x2="700.0" y1="576.0" y2="576.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="580.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">-250</text>
+<line x1="75.0" x2="700.0" y1="541.0" y2="541.0" stroke="#8698a3" stroke-width="1"/>
+<text x="67.0" y="545.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">0</text>
+<line x1="75.0" x2="700.0" y1="506.0" y2="506.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="510.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">250</text>
+<line x1="75.0" x2="700.0" y1="471.0" y2="471.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="475.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">500</text>
+<line x1="75.0" x2="700.0" y1="436.0" y2="436.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="440.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">750</text>
+<line x1="75.0" x2="700.0" y1="401.0" y2="401.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="405.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">1000</text>
+<line x1="75.0" x2="75.0" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="75.0" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2019</text>
+<line x1="158.3" x2="158.3" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="158.3" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2020</text>
+<line x1="241.7" x2="241.7" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="241.7" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2021</text>
+<line x1="325.0" x2="325.0" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="325.0" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2022</text>
+<line x1="408.3" x2="408.3" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="408.3" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2023</text>
+<line x1="491.7" x2="491.7" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="491.7" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2024</text>
+<line x1="575.0" x2="575.0" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="575.0" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2025</text>
+<line x1="658.3" x2="658.3" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="658.3" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2026</text>
+<polyline points="75.00,568.96 95.83,563.11 116.67,571.50 137.50,575.68 158.33,576.99 179.17,486.90 200.00,567.46 220.83,559.03 241.67,560.24 262.50,432.91 283.33,519.03 304.17,526.57 325.00,517.03 345.83,517.73 366.67,536.08 387.50,547.58 408.33,551.34 429.17,556.19 450.00,568.14 470.83,560.49 491.67,559.93 512.50,564.66 533.33,559.73 554.17,560.07 575.00,566.26 595.83,566.60 616.67,574.93 637.50,574.51 658.33,578.09 679.17,587.73 700.00,592.25" stroke="#C26727" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<circle cx="700.00" cy="592.25" r="3.3" fill="#C26727"/>
+<line x1="721.0" x2="741.0" y1="412.0" y2="412.0" stroke="#C26727" stroke-width="3"/>
+<text x="748.0" y="416.0" fill="#172b3a" font-size="13" font-weight="bold" text-anchor="start">Net saving</text>
+<text x="748.0" y="431.0" fill="#C26727" font-size="12" font-weight="normal" text-anchor="start">2026 Q3: $-366.1B</text>
+<line x1="26.0" x2="974.0" y1="673.0" y2="673.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="26.0" y="691.0" fill="#526674" font-size="12" font-weight="normal" text-anchor="start">Source: BEA NIPA Table 3.3 via FRED (Dec 23 vintage; historical grants FGSL Oct 29, latest matches December table).</text>
+<text x="26.0" y="710.0" fill="#526674" font-size="12" font-weight="normal" text-anchor="start">Current expenditure and tax receipts are annualized flows, not quarterly cash amounts. Current receipts = expenditure + net saving (NIPA identity).</text>
+<text x="26.0" y="729.0" fill="#526674" font-size="12" font-weight="normal" text-anchor="start">Federal grants also appear in federal accounts; do not sum without consolidation. Not legal state or municipal budget balances.</text>
+</g></svg>

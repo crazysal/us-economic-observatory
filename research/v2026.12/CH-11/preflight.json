@@ -1,0 +1,1795 @@
+{
+  "schema_version": 1,
+  "release_id": "v2026.12",
+  "chapter": "CH-11",
+  "mode": "real",
+  "approval_status": "approved",
+  "approval_ref": "https://github.com/crazysal/us-economic-observatory/issues/13",
+  "series": [
+    {
+      "series_id": "gdp_nominal",
+      "definition_version": "1",
+      "source_key": "BEA_NIPA",
+      "selector": "GDP",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Published 2026-12-23 vintage verified from displayed update and dated publisher release; freeze values and metadata locally.",
+      "coverage_note": "2000-01-01 to 2026Q3; 107 observations. Current-dollar annualized level. Exact accepted CH-01 definition and observation IDs retained.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/GDP",
+      "vintage_evidence_url": "https://bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd",
+      "rights_evidence_url": "https://www.bea.gov/about/policies-and-information/linking"
+    },
+    {
+      "series_id": "customs_cash_fy",
+      "definition_version": "1",
+      "source_key": "U.S. Department of the Treasury",
+      "selector": "MTS Table 3 / Table 7 / Table 9 customs duties",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Net cash receipts including refunds; fiscal year ends September. FY2019\u201326 separately dated MTS; some prior-year columns of later reports. October month-end is conservative availability bound. Exact accepted CH-09 definition and observation IDs retained.",
+      "definition_evidence_url": "https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202609.pdf",
+      "vintage_evidence_url": "https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202609.pdf",
+      "rights_evidence_url": "https://home.treasury.gov/footer/privacy-act"
+    },
+    {
+      "series_id": "customs_cash_monthly",
+      "definition_version": "1",
+      "source_key": "U.S. Department of the Treasury",
+      "selector": "MTS Table 7 customs duties monthly",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Net cash minus refunds; negative months valid. Sept fiscal reports and Nov FY27 report, month-end availability bound for Sept reports. November release available by December 15 (conservative bound; day not asserted). Exact accepted CH-09 definition and observation IDs retained.",
+      "definition_evidence_url": "https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202611.pdf",
+      "vintage_evidence_url": "https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202611.pdf",
+      "rights_evidence_url": "https://home.treasury.gov/footer/privacy-act"
+    },
+    {
+      "series_id": "GS10",
+      "definition_version": "1",
+      "source_key": "Board of Governors of the Federal Reserve System (US)",
+      "selector": "GS10",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Monthly averages of daily rates; Treasury constant maturities are quoted yields, not bond returns. FII10 is inflation-indexed TIPS real market yield, not ex-post policy rate. Exact accepted CH-10 definition and observation IDs retained.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/GS10",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/GS10",
+      "rights_evidence_url": "https://fred.stlouisfed.org/legal/"
+    },
+    {
+      "series_id": "mts_fy_receipts",
+      "definition_version": "1",
+      "source_key": "U.S. Department of the Treasury",
+      "selector": "MTS Table 9 / Total receipts",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Modified-cash federal budget on unified basis; net interest includes accrual adjustments; credit program subsidy/re-estimate treatment. Fiscal year ends September 30. Original September report except FY2023 from FY2024 prior column. Values are USD millions; rounding/revisions can differ. FY2019\u201322 November month-end is a conservative availability bound; 2024\u201326 exact ALFRED release calendar.",
+      "definition_evidence_url": "https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202609.pdf",
+      "vintage_evidence_url": "https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202609.pdf",
+      "rights_evidence_url": "https://fiscaldata.treasury.gov/about-us/"
+    },
+    {
+      "series_id": "mts_fy_outlays",
+      "definition_version": "1",
+      "source_key": "U.S. Department of the Treasury",
+      "selector": "MTS Table 9 / Total outlays",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Modified-cash federal budget on unified basis; net interest includes accrual adjustments; credit program subsidy/re-estimate treatment. Fiscal year ends September 30. Original September report except FY2023 from FY2024 prior column. Values are USD millions; rounding/revisions can differ. FY2019\u201322 November month-end is a conservative availability bound; 2024\u201326 exact ALFRED release calendar.",
+      "definition_evidence_url": "https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202609.pdf",
+      "vintage_evidence_url": "https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202609.pdf",
+      "rights_evidence_url": "https://fiscaldata.treasury.gov/about-us/"
+    },
+    {
+      "series_id": "mts_fy_individual_tax",
+      "definition_version": "1",
+      "source_key": "U.S. Department of the Treasury",
+      "selector": "MTS Table 9 / Individual Income Taxes",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Modified-cash federal budget on unified basis; net interest includes accrual adjustments; credit program subsidy/re-estimate treatment. Fiscal year ends September 30. Original September report except FY2023 from FY2024 prior column. Values are USD millions; rounding/revisions can differ. FY2019\u201322 November month-end is a conservative availability bound; 2024\u201326 exact ALFRED release calendar.",
+      "definition_evidence_url": "https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202609.pdf",
+      "vintage_evidence_url": "https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202609.pdf",
+      "rights_evidence_url": "https://fiscaldata.treasury.gov/about-us/"
+    },
+    {
+      "series_id": "mts_fy_corporate_tax",
+      "definition_version": "1",
+      "source_key": "U.S. Department of the Treasury",
+      "selector": "MTS Table 9 / Corporation Income Taxes",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Modified-cash federal budget on unified basis; net interest includes accrual adjustments; credit program subsidy/re-estimate treatment. Fiscal year ends September 30. Original September report except FY2023 from FY2024 prior column. Values are USD millions; rounding/revisions can differ. FY2019\u201322 November month-end is a conservative availability bound; 2024\u201326 exact ALFRED release calendar.",
+      "definition_evidence_url": "https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202609.pdf",
+      "vintage_evidence_url": "https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202609.pdf",
+      "rights_evidence_url": "https://fiscaldata.treasury.gov/about-us/"
+    },
+    {
+      "series_id": "mts_fy_employment_retirement",
+      "definition_version": "1",
+      "source_key": "U.S. Department of the Treasury",
+      "selector": "MTS Table 9 / Employment and General Retirement",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Modified-cash federal budget on unified basis; net interest includes accrual adjustments; credit program subsidy/re-estimate treatment. Fiscal year ends September 30. Original September report except FY2023 from FY2024 prior column. Values are USD millions; rounding/revisions can differ. FY2019\u201322 November month-end is a conservative availability bound; 2024\u201326 exact ALFRED release calendar.",
+      "definition_evidence_url": "https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202609.pdf",
+      "vintage_evidence_url": "https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202609.pdf",
+      "rights_evidence_url": "https://fiscaldata.treasury.gov/about-us/"
+    },
+    {
+      "series_id": "mts_fy_unemployment_insurance",
+      "definition_version": "1",
+      "source_key": "U.S. Department of the Treasury",
+      "selector": "MTS Table 9 / Unemployment Insurance",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Modified-cash federal budget on unified basis; net interest includes accrual adjustments; credit program subsidy/re-estimate treatment. Fiscal year ends September 30. Original September report except FY2023 from FY2024 prior column. Values are USD millions; rounding/revisions can differ. FY2019\u201322 November month-end is a conservative availability bound; 2024\u201326 exact ALFRED release calendar.",
+      "definition_evidence_url": "https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202609.pdf",
+      "vintage_evidence_url": "https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202609.pdf",
+      "rights_evidence_url": "https://fiscaldata.treasury.gov/about-us/"
+    },
+    {
+      "series_id": "mts_fy_other_retirement",
+      "definition_version": "1",
+      "source_key": "U.S. Department of the Treasury",
+      "selector": "MTS Table 9 / Other Retirement",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Modified-cash federal budget on unified basis; net interest includes accrual adjustments; credit program subsidy/re-estimate treatment. Fiscal year ends September 30. Original September report except FY2023 from FY2024 prior column. Values are USD millions; rounding/revisions can differ. FY2019\u201322 November month-end is a conservative availability bound; 2024\u201326 exact ALFRED release calendar.",
+      "definition_evidence_url": "https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202609.pdf",
+      "vintage_evidence_url": "https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202609.pdf",
+      "rights_evidence_url": "https://fiscaldata.treasury.gov/about-us/"
+    },
+    {
+      "series_id": "mts_fy_excise",
+      "definition_version": "1",
+      "source_key": "U.S. Department of the Treasury",
+      "selector": "MTS Table 9 / Excise Taxes",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Modified-cash federal budget on unified basis; net interest includes accrual adjustments; credit program subsidy/re-estimate treatment. Fiscal year ends September 30. Original September report except FY2023 from FY2024 prior column. Values are USD millions; rounding/revisions can differ. FY2019\u201322 November month-end is a conservative availability bound; 2024\u201326 exact ALFRED release calendar.",
+      "definition_evidence_url": "https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202609.pdf",
+      "vintage_evidence_url": "https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202609.pdf",
+      "rights_evidence_url": "https://fiscaldata.treasury.gov/about-us/"
+    },
+    {
+      "series_id": "mts_fy_estate_gift",
+      "definition_version": "1",
+      "source_key": "U.S. Department of the Treasury",
+      "selector": "MTS Table 9 / Estate and Gift Taxes",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Modified-cash federal budget on unified basis; net interest includes accrual adjustments; credit program subsidy/re-estimate treatment. Fiscal year ends September 30. Original September report except FY2023 from FY2024 prior column. Values are USD millions; rounding/revisions can differ. FY2019\u201322 November month-end is a conservative availability bound; 2024\u201326 exact ALFRED release calendar.",
+      "definition_evidence_url": "https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202609.pdf",
+      "vintage_evidence_url": "https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202609.pdf",
+      "rights_evidence_url": "https://fiscaldata.treasury.gov/about-us/"
+    },
+    {
+      "series_id": "mts_fy_misc_receipts",
+      "definition_version": "1",
+      "source_key": "U.S. Department of the Treasury",
+      "selector": "MTS Table 9 / Miscellaneous Receipts",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Modified-cash federal budget on unified basis; net interest includes accrual adjustments; credit program subsidy/re-estimate treatment. Fiscal year ends September 30. Original September report except FY2023 from FY2024 prior column. Values are USD millions; rounding/revisions can differ. FY2019\u201322 November month-end is a conservative availability bound; 2024\u201326 exact ALFRED release calendar.",
+      "definition_evidence_url": "https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202609.pdf",
+      "vintage_evidence_url": "https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202609.pdf",
+      "rights_evidence_url": "https://fiscaldata.treasury.gov/about-us/"
+    },
+    {
+      "series_id": "mts_fy_defense",
+      "definition_version": "1",
+      "source_key": "U.S. Department of the Treasury",
+      "selector": "MTS Table 9 / National Defense",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Modified-cash federal budget on unified basis; net interest includes accrual adjustments; credit program subsidy/re-estimate treatment. Fiscal year ends September 30. Original September report except FY2023 from FY2024 prior column. Values are USD millions; rounding/revisions can differ. FY2019\u201322 November month-end is a conservative availability bound; 2024\u201326 exact ALFRED release calendar.",
+      "definition_evidence_url": "https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202609.pdf",
+      "vintage_evidence_url": "https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202609.pdf",
+      "rights_evidence_url": "https://fiscaldata.treasury.gov/about-us/"
+    },
+    {
+      "series_id": "mts_fy_intl_affairs",
+      "definition_version": "1",
+      "source_key": "U.S. Department of the Treasury",
+      "selector": "MTS Table 9 / International Affairs",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Modified-cash federal budget on unified basis; net interest includes accrual adjustments; credit program subsidy/re-estimate treatment. Fiscal year ends September 30. Original September report except FY2023 from FY2024 prior column. Values are USD millions; rounding/revisions can differ. FY2019\u201322 November month-end is a conservative availability bound; 2024\u201326 exact ALFRED release calendar.",
+      "definition_evidence_url": "https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202609.pdf",
+      "vintage_evidence_url": "https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202609.pdf",
+      "rights_evidence_url": "https://fiscaldata.treasury.gov/about-us/"
+    },
+    {
+      "series_id": "mts_fy_science",
+      "definition_version": "1",
+      "source_key": "U.S. Department of the Treasury",
+      "selector": "MTS Table 9 / General Science, Space, and Technology",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Modified-cash federal budget on unified basis; net interest includes accrual adjustments; credit program subsidy/re-estimate treatment. Fiscal year ends September 30. Original September report except FY2023 from FY2024 prior column. Values are USD millions; rounding/revisions can differ. FY2019\u201322 November month-end is a conservative availability bound; 2024\u201326 exact ALFRED release calendar.",
+      "definition_evidence_url": "https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202609.pdf",
+      "vintage_evidence_url": "https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202609.pdf",
+      "rights_evidence_url": "https://fiscaldata.treasury.gov/about-us/"
+    },
+    {
+      "series_id": "mts_fy_energy",
+      "definition_version": "1",
+      "source_key": "U.S. Department of the Treasury",
+      "selector": "MTS Table 9 / Energy",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Modified-cash federal budget on unified basis; net interest includes accrual adjustments; credit program subsidy/re-estimate treatment. Fiscal year ends September 30. Original September report except FY2023 from FY2024 prior column. Values are USD millions; rounding/revisions can differ. FY2019\u201322 November month-end is a conservative availability bound; 2024\u201326 exact ALFRED release calendar.",
+      "definition_evidence_url": "https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202609.pdf",
+      "vintage_evidence_url": "https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202609.pdf",
+      "rights_evidence_url": "https://fiscaldata.treasury.gov/about-us/"
+    },
+    {
+      "series_id": "mts_fy_natural_resources",
+      "definition_version": "1",
+      "source_key": "U.S. Department of the Treasury",
+      "selector": "MTS Table 9 / Natural Resources and Environment",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Modified-cash federal budget on unified basis; net interest includes accrual adjustments; credit program subsidy/re-estimate treatment. Fiscal year ends September 30. Original September report except FY2023 from FY2024 prior column. Values are USD millions; rounding/revisions can differ. FY2019\u201322 November month-end is a conservative availability bound; 2024\u201326 exact ALFRED release calendar.",
+      "definition_evidence_url": "https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202609.pdf",
+      "vintage_evidence_url": "https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202609.pdf",
+      "rights_evidence_url": "https://fiscaldata.treasury.gov/about-us/"
+    },
+    {
+      "series_id": "mts_fy_agriculture",
+      "definition_version": "1",
+      "source_key": "U.S. Department of the Treasury",
+      "selector": "MTS Table 9 / Agriculture",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Modified-cash federal budget on unified basis; net interest includes accrual adjustments; credit program subsidy/re-estimate treatment. Fiscal year ends September 30. Original September report except FY2023 from FY2024 prior column. Values are USD millions; rounding/revisions can differ. FY2019\u201322 November month-end is a conservative availability bound; 2024\u201326 exact ALFRED release calendar.",
+      "definition_evidence_url": "https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202609.pdf",
+      "vintage_evidence_url": "https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202609.pdf",
+      "rights_evidence_url": "https://fiscaldata.treasury.gov/about-us/"
+    },
+    {
+      "series_id": "mts_fy_commerce_housing",
+      "definition_version": "1",
+      "source_key": "U.S. Department of the Treasury",
+      "selector": "MTS Table 9 / Commerce and Housing Credit",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Modified-cash federal budget on unified basis; net interest includes accrual adjustments; credit program subsidy/re-estimate treatment. Fiscal year ends September 30. Original September report except FY2023 from FY2024 prior column. Values are USD millions; rounding/revisions can differ. FY2019\u201322 November month-end is a conservative availability bound; 2024\u201326 exact ALFRED release calendar.",
+      "definition_evidence_url": "https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202609.pdf",
+      "vintage_evidence_url": "https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202609.pdf",
+      "rights_evidence_url": "https://fiscaldata.treasury.gov/about-us/"
+    },
+    {
+      "series_id": "mts_fy_transportation",
+      "definition_version": "1",
+      "source_key": "U.S. Department of the Treasury",
+      "selector": "MTS Table 9 / Transportation",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Modified-cash federal budget on unified basis; net interest includes accrual adjustments; credit program subsidy/re-estimate treatment. Fiscal year ends September 30. Original September report except FY2023 from FY2024 prior column. Values are USD millions; rounding/revisions can differ. FY2019\u201322 November month-end is a conservative availability bound; 2024\u201326 exact ALFRED release calendar.",
+      "definition_evidence_url": "https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202609.pdf",
+      "vintage_evidence_url": "https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202609.pdf",
+      "rights_evidence_url": "https://fiscaldata.treasury.gov/about-us/"
+    },
+    {
+      "series_id": "mts_fy_community",
+      "definition_version": "1",
+      "source_key": "U.S. Department of the Treasury",
+      "selector": "MTS Table 9 / Community and Regional Development",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Modified-cash federal budget on unified basis; net interest includes accrual adjustments; credit program subsidy/re-estimate treatment. Fiscal year ends September 30. Original September report except FY2023 from FY2024 prior column. Values are USD millions; rounding/revisions can differ. FY2019\u201322 November month-end is a conservative availability bound; 2024\u201326 exact ALFRED release calendar.",
+      "definition_evidence_url": "https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202609.pdf",
+      "vintage_evidence_url": "https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202609.pdf",
+      "rights_evidence_url": "https://fiscaldata.treasury.gov/about-us/"
+    },
+    {
+      "series_id": "mts_fy_education",
+      "definition_version": "1",
+      "source_key": "U.S. Department of the Treasury",
+      "selector": "MTS Table 9 / Education, Training, Employment, and Social Services",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Modified-cash federal budget on unified basis; net interest includes accrual adjustments; credit program subsidy/re-estimate treatment. Fiscal year ends September 30. Original September report except FY2023 from FY2024 prior column. Values are USD millions; rounding/revisions can differ. FY2019\u201322 November month-end is a conservative availability bound; 2024\u201326 exact ALFRED release calendar.",
+      "definition_evidence_url": "https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202609.pdf",
+      "vintage_evidence_url": "https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202609.pdf",
+      "rights_evidence_url": "https://fiscaldata.treasury.gov/about-us/"
+    },
+    {
+      "series_id": "mts_fy_health",
+      "definition_version": "1",
+      "source_key": "U.S. Department of the Treasury",
+      "selector": "MTS Table 9 / Health",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Modified-cash federal budget on unified basis; net interest includes accrual adjustments; credit program subsidy/re-estimate treatment. Fiscal year ends September 30. Original September report except FY2023 from FY2024 prior column. Values are USD millions; rounding/revisions can differ. FY2019\u201322 November month-end is a conservative availability bound; 2024\u201326 exact ALFRED release calendar.",
+      "definition_evidence_url": "https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202609.pdf",
+      "vintage_evidence_url": "https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202609.pdf",
+      "rights_evidence_url": "https://fiscaldata.treasury.gov/about-us/"
+    },
+    {
+      "series_id": "mts_fy_medicare",
+      "definition_version": "1",
+      "source_key": "U.S. Department of the Treasury",
+      "selector": "MTS Table 9 / Medicare",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Modified-cash federal budget on unified basis; net interest includes accrual adjustments; credit program subsidy/re-estimate treatment. Fiscal year ends September 30. Original September report except FY2023 from FY2024 prior column. Values are USD millions; rounding/revisions can differ. FY2019\u201322 November month-end is a conservative availability bound; 2024\u201326 exact ALFRED release calendar.",
+      "definition_evidence_url": "https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202609.pdf",
+      "vintage_evidence_url": "https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202609.pdf",
+      "rights_evidence_url": "https://fiscaldata.treasury.gov/about-us/"
+    },
+    {
+      "series_id": "mts_fy_income_security",
+      "definition_version": "1",
+      "source_key": "U.S. Department of the Treasury",
+      "selector": "MTS Table 9 / Income Security",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Modified-cash federal budget on unified basis; net interest includes accrual adjustments; credit program subsidy/re-estimate treatment. Fiscal year ends September 30. Original September report except FY2023 from FY2024 prior column. Values are USD millions; rounding/revisions can differ. FY2019\u201322 November month-end is a conservative availability bound; 2024\u201326 exact ALFRED release calendar.",
+      "definition_evidence_url": "https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202609.pdf",
+      "vintage_evidence_url": "https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202609.pdf",
+      "rights_evidence_url": "https://fiscaldata.treasury.gov/about-us/"
+    },
+    {
+      "series_id": "mts_fy_social_security",
+      "definition_version": "1",
+      "source_key": "U.S. Department of the Treasury",
+      "selector": "MTS Table 9 / Social Security",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Modified-cash federal budget on unified basis; net interest includes accrual adjustments; credit program subsidy/re-estimate treatment. Fiscal year ends September 30. Original September report except FY2023 from FY2024 prior column. Values are USD millions; rounding/revisions can differ. FY2019\u201322 November month-end is a conservative availability bound; 2024\u201326 exact ALFRED release calendar.",
+      "definition_evidence_url": "https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202609.pdf",
+      "vintage_evidence_url": "https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202609.pdf",
+      "rights_evidence_url": "https://fiscaldata.treasury.gov/about-us/"
+    },
+    {
+      "series_id": "mts_fy_veterans",
+      "definition_version": "1",
+      "source_key": "U.S. Department of the Treasury",
+      "selector": "MTS Table 9 / Veterans Benefits and Services",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Modified-cash federal budget on unified basis; net interest includes accrual adjustments; credit program subsidy/re-estimate treatment. Fiscal year ends September 30. Original September report except FY2023 from FY2024 prior column. Values are USD millions; rounding/revisions can differ. FY2019\u201322 November month-end is a conservative availability bound; 2024\u201326 exact ALFRED release calendar.",
+      "definition_evidence_url": "https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202609.pdf",
+      "vintage_evidence_url": "https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202609.pdf",
+      "rights_evidence_url": "https://fiscaldata.treasury.gov/about-us/"
+    },
+    {
+      "series_id": "mts_fy_justice",
+      "definition_version": "1",
+      "source_key": "U.S. Department of the Treasury",
+      "selector": "MTS Table 9 / Administration of Justice",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Modified-cash federal budget on unified basis; net interest includes accrual adjustments; credit program subsidy/re-estimate treatment. Fiscal year ends September 30. Original September report except FY2023 from FY2024 prior column. Values are USD millions; rounding/revisions can differ. FY2019\u201322 November month-end is a conservative availability bound; 2024\u201326 exact ALFRED release calendar.",
+      "definition_evidence_url": "https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202609.pdf",
+      "vintage_evidence_url": "https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202609.pdf",
+      "rights_evidence_url": "https://fiscaldata.treasury.gov/about-us/"
+    },
+    {
+      "series_id": "mts_fy_general_gov",
+      "definition_version": "1",
+      "source_key": "U.S. Department of the Treasury",
+      "selector": "MTS Table 9 / General Government",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Modified-cash federal budget on unified basis; net interest includes accrual adjustments; credit program subsidy/re-estimate treatment. Fiscal year ends September 30. Original September report except FY2023 from FY2024 prior column. Values are USD millions; rounding/revisions can differ. FY2019\u201322 November month-end is a conservative availability bound; 2024\u201326 exact ALFRED release calendar.",
+      "definition_evidence_url": "https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202609.pdf",
+      "vintage_evidence_url": "https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202609.pdf",
+      "rights_evidence_url": "https://fiscaldata.treasury.gov/about-us/"
+    },
+    {
+      "series_id": "mts_fy_interest",
+      "definition_version": "1",
+      "source_key": "U.S. Department of the Treasury",
+      "selector": "MTS Table 9 / Net Interest",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Modified-cash federal budget on unified basis; net interest includes accrual adjustments; credit program subsidy/re-estimate treatment. Fiscal year ends September 30. Original September report except FY2023 from FY2024 prior column. Values are USD millions; rounding/revisions can differ. FY2019\u201322 November month-end is a conservative availability bound; 2024\u201326 exact ALFRED release calendar.",
+      "definition_evidence_url": "https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202609.pdf",
+      "vintage_evidence_url": "https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202609.pdf",
+      "rights_evidence_url": "https://fiscaldata.treasury.gov/about-us/"
+    },
+    {
+      "series_id": "mts_fy_offsetting",
+      "definition_version": "1",
+      "source_key": "U.S. Department of the Treasury",
+      "selector": "MTS Table 9 / Undistributed Offsetting Receipts",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Modified-cash federal budget on unified basis; net interest includes accrual adjustments; credit program subsidy/re-estimate treatment. Fiscal year ends September 30. Original September report except FY2023 from FY2024 prior column. Values are USD millions; rounding/revisions can differ. FY2019\u201322 November month-end is a conservative availability bound; 2024\u201326 exact ALFRED release calendar.",
+      "definition_evidence_url": "https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202609.pdf",
+      "vintage_evidence_url": "https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202609.pdf",
+      "rights_evidence_url": "https://fiscaldata.treasury.gov/about-us/"
+    },
+    {
+      "series_id": "mts_octnov_receipts",
+      "definition_version": "1",
+      "source_key": "U.S. Department of the Treasury",
+      "selector": "MTS Table 9 / Total receipts",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Exactly first two months of federal FY; not annualized. FY2023 previous column of Nov 2023, FY2024\u201325 original November print, FY2026 and 2027 both November 2026 print. December month-end historical bounds if exact date unavailable. International Affairs includes FMS reporting timing; not direct aid.",
+      "definition_evidence_url": "https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202611.pdf",
+      "vintage_evidence_url": "https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202611.pdf",
+      "rights_evidence_url": "https://fiscaldata.treasury.gov/about-us/"
+    },
+    {
+      "series_id": "mts_octnov_outlays",
+      "definition_version": "1",
+      "source_key": "U.S. Department of the Treasury",
+      "selector": "MTS Table 9 / Total outlays",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Exactly first two months of federal FY; not annualized. FY2023 previous column of Nov 2023, FY2024\u201325 original November print, FY2026 and 2027 both November 2026 print. December month-end historical bounds if exact date unavailable. International Affairs includes FMS reporting timing; not direct aid.",
+      "definition_evidence_url": "https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202611.pdf",
+      "vintage_evidence_url": "https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202611.pdf",
+      "rights_evidence_url": "https://fiscaldata.treasury.gov/about-us/"
+    },
+    {
+      "series_id": "mts_octnov_individual_tax",
+      "definition_version": "1",
+      "source_key": "U.S. Department of the Treasury",
+      "selector": "MTS Table 9 / Individual Income Taxes",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Exactly first two months of federal FY; not annualized. FY2023 previous column of Nov 2023, FY2024\u201325 original November print, FY2026 and 2027 both November 2026 print. December month-end historical bounds if exact date unavailable. International Affairs includes FMS reporting timing; not direct aid.",
+      "definition_evidence_url": "https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202611.pdf",
+      "vintage_evidence_url": "https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202611.pdf",
+      "rights_evidence_url": "https://fiscaldata.treasury.gov/about-us/"
+    },
+    {
+      "series_id": "mts_octnov_corporate_tax",
+      "definition_version": "1",
+      "source_key": "U.S. Department of the Treasury",
+      "selector": "MTS Table 9 / Corporation Income Taxes",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Exactly first two months of federal FY; not annualized. FY2023 previous column of Nov 2023, FY2024\u201325 original November print, FY2026 and 2027 both November 2026 print. December month-end historical bounds if exact date unavailable. International Affairs includes FMS reporting timing; not direct aid.",
+      "definition_evidence_url": "https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202611.pdf",
+      "vintage_evidence_url": "https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202611.pdf",
+      "rights_evidence_url": "https://fiscaldata.treasury.gov/about-us/"
+    },
+    {
+      "series_id": "mts_octnov_employment_retirement",
+      "definition_version": "1",
+      "source_key": "U.S. Department of the Treasury",
+      "selector": "MTS Table 9 / Employment and General Retirement",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Exactly first two months of federal FY; not annualized. FY2023 previous column of Nov 2023, FY2024\u201325 original November print, FY2026 and 2027 both November 2026 print. December month-end historical bounds if exact date unavailable. International Affairs includes FMS reporting timing; not direct aid.",
+      "definition_evidence_url": "https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202611.pdf",
+      "vintage_evidence_url": "https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202611.pdf",
+      "rights_evidence_url": "https://fiscaldata.treasury.gov/about-us/"
+    },
+    {
+      "series_id": "mts_octnov_unemployment_insurance",
+      "definition_version": "1",
+      "source_key": "U.S. Department of the Treasury",
+      "selector": "MTS Table 9 / Unemployment Insurance",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Exactly first two months of federal FY; not annualized. FY2023 previous column of Nov 2023, FY2024\u201325 original November print, FY2026 and 2027 both November 2026 print. December month-end historical bounds if exact date unavailable. International Affairs includes FMS reporting timing; not direct aid.",
+      "definition_evidence_url": "https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202611.pdf",
+      "vintage_evidence_url": "https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202611.pdf",
+      "rights_evidence_url": "https://fiscaldata.treasury.gov/about-us/"
+    },
+    {
+      "series_id": "mts_octnov_other_retirement",
+      "definition_version": "1",
+      "source_key": "U.S. Department of the Treasury",
+      "selector": "MTS Table 9 / Other Retirement",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Exactly first two months of federal FY; not annualized. FY2023 previous column of Nov 2023, FY2024\u201325 original November print, FY2026 and 2027 both November 2026 print. December month-end historical bounds if exact date unavailable. International Affairs includes FMS reporting timing; not direct aid.",
+      "definition_evidence_url": "https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202611.pdf",
+      "vintage_evidence_url": "https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202611.pdf",
+      "rights_evidence_url": "https://fiscaldata.treasury.gov/about-us/"
+    },
+    {
+      "series_id": "mts_octnov_excise",
+      "definition_version": "1",
+      "source_key": "U.S. Department of the Treasury",
+      "selector": "MTS Table 9 / Excise Taxes",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Exactly first two months of federal FY; not annualized. FY2023 previous column of Nov 2023, FY2024\u201325 original November print, FY2026 and 2027 both November 2026 print. December month-end historical bounds if exact date unavailable. International Affairs includes FMS reporting timing; not direct aid.",
+      "definition_evidence_url": "https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202611.pdf",
+      "vintage_evidence_url": "https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202611.pdf",
+      "rights_evidence_url": "https://fiscaldata.treasury.gov/about-us/"
+    },
+    {
+      "series_id": "mts_octnov_estate_gift",
+      "definition_version": "1",
+      "source_key": "U.S. Department of the Treasury",
+      "selector": "MTS Table 9 / Estate and Gift Taxes",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Exactly first two months of federal FY; not annualized. FY2023 previous column of Nov 2023, FY2024\u201325 original November print, FY2026 and 2027 both November 2026 print. December month-end historical bounds if exact date unavailable. International Affairs includes FMS reporting timing; not direct aid.",
+      "definition_evidence_url": "https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202611.pdf",
+      "vintage_evidence_url": "https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202611.pdf",
+      "rights_evidence_url": "https://fiscaldata.treasury.gov/about-us/"
+    },
+    {
+      "series_id": "mts_octnov_misc_receipts",
+      "definition_version": "1",
+      "source_key": "U.S. Department of the Treasury",
+      "selector": "MTS Table 9 / Miscellaneous Receipts",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Exactly first two months of federal FY; not annualized. FY2023 previous column of Nov 2023, FY2024\u201325 original November print, FY2026 and 2027 both November 2026 print. December month-end historical bounds if exact date unavailable. International Affairs includes FMS reporting timing; not direct aid.",
+      "definition_evidence_url": "https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202611.pdf",
+      "vintage_evidence_url": "https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202611.pdf",
+      "rights_evidence_url": "https://fiscaldata.treasury.gov/about-us/"
+    },
+    {
+      "series_id": "mts_octnov_defense",
+      "definition_version": "1",
+      "source_key": "U.S. Department of the Treasury",
+      "selector": "MTS Table 9 / National Defense",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Exactly first two months of federal FY; not annualized. FY2023 previous column of Nov 2023, FY2024\u201325 original November print, FY2026 and 2027 both November 2026 print. December month-end historical bounds if exact date unavailable. International Affairs includes FMS reporting timing; not direct aid.",
+      "definition_evidence_url": "https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202611.pdf",
+      "vintage_evidence_url": "https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202611.pdf",
+      "rights_evidence_url": "https://fiscaldata.treasury.gov/about-us/"
+    },
+    {
+      "series_id": "mts_octnov_intl_affairs",
+      "definition_version": "1",
+      "source_key": "U.S. Department of the Treasury",
+      "selector": "MTS Table 9 / International Affairs",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Exactly first two months of federal FY; not annualized. FY2023 previous column of Nov 2023, FY2024\u201325 original November print, FY2026 and 2027 both November 2026 print. December month-end historical bounds if exact date unavailable. International Affairs includes FMS reporting timing; not direct aid.",
+      "definition_evidence_url": "https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202611.pdf",
+      "vintage_evidence_url": "https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202611.pdf",
+      "rights_evidence_url": "https://fiscaldata.treasury.gov/about-us/"
+    },
+    {
+      "series_id": "mts_octnov_science",
+      "definition_version": "1",
+      "source_key": "U.S. Department of the Treasury",
+      "selector": "MTS Table 9 / General Science, Space, and Technology",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Exactly first two months of federal FY; not annualized. FY2023 previous column of Nov 2023, FY2024\u201325 original November print, FY2026 and 2027 both November 2026 print. December month-end historical bounds if exact date unavailable. International Affairs includes FMS reporting timing; not direct aid.",
+      "definition_evidence_url": "https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202611.pdf",
+      "vintage_evidence_url": "https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202611.pdf",
+      "rights_evidence_url": "https://fiscaldata.treasury.gov/about-us/"
+    },
+    {
+      "series_id": "mts_octnov_energy",
+      "definition_version": "1",
+      "source_key": "U.S. Department of the Treasury",
+      "selector": "MTS Table 9 / Energy",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Exactly first two months of federal FY; not annualized. FY2023 previous column of Nov 2023, FY2024\u201325 original November print, FY2026 and 2027 both November 2026 print. December month-end historical bounds if exact date unavailable. International Affairs includes FMS reporting timing; not direct aid.",
+      "definition_evidence_url": "https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202611.pdf",
+      "vintage_evidence_url": "https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202611.pdf",
+      "rights_evidence_url": "https://fiscaldata.treasury.gov/about-us/"
+    },
+    {
+      "series_id": "mts_octnov_natural_resources",
+      "definition_version": "1",
+      "source_key": "U.S. Department of the Treasury",
+      "selector": "MTS Table 9 / Natural Resources and Environment",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Exactly first two months of federal FY; not annualized. FY2023 previous column of Nov 2023, FY2024\u201325 original November print, FY2026 and 2027 both November 2026 print. December month-end historical bounds if exact date unavailable. International Affairs includes FMS reporting timing; not direct aid.",
+      "definition_evidence_url": "https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202611.pdf",
+      "vintage_evidence_url": "https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202611.pdf",
+      "rights_evidence_url": "https://fiscaldata.treasury.gov/about-us/"
+    },
+    {
+      "series_id": "mts_octnov_agriculture",
+      "definition_version": "1",
+      "source_key": "U.S. Department of the Treasury",
+      "selector": "MTS Table 9 / Agriculture",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Exactly first two months of federal FY; not annualized. FY2023 previous column of Nov 2023, FY2024\u201325 original November print, FY2026 and 2027 both November 2026 print. December month-end historical bounds if exact date unavailable. International Affairs includes FMS reporting timing; not direct aid.",
+      "definition_evidence_url": "https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202611.pdf",
+      "vintage_evidence_url": "https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202611.pdf",
+      "rights_evidence_url": "https://fiscaldata.treasury.gov/about-us/"
+    },
+    {
+      "series_id": "mts_octnov_commerce_housing",
+      "definition_version": "1",
+      "source_key": "U.S. Department of the Treasury",
+      "selector": "MTS Table 9 / Commerce and Housing Credit",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Exactly first two months of federal FY; not annualized. FY2023 previous column of Nov 2023, FY2024\u201325 original November print, FY2026 and 2027 both November 2026 print. December month-end historical bounds if exact date unavailable. International Affairs includes FMS reporting timing; not direct aid.",
+      "definition_evidence_url": "https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202611.pdf",
+      "vintage_evidence_url": "https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202611.pdf",
+      "rights_evidence_url": "https://fiscaldata.treasury.gov/about-us/"
+    },
+    {
+      "series_id": "mts_octnov_transportation",
+      "definition_version": "1",
+      "source_key": "U.S. Department of the Treasury",
+      "selector": "MTS Table 9 / Transportation",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Exactly first two months of federal FY; not annualized. FY2023 previous column of Nov 2023, FY2024\u201325 original November print, FY2026 and 2027 both November 2026 print. December month-end historical bounds if exact date unavailable. International Affairs includes FMS reporting timing; not direct aid.",
+      "definition_evidence_url": "https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202611.pdf",
+      "vintage_evidence_url": "https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202611.pdf",
+      "rights_evidence_url": "https://fiscaldata.treasury.gov/about-us/"
+    },
+    {
+      "series_id": "mts_octnov_community",
+      "definition_version": "1",
+      "source_key": "U.S. Department of the Treasury",
+      "selector": "MTS Table 9 / Community and Regional Development",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Exactly first two months of federal FY; not annualized. FY2023 previous column of Nov 2023, FY2024\u201325 original November print, FY2026 and 2027 both November 2026 print. December month-end historical bounds if exact date unavailable. International Affairs includes FMS reporting timing; not direct aid.",
+      "definition_evidence_url": "https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202611.pdf",
+      "vintage_evidence_url": "https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202611.pdf",
+      "rights_evidence_url": "https://fiscaldata.treasury.gov/about-us/"
+    },
+    {
+      "series_id": "mts_octnov_education",
+      "definition_version": "1",
+      "source_key": "U.S. Department of the Treasury",
+      "selector": "MTS Table 9 / Education, Training, Employment, and Social Services",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Exactly first two months of federal FY; not annualized. FY2023 previous column of Nov 2023, FY2024\u201325 original November print, FY2026 and 2027 both November 2026 print. December month-end historical bounds if exact date unavailable. International Affairs includes FMS reporting timing; not direct aid.",
+      "definition_evidence_url": "https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202611.pdf",
+      "vintage_evidence_url": "https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202611.pdf",
+      "rights_evidence_url": "https://fiscaldata.treasury.gov/about-us/"
+    },
+    {
+      "series_id": "mts_octnov_health",
+      "definition_version": "1",
+      "source_key": "U.S. Department of the Treasury",
+      "selector": "MTS Table 9 / Health",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Exactly first two months of federal FY; not annualized. FY2023 previous column of Nov 2023, FY2024\u201325 original November print, FY2026 and 2027 both November 2026 print. December month-end historical bounds if exact date unavailable. International Affairs includes FMS reporting timing; not direct aid.",
+      "definition_evidence_url": "https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202611.pdf",
+      "vintage_evidence_url": "https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202611.pdf",
+      "rights_evidence_url": "https://fiscaldata.treasury.gov/about-us/"
+    },
+    {
+      "series_id": "mts_octnov_medicare",
+      "definition_version": "1",
+      "source_key": "U.S. Department of the Treasury",
+      "selector": "MTS Table 9 / Medicare",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Exactly first two months of federal FY; not annualized. FY2023 previous column of Nov 2023, FY2024\u201325 original November print, FY2026 and 2027 both November 2026 print. December month-end historical bounds if exact date unavailable. International Affairs includes FMS reporting timing; not direct aid.",
+      "definition_evidence_url": "https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202611.pdf",
+      "vintage_evidence_url": "https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202611.pdf",
+      "rights_evidence_url": "https://fiscaldata.treasury.gov/about-us/"
+    },
+    {
+      "series_id": "mts_octnov_income_security",
+      "definition_version": "1",
+      "source_key": "U.S. Department of the Treasury",
+      "selector": "MTS Table 9 / Income Security",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Exactly first two months of federal FY; not annualized. FY2023 previous column of Nov 2023, FY2024\u201325 original November print, FY2026 and 2027 both November 2026 print. December month-end historical bounds if exact date unavailable. International Affairs includes FMS reporting timing; not direct aid.",
+      "definition_evidence_url": "https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202611.pdf",
+      "vintage_evidence_url": "https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202611.pdf",
+      "rights_evidence_url": "https://fiscaldata.treasury.gov/about-us/"
+    },
+    {
+      "series_id": "mts_octnov_social_security",
+      "definition_version": "1",
+      "source_key": "U.S. Department of the Treasury",
+      "selector": "MTS Table 9 / Social Security",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Exactly first two months of federal FY; not annualized. FY2023 previous column of Nov 2023, FY2024\u201325 original November print, FY2026 and 2027 both November 2026 print. December month-end historical bounds if exact date unavailable. International Affairs includes FMS reporting timing; not direct aid.",
+      "definition_evidence_url": "https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202611.pdf",
+      "vintage_evidence_url": "https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202611.pdf",
+      "rights_evidence_url": "https://fiscaldata.treasury.gov/about-us/"
+    },
+    {
+      "series_id": "mts_octnov_veterans",
+      "definition_version": "1",
+      "source_key": "U.S. Department of the Treasury",
+      "selector": "MTS Table 9 / Veterans Benefits and Services",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Exactly first two months of federal FY; not annualized. FY2023 previous column of Nov 2023, FY2024\u201325 original November print, FY2026 and 2027 both November 2026 print. December month-end historical bounds if exact date unavailable. International Affairs includes FMS reporting timing; not direct aid.",
+      "definition_evidence_url": "https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202611.pdf",
+      "vintage_evidence_url": "https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202611.pdf",
+      "rights_evidence_url": "https://fiscaldata.treasury.gov/about-us/"
+    },
+    {
+      "series_id": "mts_octnov_justice",
+      "definition_version": "1",
+      "source_key": "U.S. Department of the Treasury",
+      "selector": "MTS Table 9 / Administration of Justice",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Exactly first two months of federal FY; not annualized. FY2023 previous column of Nov 2023, FY2024\u201325 original November print, FY2026 and 2027 both November 2026 print. December month-end historical bounds if exact date unavailable. International Affairs includes FMS reporting timing; not direct aid.",
+      "definition_evidence_url": "https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202611.pdf",
+      "vintage_evidence_url": "https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202611.pdf",
+      "rights_evidence_url": "https://fiscaldata.treasury.gov/about-us/"
+    },
+    {
+      "series_id": "mts_octnov_general_gov",
+      "definition_version": "1",
+      "source_key": "U.S. Department of the Treasury",
+      "selector": "MTS Table 9 / General Government",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Exactly first two months of federal FY; not annualized. FY2023 previous column of Nov 2023, FY2024\u201325 original November print, FY2026 and 2027 both November 2026 print. December month-end historical bounds if exact date unavailable. International Affairs includes FMS reporting timing; not direct aid.",
+      "definition_evidence_url": "https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202611.pdf",
+      "vintage_evidence_url": "https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202611.pdf",
+      "rights_evidence_url": "https://fiscaldata.treasury.gov/about-us/"
+    },
+    {
+      "series_id": "mts_octnov_interest",
+      "definition_version": "1",
+      "source_key": "U.S. Department of the Treasury",
+      "selector": "MTS Table 9 / Net Interest",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Exactly first two months of federal FY; not annualized. FY2023 previous column of Nov 2023, FY2024\u201325 original November print, FY2026 and 2027 both November 2026 print. December month-end historical bounds if exact date unavailable. International Affairs includes FMS reporting timing; not direct aid.",
+      "definition_evidence_url": "https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202611.pdf",
+      "vintage_evidence_url": "https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202611.pdf",
+      "rights_evidence_url": "https://fiscaldata.treasury.gov/about-us/"
+    },
+    {
+      "series_id": "mts_octnov_offsetting",
+      "definition_version": "1",
+      "source_key": "U.S. Department of the Treasury",
+      "selector": "MTS Table 9 / Undistributed Offsetting Receipts",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Exactly first two months of federal FY; not annualized. FY2023 previous column of Nov 2023, FY2024\u201325 original November print, FY2026 and 2027 both November 2026 print. December month-end historical bounds if exact date unavailable. International Affairs includes FMS reporting timing; not direct aid.",
+      "definition_evidence_url": "https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202611.pdf",
+      "vintage_evidence_url": "https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202611.pdf",
+      "rights_evidence_url": "https://fiscaldata.treasury.gov/about-us/"
+    },
+    {
+      "series_id": "mts_fy_revised_receipts",
+      "definition_version": "1",
+      "source_key": "U.S. Department of the Treasury",
+      "selector": "MTS Table 1 / receipts",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "November 2026 revised FY2026 total; not spliced with September composition.",
+      "definition_evidence_url": "https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202611.pdf",
+      "vintage_evidence_url": "https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202611.pdf",
+      "rights_evidence_url": "https://fiscaldata.treasury.gov/about-us/"
+    },
+    {
+      "series_id": "mts_fy_revised_outlays",
+      "definition_version": "1",
+      "source_key": "U.S. Department of the Treasury",
+      "selector": "MTS Table 1 / outlays",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "November 2026 revised FY2026 total; not spliced with September composition.",
+      "definition_evidence_url": "https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202611.pdf",
+      "vintage_evidence_url": "https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202611.pdf",
+      "rights_evidence_url": "https://fiscaldata.treasury.gov/about-us/"
+    },
+    {
+      "series_id": "mts_monthly_receipts",
+      "definition_version": "1",
+      "source_key": "U.S. Department of the Treasury",
+      "selector": "November 2026 MTS Table 1 / receipts",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "November 2026 vintage FY2026 and FY2027 first two months. Modified-cash budget; no annualization.",
+      "definition_evidence_url": "https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202611.pdf",
+      "vintage_evidence_url": "https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202611.pdf",
+      "rights_evidence_url": "https://fiscaldata.treasury.gov/about-us/"
+    },
+    {
+      "series_id": "mts_monthly_outlays",
+      "definition_version": "1",
+      "source_key": "U.S. Department of the Treasury",
+      "selector": "November 2026 MTS Table 1 / outlays",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "November 2026 vintage FY2026 and FY2027 first two months. Modified-cash budget; no annualization.",
+      "definition_evidence_url": "https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202611.pdf",
+      "vintage_evidence_url": "https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202611.pdf",
+      "rights_evidence_url": "https://fiscaldata.treasury.gov/about-us/"
+    },
+    {
+      "series_id": "mts_debt_public",
+      "definition_version": "1",
+      "source_key": "U.S. Department of the Treasury",
+      "selector": "MTS Table 6 general financing authorities (September) or MSPD Table I (November) / public",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Selected actual September 30 and November 30 par-value closing stocks; Treasury securities issued under general financing authorities; exclude agency securities. Intragovernmental holdings and debt held by public sum to gross subject to rounding.",
+      "definition_evidence_url": "https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202611.pdf",
+      "vintage_evidence_url": "https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202611.pdf",
+      "rights_evidence_url": "https://fiscaldata.treasury.gov/about-us/"
+    },
+    {
+      "series_id": "mts_debt_intragovernmental",
+      "definition_version": "1",
+      "source_key": "U.S. Department of the Treasury",
+      "selector": "MTS Table 6 general financing authorities (September) or MSPD Table I (November) / intragovernmental",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Selected actual September 30 and November 30 par-value closing stocks; Treasury securities issued under general financing authorities; exclude agency securities. Intragovernmental holdings and debt held by public sum to gross subject to rounding.",
+      "definition_evidence_url": "https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202611.pdf",
+      "vintage_evidence_url": "https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202611.pdf",
+      "rights_evidence_url": "https://fiscaldata.treasury.gov/about-us/"
+    },
+    {
+      "series_id": "mts_debt_gross",
+      "definition_version": "1",
+      "source_key": "U.S. Department of the Treasury",
+      "selector": "MTS Table 6 general financing authorities (September) or MSPD Table I (November) / gross",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Selected actual September 30 and November 30 par-value closing stocks; Treasury securities issued under general financing authorities; exclude agency securities. Intragovernmental holdings and debt held by public sum to gross subject to rounding.",
+      "definition_evidence_url": "https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202611.pdf",
+      "vintage_evidence_url": "https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202611.pdf",
+      "rights_evidence_url": "https://fiscaldata.treasury.gov/about-us/"
+    },
+    {
+      "series_id": "mspd_public_bills",
+      "definition_version": "1",
+      "source_key": "U.S. Department of the Treasury",
+      "selector": "MSPD Table I / public held / bills",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Selected November 30 closing balances held by public, face value; total includes rounding. Bills are instrument type, not all debt due in next year. December 15 conservative availability bound.",
+      "definition_evidence_url": "https://fiscaldata.treasury.gov/static-data/published-reports/mspd-entire/MonthlyStatementPublicDebt_Entire_202611.pdf",
+      "vintage_evidence_url": "https://fiscaldata.treasury.gov/static-data/published-reports/mspd-entire/MonthlyStatementPublicDebt_Entire_202611.pdf",
+      "rights_evidence_url": "https://fiscaldata.treasury.gov/about-us/"
+    },
+    {
+      "series_id": "mspd_public_notes",
+      "definition_version": "1",
+      "source_key": "U.S. Department of the Treasury",
+      "selector": "MSPD Table I / public held / notes",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Selected November 30 closing balances held by public, face value; total includes rounding. Bills are instrument type, not all debt due in next year. December 15 conservative availability bound.",
+      "definition_evidence_url": "https://fiscaldata.treasury.gov/static-data/published-reports/mspd-entire/MonthlyStatementPublicDebt_Entire_202611.pdf",
+      "vintage_evidence_url": "https://fiscaldata.treasury.gov/static-data/published-reports/mspd-entire/MonthlyStatementPublicDebt_Entire_202611.pdf",
+      "rights_evidence_url": "https://fiscaldata.treasury.gov/about-us/"
+    },
+    {
+      "series_id": "mspd_public_bonds",
+      "definition_version": "1",
+      "source_key": "U.S. Department of the Treasury",
+      "selector": "MSPD Table I / public held / bonds",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Selected November 30 closing balances held by public, face value; total includes rounding. Bills are instrument type, not all debt due in next year. December 15 conservative availability bound.",
+      "definition_evidence_url": "https://fiscaldata.treasury.gov/static-data/published-reports/mspd-entire/MonthlyStatementPublicDebt_Entire_202611.pdf",
+      "vintage_evidence_url": "https://fiscaldata.treasury.gov/static-data/published-reports/mspd-entire/MonthlyStatementPublicDebt_Entire_202611.pdf",
+      "rights_evidence_url": "https://fiscaldata.treasury.gov/about-us/"
+    },
+    {
+      "series_id": "mspd_public_tips",
+      "definition_version": "1",
+      "source_key": "U.S. Department of the Treasury",
+      "selector": "MSPD Table I / public held / tips",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Selected November 30 closing balances held by public, face value; total includes rounding. Bills are instrument type, not all debt due in next year. December 15 conservative availability bound.",
+      "definition_evidence_url": "https://fiscaldata.treasury.gov/static-data/published-reports/mspd-entire/MonthlyStatementPublicDebt_Entire_202611.pdf",
+      "vintage_evidence_url": "https://fiscaldata.treasury.gov/static-data/published-reports/mspd-entire/MonthlyStatementPublicDebt_Entire_202611.pdf",
+      "rights_evidence_url": "https://fiscaldata.treasury.gov/about-us/"
+    },
+    {
+      "series_id": "mspd_public_frn",
+      "definition_version": "1",
+      "source_key": "U.S. Department of the Treasury",
+      "selector": "MSPD Table I / public held / frn",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Selected November 30 closing balances held by public, face value; total includes rounding. Bills are instrument type, not all debt due in next year. December 15 conservative availability bound.",
+      "definition_evidence_url": "https://fiscaldata.treasury.gov/static-data/published-reports/mspd-entire/MonthlyStatementPublicDebt_Entire_202611.pdf",
+      "vintage_evidence_url": "https://fiscaldata.treasury.gov/static-data/published-reports/mspd-entire/MonthlyStatementPublicDebt_Entire_202611.pdf",
+      "rights_evidence_url": "https://fiscaldata.treasury.gov/about-us/"
+    },
+    {
+      "series_id": "mspd_public_marketable",
+      "definition_version": "1",
+      "source_key": "U.S. Department of the Treasury",
+      "selector": "MSPD Table I / public held / marketable",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Selected November 30 closing balances held by public, face value; total includes rounding. Bills are instrument type, not all debt due in next year. December 15 conservative availability bound.",
+      "definition_evidence_url": "https://fiscaldata.treasury.gov/static-data/published-reports/mspd-entire/MonthlyStatementPublicDebt_Entire_202611.pdf",
+      "vintage_evidence_url": "https://fiscaldata.treasury.gov/static-data/published-reports/mspd-entire/MonthlyStatementPublicDebt_Entire_202611.pdf",
+      "rights_evidence_url": "https://fiscaldata.treasury.gov/about-us/"
+    },
+    {
+      "series_id": "treasury_wam",
+      "definition_version": "1",
+      "source_key": "U.S. Department of the Treasury",
+      "selector": "TBAC refunding chart weighted average maturity",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Selected dated Treasury refunding chart readings, not evenly spaced; WAM is not a duration/interest-rate sensitivity measure.",
+      "definition_evidence_url": "https://home.treasury.gov/system/files/221/CombinedChargesforArchivesQ42026.pdf",
+      "vintage_evidence_url": "https://home.treasury.gov/system/files/221/CombinedChargesforArchivesQ42026.pdf",
+      "rights_evidence_url": "https://fiscaldata.treasury.gov/about-us/"
+    },
+    {
+      "series_id": "treasury_avg_rate_bills",
+      "definition_version": "1",
+      "source_key": "U.S. Department of the Treasury",
+      "selector": "Average interest rates on Treasury securities / bills",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Treasury average contractual rate on outstanding security category; not yield on newly issued securities; TIPS coupon excludes inflation adjustment. All outstanding marketable debt, not necessarily public-held slice.",
+      "definition_evidence_url": "https://fiscaldata.treasury.gov/datasets/average-interest-rates-treasury-securities/interest-rate-on-treasury-securities",
+      "vintage_evidence_url": "https://fiscaldata.treasury.gov/datasets/average-interest-rates-treasury-securities/interest-rate-on-treasury-securities",
+      "rights_evidence_url": "https://fiscaldata.treasury.gov/about-us/"
+    },
+    {
+      "series_id": "treasury_avg_rate_notes",
+      "definition_version": "1",
+      "source_key": "U.S. Department of the Treasury",
+      "selector": "Average interest rates on Treasury securities / notes",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Treasury average contractual rate on outstanding security category; not yield on newly issued securities; TIPS coupon excludes inflation adjustment. All outstanding marketable debt, not necessarily public-held slice.",
+      "definition_evidence_url": "https://fiscaldata.treasury.gov/datasets/average-interest-rates-treasury-securities/interest-rate-on-treasury-securities",
+      "vintage_evidence_url": "https://fiscaldata.treasury.gov/datasets/average-interest-rates-treasury-securities/interest-rate-on-treasury-securities",
+      "rights_evidence_url": "https://fiscaldata.treasury.gov/about-us/"
+    },
+    {
+      "series_id": "treasury_avg_rate_bonds",
+      "definition_version": "1",
+      "source_key": "U.S. Department of the Treasury",
+      "selector": "Average interest rates on Treasury securities / bonds",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Treasury average contractual rate on outstanding security category; not yield on newly issued securities; TIPS coupon excludes inflation adjustment. All outstanding marketable debt, not necessarily public-held slice.",
+      "definition_evidence_url": "https://fiscaldata.treasury.gov/datasets/average-interest-rates-treasury-securities/interest-rate-on-treasury-securities",
+      "vintage_evidence_url": "https://fiscaldata.treasury.gov/datasets/average-interest-rates-treasury-securities/interest-rate-on-treasury-securities",
+      "rights_evidence_url": "https://fiscaldata.treasury.gov/about-us/"
+    },
+    {
+      "series_id": "treasury_avg_rate_tips",
+      "definition_version": "1",
+      "source_key": "U.S. Department of the Treasury",
+      "selector": "Average interest rates on Treasury securities / tips",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Treasury average contractual rate on outstanding security category; not yield on newly issued securities; TIPS coupon excludes inflation adjustment. All outstanding marketable debt, not necessarily public-held slice.",
+      "definition_evidence_url": "https://fiscaldata.treasury.gov/datasets/average-interest-rates-treasury-securities/interest-rate-on-treasury-securities",
+      "vintage_evidence_url": "https://fiscaldata.treasury.gov/datasets/average-interest-rates-treasury-securities/interest-rate-on-treasury-securities",
+      "rights_evidence_url": "https://fiscaldata.treasury.gov/about-us/"
+    },
+    {
+      "series_id": "treasury_avg_rate_frn",
+      "definition_version": "1",
+      "source_key": "U.S. Department of the Treasury",
+      "selector": "Average interest rates on Treasury securities / frn",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Treasury average contractual rate on outstanding security category; not yield on newly issued securities; TIPS coupon excludes inflation adjustment. All outstanding marketable debt, not necessarily public-held slice.",
+      "definition_evidence_url": "https://fiscaldata.treasury.gov/datasets/average-interest-rates-treasury-securities/interest-rate-on-treasury-securities",
+      "vintage_evidence_url": "https://fiscaldata.treasury.gov/datasets/average-interest-rates-treasury-securities/interest-rate-on-treasury-securities",
+      "rights_evidence_url": "https://fiscaldata.treasury.gov/about-us/"
+    },
+    {
+      "series_id": "treasury_avg_rate_marketable",
+      "definition_version": "1",
+      "source_key": "U.S. Department of the Treasury",
+      "selector": "Average interest rates on Treasury securities / marketable",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Treasury average contractual rate on outstanding security category; not yield on newly issued securities; TIPS coupon excludes inflation adjustment. All outstanding marketable debt, not necessarily public-held slice.",
+      "definition_evidence_url": "https://fiscaldata.treasury.gov/datasets/average-interest-rates-treasury-securities/interest-rate-on-treasury-securities",
+      "vintage_evidence_url": "https://fiscaldata.treasury.gov/datasets/average-interest-rates-treasury-securities/interest-rate-on-treasury-securities",
+      "rights_evidence_url": "https://fiscaldata.treasury.gov/about-us/"
+    },
+    {
+      "series_id": "jec_avg_rate_marketable_oct",
+      "definition_version": "1",
+      "source_key": "Joint Economic Committee",
+      "selector": "JEC November 2026 monthly debt update / Treasury average interest rate",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "November 2026 report (October observation) and historical comparison; conservative November month-end availability bound. Source Treasury underlying data; same-month comparisons only.",
+      "definition_evidence_url": "https://www.jec.senate.gov/wp-content/uploads/Monthly-Debt-Update-PDF.pdf",
+      "vintage_evidence_url": "https://www.jec.senate.gov/wp-content/uploads/Monthly-Debt-Update-PDF.pdf",
+      "rights_evidence_url": "https://fiscaldata.treasury.gov/about-us/"
+    },
+    {
+      "series_id": "jec_due_12mo",
+      "definition_version": "1",
+      "source_key": "Joint Economic Committee",
+      "selector": "JEC November 2026 monthly debt update / maturity profile",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "FY2026 Q4 end: rounded share of publicly-held marketable securities maturing in next 12 months; not same as bill share.",
+      "definition_evidence_url": "https://www.jec.senate.gov/wp-content/uploads/Monthly-Debt-Update-PDF.pdf",
+      "vintage_evidence_url": "https://www.jec.senate.gov/wp-content/uploads/Monthly-Debt-Update-PDF.pdf",
+      "rights_evidence_url": "https://fiscaldata.treasury.gov/about-us/"
+    },
+    {
+      "series_id": "sl_current_exp",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Economic Analysis",
+      "selector": "SLEXPND",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "NIPA Table 3.3 national combined state/local government; SAAR current dollars, not quarterly cash flows and not budget-balance compliance. Dated displayed series; individual historical vintages may differ.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/SLEXPND",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/SLEXPND",
+      "rights_evidence_url": "https://www.bea.gov/about/policies-and-information"
+    },
+    {
+      "series_id": "sl_tax",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Economic Analysis",
+      "selector": "W070RC1Q027SBEA",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "NIPA Table 3.3 national combined state/local government; SAAR current dollars, not quarterly cash flows and not budget-balance compliance. Dated displayed series; individual historical vintages may differ.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/W070RC1Q027SBEA",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/W070RC1Q027SBEA",
+      "rights_evidence_url": "https://www.bea.gov/about/policies-and-information"
+    },
+    {
+      "series_id": "sl_net_saving",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Economic Analysis",
+      "selector": "SLDEF",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "NIPA Table 3.3 national combined state/local government; SAAR current dollars, not quarterly cash flows and not budget-balance compliance. Dated displayed series; individual historical vintages may differ.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/SLDEF",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/SLDEF",
+      "rights_evidence_url": "https://www.bea.gov/about/policies-and-information"
+    },
+    {
+      "series_id": "sl_federal_grants",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Economic Analysis",
+      "selector": "FGSL",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "NIPA Table 3.3 national combined state/local government; SAAR current dollars, not quarterly cash flows and not budget-balance compliance. Dated displayed series; individual historical vintages may differ.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/FGSL",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/FGSL",
+      "rights_evidence_url": "https://www.bea.gov/about/policies-and-information"
+    },
+    {
+      "series_id": "sl_current_receipts",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Economic Analysis",
+      "selector": "NIPA Table 3.3 / Current receipts",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "NIPA Table 3.3 national combined state/local government; SAAR current dollars, not quarterly cash flows and not budget-balance compliance. Dated displayed series; individual historical vintages may differ.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/release/tables?eid=5337&rid=53",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/release/tables?eid=5337&rid=53",
+      "rights_evidence_url": "https://www.bea.gov/about/policies-and-information"
+    },
+    {
+      "series_id": "sl_property_tax",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Economic Analysis",
+      "selector": "NIPA Table 3.3 / Property taxes",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "NIPA Table 3.3 national combined state/local government; SAAR current dollars, not quarterly cash flows and not budget-balance compliance. Dated displayed series; individual historical vintages may differ.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/release/tables?eid=5337&rid=53",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/release/tables?eid=5337&rid=53",
+      "rights_evidence_url": "https://www.bea.gov/about/policies-and-information"
+    },
+    {
+      "series_id": "sl_total_receipts",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Economic Analysis",
+      "selector": "NIPA Table 3.3 / Total receipts",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "NIPA Table 3.3 national combined state/local government; SAAR current dollars, not quarterly cash flows and not budget-balance compliance. Dated displayed series; individual historical vintages may differ.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/release/tables?eid=5337&rid=53",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/release/tables?eid=5337&rid=53",
+      "rights_evidence_url": "https://www.bea.gov/about/policies-and-information"
+    },
+    {
+      "series_id": "sl_total_expenditures",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Economic Analysis",
+      "selector": "NIPA Table 3.3 / Total expenditures",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "NIPA Table 3.3 national combined state/local government; SAAR current dollars, not quarterly cash flows and not budget-balance compliance. Dated displayed series; individual historical vintages may differ.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/release/tables?eid=5337&rid=53",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/release/tables?eid=5337&rid=53",
+      "rights_evidence_url": "https://www.bea.gov/about/policies-and-information"
+    },
+    {
+      "series_id": "sl_net_borrowing",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Economic Analysis",
+      "selector": "NIPA Table 3.3 / Net lending (+) or borrowing (\u2212)",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "NIPA Table 3.3 national combined state/local government; SAAR current dollars, not quarterly cash flows and not budget-balance compliance. Dated displayed series; individual historical vintages may differ.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/release/tables?eid=5337&rid=53",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/release/tables?eid=5337&rid=53",
+      "rights_evidence_url": "https://www.bea.gov/about/policies-and-information"
+    },
+    {
+      "series_id": "sl_investment",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Economic Analysis",
+      "selector": "NIPA Table 3.3 / Gross government investment",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "NIPA Table 3.3 national combined state/local government; SAAR current dollars, not quarterly cash flows and not budget-balance compliance. Dated displayed series; individual historical vintages may differ.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/release/tables?eid=5337&rid=53",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/release/tables?eid=5337&rid=53",
+      "rights_evidence_url": "https://www.bea.gov/about/policies-and-information"
+    },
+    {
+      "series_id": "sl_debt",
+      "definition_version": "1",
+      "source_key": "Federal Reserve",
+      "selector": "Z.1 recent developments, debt levels",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Seasonally adjusted debt levels rounded to $0.1T as published; not NIPA net borrowing.",
+      "definition_evidence_url": "https://www.federalreserve.gov/releases/z1/20261210/html/recent_developments.htm",
+      "vintage_evidence_url": "https://www.federalreserve.gov/releases/z1/20261210/html/recent_developments.htm",
+      "rights_evidence_url": "https://www.federalreserve.gov/disclaimer.htm"
+    },
+    {
+      "series_id": "census_sl_total_revenue",
+      "definition_version": "1",
+      "source_key": "U.S. Census Bureau",
+      "selector": "GS00LOCALFIN / US combined / total_revenue",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Census fiscal-year reference labels represented by calendar year bounds only; actual fiscal periods vary by government. Not NIPA. 2024 release available but numeric extract not verified here.",
+      "definition_evidence_url": "https://data.census.gov/table/GOVSLOCALFINTIMESERIES.GS00LOCALFIN",
+      "vintage_evidence_url": "https://data.census.gov/table/GOVSLOCALFINTIMESERIES.GS00LOCALFIN",
+      "rights_evidence_url": "https://www.census.gov/about/policies/citation.html"
+    },
+    {
+      "series_id": "census_sl_general_revenue",
+      "definition_version": "1",
+      "source_key": "U.S. Census Bureau",
+      "selector": "GS00LOCALFIN / US combined / general_revenue",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Census fiscal-year reference labels represented by calendar year bounds only; actual fiscal periods vary by government. Not NIPA. 2024 release available but numeric extract not verified here.",
+      "definition_evidence_url": "https://data.census.gov/table/GOVSLOCALFINTIMESERIES.GS00LOCALFIN",
+      "vintage_evidence_url": "https://data.census.gov/table/GOVSLOCALFINTIMESERIES.GS00LOCALFIN",
+      "rights_evidence_url": "https://www.census.gov/about/policies/citation.html"
+    },
+    {
+      "series_id": "census_sl_federal_intergov",
+      "definition_version": "1",
+      "source_key": "U.S. Census Bureau",
+      "selector": "GS00LOCALFIN / US combined / federal_intergov",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Census fiscal-year reference labels represented by calendar year bounds only; actual fiscal periods vary by government. Not NIPA. 2024 release available but numeric extract not verified here.",
+      "definition_evidence_url": "https://data.census.gov/table/GOVSLOCALFINTIMESERIES.GS00LOCALFIN",
+      "vintage_evidence_url": "https://data.census.gov/table/GOVSLOCALFINTIMESERIES.GS00LOCALFIN",
+      "rights_evidence_url": "https://www.census.gov/about/policies/citation.html"
+    },
+    {
+      "series_id": "census_sl_own_source_general",
+      "definition_version": "1",
+      "source_key": "U.S. Census Bureau",
+      "selector": "GS00LOCALFIN / US combined / own_source_general",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Census fiscal-year reference labels represented by calendar year bounds only; actual fiscal periods vary by government. Not NIPA. 2024 release available but numeric extract not verified here.",
+      "definition_evidence_url": "https://data.census.gov/table/GOVSLOCALFINTIMESERIES.GS00LOCALFIN",
+      "vintage_evidence_url": "https://data.census.gov/table/GOVSLOCALFINTIMESERIES.GS00LOCALFIN",
+      "rights_evidence_url": "https://www.census.gov/about/policies/citation.html"
+    },
+    {
+      "series_id": "census_sl_tax",
+      "definition_version": "1",
+      "source_key": "U.S. Census Bureau",
+      "selector": "GS00LOCALFIN / US combined / tax",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Census fiscal-year reference labels represented by calendar year bounds only; actual fiscal periods vary by government. Not NIPA. 2024 release available but numeric extract not verified here.",
+      "definition_evidence_url": "https://data.census.gov/table/GOVSLOCALFINTIMESERIES.GS00LOCALFIN",
+      "vintage_evidence_url": "https://data.census.gov/table/GOVSLOCALFINTIMESERIES.GS00LOCALFIN",
+      "rights_evidence_url": "https://www.census.gov/about/policies/citation.html"
+    },
+    {
+      "series_id": "census_sl_property_tax",
+      "definition_version": "1",
+      "source_key": "U.S. Census Bureau",
+      "selector": "GS00LOCALFIN / US combined / property_tax",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Census fiscal-year reference labels represented by calendar year bounds only; actual fiscal periods vary by government. Not NIPA. 2024 release available but numeric extract not verified here.",
+      "definition_evidence_url": "https://data.census.gov/table/GOVSLOCALFINTIMESERIES.GS00LOCALFIN",
+      "vintage_evidence_url": "https://data.census.gov/table/GOVSLOCALFINTIMESERIES.GS00LOCALFIN",
+      "rights_evidence_url": "https://www.census.gov/about/policies/citation.html"
+    },
+    {
+      "series_id": "aid_disbursement_real",
+      "definition_version": "1",
+      "source_key": "Pew Research Center",
+      "selector": "Pew chart / ForeignAssistance.gov July 1 extract",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "reference_only",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "ForeignAssistance.gov publisher-derived inflation-adjusted disbursements in 2025 USD; July 1 extract, FY26 incomplete and excluded from full-year series.",
+      "definition_evidence_url": "https://www.pewresearch.org/chart/in-trumps-second-term-u-s-foreign-assistance-has-dropped-off-sharply/",
+      "vintage_evidence_url": "https://www.pewresearch.org/chart/in-trumps-second-term-u-s-foreign-assistance-has-dropped-off-sharply/",
+      "rights_evidence_url": "https://www.pewresearch.org/about/terms-and-conditions/"
+    },
+    {
+      "series_id": "aid_disbursement_nominal",
+      "definition_version": "1",
+      "source_key": "Pew Research Center",
+      "selector": "Pew sector chart / ForeignAssistance.gov July 1 extract",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "reference_only",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "ForeignAssistance.gov reported disbursements; not international affairs budget function or all federal activity abroad.",
+      "definition_evidence_url": "https://www.pewresearch.org/chart/what-u-s-foreign-aid-money-is-used-for/",
+      "vintage_evidence_url": "https://www.pewresearch.org/chart/what-u-s-foreign-aid-money-is-used-for/",
+      "rights_evidence_url": "https://www.pewresearch.org/about/terms-and-conditions/"
+    },
+    {
+      "series_id": "aid_obligation_real",
+      "definition_version": "1",
+      "source_key": "USAFacts",
+      "selector": "USAFacts / ForeignAssistance.gov December 2 extraction",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "reference_only",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Inflation-adjusted obligations as reported by USAFacts; base-year not verified, not compared directly to Pew constant-dollar series. Reporting can lag up to two years; FY26 preliminary incomplete.",
+      "definition_evidence_url": "https://usafacts.org/answers/how-much-foreign-aid-does-the-us-provide/country/united-states/",
+      "vintage_evidence_url": "https://usafacts.org/answers/how-much-foreign-aid-does-the-us-provide/country/united-states/",
+      "rights_evidence_url": "https://usafacts.org/terms-and-conditions/"
+    },
+    {
+      "series_id": "aid_official_obligations_fy25",
+      "definition_version": "1",
+      "source_key": "U.S. Department of State",
+      "selector": "ForeignAssistance.gov FY2025 dashboard",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Rounded official nominal obligation headline, not disbursements; dashboard updated Dec 2; subject to backfill.",
+      "definition_evidence_url": "https://foreignassistance.gov/",
+      "vintage_evidence_url": "https://foreignassistance.gov/",
+      "rights_evidence_url": "https://fiscaldata.treasury.gov/about-us/"
+    },
+    {
+      "series_id": "usaspending_foreign_pop_obligations",
+      "definition_version": "1",
+      "source_key": "U.S. Department of the Treasury",
+      "selector": "USAspending award transactions; foreign place of performance",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "No dated cutoff-consistent foreign place-of-performance award extract verified; not interchangeable with foreign assistance or recipient address.",
+      "definition_evidence_url": "https://www.usaspending.gov/download_center/custom_award_data",
+      "vintage_evidence_url": "https://www.usaspending.gov/download_center/custom_award_data",
+      "rights_evidence_url": "https://fiscaldata.treasury.gov/about-us/"
+    },
+    {
+      "series_id": "cbo_baseline_debt_gdp",
+      "definition_version": "1",
+      "source_key": "Congressional Budget Office",
+      "selector": "Budget and Economic Outlook 2026\u20132036, Table 1-1 / debt_gdp",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Current-law baseline published February 2026; legislation through Jan 14. Conditional projection, not observed. Published rounded unadjusted-for-payment-timing ratios; deficits positive magnitude.",
+      "definition_evidence_url": "https://www.cbo.gov/publication/61882",
+      "vintage_evidence_url": "https://www.cbo.gov/publication/61882",
+      "rights_evidence_url": "https://www.cbo.gov/about/our-products"
+    },
+    {
+      "series_id": "cbo_baseline_deficit_gdp",
+      "definition_version": "1",
+      "source_key": "Congressional Budget Office",
+      "selector": "Budget and Economic Outlook 2026\u20132036, Table 1-1 / deficit_gdp",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Current-law baseline published February 2026; legislation through Jan 14. Conditional projection, not observed. Published rounded unadjusted-for-payment-timing ratios; deficits positive magnitude.",
+      "definition_evidence_url": "https://www.cbo.gov/publication/61882",
+      "vintage_evidence_url": "https://www.cbo.gov/publication/61882",
+      "rights_evidence_url": "https://www.cbo.gov/about/our-products"
+    },
+    {
+      "series_id": "cbo_baseline_net_interest_gdp",
+      "definition_version": "1",
+      "source_key": "Congressional Budget Office",
+      "selector": "Budget and Economic Outlook 2026\u20132036, Table 1-1 / net_interest_gdp",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Current-law baseline published February 2026; legislation through Jan 14. Conditional projection, not observed. Published rounded unadjusted-for-payment-timing ratios; deficits positive magnitude.",
+      "definition_evidence_url": "https://www.cbo.gov/publication/61882",
+      "vintage_evidence_url": "https://www.cbo.gov/publication/61882",
+      "rights_evidence_url": "https://www.cbo.gov/about/our-products"
+    },
+    {
+      "series_id": "cbo_baseline_primary_deficit_gdp",
+      "definition_version": "1",
+      "source_key": "Congressional Budget Office",
+      "selector": "Budget and Economic Outlook 2026\u20132036, Table 1-1 / primary_deficit_gdp",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Current-law baseline published February 2026; legislation through Jan 14. Conditional projection, not observed. Published rounded unadjusted-for-payment-timing ratios; deficits positive magnitude.",
+      "definition_evidence_url": "https://www.cbo.gov/publication/61882",
+      "vintage_evidence_url": "https://www.cbo.gov/publication/61882",
+      "rights_evidence_url": "https://www.cbo.gov/about/our-products"
+    },
+    {
+      "series_id": "cbo_baseline_receipts_gdp",
+      "definition_version": "1",
+      "source_key": "Congressional Budget Office",
+      "selector": "Budget and Economic Outlook 2026\u20132036, Table 1-1 / receipts_gdp",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Current-law baseline published February 2026; legislation through Jan 14. Conditional projection, not observed. Published rounded unadjusted-for-payment-timing ratios; deficits positive magnitude.",
+      "definition_evidence_url": "https://www.cbo.gov/publication/61882",
+      "vintage_evidence_url": "https://www.cbo.gov/publication/61882",
+      "rights_evidence_url": "https://www.cbo.gov/about/our-products"
+    },
+    {
+      "series_id": "cbo_baseline_outlays_gdp",
+      "definition_version": "1",
+      "source_key": "Congressional Budget Office",
+      "selector": "Budget and Economic Outlook 2026\u20132036, Table 1-1 / outlays_gdp",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Current-law baseline published February 2026; legislation through Jan 14. Conditional projection, not observed. Published rounded unadjusted-for-payment-timing ratios; deficits positive magnitude.",
+      "definition_evidence_url": "https://www.cbo.gov/publication/61882",
+      "vintage_evidence_url": "https://www.cbo.gov/publication/61882",
+      "rights_evidence_url": "https://www.cbo.gov/about/our-products"
+    },
+    {
+      "series_id": "cbo_baseline_mandatory_gdp",
+      "definition_version": "1",
+      "source_key": "Congressional Budget Office",
+      "selector": "Budget and Economic Outlook 2026\u20132036, Table 1-1 / mandatory_gdp",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Current-law baseline published February 2026; legislation through Jan 14. Conditional projection, not observed. Published rounded unadjusted-for-payment-timing ratios; deficits positive magnitude.",
+      "definition_evidence_url": "https://www.cbo.gov/publication/61882",
+      "vintage_evidence_url": "https://www.cbo.gov/publication/61882",
+      "rights_evidence_url": "https://www.cbo.gov/about/our-products"
+    },
+    {
+      "series_id": "cbo_baseline_discretionary_gdp",
+      "definition_version": "1",
+      "source_key": "Congressional Budget Office",
+      "selector": "Budget and Economic Outlook 2026\u20132036, Table 1-1 / discretionary_gdp",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Current-law baseline published February 2026; legislation through Jan 14. Conditional projection, not observed. Published rounded unadjusted-for-payment-timing ratios; deficits positive magnitude.",
+      "definition_evidence_url": "https://www.cbo.gov/publication/61882",
+      "vintage_evidence_url": "https://www.cbo.gov/publication/61882",
+      "rights_evidence_url": "https://www.cbo.gov/about/our-products"
+    },
+    {
+      "series_id": "cbo_baseline_customs_gdp",
+      "definition_version": "1",
+      "source_key": "Congressional Budget Office",
+      "selector": "Budget and Economic Outlook 2026\u20132036, Table 1-1 / customs_gdp",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Current-law baseline published February 2026; legislation through Jan 14. Conditional projection, not observed. Published rounded unadjusted-for-payment-timing ratios; deficits positive magnitude.",
+      "definition_evidence_url": "https://www.cbo.gov/publication/61882",
+      "vintage_evidence_url": "https://www.cbo.gov/publication/61882",
+      "rights_evidence_url": "https://www.cbo.gov/about/our-products"
+    },
+    {
+      "series_id": "cbo_baseline_deficit",
+      "definition_version": "1",
+      "source_key": "Congressional Budget Office",
+      "selector": "Budget and Economic Outlook 2026\u20132036, Table 1-1 / deficit",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Conditional nominal projection, not observed; FY-end debt stock or whole-FY flow; deficit positive magnitude.",
+      "definition_evidence_url": "https://www.cbo.gov/publication/61882",
+      "vintage_evidence_url": "https://www.cbo.gov/publication/61882",
+      "rights_evidence_url": "https://www.cbo.gov/about/our-products"
+    },
+    {
+      "series_id": "cbo_baseline_net_interest",
+      "definition_version": "1",
+      "source_key": "Congressional Budget Office",
+      "selector": "Budget and Economic Outlook 2026\u20132036, Table 1-1 / net_interest",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Conditional nominal projection, not observed; FY-end debt stock or whole-FY flow; deficit positive magnitude.",
+      "definition_evidence_url": "https://www.cbo.gov/publication/61882",
+      "vintage_evidence_url": "https://www.cbo.gov/publication/61882",
+      "rights_evidence_url": "https://www.cbo.gov/about/our-products"
+    },
+    {
+      "series_id": "cbo_baseline_public_debt",
+      "definition_version": "1",
+      "source_key": "Congressional Budget Office",
+      "selector": "Budget and Economic Outlook 2026\u20132036, Table 1-1 / public_debt",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Conditional nominal projection, not observed; FY-end debt stock or whole-FY flow; deficit positive magnitude.",
+      "definition_evidence_url": "https://www.cbo.gov/publication/61882",
+      "vintage_evidence_url": "https://www.cbo.gov/publication/61882",
+      "rights_evidence_url": "https://www.cbo.gov/about/our-products"
+    },
+    {
+      "series_id": "aid_disbursement_real_partial",
+      "definition_version": "1",
+      "source_key": "Pew Research Center",
+      "selector": "Pew chart, ForeignAssistance.gov July 1 extract",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "reference_only",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Partial FY2026 through July 1; reporting lag, not final. Constant 2025 dollars.",
+      "definition_evidence_url": "https://www.pewresearch.org/chart/in-trumps-second-term-u-s-foreign-assistance-has-dropped-off-sharply/",
+      "vintage_evidence_url": "https://www.pewresearch.org/chart/in-trumps-second-term-u-s-foreign-assistance-has-dropped-off-sharply/",
+      "rights_evidence_url": "https://www.pewresearch.org/about/terms-and-conditions/"
+    }
+  ]
+}

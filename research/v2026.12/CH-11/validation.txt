@@ -1,0 +1,31 @@
+v2026.12/CH-11 — cutoff 2026-12-26 Pacific
+
+python -m unittest discover -s tests
+19 behavioral tests PASS.
+
+Chapter build, FND-02 validate/freeze/verify PASS.
+119 definitions (115 new; 4 exact CH-01/09/10 shared series);
+1,025 observation/status rows (872 observed, 2 preliminary, 132 scenario,
+19 unavailable); 406 sources; 9 pending claims; 8 claim transforms.
+949 rolling trajectory rows; 178 derived indicator rows.
+9 standalone SVGs rendered and visually inspected.
+
+Source checks: selected MTS Table 9 annual and matched two-month windows;
+FY26 November aggregate revision distinguished; MTS Table 6 November
+intragovernmental component inconsistent with stated gross by $40.001B,
+replaced for November by separately dated, reconciling MSPD Table I stock;
+GDP denominators match four CH-01 quarterly SAAR observations; current
+receipts, net saving and state/local grants are distinct from Census and
+budget cash concepts. CBO Table 1-1 projections are scenario only.
+FY2026 aid incomplete; USAspending foreign place of performance and
+unverified Census FY2024 numerical extract remain explicitly unavailable.
+
+python -m tools.replay_release v2026.12 --out build/replay-ch11 --export
+All 11 chapter manifests, committed tables and SVGs verified;
+chapter-qualified exports generated.
+Exact observation-key groups: 6,227; value and status disagreements: 0;
+vintage-label disagreements: 203 (unchanged from CH-10).
+All ten accepted packs unchanged; no shared infrastructure/run config edits.
+
+This is author reproducibility and source spot-checking, not independent
+empirical review, final integration or publication clearance.
