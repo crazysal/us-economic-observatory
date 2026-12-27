@@ -1,0 +1,26 @@
+v2026.12/CH-10 — cutoff 2026-12-26 Pacific
+
+python -m unittest discover -s tests
+19 behavioral tests PASS.
+
+Chapter build, FND-02 validate/freeze/verify PASS.
+106 definitions (90 new, 16 exact CH-04/05 series reused); 3,667 observations
+(3,653 observed, 13 preliminary, 1 unavailable); 201 source records;
+14 pending claims; 5 claim transforms.
+655 matched-window rows and 458 derived indicator rows committed.
+11 standalone SVGs rendered and visually inspected; final bank-concentration
+and household-stress figures refined and rerendered.
+Source checks: monetary target and effective rate distinguished; H.8 cohort
+definitions checked; FDIC original quarterly prints distinguished from revisions
+and realized income changes; SLOOS survey dates mapped to reference quarters;
+G.19 missing historical months preserved, annualized growth not treated as YoY;
+CH-04/05 shared series verified against accepted manifests.
+
+python -m tools.replay_release v2026.12 --out build/replay-ch10-release --export
+All 10 chapter manifests, committed tables, SVGs verified; qualified exports.
+Exact observation-key groups: 6,098; value and status disagreements: 0;
+vintage-label disagreements: 203 (unchanged from CH-09).
+All nine accepted packs unchanged; no shared infrastructure or run config edits.
+
+This is author reproducibility and source spot-checking, not independent
+empirical review, final integration or publication clearance.

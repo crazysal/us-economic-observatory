@@ -163,8 +163,9 @@
       ],
       "scope": "USGS critical materials, Census end-use goods and services, USITC import value/duty, Treasury customs revenue, BLS import prices; source concentration and reliance.",
       "acceptance": "Separate physical volumes from dollar value; align duties and import denominator; distinguish inputs, capital and finished goods; avoid causal overreach.",
-      "status": "IN_REVIEW",
-      "issue": 15
+      "status": "ACCEPTED",
+      "issue": 15,
+      "accepted_pr": 33
     },
     {
       "id": "CH-10",
@@ -176,7 +177,7 @@
       ],
       "scope": "Fed rates/yield curve/liquidity/bank balance sheets/lending standards, FDIC profits/NIM/deposits/asset quality, CRE and consumer credit.",
       "acceptance": "Distinguish nominal/real and stock/flow; segment large/regional banks, realized/unrealized losses and risk-adjusted measures.",
-      "status": "HOLD",
+      "status": "IN_REVIEW",
       "issue": 16
     },
     {
@@ -281,5 +282,5 @@
   ],
   "run_config": "config/runs/v2026.12.json",
   "recurrence": "Repeat chapter/integration/release tasks per explicitly approved vintage; foundation tasks refresh catalog and update infrastructure as needed. Stable ID plus release ID is issue identity.",
-  "status_note": "Checkpoint at CH-09 review; issues record live authorization and acceptance. The run gate lives only in config/runs/v2026.12.json."
+  "status_note": "Checkpoint at CH-10 review; issues record live authorization and acceptance. The run gate lives only in config/runs/v2026.12.json."
 }

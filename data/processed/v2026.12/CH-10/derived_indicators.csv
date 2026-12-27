@@ -1,0 +1,459 @@
+indicator,period_start,period_end,value,unit,method,observation_ids
+yield_10y_minus_2y,2019-01-01,2019-01-31,0.170000,percentage points,10Y nominal treasury yield minus 2Y,GS10.US.2019-01-01.2019-01-31;GS2.US.2019-01-01.2019-01-31
+policy_rate_less_trailing_cpi,2019-01-01,2019-01-31,0.912411,percentage points,monthly effective funds rate minus trailing 12-month CPI-U SA change; ex post proxy,FEDFUNDS.US.2019-01-01.2019-01-31;CPIAUCSL.2019-01-01;CPIAUCSL.2018-01-01
+all_loan_deposit_ratio,2019-01-01,2019-01-31,77.312664,percent,H.8 SA monthly loans / deposits,LOANS.US.2019-01-01.2019-01-31;DPSACBM027SBOG.US.2019-01-01.2019-01-31
+all_cre_loan_ratio,2019-01-01,2019-01-31,22.748237,percent,H.8 SA monthly CRE / loans,CREACBM027SBOG.US.2019-01-01.2019-01-31;LOANS.US.2019-01-01.2019-01-31
+yield_10y_minus_2y,2019-02-01,2019-02-28,0.180000,percentage points,10Y nominal treasury yield minus 2Y,GS10.US.2019-02-01.2019-02-28;GS2.US.2019-02-01.2019-02-28
+policy_rate_less_trailing_cpi,2019-02-01,2019-02-28,0.881138,percentage points,monthly effective funds rate minus trailing 12-month CPI-U SA change; ex post proxy,FEDFUNDS.US.2019-02-01.2019-02-28;CPIAUCSL.2019-02-01;CPIAUCSL.2018-02-01
+all_loan_deposit_ratio,2019-02-01,2019-02-28,77.380893,percent,H.8 SA monthly loans / deposits,LOANS.US.2019-02-01.2019-02-28;DPSACBM027SBOG.US.2019-02-01.2019-02-28
+all_cre_loan_ratio,2019-02-01,2019-02-28,22.748973,percent,H.8 SA monthly CRE / loans,CREACBM027SBOG.US.2019-02-01.2019-02-28;LOANS.US.2019-02-01.2019-02-28
+yield_10y_minus_2y,2019-03-01,2019-03-31,0.160000,percentage points,10Y nominal treasury yield minus 2Y,GS10.US.2019-03-01.2019-03-31;GS2.US.2019-03-01.2019-03-31
+policy_rate_less_trailing_cpi,2019-03-01,2019-03-31,0.526814,percentage points,monthly effective funds rate minus trailing 12-month CPI-U SA change; ex post proxy,FEDFUNDS.US.2019-03-01.2019-03-31;CPIAUCSL.2019-03-01;CPIAUCSL.2018-03-01
+all_loan_deposit_ratio,2019-03-01,2019-03-31,77.161401,percent,H.8 SA monthly loans / deposits,LOANS.US.2019-03-01.2019-03-31;DPSACBM027SBOG.US.2019-03-01.2019-03-31
+all_cre_loan_ratio,2019-03-01,2019-03-31,22.775993,percent,H.8 SA monthly CRE / loans,CREACBM027SBOG.US.2019-03-01.2019-03-31;LOANS.US.2019-03-01.2019-03-31
+yield_10y_minus_2y,2019-04-01,2019-04-30,0.190000,percentage points,10Y nominal treasury yield minus 2Y,GS10.US.2019-04-01.2019-04-30;GS2.US.2019-04-01.2019-04-30
+policy_rate_less_trailing_cpi,2019-04-01,2019-04-30,0.419417,percentage points,monthly effective funds rate minus trailing 12-month CPI-U SA change; ex post proxy,FEDFUNDS.US.2019-04-01.2019-04-30;CPIAUCSL.2019-04-01;CPIAUCSL.2018-04-01
+all_loan_deposit_ratio,2019-04-01,2019-04-30,76.964667,percent,H.8 SA monthly loans / deposits,LOANS.US.2019-04-01.2019-04-30;DPSACBM027SBOG.US.2019-04-01.2019-04-30
+all_cre_loan_ratio,2019-04-01,2019-04-30,22.825061,percent,H.8 SA monthly CRE / loans,CREACBM027SBOG.US.2019-04-01.2019-04-30;LOANS.US.2019-04-01.2019-04-30
+yield_10y_minus_2y,2019-05-01,2019-05-31,0.190000,percentage points,10Y nominal treasury yield minus 2Y,GS10.US.2019-05-01.2019-05-31;GS2.US.2019-05-01.2019-05-31
+policy_rate_less_trailing_cpi,2019-05-01,2019-05-31,0.594089,percentage points,monthly effective funds rate minus trailing 12-month CPI-U SA change; ex post proxy,FEDFUNDS.US.2019-05-01.2019-05-31;CPIAUCSL.2019-05-01;CPIAUCSL.2018-05-01
+all_loan_deposit_ratio,2019-05-01,2019-05-31,77.002933,percent,H.8 SA monthly loans / deposits,LOANS.US.2019-05-01.2019-05-31;DPSACBM027SBOG.US.2019-05-01.2019-05-31
+all_cre_loan_ratio,2019-05-01,2019-05-31,22.846979,percent,H.8 SA monthly CRE / loans,CREACBM027SBOG.US.2019-05-01.2019-05-31;LOANS.US.2019-05-01.2019-05-31
+yield_10y_minus_2y,2019-06-01,2019-06-30,0.260000,percentage points,10Y nominal treasury yield minus 2Y,GS10.US.2019-06-01.2019-06-30;GS2.US.2019-06-01.2019-06-30
+policy_rate_less_trailing_cpi,2019-06-01,2019-06-30,0.708805,percentage points,monthly effective funds rate minus trailing 12-month CPI-U SA change; ex post proxy,FEDFUNDS.US.2019-06-01.2019-06-30;CPIAUCSL.2019-06-01;CPIAUCSL.2018-06-01
+all_loan_deposit_ratio,2019-06-01,2019-06-30,76.826416,percent,H.8 SA monthly loans / deposits,LOANS.US.2019-06-01.2019-06-30;DPSACBM027SBOG.US.2019-06-01.2019-06-30
+all_cre_loan_ratio,2019-06-01,2019-06-30,22.814933,percent,H.8 SA monthly CRE / loans,CREACBM027SBOG.US.2019-06-01.2019-06-30;LOANS.US.2019-06-01.2019-06-30
+yield_10y_minus_2y,2019-07-01,2019-07-31,0.220000,percentage points,10Y nominal treasury yield minus 2Y,GS10.US.2019-07-01.2019-07-31;GS2.US.2019-07-01.2019-07-31
+policy_rate_less_trailing_cpi,2019-07-01,2019-07-31,0.573669,percentage points,monthly effective funds rate minus trailing 12-month CPI-U SA change; ex post proxy,FEDFUNDS.US.2019-07-01.2019-07-31;CPIAUCSL.2019-07-01;CPIAUCSL.2018-07-01
+all_loan_deposit_ratio,2019-07-01,2019-07-31,76.882555,percent,H.8 SA monthly loans / deposits,LOANS.US.2019-07-01.2019-07-31;DPSACBM027SBOG.US.2019-07-01.2019-07-31
+all_cre_loan_ratio,2019-07-01,2019-07-31,22.824577,percent,H.8 SA monthly CRE / loans,CREACBM027SBOG.US.2019-07-01.2019-07-31;LOANS.US.2019-07-01.2019-07-31
+yield_10y_minus_2y,2019-08-01,2019-08-31,0.060000,percentage points,10Y nominal treasury yield minus 2Y,GS10.US.2019-08-01.2019-08-31;GS2.US.2019-08-01.2019-08-31
+policy_rate_less_trailing_cpi,2019-08-01,2019-08-31,0.392359,percentage points,monthly effective funds rate minus trailing 12-month CPI-U SA change; ex post proxy,FEDFUNDS.US.2019-08-01.2019-08-31;CPIAUCSL.2019-08-01;CPIAUCSL.2018-08-01
+all_loan_deposit_ratio,2019-08-01,2019-08-31,76.980325,percent,H.8 SA monthly loans / deposits,LOANS.US.2019-08-01.2019-08-31;DPSACBM027SBOG.US.2019-08-01.2019-08-31
+all_cre_loan_ratio,2019-08-01,2019-08-31,22.787531,percent,H.8 SA monthly CRE / loans,CREACBM027SBOG.US.2019-08-01.2019-08-31;LOANS.US.2019-08-01.2019-08-31
+yield_10y_minus_2y,2019-09-01,2019-09-30,0.050000,percentage points,10Y nominal treasury yield minus 2Y,GS10.US.2019-09-01.2019-09-30;GS2.US.2019-09-01.2019-09-30
+policy_rate_less_trailing_cpi,2019-09-01,2019-09-30,0.355502,percentage points,monthly effective funds rate minus trailing 12-month CPI-U SA change; ex post proxy,FEDFUNDS.US.2019-09-01.2019-09-30;CPIAUCSL.2019-09-01;CPIAUCSL.2018-09-01
+all_loan_deposit_ratio,2019-09-01,2019-09-30,76.644165,percent,H.8 SA monthly loans / deposits,LOANS.US.2019-09-01.2019-09-30;DPSACBM027SBOG.US.2019-09-01.2019-09-30
+all_cre_loan_ratio,2019-09-01,2019-09-30,22.846748,percent,H.8 SA monthly CRE / loans,CREACBM027SBOG.US.2019-09-01.2019-09-30;LOANS.US.2019-09-01.2019-09-30
+yield_10y_minus_2y,2019-10-01,2019-10-31,0.160000,percentage points,10Y nominal treasury yield minus 2Y,GS10.US.2019-10-01.2019-10-31;GS2.US.2019-10-01.2019-10-31
+policy_rate_less_trailing_cpi,2019-10-01,2019-10-31,0.096026,percentage points,monthly effective funds rate minus trailing 12-month CPI-U SA change; ex post proxy,FEDFUNDS.US.2019-10-01.2019-10-31;CPIAUCSL.2019-10-01;CPIAUCSL.2018-10-01
+all_loan_deposit_ratio,2019-10-01,2019-10-31,76.265908,percent,H.8 SA monthly loans / deposits,LOANS.US.2019-10-01.2019-10-31;DPSACBM027SBOG.US.2019-10-01.2019-10-31
+all_cre_loan_ratio,2019-10-01,2019-10-31,22.885697,percent,H.8 SA monthly CRE / loans,CREACBM027SBOG.US.2019-10-01.2019-10-31;LOANS.US.2019-10-01.2019-10-31
+yield_10y_minus_2y,2019-11-01,2019-11-30,0.200000,percentage points,10Y nominal treasury yield minus 2Y,GS10.US.2019-11-01.2019-11-30;GS2.US.2019-11-01.2019-11-30
+policy_rate_less_trailing_cpi,2019-11-01,2019-11-30,-0.542290,percentage points,monthly effective funds rate minus trailing 12-month CPI-U SA change; ex post proxy,FEDFUNDS.US.2019-11-01.2019-11-30;CPIAUCSL.2019-11-01;CPIAUCSL.2018-11-01
+all_loan_deposit_ratio,2019-11-01,2019-11-30,76.011930,percent,H.8 SA monthly loans / deposits,LOANS.US.2019-11-01.2019-11-30;DPSACBM027SBOG.US.2019-11-01.2019-11-30
+all_cre_loan_ratio,2019-11-01,2019-11-30,22.952626,percent,H.8 SA monthly CRE / loans,CREACBM027SBOG.US.2019-11-01.2019-11-30;LOANS.US.2019-11-01.2019-11-30
+yield_10y_minus_2y,2019-12-01,2019-12-31,0.250000,percentage points,10Y nominal treasury yield minus 2Y,GS10.US.2019-12-01.2019-12-31;GS2.US.2019-12-01.2019-12-31
+policy_rate_less_trailing_cpi,2019-12-01,2019-12-31,-0.769527,percentage points,monthly effective funds rate minus trailing 12-month CPI-U SA change; ex post proxy,FEDFUNDS.US.2019-12-01.2019-12-31;CPIAUCSL.2019-12-01;CPIAUCSL.2018-12-01
+all_loan_deposit_ratio,2019-12-01,2019-12-31,76.014504,percent,H.8 SA monthly loans / deposits,LOANS.US.2019-12-01.2019-12-31;DPSACBM027SBOG.US.2019-12-01.2019-12-31
+all_cre_loan_ratio,2019-12-01,2019-12-31,23.120239,percent,H.8 SA monthly CRE / loans,CREACBM027SBOG.US.2019-12-01.2019-12-31;LOANS.US.2019-12-01.2019-12-31
+yield_10y_minus_2y,2020-01-01,2020-01-31,0.240000,percentage points,10Y nominal treasury yield minus 2Y,GS10.US.2020-01-01.2020-01-31;GS2.US.2020-01-01.2020-01-31
+policy_rate_less_trailing_cpi,2020-01-01,2020-01-31,-1.049768,percentage points,monthly effective funds rate minus trailing 12-month CPI-U SA change; ex post proxy,FEDFUNDS.US.2020-01-01.2020-01-31;CPIAUCSL.2020-01-01;CPIAUCSL.2019-01-01
+all_loan_deposit_ratio,2020-01-01,2020-01-31,75.632223,percent,H.8 SA monthly loans / deposits,LOANS.US.2020-01-01.2020-01-31;DPSACBM027SBOG.US.2020-01-01.2020-01-31
+all_cre_loan_ratio,2020-01-01,2020-01-31,23.198155,percent,H.8 SA monthly CRE / loans,CREACBM027SBOG.US.2020-01-01.2020-01-31;LOANS.US.2020-01-01.2020-01-31
+yield_10y_minus_2y,2020-02-01,2020-02-29,0.170000,percentage points,10Y nominal treasury yield minus 2Y,GS10.US.2020-02-01.2020-02-29;GS2.US.2020-02-01.2020-02-29
+policy_rate_less_trailing_cpi,2020-02-01,2020-02-29,-0.761317,percentage points,monthly effective funds rate minus trailing 12-month CPI-U SA change; ex post proxy,FEDFUNDS.US.2020-02-01.2020-02-29;CPIAUCSL.2020-02-01;CPIAUCSL.2019-02-01
+all_loan_deposit_ratio,2020-02-01,2020-02-29,75.470483,percent,H.8 SA monthly loans / deposits,LOANS.US.2020-02-01.2020-02-29;DPSACBM027SBOG.US.2020-02-01.2020-02-29
+all_cre_loan_ratio,2020-02-01,2020-02-29,23.241332,percent,H.8 SA monthly CRE / loans,CREACBM027SBOG.US.2020-02-01.2020-02-29;LOANS.US.2020-02-01.2020-02-29
+yield_10y_minus_2y,2020-03-01,2020-03-31,0.420000,percentage points,10Y nominal treasury yield minus 2Y,GS10.US.2020-03-01.2020-03-31;GS2.US.2020-03-01.2020-03-31
+policy_rate_less_trailing_cpi,2020-03-01,2020-03-31,-0.844040,percentage points,monthly effective funds rate minus trailing 12-month CPI-U SA change; ex post proxy,FEDFUNDS.US.2020-03-01.2020-03-31;CPIAUCSL.2020-03-01;CPIAUCSL.2019-03-01
+all_loan_deposit_ratio,2020-03-01,2020-03-31,75.313332,percent,H.8 SA monthly loans / deposits,LOANS.US.2020-03-01.2020-03-31;DPSACBM027SBOG.US.2020-03-01.2020-03-31
+all_cre_loan_ratio,2020-03-01,2020-03-31,22.629482,percent,H.8 SA monthly CRE / loans,CREACBM027SBOG.US.2020-03-01.2020-03-31;LOANS.US.2020-03-01.2020-03-31
+yield_10y_minus_2y,2020-04-01,2020-04-30,0.440000,percentage points,10Y nominal treasury yield minus 2Y,GS10.US.2020-04-01.2020-04-30;GS2.US.2020-04-01.2020-04-30
+policy_rate_less_trailing_cpi,2020-04-01,2020-04-30,-0.263047,percentage points,monthly effective funds rate minus trailing 12-month CPI-U SA change; ex post proxy,FEDFUNDS.US.2020-04-01.2020-04-30;CPIAUCSL.2020-04-01;CPIAUCSL.2019-04-01
+all_loan_deposit_ratio,2020-04-01,2020-04-30,73.419993,percent,H.8 SA monthly loans / deposits,LOANS.US.2020-04-01.2020-04-30;DPSACBM027SBOG.US.2020-04-01.2020-04-30
+all_cre_loan_ratio,2020-04-01,2020-04-30,22.024856,percent,H.8 SA monthly CRE / loans,CREACBM027SBOG.US.2020-04-01.2020-04-30;LOANS.US.2020-04-01.2020-04-30
+yield_10y_minus_2y,2020-05-01,2020-05-31,0.500000,percentage points,10Y nominal treasury yield minus 2Y,GS10.US.2020-05-01.2020-05-31;GS2.US.2020-05-01.2020-05-31
+policy_rate_less_trailing_cpi,2020-05-01,2020-05-31,-0.148201,percentage points,monthly effective funds rate minus trailing 12-month CPI-U SA change; ex post proxy,FEDFUNDS.US.2020-05-01.2020-05-31;CPIAUCSL.2020-05-01;CPIAUCSL.2019-05-01
+all_loan_deposit_ratio,2020-05-01,2020-05-31,70.831146,percent,H.8 SA monthly loans / deposits,LOANS.US.2020-05-01.2020-05-31;DPSACBM027SBOG.US.2020-05-01.2020-05-31
+all_cre_loan_ratio,2020-05-01,2020-05-31,21.973110,percent,H.8 SA monthly CRE / loans,CREACBM027SBOG.US.2020-05-01.2020-05-31;LOANS.US.2020-05-01.2020-05-31
+yield_10y_minus_2y,2020-06-01,2020-06-30,0.540000,percentage points,10Y nominal treasury yield minus 2Y,GS10.US.2020-06-01.2020-06-30;GS2.US.2020-06-01.2020-06-30
+policy_rate_less_trailing_cpi,2020-06-01,2020-06-30,-0.636656,percentage points,monthly effective funds rate minus trailing 12-month CPI-U SA change; ex post proxy,FEDFUNDS.US.2020-06-01.2020-06-30;CPIAUCSL.2020-06-01;CPIAUCSL.2019-06-01
+all_loan_deposit_ratio,2020-06-01,2020-06-30,68.943947,percent,H.8 SA monthly loans / deposits,LOANS.US.2020-06-01.2020-06-30;DPSACBM027SBOG.US.2020-06-01.2020-06-30
+all_cre_loan_ratio,2020-06-01,2020-06-30,22.300286,percent,H.8 SA monthly CRE / loans,CREACBM027SBOG.US.2020-06-01.2020-06-30;LOANS.US.2020-06-01.2020-06-30
+yield_10y_minus_2y,2020-07-01,2020-07-31,0.470000,percentage points,10Y nominal treasury yield minus 2Y,GS10.US.2020-07-01.2020-07-31;GS2.US.2020-07-01.2020-07-31
+policy_rate_less_trailing_cpi,2020-07-01,2020-07-31,-0.906865,percentage points,monthly effective funds rate minus trailing 12-month CPI-U SA change; ex post proxy,FEDFUNDS.US.2020-07-01.2020-07-31;CPIAUCSL.2020-07-01;CPIAUCSL.2019-07-01
+all_loan_deposit_ratio,2020-07-01,2020-07-31,68.280786,percent,H.8 SA monthly loans / deposits,LOANS.US.2020-07-01.2020-07-31;DPSACBM027SBOG.US.2020-07-01.2020-07-31
+all_cre_loan_ratio,2020-07-01,2020-07-31,22.539691,percent,H.8 SA monthly CRE / loans,CREACBM027SBOG.US.2020-07-01.2020-07-31;LOANS.US.2020-07-01.2020-07-31
+yield_10y_minus_2y,2020-08-01,2020-08-31,0.510000,percentage points,10Y nominal treasury yield minus 2Y,GS10.US.2020-08-01.2020-08-31;GS2.US.2020-08-01.2020-08-31
+policy_rate_less_trailing_cpi,2020-08-01,2020-08-31,-1.181070,percentage points,monthly effective funds rate minus trailing 12-month CPI-U SA change; ex post proxy,FEDFUNDS.US.2020-08-01.2020-08-31;CPIAUCSL.2020-08-01;CPIAUCSL.2019-08-01
+all_loan_deposit_ratio,2020-08-01,2020-08-31,67.898134,percent,H.8 SA monthly loans / deposits,LOANS.US.2020-08-01.2020-08-31;DPSACBM027SBOG.US.2020-08-01.2020-08-31
+all_cre_loan_ratio,2020-08-01,2020-08-31,22.691476,percent,H.8 SA monthly CRE / loans,CREACBM027SBOG.US.2020-08-01.2020-08-31;LOANS.US.2020-08-01.2020-08-31
+yield_10y_minus_2y,2020-09-01,2020-09-30,0.550000,percentage points,10Y nominal treasury yield minus 2Y,GS10.US.2020-09-01.2020-09-30;GS2.US.2020-09-01.2020-09-30
+policy_rate_less_trailing_cpi,2020-09-01,2020-09-30,-1.301023,percentage points,monthly effective funds rate minus trailing 12-month CPI-U SA change; ex post proxy,FEDFUNDS.US.2020-09-01.2020-09-30;CPIAUCSL.2020-09-01;CPIAUCSL.2019-09-01
+all_loan_deposit_ratio,2020-09-01,2020-09-30,66.985181,percent,H.8 SA monthly loans / deposits,LOANS.US.2020-09-01.2020-09-30;DPSACBM027SBOG.US.2020-09-01.2020-09-30
+all_cre_loan_ratio,2020-09-01,2020-09-30,22.824033,percent,H.8 SA monthly CRE / loans,CREACBM027SBOG.US.2020-09-01.2020-09-30;LOANS.US.2020-09-01.2020-09-30
+yield_10y_minus_2y,2020-10-01,2020-10-31,0.640000,percentage points,10Y nominal treasury yield minus 2Y,GS10.US.2020-10-01.2020-10-31;GS2.US.2020-10-01.2020-10-31
+policy_rate_less_trailing_cpi,2020-10-01,2020-10-31,-1.140386,percentage points,monthly effective funds rate minus trailing 12-month CPI-U SA change; ex post proxy,FEDFUNDS.US.2020-10-01.2020-10-31;CPIAUCSL.2020-10-01;CPIAUCSL.2019-10-01
+all_loan_deposit_ratio,2020-10-01,2020-10-31,66.145006,percent,H.8 SA monthly loans / deposits,LOANS.US.2020-10-01.2020-10-31;DPSACBM027SBOG.US.2020-10-01.2020-10-31
+all_cre_loan_ratio,2020-10-01,2020-10-31,22.996245,percent,H.8 SA monthly CRE / loans,CREACBM027SBOG.US.2020-10-01.2020-10-31;LOANS.US.2020-10-01.2020-10-31
+yield_10y_minus_2y,2020-11-01,2020-11-30,0.700000,percentage points,10Y nominal treasury yield minus 2Y,GS10.US.2020-11-01.2020-11-30;GS2.US.2020-11-01.2020-11-30
+policy_rate_less_trailing_cpi,2020-11-01,2020-11-30,-1.085745,percentage points,monthly effective funds rate minus trailing 12-month CPI-U SA change; ex post proxy,FEDFUNDS.US.2020-11-01.2020-11-30;CPIAUCSL.2020-11-01;CPIAUCSL.2019-11-01
+all_loan_deposit_ratio,2020-11-01,2020-11-30,65.216156,percent,H.8 SA monthly loans / deposits,LOANS.US.2020-11-01.2020-11-30;DPSACBM027SBOG.US.2020-11-01.2020-11-30
+all_cre_loan_ratio,2020-11-01,2020-11-30,23.149666,percent,H.8 SA monthly CRE / loans,CREACBM027SBOG.US.2020-11-01.2020-11-30;LOANS.US.2020-11-01.2020-11-30
+yield_10y_minus_2y,2020-12-01,2020-12-31,0.790000,percentage points,10Y nominal treasury yield minus 2Y,GS10.US.2020-12-01.2020-12-31;GS2.US.2020-12-01.2020-12-31
+policy_rate_less_trailing_cpi,2020-12-01,2020-12-31,-1.230419,percentage points,monthly effective funds rate minus trailing 12-month CPI-U SA change; ex post proxy,FEDFUNDS.US.2020-12-01.2020-12-31;CPIAUCSL.2020-12-01;CPIAUCSL.2019-12-01
+all_loan_deposit_ratio,2020-12-01,2020-12-31,64.512597,percent,H.8 SA monthly loans / deposits,LOANS.US.2020-12-01.2020-12-31;DPSACBM027SBOG.US.2020-12-01.2020-12-31
+all_cre_loan_ratio,2020-12-01,2020-12-31,23.258986,percent,H.8 SA monthly CRE / loans,CREACBM027SBOG.US.2020-12-01.2020-12-31;LOANS.US.2020-12-01.2020-12-31
+yield_10y_minus_2y,2021-01-01,2021-01-31,0.950000,percentage points,10Y nominal treasury yield minus 2Y,GS10.US.2021-01-01.2021-01-31;GS2.US.2021-01-01.2021-01-31
+policy_rate_less_trailing_cpi,2021-01-01,2021-01-31,-1.283844,percentage points,monthly effective funds rate minus trailing 12-month CPI-U SA change; ex post proxy,FEDFUNDS.US.2021-01-01.2021-01-31;CPIAUCSL.2021-01-01;CPIAUCSL.2020-01-01
+all_loan_deposit_ratio,2021-01-01,2021-01-31,63.802693,percent,H.8 SA monthly loans / deposits,LOANS.US.2021-01-01.2021-01-31;DPSACBM027SBOG.US.2021-01-01.2021-01-31
+all_cre_loan_ratio,2021-01-01,2021-01-31,23.355030,percent,H.8 SA monthly CRE / loans,CREACBM027SBOG.US.2021-01-01.2021-01-31;LOANS.US.2021-01-01.2021-01-31
+yield_10y_minus_2y,2021-02-01,2021-02-28,1.140000,percentage points,10Y nominal treasury yield minus 2Y,GS10.US.2021-02-01.2021-02-28;GS2.US.2021-02-01.2021-02-28
+policy_rate_less_trailing_cpi,2021-02-01,2021-02-28,-1.589817,percentage points,monthly effective funds rate minus trailing 12-month CPI-U SA change; ex post proxy,FEDFUNDS.US.2021-02-01.2021-02-28;CPIAUCSL.2021-02-01;CPIAUCSL.2020-02-01
+all_loan_deposit_ratio,2021-02-01,2021-02-28,63.276310,percent,H.8 SA monthly loans / deposits,LOANS.US.2021-02-01.2021-02-28;DPSACBM027SBOG.US.2021-02-01.2021-02-28
+all_cre_loan_ratio,2021-02-01,2021-02-28,23.297557,percent,H.8 SA monthly CRE / loans,CREACBM027SBOG.US.2021-02-01.2021-02-28;LOANS.US.2021-02-01.2021-02-28
+yield_10y_minus_2y,2021-03-01,2021-03-31,1.460000,percentage points,10Y nominal treasury yield minus 2Y,GS10.US.2021-03-01.2021-03-31;GS2.US.2021-03-01.2021-03-31
+policy_rate_less_trailing_cpi,2021-03-01,2021-03-31,-2.597819,percentage points,monthly effective funds rate minus trailing 12-month CPI-U SA change; ex post proxy,FEDFUNDS.US.2021-03-01.2021-03-31;CPIAUCSL.2021-03-01;CPIAUCSL.2020-03-01
+all_loan_deposit_ratio,2021-03-01,2021-03-31,62.274423,percent,H.8 SA monthly loans / deposits,LOANS.US.2021-03-01.2021-03-31;DPSACBM027SBOG.US.2021-03-01.2021-03-31
+all_cre_loan_ratio,2021-03-01,2021-03-31,23.328053,percent,H.8 SA monthly CRE / loans,CREACBM027SBOG.US.2021-03-01.2021-03-31;LOANS.US.2021-03-01.2021-03-31
+yield_10y_minus_2y,2021-04-01,2021-04-30,1.480000,percentage points,10Y nominal treasury yield minus 2Y,GS10.US.2021-04-01.2021-04-30;GS2.US.2021-04-01.2021-04-30
+policy_rate_less_trailing_cpi,2021-04-01,2021-04-30,-4.063077,percentage points,monthly effective funds rate minus trailing 12-month CPI-U SA change; ex post proxy,FEDFUNDS.US.2021-04-01.2021-04-30;CPIAUCSL.2021-04-01;CPIAUCSL.2020-04-01
+all_loan_deposit_ratio,2021-04-01,2021-04-30,61.236231,percent,H.8 SA monthly loans / deposits,LOANS.US.2021-04-01.2021-04-30;DPSACBM027SBOG.US.2021-04-01.2021-04-30
+all_cre_loan_ratio,2021-04-01,2021-04-30,23.436256,percent,H.8 SA monthly CRE / loans,CREACBM027SBOG.US.2021-04-01.2021-04-30;LOANS.US.2021-04-01.2021-04-30
+yield_10y_minus_2y,2021-05-01,2021-05-31,1.460000,percentage points,10Y nominal treasury yield minus 2Y,GS10.US.2021-05-01.2021-05-31;GS2.US.2021-05-01.2021-05-31
+policy_rate_less_trailing_cpi,2021-05-01,2021-05-31,-4.858257,percentage points,monthly effective funds rate minus trailing 12-month CPI-U SA change; ex post proxy,FEDFUNDS.US.2021-05-01.2021-05-31;CPIAUCSL.2021-05-01;CPIAUCSL.2020-05-01
+all_loan_deposit_ratio,2021-05-01,2021-05-31,60.670102,percent,H.8 SA monthly loans / deposits,LOANS.US.2021-05-01.2021-05-31;DPSACBM027SBOG.US.2021-05-01.2021-05-31
+all_cre_loan_ratio,2021-05-01,2021-05-31,23.435727,percent,H.8 SA monthly CRE / loans,CREACBM027SBOG.US.2021-05-01.2021-05-31;LOANS.US.2021-05-01.2021-05-31
+yield_10y_minus_2y,2021-06-01,2021-06-30,1.320000,percentage points,10Y nominal treasury yield minus 2Y,GS10.US.2021-06-01.2021-06-30;GS2.US.2021-06-01.2021-06-30
+policy_rate_less_trailing_cpi,2021-06-01,2021-06-30,-5.215633,percentage points,monthly effective funds rate minus trailing 12-month CPI-U SA change; ex post proxy,FEDFUNDS.US.2021-06-01.2021-06-30;CPIAUCSL.2021-06-01;CPIAUCSL.2020-06-01
+all_loan_deposit_ratio,2021-06-01,2021-06-30,60.452524,percent,H.8 SA monthly loans / deposits,LOANS.US.2021-06-01.2021-06-30;DPSACBM027SBOG.US.2021-06-01.2021-06-30
+all_cre_loan_ratio,2021-06-01,2021-06-30,23.640865,percent,H.8 SA monthly CRE / loans,CREACBM027SBOG.US.2021-06-01.2021-06-30;LOANS.US.2021-06-01.2021-06-30
+yield_10y_minus_2y,2021-07-01,2021-07-31,1.100000,percentage points,10Y nominal treasury yield minus 2Y,GS10.US.2021-07-01.2021-07-31;GS2.US.2021-07-01.2021-07-31
+policy_rate_less_trailing_cpi,2021-07-01,2021-07-31,-5.145169,percentage points,monthly effective funds rate minus trailing 12-month CPI-U SA change; ex post proxy,FEDFUNDS.US.2021-07-01.2021-07-31;CPIAUCSL.2021-07-01;CPIAUCSL.2020-07-01
+all_loan_deposit_ratio,2021-07-01,2021-07-31,60.252796,percent,H.8 SA monthly loans / deposits,LOANS.US.2021-07-01.2021-07-31;DPSACBM027SBOG.US.2021-07-01.2021-07-31
+all_cre_loan_ratio,2021-07-01,2021-07-31,23.673009,percent,H.8 SA monthly CRE / loans,CREACBM027SBOG.US.2021-07-01.2021-07-31;LOANS.US.2021-07-01.2021-07-31
+yield_10y_minus_2y,2021-08-01,2021-08-31,1.060000,percentage points,10Y nominal treasury yield minus 2Y,GS10.US.2021-08-01.2021-08-31;GS2.US.2021-08-01.2021-08-31
+policy_rate_less_trailing_cpi,2021-08-01,2021-08-31,-5.062015,percentage points,monthly effective funds rate minus trailing 12-month CPI-U SA change; ex post proxy,FEDFUNDS.US.2021-08-01.2021-08-31;CPIAUCSL.2021-08-01;CPIAUCSL.2020-08-01
+all_loan_deposit_ratio,2021-08-01,2021-08-31,59.892899,percent,H.8 SA monthly loans / deposits,LOANS.US.2021-08-01.2021-08-31;DPSACBM027SBOG.US.2021-08-01.2021-08-31
+all_cre_loan_ratio,2021-08-01,2021-08-31,23.689093,percent,H.8 SA monthly CRE / loans,CREACBM027SBOG.US.2021-08-01.2021-08-31;LOANS.US.2021-08-01.2021-08-31
+yield_10y_minus_2y,2021-09-01,2021-09-30,1.130000,percentage points,10Y nominal treasury yield minus 2Y,GS10.US.2021-09-01.2021-09-30;GS2.US.2021-09-01.2021-09-30
+policy_rate_less_trailing_cpi,2021-09-01,2021-09-30,-5.271216,percentage points,monthly effective funds rate minus trailing 12-month CPI-U SA change; ex post proxy,FEDFUNDS.US.2021-09-01.2021-09-30;CPIAUCSL.2021-09-01;CPIAUCSL.2020-09-01
+all_loan_deposit_ratio,2021-09-01,2021-09-30,59.648498,percent,H.8 SA monthly loans / deposits,LOANS.US.2021-09-01.2021-09-30;DPSACBM027SBOG.US.2021-09-01.2021-09-30
+all_cre_loan_ratio,2021-09-01,2021-09-30,23.749346,percent,H.8 SA monthly CRE / loans,CREACBM027SBOG.US.2021-09-01.2021-09-30;LOANS.US.2021-09-01.2021-09-30
+yield_10y_minus_2y,2021-10-01,2021-10-31,1.190000,percentage points,10Y nominal treasury yield minus 2Y,GS10.US.2021-10-01.2021-10-31;GS2.US.2021-10-01.2021-10-31
+policy_rate_less_trailing_cpi,2021-10-01,2021-10-31,-6.155042,percentage points,monthly effective funds rate minus trailing 12-month CPI-U SA change; ex post proxy,FEDFUNDS.US.2021-10-01.2021-10-31;CPIAUCSL.2021-10-01;CPIAUCSL.2020-10-01
+all_loan_deposit_ratio,2021-10-01,2021-10-31,59.503706,percent,H.8 SA monthly loans / deposits,LOANS.US.2021-10-01.2021-10-31;DPSACBM027SBOG.US.2021-10-01.2021-10-31
+all_cre_loan_ratio,2021-10-01,2021-10-31,23.709453,percent,H.8 SA monthly CRE / loans,CREACBM027SBOG.US.2021-10-01.2021-10-31;LOANS.US.2021-10-01.2021-10-31
+yield_10y_minus_2y,2021-11-01,2021-11-30,1.050000,percentage points,10Y nominal treasury yield minus 2Y,GS10.US.2021-11-01.2021-11-30;GS2.US.2021-11-01.2021-11-30
+policy_rate_less_trailing_cpi,2021-11-01,2021-11-30,-6.821970,percentage points,monthly effective funds rate minus trailing 12-month CPI-U SA change; ex post proxy,FEDFUNDS.US.2021-11-01.2021-11-30;CPIAUCSL.2021-11-01;CPIAUCSL.2020-11-01
+all_loan_deposit_ratio,2021-11-01,2021-11-30,59.428448,percent,H.8 SA monthly loans / deposits,LOANS.US.2021-11-01.2021-11-30;DPSACBM027SBOG.US.2021-11-01.2021-11-30
+all_cre_loan_ratio,2021-11-01,2021-11-30,23.699137,percent,H.8 SA monthly CRE / loans,CREACBM027SBOG.US.2021-11-01.2021-11-30;LOANS.US.2021-11-01.2021-11-30
+yield_10y_minus_2y,2021-12-01,2021-12-31,0.790000,percentage points,10Y nominal treasury yield minus 2Y,GS10.US.2021-12-01.2021-12-31;GS2.US.2021-12-01.2021-12-31
+policy_rate_less_trailing_cpi,2021-12-01,2021-12-31,-7.094340,percentage points,monthly effective funds rate minus trailing 12-month CPI-U SA change; ex post proxy,FEDFUNDS.US.2021-12-01.2021-12-31;CPIAUCSL.2021-12-01;CPIAUCSL.2020-12-01
+all_loan_deposit_ratio,2021-12-01,2021-12-31,59.808630,percent,H.8 SA monthly loans / deposits,LOANS.US.2021-12-01.2021-12-31;DPSACBM027SBOG.US.2021-12-01.2021-12-31
+all_cre_loan_ratio,2021-12-01,2021-12-31,23.603097,percent,H.8 SA monthly CRE / loans,CREACBM027SBOG.US.2021-12-01.2021-12-31;LOANS.US.2021-12-01.2021-12-31
+yield_10y_minus_2y,2022-01-01,2022-01-31,0.780000,percentage points,10Y nominal treasury yield minus 2Y,GS10.US.2022-01-01.2022-01-31;GS2.US.2022-01-01.2022-01-31
+policy_rate_less_trailing_cpi,2022-01-01,2022-01-31,-7.478806,percentage points,monthly effective funds rate minus trailing 12-month CPI-U SA change; ex post proxy,FEDFUNDS.US.2022-01-01.2022-01-31;CPIAUCSL.2022-01-01;CPIAUCSL.2021-01-01
+all_loan_deposit_ratio,2022-01-01,2022-01-31,59.960535,percent,H.8 SA monthly loans / deposits,LOANS.US.2022-01-01.2022-01-31;DPSACBM027SBOG.US.2022-01-01.2022-01-31
+all_cre_loan_ratio,2022-01-01,2022-01-31,23.608474,percent,H.8 SA monthly CRE / loans,CREACBM027SBOG.US.2022-01-01.2022-01-31;LOANS.US.2022-01-01.2022-01-31
+yield_10y_minus_2y,2022-02-01,2022-02-28,0.490000,percentage points,10Y nominal treasury yield minus 2Y,GS10.US.2022-02-01.2022-02-28;GS2.US.2022-02-01.2022-02-28
+policy_rate_less_trailing_cpi,2022-02-01,2022-02-28,-7.857279,percentage points,monthly effective funds rate minus trailing 12-month CPI-U SA change; ex post proxy,FEDFUNDS.US.2022-02-01.2022-02-28;CPIAUCSL.2022-02-01;CPIAUCSL.2021-02-01
+all_loan_deposit_ratio,2022-02-01,2022-02-28,60.067646,percent,H.8 SA monthly loans / deposits,LOANS.US.2022-02-01.2022-02-28;DPSACBM027SBOG.US.2022-02-01.2022-02-28
+all_cre_loan_ratio,2022-02-01,2022-02-28,23.629156,percent,H.8 SA monthly CRE / loans,CREACBM027SBOG.US.2022-02-01.2022-02-28;LOANS.US.2022-02-01.2022-02-28
+yield_10y_minus_2y,2022-03-01,2022-03-31,0.220000,percentage points,10Y nominal treasury yield minus 2Y,GS10.US.2022-03-01.2022-03-31;GS2.US.2022-03-01.2022-03-31
+policy_rate_less_trailing_cpi,2022-03-01,2022-03-31,-8.372205,percentage points,monthly effective funds rate minus trailing 12-month CPI-U SA change; ex post proxy,FEDFUNDS.US.2022-03-01.2022-03-31;CPIAUCSL.2022-03-01;CPIAUCSL.2021-03-01
+all_loan_deposit_ratio,2022-03-01,2022-03-31,60.611882,percent,H.8 SA monthly loans / deposits,LOANS.US.2022-03-01.2022-03-31;DPSACBM027SBOG.US.2022-03-01.2022-03-31
+all_cre_loan_ratio,2022-03-01,2022-03-31,23.547249,percent,H.8 SA monthly CRE / loans,CREACBM027SBOG.US.2022-03-01.2022-03-31;LOANS.US.2022-03-01.2022-03-31
+yield_10y_minus_2y,2022-04-01,2022-04-30,0.210000,percentage points,10Y nominal treasury yield minus 2Y,GS10.US.2022-04-01.2022-04-30;GS2.US.2022-04-01.2022-04-30
+policy_rate_less_trailing_cpi,2022-04-01,2022-04-30,-7.901751,percentage points,monthly effective funds rate minus trailing 12-month CPI-U SA change; ex post proxy,FEDFUNDS.US.2022-04-01.2022-04-30;CPIAUCSL.2022-04-01;CPIAUCSL.2021-04-01
+all_loan_deposit_ratio,2022-04-01,2022-04-30,61.118888,percent,H.8 SA monthly loans / deposits,LOANS.US.2022-04-01.2022-04-30;DPSACBM027SBOG.US.2022-04-01.2022-04-30
+all_cre_loan_ratio,2022-04-01,2022-04-30,23.569037,percent,H.8 SA monthly CRE / loans,CREACBM027SBOG.US.2022-04-01.2022-04-30;LOANS.US.2022-04-01.2022-04-30
+yield_10y_minus_2y,2022-05-01,2022-05-31,0.280000,percentage points,10Y nominal treasury yield minus 2Y,GS10.US.2022-05-01.2022-05-31;GS2.US.2022-05-01.2022-05-31
+policy_rate_less_trailing_cpi,2022-05-01,2022-05-31,-7.768171,percentage points,monthly effective funds rate minus trailing 12-month CPI-U SA change; ex post proxy,FEDFUNDS.US.2022-05-01.2022-05-31;CPIAUCSL.2022-05-01;CPIAUCSL.2021-05-01
+all_loan_deposit_ratio,2022-05-01,2022-05-31,61.991331,percent,H.8 SA monthly loans / deposits,LOANS.US.2022-05-01.2022-05-31;DPSACBM027SBOG.US.2022-05-01.2022-05-31
+all_cre_loan_ratio,2022-05-01,2022-05-31,23.465262,percent,H.8 SA monthly CRE / loans,CREACBM027SBOG.US.2022-05-01.2022-05-31;LOANS.US.2022-05-01.2022-05-31
+yield_10y_minus_2y,2022-06-01,2022-06-30,0.140000,percentage points,10Y nominal treasury yield minus 2Y,GS10.US.2022-06-01.2022-06-30;GS2.US.2022-06-01.2022-06-30
+policy_rate_less_trailing_cpi,2022-06-01,2022-06-30,-7.769361,percentage points,monthly effective funds rate minus trailing 12-month CPI-U SA change; ex post proxy,FEDFUNDS.US.2022-06-01.2022-06-30;CPIAUCSL.2022-06-01;CPIAUCSL.2021-06-01
+all_loan_deposit_ratio,2022-06-01,2022-06-30,63.064338,percent,H.8 SA monthly loans / deposits,LOANS.US.2022-06-01.2022-06-30;DPSACBM027SBOG.US.2022-06-01.2022-06-30
+all_cre_loan_ratio,2022-06-01,2022-06-30,23.379705,percent,H.8 SA monthly CRE / loans,CREACBM027SBOG.US.2022-06-01.2022-06-30;LOANS.US.2022-06-01.2022-06-30
+yield_10y_minus_2y,2022-07-01,2022-07-31,-0.140000,percentage points,10Y nominal treasury yield minus 2Y,GS10.US.2022-07-01.2022-07-31;GS2.US.2022-07-01.2022-07-31
+policy_rate_less_trailing_cpi,2022-07-01,2022-07-31,-6.782577,percentage points,monthly effective funds rate minus trailing 12-month CPI-U SA change; ex post proxy,FEDFUNDS.US.2022-07-01.2022-07-31;CPIAUCSL.2022-07-01;CPIAUCSL.2021-07-01
+all_loan_deposit_ratio,2022-07-01,2022-07-31,63.712013,percent,H.8 SA monthly loans / deposits,LOANS.US.2022-07-01.2022-07-31;DPSACBM027SBOG.US.2022-07-01.2022-07-31
+all_cre_loan_ratio,2022-07-01,2022-07-31,23.418044,percent,H.8 SA monthly CRE / loans,CREACBM027SBOG.US.2022-07-01.2022-07-31;LOANS.US.2022-07-01.2022-07-31
+yield_10y_minus_2y,2022-08-01,2022-08-31,-0.350000,percentage points,10Y nominal treasury yield minus 2Y,GS10.US.2022-08-01.2022-08-31;GS2.US.2022-08-01.2022-08-31
+policy_rate_less_trailing_cpi,2022-08-01,2022-08-31,-5.892579,percentage points,monthly effective funds rate minus trailing 12-month CPI-U SA change; ex post proxy,FEDFUNDS.US.2022-08-01.2022-08-31;CPIAUCSL.2022-08-01;CPIAUCSL.2021-08-01
+all_loan_deposit_ratio,2022-08-01,2022-08-31,64.286215,percent,H.8 SA monthly loans / deposits,LOANS.US.2022-08-01.2022-08-31;DPSACBM027SBOG.US.2022-08-01.2022-08-31
+all_cre_loan_ratio,2022-08-01,2022-08-31,23.504635,percent,H.8 SA monthly CRE / loans,CREACBM027SBOG.US.2022-08-01.2022-08-31;LOANS.US.2022-08-01.2022-08-31
+yield_10y_minus_2y,2022-09-01,2022-09-30,-0.340000,percentage points,10Y nominal treasury yield minus 2Y,GS10.US.2022-09-01.2022-09-30;GS2.US.2022-09-01.2022-09-30
+policy_rate_less_trailing_cpi,2022-09-01,2022-09-30,-5.632107,percentage points,monthly effective funds rate minus trailing 12-month CPI-U SA change; ex post proxy,FEDFUNDS.US.2022-09-01.2022-09-30;CPIAUCSL.2022-09-01;CPIAUCSL.2021-09-01
+all_loan_deposit_ratio,2022-09-01,2022-09-30,65.181150,percent,H.8 SA monthly loans / deposits,LOANS.US.2022-09-01.2022-09-30;DPSACBM027SBOG.US.2022-09-01.2022-09-30
+all_cre_loan_ratio,2022-09-01,2022-09-30,23.511720,percent,H.8 SA monthly CRE / loans,CREACBM027SBOG.US.2022-09-01.2022-09-30;LOANS.US.2022-09-01.2022-09-30
+yield_10y_minus_2y,2022-10-01,2022-10-31,-0.400000,percentage points,10Y nominal treasury yield minus 2Y,GS10.US.2022-10-01.2022-10-31;GS2.US.2022-10-01.2022-10-31
+policy_rate_less_trailing_cpi,2022-10-01,2022-10-31,-4.678814,percentage points,monthly effective funds rate minus trailing 12-month CPI-U SA change; ex post proxy,FEDFUNDS.US.2022-10-01.2022-10-31;CPIAUCSL.2022-10-01;CPIAUCSL.2021-10-01
+all_loan_deposit_ratio,2022-10-01,2022-10-31,66.294738,percent,H.8 SA monthly loans / deposits,LOANS.US.2022-10-01.2022-10-31;DPSACBM027SBOG.US.2022-10-01.2022-10-31
+all_cre_loan_ratio,2022-10-01,2022-10-31,23.512447,percent,H.8 SA monthly CRE / loans,CREACBM027SBOG.US.2022-10-01.2022-10-31;LOANS.US.2022-10-01.2022-10-31
+yield_10y_minus_2y,2022-11-01,2022-11-30,-0.610000,percentage points,10Y nominal treasury yield minus 2Y,GS10.US.2022-11-01.2022-11-30;GS2.US.2022-11-01.2022-11-30
+policy_rate_less_trailing_cpi,2022-11-01,2022-11-30,-3.342856,percentage points,monthly effective funds rate minus trailing 12-month CPI-U SA change; ex post proxy,FEDFUNDS.US.2022-11-01.2022-11-30;CPIAUCSL.2022-11-01;CPIAUCSL.2021-11-01
+all_loan_deposit_ratio,2022-11-01,2022-11-30,66.934435,percent,H.8 SA monthly loans / deposits,LOANS.US.2022-11-01.2022-11-30;DPSACBM027SBOG.US.2022-11-01.2022-11-30
+all_cre_loan_ratio,2022-11-01,2022-11-30,23.559610,percent,H.8 SA monthly CRE / loans,CREACBM027SBOG.US.2022-11-01.2022-11-30;LOANS.US.2022-11-01.2022-11-30
+yield_10y_minus_2y,2022-12-01,2022-12-31,-0.670000,percentage points,10Y nominal treasury yield minus 2Y,GS10.US.2022-12-01.2022-12-31;GS2.US.2022-12-01.2022-12-31
+policy_rate_less_trailing_cpi,2022-12-01,2022-12-31,-2.304600,percentage points,monthly effective funds rate minus trailing 12-month CPI-U SA change; ex post proxy,FEDFUNDS.US.2022-12-01.2022-12-31;CPIAUCSL.2022-12-01;CPIAUCSL.2021-12-01
+all_loan_deposit_ratio,2022-12-01,2022-12-31,67.493220,percent,H.8 SA monthly loans / deposits,LOANS.US.2022-12-01.2022-12-31;DPSACBM027SBOG.US.2022-12-01.2022-12-31
+all_cre_loan_ratio,2022-12-01,2022-12-31,23.945014,percent,H.8 SA monthly CRE / loans,CREACBM027SBOG.US.2022-12-01.2022-12-31;LOANS.US.2022-12-01.2022-12-31
+yield_10y_minus_2y,2023-01-01,2023-01-31,-0.680000,percentage points,10Y nominal treasury yield minus 2Y,GS10.US.2023-01-01.2023-01-31;GS2.US.2023-01-01.2023-01-31
+policy_rate_less_trailing_cpi,2023-01-01,2023-01-31,-1.997179,percentage points,monthly effective funds rate minus trailing 12-month CPI-U SA change; ex post proxy,FEDFUNDS.US.2023-01-01.2023-01-31;CPIAUCSL.2023-01-01;CPIAUCSL.2022-01-01
+all_loan_deposit_ratio,2023-01-01,2023-01-31,67.944816,percent,H.8 SA monthly loans / deposits,LOANS.US.2023-01-01.2023-01-31;DPSACBM027SBOG.US.2023-01-01.2023-01-31
+all_cre_loan_ratio,2023-01-01,2023-01-31,23.932724,percent,H.8 SA monthly CRE / loans,CREACBM027SBOG.US.2023-01-01.2023-01-31;LOANS.US.2023-01-01.2023-01-31
+yield_10y_minus_2y,2023-02-01,2023-02-28,-0.780000,percentage points,10Y nominal treasury yield minus 2Y,GS10.US.2023-02-01.2023-02-28;GS2.US.2023-02-01.2023-02-28
+policy_rate_less_trailing_cpi,2023-02-01,2023-02-28,-1.387821,percentage points,monthly effective funds rate minus trailing 12-month CPI-U SA change; ex post proxy,FEDFUNDS.US.2023-02-01.2023-02-28;CPIAUCSL.2023-02-01;CPIAUCSL.2022-02-01
+all_loan_deposit_ratio,2023-02-01,2023-02-28,68.406426,percent,H.8 SA monthly loans / deposits,LOANS.US.2023-02-01.2023-02-28;DPSACBM027SBOG.US.2023-02-01.2023-02-28
+all_cre_loan_ratio,2023-02-01,2023-02-28,24.021679,percent,H.8 SA monthly CRE / loans,CREACBM027SBOG.US.2023-02-01.2023-02-28;LOANS.US.2023-02-01.2023-02-28
+yield_10y_minus_2y,2023-03-01,2023-03-31,-0.640000,percentage points,10Y nominal treasury yield minus 2Y,GS10.US.2023-03-01.2023-03-31;GS2.US.2023-03-01.2023-03-31
+policy_rate_less_trailing_cpi,2023-03-01,2023-03-31,-0.267719,percentage points,monthly effective funds rate minus trailing 12-month CPI-U SA change; ex post proxy,FEDFUNDS.US.2023-03-01.2023-03-31;CPIAUCSL.2023-03-01;CPIAUCSL.2022-03-01
+all_loan_deposit_ratio,2023-03-01,2023-03-31,69.639840,percent,H.8 SA monthly loans / deposits,LOANS.US.2023-03-01.2023-03-31;DPSACBM027SBOG.US.2023-03-01.2023-03-31
+all_cre_loan_ratio,2023-03-01,2023-03-31,23.998339,percent,H.8 SA monthly CRE / loans,CREACBM027SBOG.US.2023-03-01.2023-03-31;LOANS.US.2023-03-01.2023-03-31
+yield_10y_minus_2y,2023-04-01,2023-04-30,-0.560000,percentage points,10Y nominal treasury yield minus 2Y,GS10.US.2023-04-01.2023-04-30;GS2.US.2023-04-01.2023-04-30
+policy_rate_less_trailing_cpi,2023-04-01,2023-04-30,-0.120080,percentage points,monthly effective funds rate minus trailing 12-month CPI-U SA change; ex post proxy,FEDFUNDS.US.2023-04-01.2023-04-30;CPIAUCSL.2023-04-01;CPIAUCSL.2022-04-01
+all_loan_deposit_ratio,2023-04-01,2023-04-30,70.174021,percent,H.8 SA monthly loans / deposits,LOANS.US.2023-04-01.2023-04-30;DPSACBM027SBOG.US.2023-04-01.2023-04-30
+all_cre_loan_ratio,2023-04-01,2023-04-30,23.961958,percent,H.8 SA monthly CRE / loans,CREACBM027SBOG.US.2023-04-01.2023-04-30;LOANS.US.2023-04-01.2023-04-30
+yield_10y_minus_2y,2023-05-01,2023-05-31,-0.560000,percentage points,10Y nominal treasury yield minus 2Y,GS10.US.2023-05-01.2023-05-31;GS2.US.2023-05-01.2023-05-31
+policy_rate_less_trailing_cpi,2023-05-01,2023-05-31,0.928149,percentage points,monthly effective funds rate minus trailing 12-month CPI-U SA change; ex post proxy,FEDFUNDS.US.2023-05-01.2023-05-31;CPIAUCSL.2023-05-01;CPIAUCSL.2022-05-01
+all_loan_deposit_ratio,2023-05-01,2023-05-31,70.175688,percent,H.8 SA monthly loans / deposits,LOANS.US.2023-05-01.2023-05-31;DPSACBM027SBOG.US.2023-05-01.2023-05-31
+all_cre_loan_ratio,2023-05-01,2023-05-31,24.003708,percent,H.8 SA monthly CRE / loans,CREACBM027SBOG.US.2023-05-01.2023-05-31;LOANS.US.2023-05-01.2023-05-31
+yield_10y_minus_2y,2023-06-01,2023-06-30,-0.890000,percentage points,10Y nominal treasury yield minus 2Y,GS10.US.2023-06-01.2023-06-30;GS2.US.2023-06-01.2023-06-30
+policy_rate_less_trailing_cpi,2023-06-01,2023-06-30,2.009383,percentage points,monthly effective funds rate minus trailing 12-month CPI-U SA change; ex post proxy,FEDFUNDS.US.2023-06-01.2023-06-30;CPIAUCSL.2023-06-01;CPIAUCSL.2022-06-01
+all_loan_deposit_ratio,2023-06-01,2023-06-30,69.965753,percent,H.8 SA monthly loans / deposits,LOANS.US.2023-06-01.2023-06-30;DPSACBM027SBOG.US.2023-06-01.2023-06-30
+all_cre_loan_ratio,2023-06-01,2023-06-30,24.122132,percent,H.8 SA monthly CRE / loans,CREACBM027SBOG.US.2023-06-01.2023-06-30;LOANS.US.2023-06-01.2023-06-30
+yield_10y_minus_2y,2023-07-01,2023-07-31,-0.930000,percentage points,10Y nominal treasury yield minus 2Y,GS10.US.2023-07-01.2023-07-31;GS2.US.2023-07-01.2023-07-31
+policy_rate_less_trailing_cpi,2023-07-01,2023-07-31,1.832251,percentage points,monthly effective funds rate minus trailing 12-month CPI-U SA change; ex post proxy,FEDFUNDS.US.2023-07-01.2023-07-31;CPIAUCSL.2023-07-01;CPIAUCSL.2022-07-01
+all_loan_deposit_ratio,2023-07-01,2023-07-31,70.001461,percent,H.8 SA monthly loans / deposits,LOANS.US.2023-07-01.2023-07-31;DPSACBM027SBOG.US.2023-07-01.2023-07-31
+all_cre_loan_ratio,2023-07-01,2023-07-31,24.138062,percent,H.8 SA monthly CRE / loans,CREACBM027SBOG.US.2023-07-01.2023-07-31;LOANS.US.2023-07-01.2023-07-31
+yield_10y_minus_2y,2023-08-01,2023-08-31,-0.730000,percentage points,10Y nominal treasury yield minus 2Y,GS10.US.2023-08-01.2023-08-31;GS2.US.2023-08-01.2023-08-31
+policy_rate_less_trailing_cpi,2023-08-01,2023-08-31,1.607495,percentage points,monthly effective funds rate minus trailing 12-month CPI-U SA change; ex post proxy,FEDFUNDS.US.2023-08-01.2023-08-31;CPIAUCSL.2023-08-01;CPIAUCSL.2022-08-01
+all_loan_deposit_ratio,2023-08-01,2023-08-31,70.323879,percent,H.8 SA monthly loans / deposits,LOANS.US.2023-08-01.2023-08-31;DPSACBM027SBOG.US.2023-08-01.2023-08-31
+all_cre_loan_ratio,2023-08-01,2023-08-31,24.144733,percent,H.8 SA monthly CRE / loans,CREACBM027SBOG.US.2023-08-01.2023-08-31;LOANS.US.2023-08-01.2023-08-31
+yield_10y_minus_2y,2023-09-01,2023-09-30,-0.640000,percentage points,10Y nominal treasury yield minus 2Y,GS10.US.2023-09-01.2023-09-30;GS2.US.2023-09-01.2023-09-30
+policy_rate_less_trailing_cpi,2023-09-01,2023-09-30,1.642793,percentage points,monthly effective funds rate minus trailing 12-month CPI-U SA change; ex post proxy,FEDFUNDS.US.2023-09-01.2023-09-30;CPIAUCSL.2023-09-01;CPIAUCSL.2022-09-01
+all_loan_deposit_ratio,2023-09-01,2023-09-30,70.486272,percent,H.8 SA monthly loans / deposits,LOANS.US.2023-09-01.2023-09-30;DPSACBM027SBOG.US.2023-09-01.2023-09-30
+all_cre_loan_ratio,2023-09-01,2023-09-30,24.106546,percent,H.8 SA monthly CRE / loans,CREACBM027SBOG.US.2023-09-01.2023-09-30;LOANS.US.2023-09-01.2023-09-30
+yield_10y_minus_2y,2023-10-01,2023-10-31,-0.270000,percentage points,10Y nominal treasury yield minus 2Y,GS10.US.2023-10-01.2023-10-31;GS2.US.2023-10-01.2023-10-31
+policy_rate_less_trailing_cpi,2023-10-01,2023-10-31,2.078734,percentage points,monthly effective funds rate minus trailing 12-month CPI-U SA change; ex post proxy,FEDFUNDS.US.2023-10-01.2023-10-31;CPIAUCSL.2023-10-01;CPIAUCSL.2022-10-01
+all_loan_deposit_ratio,2023-10-01,2023-10-31,70.712722,percent,H.8 SA monthly loans / deposits,LOANS.US.2023-10-01.2023-10-31;DPSACBM027SBOG.US.2023-10-01.2023-10-31
+all_cre_loan_ratio,2023-10-01,2023-10-31,24.082053,percent,H.8 SA monthly CRE / loans,CREACBM027SBOG.US.2023-10-01.2023-10-31;LOANS.US.2023-10-01.2023-10-31
+yield_10y_minus_2y,2023-11-01,2023-11-30,-0.380000,percentage points,10Y nominal treasury yield minus 2Y,GS10.US.2023-11-01.2023-11-30;GS2.US.2023-11-01.2023-11-30
+policy_rate_less_trailing_cpi,2023-11-01,2023-11-30,2.196654,percentage points,monthly effective funds rate minus trailing 12-month CPI-U SA change; ex post proxy,FEDFUNDS.US.2023-11-01.2023-11-30;CPIAUCSL.2023-11-01;CPIAUCSL.2022-11-01
+all_loan_deposit_ratio,2023-11-01,2023-11-30,70.701888,percent,H.8 SA monthly loans / deposits,LOANS.US.2023-11-01.2023-11-30;DPSACBM027SBOG.US.2023-11-01.2023-11-30
+all_cre_loan_ratio,2023-11-01,2023-11-30,24.127367,percent,H.8 SA monthly CRE / loans,CREACBM027SBOG.US.2023-11-01.2023-11-30;LOANS.US.2023-11-01.2023-11-30
+yield_10y_minus_2y,2023-12-01,2023-12-31,-0.440000,percentage points,10Y nominal treasury yield minus 2Y,GS10.US.2023-12-01.2023-12-31;GS2.US.2023-12-01.2023-12-31
+policy_rate_less_trailing_cpi,2023-12-01,2023-12-31,2.014090,percentage points,monthly effective funds rate minus trailing 12-month CPI-U SA change; ex post proxy,FEDFUNDS.US.2023-12-01.2023-12-31;CPIAUCSL.2023-12-01;CPIAUCSL.2022-12-01
+all_loan_deposit_ratio,2023-12-01,2023-12-31,70.505190,percent,H.8 SA monthly loans / deposits,LOANS.US.2023-12-01.2023-12-31;DPSACBM027SBOG.US.2023-12-01.2023-12-31
+all_cre_loan_ratio,2023-12-01,2023-12-31,24.152517,percent,H.8 SA monthly CRE / loans,CREACBM027SBOG.US.2023-12-01.2023-12-31;LOANS.US.2023-12-01.2023-12-31
+yield_10y_minus_2y,2024-01-01,2024-01-31,-0.260000,percentage points,10Y nominal treasury yield minus 2Y,GS10.US.2024-01-01.2024-01-31;GS2.US.2024-01-01.2024-01-31
+policy_rate_less_trailing_cpi,2024-01-01,2024-01-31,2.241657,percentage points,monthly effective funds rate minus trailing 12-month CPI-U SA change; ex post proxy,FEDFUNDS.US.2024-01-01.2024-01-31;CPIAUCSL.2024-01-01;CPIAUCSL.2023-01-01
+all_loan_deposit_ratio,2024-01-01,2024-01-31,70.467947,percent,H.8 SA monthly loans / deposits,LOANS.US.2024-01-01.2024-01-31;DPSACBM027SBOG.US.2024-01-01.2024-01-31
+all_cre_loan_ratio,2024-01-01,2024-01-31,24.194340,percent,H.8 SA monthly CRE / loans,CREACBM027SBOG.US.2024-01-01.2024-01-31;LOANS.US.2024-01-01.2024-01-31
+yield_10y_minus_2y,2024-02-01,2024-02-29,-0.330000,percentage points,10Y nominal treasury yield minus 2Y,GS10.US.2024-02-01.2024-02-29;GS2.US.2024-02-01.2024-02-29
+policy_rate_less_trailing_cpi,2024-02-01,2024-02-29,2.172926,percentage points,monthly effective funds rate minus trailing 12-month CPI-U SA change; ex post proxy,FEDFUNDS.US.2024-02-01.2024-02-29;CPIAUCSL.2024-02-01;CPIAUCSL.2023-02-01
+all_loan_deposit_ratio,2024-02-01,2024-02-29,70.548719,percent,H.8 SA monthly loans / deposits,LOANS.US.2024-02-01.2024-02-29;DPSACBM027SBOG.US.2024-02-01.2024-02-29
+all_cre_loan_ratio,2024-02-01,2024-02-29,24.205596,percent,H.8 SA monthly CRE / loans,CREACBM027SBOG.US.2024-02-01.2024-02-29;LOANS.US.2024-02-01.2024-02-29
+yield_10y_minus_2y,2024-03-01,2024-03-31,-0.380000,percentage points,10Y nominal treasury yield minus 2Y,GS10.US.2024-03-01.2024-03-31;GS2.US.2024-03-01.2024-03-31
+policy_rate_less_trailing_cpi,2024-03-01,2024-03-31,1.843165,percentage points,monthly effective funds rate minus trailing 12-month CPI-U SA change; ex post proxy,FEDFUNDS.US.2024-03-01.2024-03-31;CPIAUCSL.2024-03-01;CPIAUCSL.2023-03-01
+all_loan_deposit_ratio,2024-03-01,2024-03-31,70.318371,percent,H.8 SA monthly loans / deposits,LOANS.US.2024-03-01.2024-03-31;DPSACBM027SBOG.US.2024-03-01.2024-03-31
+all_cre_loan_ratio,2024-03-01,2024-03-31,24.278287,percent,H.8 SA monthly CRE / loans,CREACBM027SBOG.US.2024-03-01.2024-03-31;LOANS.US.2024-03-01.2024-03-31
+yield_10y_minus_2y,2024-04-01,2024-04-30,-0.330000,percentage points,10Y nominal treasury yield minus 2Y,GS10.US.2024-04-01.2024-04-30;GS2.US.2024-04-01.2024-04-30
+policy_rate_less_trailing_cpi,2024-04-01,2024-04-30,1.969205,percentage points,monthly effective funds rate minus trailing 12-month CPI-U SA change; ex post proxy,FEDFUNDS.US.2024-04-01.2024-04-30;CPIAUCSL.2024-04-01;CPIAUCSL.2023-04-01
+all_loan_deposit_ratio,2024-04-01,2024-04-30,70.484482,percent,H.8 SA monthly loans / deposits,LOANS.US.2024-04-01.2024-04-30;DPSACBM027SBOG.US.2024-04-01.2024-04-30
+all_cre_loan_ratio,2024-04-01,2024-04-30,24.309695,percent,H.8 SA monthly CRE / loans,CREACBM027SBOG.US.2024-04-01.2024-04-30;LOANS.US.2024-04-01.2024-04-30
+yield_10y_minus_2y,2024-05-01,2024-05-31,-0.380000,percentage points,10Y nominal treasury yield minus 2Y,GS10.US.2024-05-01.2024-05-31;GS2.US.2024-05-01.2024-05-31
+policy_rate_less_trailing_cpi,2024-05-01,2024-05-31,2.085721,percentage points,monthly effective funds rate minus trailing 12-month CPI-U SA change; ex post proxy,FEDFUNDS.US.2024-05-01.2024-05-31;CPIAUCSL.2024-05-01;CPIAUCSL.2023-05-01
+all_loan_deposit_ratio,2024-05-01,2024-05-31,70.520367,percent,H.8 SA monthly loans / deposits,LOANS.US.2024-05-01.2024-05-31;DPSACBM027SBOG.US.2024-05-01.2024-05-31
+all_cre_loan_ratio,2024-05-01,2024-05-31,24.238498,percent,H.8 SA monthly CRE / loans,CREACBM027SBOG.US.2024-05-01.2024-05-31;LOANS.US.2024-05-01.2024-05-31
+yield_10y_minus_2y,2024-06-01,2024-06-30,-0.430000,percentage points,10Y nominal treasury yield minus 2Y,GS10.US.2024-06-01.2024-06-30;GS2.US.2024-06-01.2024-06-30
+policy_rate_less_trailing_cpi,2024-06-01,2024-06-30,2.359742,percentage points,monthly effective funds rate minus trailing 12-month CPI-U SA change; ex post proxy,FEDFUNDS.US.2024-06-01.2024-06-30;CPIAUCSL.2024-06-01;CPIAUCSL.2023-06-01
+all_loan_deposit_ratio,2024-06-01,2024-06-30,70.590627,percent,H.8 SA monthly loans / deposits,LOANS.US.2024-06-01.2024-06-30;DPSACBM027SBOG.US.2024-06-01.2024-06-30
+all_cre_loan_ratio,2024-06-01,2024-06-30,24.137731,percent,H.8 SA monthly CRE / loans,CREACBM027SBOG.US.2024-06-01.2024-06-30;LOANS.US.2024-06-01.2024-06-30
+yield_10y_minus_2y,2024-07-01,2024-07-31,-0.250000,percentage points,10Y nominal treasury yield minus 2Y,GS10.US.2024-07-01.2024-07-31;GS2.US.2024-07-01.2024-07-31
+policy_rate_less_trailing_cpi,2024-07-01,2024-07-31,2.388524,percentage points,monthly effective funds rate minus trailing 12-month CPI-U SA change; ex post proxy,FEDFUNDS.US.2024-07-01.2024-07-31;CPIAUCSL.2024-07-01;CPIAUCSL.2023-07-01
+all_loan_deposit_ratio,2024-07-01,2024-07-31,70.714531,percent,H.8 SA monthly loans / deposits,LOANS.US.2024-07-01.2024-07-31;DPSACBM027SBOG.US.2024-07-01.2024-07-31
+all_cre_loan_ratio,2024-07-01,2024-07-31,24.117867,percent,H.8 SA monthly CRE / loans,CREACBM027SBOG.US.2024-07-01.2024-07-31;LOANS.US.2024-07-01.2024-07-31
+yield_10y_minus_2y,2024-08-01,2024-08-31,-0.100000,percentage points,10Y nominal treasury yield minus 2Y,GS10.US.2024-08-01.2024-08-31;GS2.US.2024-08-01.2024-08-31
+policy_rate_less_trailing_cpi,2024-08-01,2024-08-31,2.722856,percentage points,monthly effective funds rate minus trailing 12-month CPI-U SA change; ex post proxy,FEDFUNDS.US.2024-08-01.2024-08-31;CPIAUCSL.2024-08-01;CPIAUCSL.2023-08-01
+all_loan_deposit_ratio,2024-08-01,2024-08-31,70.658645,percent,H.8 SA monthly loans / deposits,LOANS.US.2024-08-01.2024-08-31;DPSACBM027SBOG.US.2024-08-01.2024-08-31
+all_cre_loan_ratio,2024-08-01,2024-08-31,24.080454,percent,H.8 SA monthly CRE / loans,CREACBM027SBOG.US.2024-08-01.2024-08-31;LOANS.US.2024-08-01.2024-08-31
+yield_10y_minus_2y,2024-09-01,2024-09-30,0.100000,percentage points,10Y nominal treasury yield minus 2Y,GS10.US.2024-09-01.2024-09-30;GS2.US.2024-09-01.2024-09-30
+policy_rate_less_trailing_cpi,2024-09-01,2024-09-30,2.703517,percentage points,monthly effective funds rate minus trailing 12-month CPI-U SA change; ex post proxy,FEDFUNDS.US.2024-09-01.2024-09-30;CPIAUCSL.2024-09-01;CPIAUCSL.2023-09-01
+all_loan_deposit_ratio,2024-09-01,2024-09-30,70.469447,percent,H.8 SA monthly loans / deposits,LOANS.US.2024-09-01.2024-09-30;DPSACBM027SBOG.US.2024-09-01.2024-09-30
+all_cre_loan_ratio,2024-09-01,2024-09-30,24.029978,percent,H.8 SA monthly CRE / loans,CREACBM027SBOG.US.2024-09-01.2024-09-30;LOANS.US.2024-09-01.2024-09-30
+yield_10y_minus_2y,2024-10-01,2024-10-31,0.130000,percentage points,10Y nominal treasury yield minus 2Y,GS10.US.2024-10-01.2024-10-31;GS2.US.2024-10-01.2024-10-31
+policy_rate_less_trailing_cpi,2024-10-01,2024-10-31,2.251156,percentage points,monthly effective funds rate minus trailing 12-month CPI-U SA change; ex post proxy,FEDFUNDS.US.2024-10-01.2024-10-31;CPIAUCSL.2024-10-01;CPIAUCSL.2023-10-01
+all_loan_deposit_ratio,2024-10-01,2024-10-31,70.393586,percent,H.8 SA monthly loans / deposits,LOANS.US.2024-10-01.2024-10-31;DPSACBM027SBOG.US.2024-10-01.2024-10-31
+all_cre_loan_ratio,2024-10-01,2024-10-31,23.987313,percent,H.8 SA monthly CRE / loans,CREACBM027SBOG.US.2024-10-01.2024-10-31;LOANS.US.2024-10-01.2024-10-31
+yield_10y_minus_2y,2024-11-01,2024-11-30,0.100000,percentage points,10Y nominal treasury yield minus 2Y,GS10.US.2024-11-01.2024-11-30;GS2.US.2024-11-01.2024-11-30
+policy_rate_less_trailing_cpi,2024-11-01,2024-11-30,1.920528,percentage points,monthly effective funds rate minus trailing 12-month CPI-U SA change; ex post proxy,FEDFUNDS.US.2024-11-01.2024-11-30;CPIAUCSL.2024-11-01;CPIAUCSL.2023-11-01
+all_loan_deposit_ratio,2024-11-01,2024-11-30,70.365640,percent,H.8 SA monthly loans / deposits,LOANS.US.2024-11-01.2024-11-30;DPSACBM027SBOG.US.2024-11-01.2024-11-30
+all_cre_loan_ratio,2024-11-01,2024-11-30,23.922531,percent,H.8 SA monthly CRE / loans,CREACBM027SBOG.US.2024-11-01.2024-11-30;LOANS.US.2024-11-01.2024-11-30
+yield_10y_minus_2y,2024-12-01,2024-12-31,0.160000,percentage points,10Y nominal treasury yield minus 2Y,GS10.US.2024-12-01.2024-12-31;GS2.US.2024-12-01.2024-12-31
+policy_rate_less_trailing_cpi,2024-12-01,2024-12-31,1.609309,percentage points,monthly effective funds rate minus trailing 12-month CPI-U SA change; ex post proxy,FEDFUNDS.US.2024-12-01.2024-12-31;CPIAUCSL.2024-12-01;CPIAUCSL.2023-12-01
+all_loan_deposit_ratio,2024-12-01,2024-12-31,70.581421,percent,H.8 SA monthly loans / deposits,LOANS.US.2024-12-01.2024-12-31;DPSACBM027SBOG.US.2024-12-01.2024-12-31
+all_cre_loan_ratio,2024-12-01,2024-12-31,23.820479,percent,H.8 SA monthly CRE / loans,CREACBM027SBOG.US.2024-12-01.2024-12-31;LOANS.US.2024-12-01.2024-12-31
+yield_10y_minus_2y,2025-01-01,2025-01-31,0.360000,percentage points,10Y nominal treasury yield minus 2Y,GS10.US.2025-01-01.2025-01-31;GS2.US.2025-01-01.2025-01-31
+policy_rate_less_trailing_cpi,2025-01-01,2025-01-31,1.339022,percentage points,monthly effective funds rate minus trailing 12-month CPI-U SA change; ex post proxy,FEDFUNDS.US.2025-01-01.2025-01-31;CPIAUCSL.2025-01-01;CPIAUCSL.2024-01-01
+all_loan_deposit_ratio,2025-01-01,2025-01-31,70.413921,percent,H.8 SA monthly loans / deposits,LOANS.US.2025-01-01.2025-01-31;DPSACBM027SBOG.US.2025-01-01.2025-01-31
+all_cre_loan_ratio,2025-01-01,2025-01-31,23.777344,percent,H.8 SA monthly CRE / loans,CREACBM027SBOG.US.2025-01-01.2025-01-31;LOANS.US.2025-01-01.2025-01-31
+yield_10y_minus_2y,2025-02-01,2025-02-28,0.240000,percentage points,10Y nominal treasury yield minus 2Y,GS10.US.2025-02-01.2025-02-28;GS2.US.2025-02-01.2025-02-28
+policy_rate_less_trailing_cpi,2025-02-01,2025-02-28,1.528417,percentage points,monthly effective funds rate minus trailing 12-month CPI-U SA change; ex post proxy,FEDFUNDS.US.2025-02-01.2025-02-28;CPIAUCSL.2025-02-01;CPIAUCSL.2024-02-01
+all_loan_deposit_ratio,2025-02-01,2025-02-28,70.568686,percent,H.8 SA monthly loans / deposits,LOANS.US.2025-02-01.2025-02-28;DPSACBM027SBOG.US.2025-02-01.2025-02-28
+all_cre_loan_ratio,2025-02-01,2025-02-28,23.745386,percent,H.8 SA monthly CRE / loans,CREACBM027SBOG.US.2025-02-01.2025-02-28;LOANS.US.2025-02-01.2025-02-28
+yield_10y_minus_2y,2025-03-01,2025-03-31,0.310000,percentage points,10Y nominal treasury yield minus 2Y,GS10.US.2025-03-01.2025-03-31;GS2.US.2025-03-01.2025-03-31
+policy_rate_less_trailing_cpi,2025-03-01,2025-03-31,1.948019,percentage points,monthly effective funds rate minus trailing 12-month CPI-U SA change; ex post proxy,FEDFUNDS.US.2025-03-01.2025-03-31;CPIAUCSL.2025-03-01;CPIAUCSL.2024-03-01
+all_loan_deposit_ratio,2025-03-01,2025-03-31,70.591985,percent,H.8 SA monthly loans / deposits,LOANS.US.2025-03-01.2025-03-31;DPSACBM027SBOG.US.2025-03-01.2025-03-31
+all_cre_loan_ratio,2025-03-01,2025-03-31,23.636537,percent,H.8 SA monthly CRE / loans,CREACBM027SBOG.US.2025-03-01.2025-03-31;LOANS.US.2025-03-01.2025-03-31
+yield_10y_minus_2y,2025-04-01,2025-04-30,0.500000,percentage points,10Y nominal treasury yield minus 2Y,GS10.US.2025-04-01.2025-04-30;GS2.US.2025-04-01.2025-04-30
+policy_rate_less_trailing_cpi,2025-04-01,2025-04-30,2.004612,percentage points,monthly effective funds rate minus trailing 12-month CPI-U SA change; ex post proxy,FEDFUNDS.US.2025-04-01.2025-04-30;CPIAUCSL.2025-04-01;CPIAUCSL.2024-04-01
+all_loan_deposit_ratio,2025-04-01,2025-04-30,70.770520,percent,H.8 SA monthly loans / deposits,LOANS.US.2025-04-01.2025-04-30;DPSACBM027SBOG.US.2025-04-01.2025-04-30
+all_cre_loan_ratio,2025-04-01,2025-04-30,23.508160,percent,H.8 SA monthly CRE / loans,CREACBM027SBOG.US.2025-04-01.2025-04-30;LOANS.US.2025-04-01.2025-04-30
+yield_10y_minus_2y,2025-05-01,2025-05-31,0.500000,percentage points,10Y nominal treasury yield minus 2Y,GS10.US.2025-05-01.2025-05-31;GS2.US.2025-05-01.2025-05-31
+policy_rate_less_trailing_cpi,2025-05-01,2025-05-31,1.952735,percentage points,monthly effective funds rate minus trailing 12-month CPI-U SA change; ex post proxy,FEDFUNDS.US.2025-05-01.2025-05-31;CPIAUCSL.2025-05-01;CPIAUCSL.2024-05-01
+all_loan_deposit_ratio,2025-05-01,2025-05-31,70.835344,percent,H.8 SA monthly loans / deposits,LOANS.US.2025-05-01.2025-05-31;DPSACBM027SBOG.US.2025-05-01.2025-05-31
+all_cre_loan_ratio,2025-05-01,2025-05-31,23.430605,percent,H.8 SA monthly CRE / loans,CREACBM027SBOG.US.2025-05-01.2025-05-31;LOANS.US.2025-05-01.2025-05-31
+yield_10y_minus_2y,2025-06-01,2025-06-30,0.490000,percentage points,10Y nominal treasury yield minus 2Y,GS10.US.2025-06-01.2025-06-30;GS2.US.2025-06-01.2025-06-30
+policy_rate_less_trailing_cpi,2025-06-01,2025-06-30,1.649546,percentage points,monthly effective funds rate minus trailing 12-month CPI-U SA change; ex post proxy,FEDFUNDS.US.2025-06-01.2025-06-30;CPIAUCSL.2025-06-01;CPIAUCSL.2024-06-01
+all_loan_deposit_ratio,2025-06-01,2025-06-30,70.860109,percent,H.8 SA monthly loans / deposits,LOANS.US.2025-06-01.2025-06-30;DPSACBM027SBOG.US.2025-06-01.2025-06-30
+all_cre_loan_ratio,2025-06-01,2025-06-30,23.354272,percent,H.8 SA monthly CRE / loans,CREACBM027SBOG.US.2025-06-01.2025-06-30;LOANS.US.2025-06-01.2025-06-30
+yield_10y_minus_2y,2025-07-01,2025-07-31,0.510000,percentage points,10Y nominal treasury yield minus 2Y,GS10.US.2025-07-01.2025-07-31;GS2.US.2025-07-01.2025-07-31
+policy_rate_less_trailing_cpi,2025-07-01,2025-07-31,1.587382,percentage points,monthly effective funds rate minus trailing 12-month CPI-U SA change; ex post proxy,FEDFUNDS.US.2025-07-01.2025-07-31;CPIAUCSL.2025-07-01;CPIAUCSL.2024-07-01
+all_loan_deposit_ratio,2025-07-01,2025-07-31,71.020473,percent,H.8 SA monthly loans / deposits,LOANS.US.2025-07-01.2025-07-31;DPSACBM027SBOG.US.2025-07-01.2025-07-31
+all_cre_loan_ratio,2025-07-01,2025-07-31,23.261157,percent,H.8 SA monthly CRE / loans,CREACBM027SBOG.US.2025-07-01.2025-07-31;LOANS.US.2025-07-01.2025-07-31
+yield_10y_minus_2y,2025-08-01,2025-08-31,0.560000,percentage points,10Y nominal treasury yield minus 2Y,GS10.US.2025-08-01.2025-08-31;GS2.US.2025-08-01.2025-08-31
+policy_rate_less_trailing_cpi,2025-08-01,2025-08-31,1.391408,percentage points,monthly effective funds rate minus trailing 12-month CPI-U SA change; ex post proxy,FEDFUNDS.US.2025-08-01.2025-08-31;CPIAUCSL.2025-08-01;CPIAUCSL.2024-08-01
+all_loan_deposit_ratio,2025-08-01,2025-08-31,71.119169,percent,H.8 SA monthly loans / deposits,LOANS.US.2025-08-01.2025-08-31;DPSACBM027SBOG.US.2025-08-01.2025-08-31
+all_cre_loan_ratio,2025-08-01,2025-08-31,23.186486,percent,H.8 SA monthly CRE / loans,CREACBM027SBOG.US.2025-08-01.2025-08-31;LOANS.US.2025-08-01.2025-08-31
+yield_10y_minus_2y,2025-09-01,2025-09-30,0.550000,percentage points,10Y nominal treasury yield minus 2Y,GS10.US.2025-09-01.2025-09-30;GS2.US.2025-09-01.2025-09-30
+policy_rate_less_trailing_cpi,2025-09-01,2025-09-30,1.197428,percentage points,monthly effective funds rate minus trailing 12-month CPI-U SA change; ex post proxy,FEDFUNDS.US.2025-09-01.2025-09-30;CPIAUCSL.2025-09-01;CPIAUCSL.2024-09-01
+all_loan_deposit_ratio,2025-09-01,2025-09-30,71.143959,percent,H.8 SA monthly loans / deposits,LOANS.US.2025-09-01.2025-09-30;DPSACBM027SBOG.US.2025-09-01.2025-09-30
+all_cre_loan_ratio,2025-09-01,2025-09-30,23.120813,percent,H.8 SA monthly CRE / loans,CREACBM027SBOG.US.2025-09-01.2025-09-30;LOANS.US.2025-09-01.2025-09-30
+yield_10y_minus_2y,2025-10-01,2025-10-31,0.540000,percentage points,10Y nominal treasury yield minus 2Y,GS10.US.2025-10-01.2025-10-31;GS2.US.2025-10-01.2025-10-31
+all_loan_deposit_ratio,2025-10-01,2025-10-31,71.280472,percent,H.8 SA monthly loans / deposits,LOANS.US.2025-10-01.2025-10-31;DPSACBM027SBOG.US.2025-10-01.2025-10-31
+all_cre_loan_ratio,2025-10-01,2025-10-31,23.066343,percent,H.8 SA monthly CRE / loans,CREACBM027SBOG.US.2025-10-01.2025-10-31;LOANS.US.2025-10-01.2025-10-31
+yield_10y_minus_2y,2025-11-01,2025-11-30,0.540000,percentage points,10Y nominal treasury yield minus 2Y,GS10.US.2025-11-01.2025-11-30;GS2.US.2025-11-01.2025-11-30
+policy_rate_less_trailing_cpi,2025-11-01,2025-11-30,1.183556,percentage points,monthly effective funds rate minus trailing 12-month CPI-U SA change; ex post proxy,FEDFUNDS.US.2025-11-01.2025-11-30;CPIAUCSL.2025-11-01;CPIAUCSL.2024-11-01
+all_loan_deposit_ratio,2025-11-01,2025-11-30,71.562461,percent,H.8 SA monthly loans / deposits,LOANS.US.2025-11-01.2025-11-30;DPSACBM027SBOG.US.2025-11-01.2025-11-30
+all_cre_loan_ratio,2025-11-01,2025-11-30,23.016347,percent,H.8 SA monthly CRE / loans,CREACBM027SBOG.US.2025-11-01.2025-11-30;LOANS.US.2025-11-01.2025-11-30
+large_cre_loan_ratio,2025-11-01,2025-11-30,12.201954,percent,H.8 large SA same-month cre / loans,h8_large_cre.US.2025-11-01.2025-11-30;h8_large_loans.US.2025-11-01.2025-11-30
+large_loan_deposit_ratio,2025-11-01,2025-11-30,63.952103,percent,H.8 large SA same-month loans / deposits,h8_large_loans.US.2025-11-01.2025-11-30;h8_large_deposits.US.2025-11-01.2025-11-30
+large_cre_assets_ratio,2025-11-01,2025-11-30,6.242457,percent,H.8 large SA same-month cre / assets,h8_large_cre.US.2025-11-01.2025-11-30;h8_large_assets.US.2025-11-01.2025-11-30
+large_cash_assets_ratio,2025-11-01,2025-11-30,9.280719,percent,H.8 large SA same-month cash / assets,h8_large_cash.US.2025-11-01.2025-11-30;h8_large_assets.US.2025-11-01.2025-11-30
+large_ndfi_loan_ratio,2025-11-01,2025-11-30,15.277908,percent,H.8 large SA same-month ndfi / loans,h8_large_ndfi.US.2025-11-01.2025-11-30;h8_large_loans.US.2025-11-01.2025-11-30
+small_cre_loan_ratio,2025-11-01,2025-11-30,44.681227,percent,H.8 small SA same-month cre / loans,h8_small_cre.US.2025-11-01.2025-11-30;h8_small_loans.US.2025-11-01.2025-11-30
+small_loan_deposit_ratio,2025-11-01,2025-11-30,82.966288,percent,H.8 small SA same-month loans / deposits,h8_small_loans.US.2025-11-01.2025-11-30;h8_small_deposits.US.2025-11-01.2025-11-30
+small_cre_assets_ratio,2025-11-01,2025-11-30,30.482863,percent,H.8 small SA same-month cre / assets,h8_small_cre.US.2025-11-01.2025-11-30;h8_small_assets.US.2025-11-01.2025-11-30
+small_cash_assets_ratio,2025-11-01,2025-11-30,7.261770,percent,H.8 small SA same-month cash / assets,h8_small_cash.US.2025-11-01.2025-11-30;h8_small_assets.US.2025-11-01.2025-11-30
+small_ndfi_loan_ratio,2025-11-01,2025-11-30,3.860168,percent,H.8 small SA same-month ndfi / loans,h8_small_ndfi.US.2025-11-01.2025-11-30;h8_small_loans.US.2025-11-01.2025-11-30
+yield_10y_minus_2y,2025-12-01,2025-12-31,0.640000,percentage points,10Y nominal treasury yield minus 2Y,GS10.US.2025-12-01.2025-12-31;GS2.US.2025-12-01.2025-12-31
+policy_rate_less_trailing_cpi,2025-12-01,2025-12-31,1.066696,percentage points,monthly effective funds rate minus trailing 12-month CPI-U SA change; ex post proxy,FEDFUNDS.US.2025-12-01.2025-12-31;CPIAUCSL.2025-12-01;CPIAUCSL.2024-12-01
+all_loan_deposit_ratio,2025-12-01,2025-12-31,71.632489,percent,H.8 SA monthly loans / deposits,LOANS.US.2025-12-01.2025-12-31;DPSACBM027SBOG.US.2025-12-01.2025-12-31
+all_cre_loan_ratio,2025-12-01,2025-12-31,22.984066,percent,H.8 SA monthly CRE / loans,CREACBM027SBOG.US.2025-12-01.2025-12-31;LOANS.US.2025-12-01.2025-12-31
+yield_10y_minus_2y,2026-01-01,2026-01-31,0.670000,percentage points,10Y nominal treasury yield minus 2Y,GS10.US.2026-01-01.2026-01-31;GS2.US.2026-01-01.2026-01-31
+policy_rate_less_trailing_cpi,2026-01-01,2026-01-31,1.248799,percentage points,monthly effective funds rate minus trailing 12-month CPI-U SA change; ex post proxy,FEDFUNDS.US.2026-01-01.2026-01-31;CPIAUCSL.2026-01-01;CPIAUCSL.2025-01-01
+all_loan_deposit_ratio,2026-01-01,2026-01-31,71.878641,percent,H.8 SA monthly loans / deposits,LOANS.US.2026-01-01.2026-01-31;DPSACBM027SBOG.US.2026-01-01.2026-01-31
+all_cre_loan_ratio,2026-01-01,2026-01-31,22.858224,percent,H.8 SA monthly CRE / loans,CREACBM027SBOG.US.2026-01-01.2026-01-31;LOANS.US.2026-01-01.2026-01-31
+yield_10y_minus_2y,2026-02-01,2026-02-28,0.660000,percentage points,10Y nominal treasury yield minus 2Y,GS10.US.2026-02-01.2026-02-28;GS2.US.2026-02-01.2026-02-28
+policy_rate_less_trailing_cpi,2026-02-01,2026-02-28,1.205996,percentage points,monthly effective funds rate minus trailing 12-month CPI-U SA change; ex post proxy,FEDFUNDS.US.2026-02-01.2026-02-28;CPIAUCSL.2026-02-01;CPIAUCSL.2025-02-01
+all_loan_deposit_ratio,2026-02-01,2026-02-28,71.919201,percent,H.8 SA monthly loans / deposits,LOANS.US.2026-02-01.2026-02-28;DPSACBM027SBOG.US.2026-02-01.2026-02-28
+all_cre_loan_ratio,2026-02-01,2026-02-28,22.717478,percent,H.8 SA monthly CRE / loans,CREACBM027SBOG.US.2026-02-01.2026-02-28;LOANS.US.2026-02-01.2026-02-28
+yield_10y_minus_2y,2026-03-01,2026-03-31,0.540000,percentage points,10Y nominal treasury yield minus 2Y,GS10.US.2026-03-01.2026-03-31;GS2.US.2026-03-01.2026-03-31
+policy_rate_less_trailing_cpi,2026-03-01,2026-03-31,0.354042,percentage points,monthly effective funds rate minus trailing 12-month CPI-U SA change; ex post proxy,FEDFUNDS.US.2026-03-01.2026-03-31;CPIAUCSL.2026-03-01;CPIAUCSL.2025-03-01
+all_loan_deposit_ratio,2026-03-01,2026-03-31,71.886575,percent,H.8 SA monthly loans / deposits,LOANS.US.2026-03-01.2026-03-31;DPSACBM027SBOG.US.2026-03-01.2026-03-31
+all_cre_loan_ratio,2026-03-01,2026-03-31,22.608892,percent,H.8 SA monthly CRE / loans,CREACBM027SBOG.US.2026-03-01.2026-03-31;LOANS.US.2026-03-01.2026-03-31
+yield_10y_minus_2y,2026-04-01,2026-04-30,0.520000,percentage points,10Y nominal treasury yield minus 2Y,GS10.US.2026-04-01.2026-04-30;GS2.US.2026-04-01.2026-04-30
+policy_rate_less_trailing_cpi,2026-04-01,2026-04-30,-0.139246,percentage points,monthly effective funds rate minus trailing 12-month CPI-U SA change; ex post proxy,FEDFUNDS.US.2026-04-01.2026-04-30;CPIAUCSL.2026-04-01;CPIAUCSL.2025-04-01
+all_loan_deposit_ratio,2026-04-01,2026-04-30,71.924426,percent,H.8 SA monthly loans / deposits,LOANS.US.2026-04-01.2026-04-30;DPSACBM027SBOG.US.2026-04-01.2026-04-30
+all_cre_loan_ratio,2026-04-01,2026-04-30,22.510096,percent,H.8 SA monthly CRE / loans,CREACBM027SBOG.US.2026-04-01.2026-04-30;LOANS.US.2026-04-01.2026-04-30
+yield_10y_minus_2y,2026-05-01,2026-05-31,0.480000,percentage points,10Y nominal treasury yield minus 2Y,GS10.US.2026-05-01.2026-05-31;GS2.US.2026-05-01.2026-05-31
+policy_rate_less_trailing_cpi,2026-05-01,2026-05-31,-0.536615,percentage points,monthly effective funds rate minus trailing 12-month CPI-U SA change; ex post proxy,FEDFUNDS.US.2026-05-01.2026-05-31;CPIAUCSL.2026-05-01;CPIAUCSL.2025-05-01
+all_loan_deposit_ratio,2026-05-01,2026-05-31,71.610278,percent,H.8 SA monthly loans / deposits,LOANS.US.2026-05-01.2026-05-31;DPSACBM027SBOG.US.2026-05-01.2026-05-31
+all_cre_loan_ratio,2026-05-01,2026-05-31,22.449353,percent,H.8 SA monthly CRE / loans,CREACBM027SBOG.US.2026-05-01.2026-05-31;LOANS.US.2026-05-01.2026-05-31
+large_cre_loan_ratio,2026-05-01,2026-05-31,11.817645,percent,H.8 large SA same-month cre / loans,h8_large_cre.US.2026-05-01.2026-05-31;h8_large_loans.US.2026-05-01.2026-05-31
+large_loan_deposit_ratio,2026-05-01,2026-05-31,63.955990,percent,H.8 large SA same-month loans / deposits,h8_large_loans.US.2026-05-01.2026-05-31;h8_large_deposits.US.2026-05-01.2026-05-31
+large_cre_assets_ratio,2026-05-01,2026-05-31,6.050786,percent,H.8 large SA same-month cre / assets,h8_large_cre.US.2026-05-01.2026-05-31;h8_large_assets.US.2026-05-01.2026-05-31
+large_cash_assets_ratio,2026-05-01,2026-05-31,9.404519,percent,H.8 large SA same-month cash / assets,h8_large_cash.US.2026-05-01.2026-05-31;h8_large_assets.US.2026-05-01.2026-05-31
+large_ndfi_loan_ratio,2026-05-01,2026-05-31,16.441997,percent,H.8 large SA same-month ndfi / loans,h8_large_ndfi.US.2026-05-01.2026-05-31;h8_large_loans.US.2026-05-01.2026-05-31
+small_cre_loan_ratio,2026-05-01,2026-05-31,44.323835,percent,H.8 small SA same-month cre / loans,h8_small_cre.US.2026-05-01.2026-05-31;h8_small_loans.US.2026-05-01.2026-05-31
+small_loan_deposit_ratio,2026-05-01,2026-05-31,82.788318,percent,H.8 small SA same-month loans / deposits,h8_small_loans.US.2026-05-01.2026-05-31;h8_small_deposits.US.2026-05-01.2026-05-31
+small_cre_assets_ratio,2026-05-01,2026-05-31,30.278955,percent,H.8 small SA same-month cre / assets,h8_small_cre.US.2026-05-01.2026-05-31;h8_small_assets.US.2026-05-01.2026-05-31
+small_cash_assets_ratio,2026-05-01,2026-05-31,7.309322,percent,H.8 small SA same-month cash / assets,h8_small_cash.US.2026-05-01.2026-05-31;h8_small_assets.US.2026-05-01.2026-05-31
+small_ndfi_loan_ratio,2026-05-01,2026-05-31,4.275161,percent,H.8 small SA same-month ndfi / loans,h8_small_ndfi.US.2026-05-01.2026-05-31;h8_small_loans.US.2026-05-01.2026-05-31
+yield_10y_minus_2y,2026-06-01,2026-06-30,0.360000,percentage points,10Y nominal treasury yield minus 2Y,GS10.US.2026-06-01.2026-06-30;GS2.US.2026-06-01.2026-06-30
+policy_rate_less_trailing_cpi,2026-06-01,2026-06-30,0.166469,percentage points,monthly effective funds rate minus trailing 12-month CPI-U SA change; ex post proxy,FEDFUNDS.US.2026-06-01.2026-06-30;CPIAUCSL.2026-06-01;CPIAUCSL.2025-06-01
+all_loan_deposit_ratio,2026-06-01,2026-06-30,71.624189,percent,H.8 SA monthly loans / deposits,LOANS.US.2026-06-01.2026-06-30;DPSACBM027SBOG.US.2026-06-01.2026-06-30
+all_cre_loan_ratio,2026-06-01,2026-06-30,22.396073,percent,H.8 SA monthly CRE / loans,CREACBM027SBOG.US.2026-06-01.2026-06-30;LOANS.US.2026-06-01.2026-06-30
+large_cre_loan_ratio,2026-06-01,2026-06-30,11.814287,percent,H.8 large SA same-month cre / loans,h8_large_cre.US.2026-06-01.2026-06-30;h8_large_loans.US.2026-06-01.2026-06-30
+large_loan_deposit_ratio,2026-06-01,2026-06-30,63.953964,percent,H.8 large SA same-month loans / deposits,h8_large_loans.US.2026-06-01.2026-06-30;h8_large_deposits.US.2026-06-01.2026-06-30
+large_cre_assets_ratio,2026-06-01,2026-06-30,6.049591,percent,H.8 large SA same-month cre / assets,h8_large_cre.US.2026-06-01.2026-06-30;h8_large_assets.US.2026-06-01.2026-06-30
+large_cash_assets_ratio,2026-06-01,2026-06-30,9.244341,percent,H.8 large SA same-month cash / assets,h8_large_cash.US.2026-06-01.2026-06-30;h8_large_assets.US.2026-06-01.2026-06-30
+large_ndfi_loan_ratio,2026-06-01,2026-06-30,16.352241,percent,H.8 large SA same-month ndfi / loans,h8_large_ndfi.US.2026-06-01.2026-06-30;h8_large_loans.US.2026-06-01.2026-06-30
+small_cre_loan_ratio,2026-06-01,2026-06-30,44.198303,percent,H.8 small SA same-month cre / loans,h8_small_cre.US.2026-06-01.2026-06-30;h8_small_loans.US.2026-06-01.2026-06-30
+small_loan_deposit_ratio,2026-06-01,2026-06-30,83.056337,percent,H.8 small SA same-month loans / deposits,h8_small_loans.US.2026-06-01.2026-06-30;h8_small_deposits.US.2026-06-01.2026-06-30
+small_cre_assets_ratio,2026-06-01,2026-06-30,30.250154,percent,H.8 small SA same-month cre / assets,h8_small_cre.US.2026-06-01.2026-06-30;h8_small_assets.US.2026-06-01.2026-06-30
+small_cash_assets_ratio,2026-06-01,2026-06-30,7.202557,percent,H.8 small SA same-month cash / assets,h8_small_cash.US.2026-06-01.2026-06-30;h8_small_assets.US.2026-06-01.2026-06-30
+small_ndfi_loan_ratio,2026-06-01,2026-06-30,4.308424,percent,H.8 small SA same-month ndfi / loans,h8_small_ndfi.US.2026-06-01.2026-06-30;h8_small_loans.US.2026-06-01.2026-06-30
+yield_10y_minus_2y,2026-07-01,2026-07-31,0.380000,percentage points,10Y nominal treasury yield minus 2Y,GS10.US.2026-07-01.2026-07-31;GS2.US.2026-07-01.2026-07-31
+policy_rate_less_trailing_cpi,2026-07-01,2026-07-31,0.326144,percentage points,monthly effective funds rate minus trailing 12-month CPI-U SA change; ex post proxy,FEDFUNDS.US.2026-07-01.2026-07-31;CPIAUCSL.2026-07-01;CPIAUCSL.2025-07-01
+all_loan_deposit_ratio,2026-07-01,2026-07-31,71.673690,percent,H.8 SA monthly loans / deposits,LOANS.US.2026-07-01.2026-07-31;DPSACBM027SBOG.US.2026-07-01.2026-07-31
+all_cre_loan_ratio,2026-07-01,2026-07-31,22.375618,percent,H.8 SA monthly CRE / loans,CREACBM027SBOG.US.2026-07-01.2026-07-31;LOANS.US.2026-07-01.2026-07-31
+large_cre_loan_ratio,2026-07-01,2026-07-31,11.806140,percent,H.8 large SA same-month cre / loans,h8_large_cre.US.2026-07-01.2026-07-31;h8_large_loans.US.2026-07-01.2026-07-31
+large_loan_deposit_ratio,2026-07-01,2026-07-31,64.170781,percent,H.8 large SA same-month loans / deposits,h8_large_loans.US.2026-07-01.2026-07-31;h8_large_deposits.US.2026-07-01.2026-07-31
+large_cre_assets_ratio,2026-07-01,2026-07-31,6.057233,percent,H.8 large SA same-month cre / assets,h8_large_cre.US.2026-07-01.2026-07-31;h8_large_assets.US.2026-07-01.2026-07-31
+large_cash_assets_ratio,2026-07-01,2026-07-31,9.187982,percent,H.8 large SA same-month cash / assets,h8_large_cash.US.2026-07-01.2026-07-31;h8_large_assets.US.2026-07-01.2026-07-31
+large_ndfi_loan_ratio,2026-07-01,2026-07-31,16.443356,percent,H.8 large SA same-month ndfi / loans,h8_large_ndfi.US.2026-07-01.2026-07-31;h8_large_loans.US.2026-07-01.2026-07-31
+small_cre_loan_ratio,2026-07-01,2026-07-31,44.137534,percent,H.8 small SA same-month cre / loans,h8_small_cre.US.2026-07-01.2026-07-31;h8_small_loans.US.2026-07-01.2026-07-31
+small_loan_deposit_ratio,2026-07-01,2026-07-31,83.140628,percent,H.8 small SA same-month loans / deposits,h8_small_loans.US.2026-07-01.2026-07-31;h8_small_deposits.US.2026-07-01.2026-07-31
+small_cre_assets_ratio,2026-07-01,2026-07-31,30.219347,percent,H.8 small SA same-month cre / assets,h8_small_cre.US.2026-07-01.2026-07-31;h8_small_assets.US.2026-07-01.2026-07-31
+small_cash_assets_ratio,2026-07-01,2026-07-31,7.149950,percent,H.8 small SA same-month cash / assets,h8_small_cash.US.2026-07-01.2026-07-31;h8_small_assets.US.2026-07-01.2026-07-31
+small_ndfi_loan_ratio,2026-07-01,2026-07-31,4.278736,percent,H.8 small SA same-month ndfi / loans,h8_small_ndfi.US.2026-07-01.2026-07-31;h8_small_loans.US.2026-07-01.2026-07-31
+yield_10y_minus_2y,2026-08-01,2026-08-31,0.460000,percentage points,10Y nominal treasury yield minus 2Y,GS10.US.2026-08-01.2026-08-31;GS2.US.2026-08-01.2026-08-31
+policy_rate_less_trailing_cpi,2026-08-01,2026-08-31,0.276984,percentage points,monthly effective funds rate minus trailing 12-month CPI-U SA change; ex post proxy,FEDFUNDS.US.2026-08-01.2026-08-31;CPIAUCSL.2026-08-01;CPIAUCSL.2025-08-01
+all_loan_deposit_ratio,2026-08-01,2026-08-31,71.764762,percent,H.8 SA monthly loans / deposits,LOANS.US.2026-08-01.2026-08-31;DPSACBM027SBOG.US.2026-08-01.2026-08-31
+all_cre_loan_ratio,2026-08-01,2026-08-31,22.302280,percent,H.8 SA monthly CRE / loans,CREACBM027SBOG.US.2026-08-01.2026-08-31;LOANS.US.2026-08-01.2026-08-31
+large_cre_loan_ratio,2026-08-01,2026-08-31,11.786600,percent,H.8 large SA same-month cre / loans,h8_large_cre.US.2026-08-01.2026-08-31;h8_large_loans.US.2026-08-01.2026-08-31
+large_loan_deposit_ratio,2026-08-01,2026-08-31,64.170932,percent,H.8 large SA same-month loans / deposits,h8_large_loans.US.2026-08-01.2026-08-31;h8_large_deposits.US.2026-08-01.2026-08-31
+large_cre_assets_ratio,2026-08-01,2026-08-31,6.085723,percent,H.8 large SA same-month cre / assets,h8_large_cre.US.2026-08-01.2026-08-31;h8_large_assets.US.2026-08-01.2026-08-31
+large_cash_assets_ratio,2026-08-01,2026-08-31,8.690622,percent,H.8 large SA same-month cash / assets,h8_large_cash.US.2026-08-01.2026-08-31;h8_large_assets.US.2026-08-01.2026-08-31
+large_ndfi_loan_ratio,2026-08-01,2026-08-31,16.603788,percent,H.8 large SA same-month ndfi / loans,h8_large_ndfi.US.2026-08-01.2026-08-31;h8_large_loans.US.2026-08-01.2026-08-31
+small_cre_loan_ratio,2026-08-01,2026-08-31,44.000593,percent,H.8 small SA same-month cre / loans,h8_small_cre.US.2026-08-01.2026-08-31;h8_small_loans.US.2026-08-01.2026-08-31
+small_loan_deposit_ratio,2026-08-01,2026-08-31,83.477215,percent,H.8 small SA same-month loans / deposits,h8_small_loans.US.2026-08-01.2026-08-31;h8_small_deposits.US.2026-08-01.2026-08-31
+small_cre_assets_ratio,2026-08-01,2026-08-31,30.220068,percent,H.8 small SA same-month cre / assets,h8_small_cre.US.2026-08-01.2026-08-31;h8_small_assets.US.2026-08-01.2026-08-31
+small_cash_assets_ratio,2026-08-01,2026-08-31,6.914971,percent,H.8 small SA same-month cash / assets,h8_small_cash.US.2026-08-01.2026-08-31;h8_small_assets.US.2026-08-01.2026-08-31
+small_ndfi_loan_ratio,2026-08-01,2026-08-31,4.304060,percent,H.8 small SA same-month ndfi / loans,h8_small_ndfi.US.2026-08-01.2026-08-31;h8_small_loans.US.2026-08-01.2026-08-31
+yield_10y_minus_2y,2026-09-01,2026-09-30,0.340000,percentage points,10Y nominal treasury yield minus 2Y,GS10.US.2026-09-01.2026-09-30;GS2.US.2026-09-01.2026-09-30
+policy_rate_less_trailing_cpi,2026-09-01,2026-09-30,0.032749,percentage points,monthly effective funds rate minus trailing 12-month CPI-U SA change; ex post proxy,FEDFUNDS.US.2026-09-01.2026-09-30;CPIAUCSL.2026-09-01;CPIAUCSL.2025-09-01
+all_loan_deposit_ratio,2026-09-01,2026-09-30,71.911206,percent,H.8 SA monthly loans / deposits,LOANS.US.2026-09-01.2026-09-30;DPSACBM027SBOG.US.2026-09-01.2026-09-30
+all_cre_loan_ratio,2026-09-01,2026-09-30,22.253836,percent,H.8 SA monthly CRE / loans,CREACBM027SBOG.US.2026-09-01.2026-09-30;LOANS.US.2026-09-01.2026-09-30
+large_cre_loan_ratio,2026-09-01,2026-09-30,11.745633,percent,H.8 large SA same-month cre / loans,h8_large_cre.US.2026-09-01.2026-09-30;h8_large_loans.US.2026-09-01.2026-09-30
+large_loan_deposit_ratio,2026-09-01,2026-09-30,64.303147,percent,H.8 large SA same-month loans / deposits,h8_large_loans.US.2026-09-01.2026-09-30;h8_large_deposits.US.2026-09-01.2026-09-30
+large_cre_assets_ratio,2026-09-01,2026-09-30,6.095747,percent,H.8 large SA same-month cre / assets,h8_large_cre.US.2026-09-01.2026-09-30;h8_large_assets.US.2026-09-01.2026-09-30
+large_cash_assets_ratio,2026-09-01,2026-09-30,8.673363,percent,H.8 large SA same-month cash / assets,h8_large_cash.US.2026-09-01.2026-09-30;h8_large_assets.US.2026-09-01.2026-09-30
+large_ndfi_loan_ratio,2026-09-01,2026-09-30,16.767626,percent,H.8 large SA same-month ndfi / loans,h8_large_ndfi.US.2026-09-01.2026-09-30;h8_large_loans.US.2026-09-01.2026-09-30
+small_cre_loan_ratio,2026-09-01,2026-09-30,43.967190,percent,H.8 small SA same-month cre / loans,h8_small_cre.US.2026-09-01.2026-09-30;h8_small_loans.US.2026-09-01.2026-09-30
+small_loan_deposit_ratio,2026-09-01,2026-09-30,83.724379,percent,H.8 small SA same-month loans / deposits,h8_small_loans.US.2026-09-01.2026-09-30;h8_small_deposits.US.2026-09-01.2026-09-30
+small_cre_assets_ratio,2026-09-01,2026-09-30,30.209646,percent,H.8 small SA same-month cre / assets,h8_small_cre.US.2026-09-01.2026-09-30;h8_small_assets.US.2026-09-01.2026-09-30
+small_cash_assets_ratio,2026-09-01,2026-09-30,6.896452,percent,H.8 small SA same-month cash / assets,h8_small_cash.US.2026-09-01.2026-09-30;h8_small_assets.US.2026-09-01.2026-09-30
+small_ndfi_loan_ratio,2026-09-01,2026-09-30,4.322706,percent,H.8 small SA same-month ndfi / loans,h8_small_ndfi.US.2026-09-01.2026-09-30;h8_small_loans.US.2026-09-01.2026-09-30
+yield_10y_minus_2y,2026-10-01,2026-10-31,0.390000,percentage points,10Y nominal treasury yield minus 2Y,GS10.US.2026-10-01.2026-10-31;GS2.US.2026-10-01.2026-10-31
+all_loan_deposit_ratio,2026-10-01,2026-10-31,71.831517,percent,H.8 SA monthly loans / deposits,LOANS.US.2026-10-01.2026-10-31;DPSACBM027SBOG.US.2026-10-01.2026-10-31
+all_cre_loan_ratio,2026-10-01,2026-10-31,22.204156,percent,H.8 SA monthly CRE / loans,CREACBM027SBOG.US.2026-10-01.2026-10-31;LOANS.US.2026-10-01.2026-10-31
+large_cre_loan_ratio,2026-10-01,2026-10-31,11.714172,percent,H.8 large SA same-month cre / loans,h8_large_cre.US.2026-10-01.2026-10-31;h8_large_loans.US.2026-10-01.2026-10-31
+large_loan_deposit_ratio,2026-10-01,2026-10-31,64.238172,percent,H.8 large SA same-month loans / deposits,h8_large_loans.US.2026-10-01.2026-10-31;h8_large_deposits.US.2026-10-01.2026-10-31
+large_cre_assets_ratio,2026-10-01,2026-10-31,6.068377,percent,H.8 large SA same-month cre / assets,h8_large_cre.US.2026-10-01.2026-10-31;h8_large_assets.US.2026-10-01.2026-10-31
+large_cash_assets_ratio,2026-10-01,2026-10-31,9.023440,percent,H.8 large SA same-month cash / assets,h8_large_cash.US.2026-10-01.2026-10-31;h8_large_assets.US.2026-10-01.2026-10-31
+large_ndfi_loan_ratio,2026-10-01,2026-10-31,17.080621,percent,H.8 large SA same-month ndfi / loans,h8_large_ndfi.US.2026-10-01.2026-10-31;h8_large_loans.US.2026-10-01.2026-10-31
+small_cre_loan_ratio,2026-10-01,2026-10-31,43.995794,percent,H.8 small SA same-month cre / loans,h8_small_cre.US.2026-10-01.2026-10-31;h8_small_loans.US.2026-10-01.2026-10-31
+small_loan_deposit_ratio,2026-10-01,2026-10-31,83.620568,percent,H.8 small SA same-month loans / deposits,h8_small_loans.US.2026-10-01.2026-10-31;h8_small_deposits.US.2026-10-01.2026-10-31
+small_cre_assets_ratio,2026-10-01,2026-10-31,30.207641,percent,H.8 small SA same-month cre / assets,h8_small_cre.US.2026-10-01.2026-10-31;h8_small_assets.US.2026-10-01.2026-10-31
+small_cash_assets_ratio,2026-10-01,2026-10-31,6.955555,percent,H.8 small SA same-month cash / assets,h8_small_cash.US.2026-10-01.2026-10-31;h8_small_assets.US.2026-10-01.2026-10-31
+small_ndfi_loan_ratio,2026-10-01,2026-10-31,4.271293,percent,H.8 small SA same-month ndfi / loans,h8_small_ndfi.US.2026-10-01.2026-10-31;h8_small_loans.US.2026-10-01.2026-10-31
+yield_10y_minus_2y,2026-11-01,2026-11-30,0.290000,percentage points,10Y nominal treasury yield minus 2Y,GS10.US.2026-11-01.2026-11-30;GS2.US.2026-11-01.2026-11-30
+policy_rate_less_trailing_cpi,2026-11-01,2026-11-30,0.147493,percentage points,monthly effective funds rate minus trailing 12-month CPI-U SA change; ex post proxy,FEDFUNDS.US.2026-11-01.2026-11-30;CPIAUCSL.2026-11-01;CPIAUCSL.2025-11-01
+all_loan_deposit_ratio,2026-11-01,2026-11-30,71.837003,percent,H.8 SA monthly loans / deposits,LOANS.US.2026-11-01.2026-11-30;DPSACBM027SBOG.US.2026-11-01.2026-11-30
+all_cre_loan_ratio,2026-11-01,2026-11-30,22.187461,percent,H.8 SA monthly CRE / loans,CREACBM027SBOG.US.2026-11-01.2026-11-30;LOANS.US.2026-11-01.2026-11-30
+large_cre_loan_ratio,2026-11-01,2026-11-30,11.701162,percent,H.8 large SA same-month cre / loans,h8_large_cre.US.2026-11-01.2026-11-30;h8_large_loans.US.2026-11-01.2026-11-30
+large_loan_deposit_ratio,2026-11-01,2026-11-30,64.038370,percent,H.8 large SA same-month loans / deposits,h8_large_loans.US.2026-11-01.2026-11-30;h8_large_deposits.US.2026-11-01.2026-11-30
+large_cre_assets_ratio,2026-11-01,2026-11-30,6.032389,percent,H.8 large SA same-month cre / assets,h8_large_cre.US.2026-11-01.2026-11-30;h8_large_assets.US.2026-11-01.2026-11-30
+large_cash_assets_ratio,2026-11-01,2026-11-30,8.952775,percent,H.8 large SA same-month cash / assets,h8_large_cash.US.2026-11-01.2026-11-30;h8_large_assets.US.2026-11-01.2026-11-30
+large_ndfi_loan_ratio,2026-11-01,2026-11-30,17.186898,percent,H.8 large SA same-month ndfi / loans,h8_large_ndfi.US.2026-11-01.2026-11-30;h8_large_loans.US.2026-11-01.2026-11-30
+small_cre_loan_ratio,2026-11-01,2026-11-30,43.982229,percent,H.8 small SA same-month cre / loans,h8_small_cre.US.2026-11-01.2026-11-30;h8_small_loans.US.2026-11-01.2026-11-30
+small_loan_deposit_ratio,2026-11-01,2026-11-30,83.628939,percent,H.8 small SA same-month loans / deposits,h8_small_loans.US.2026-11-01.2026-11-30;h8_small_deposits.US.2026-11-01.2026-11-30
+small_cre_assets_ratio,2026-11-01,2026-11-30,30.204076,percent,H.8 small SA same-month cre / assets,h8_small_cre.US.2026-11-01.2026-11-30;h8_small_assets.US.2026-11-01.2026-11-30
+small_cash_assets_ratio,2026-11-01,2026-11-30,6.909504,percent,H.8 small SA same-month cash / assets,h8_small_cash.US.2026-11-01.2026-11-30;h8_small_assets.US.2026-11-01.2026-11-30
+small_ndfi_loan_ratio,2026-11-01,2026-11-30,4.214431,percent,H.8 small SA same-month ndfi / loans,h8_small_ndfi.US.2026-11-01.2026-11-30;h8_small_loans.US.2026-11-01.2026-11-30

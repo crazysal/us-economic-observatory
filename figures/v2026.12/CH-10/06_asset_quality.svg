@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="767" viewBox="0 0 1000 767">
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="26.0" y="38.0" fill="#172b3a" font-size="25" font-weight="bold" text-anchor="start">Securities valuation losses and loan losses are distinct</text>
+<text x="26.0" y="62.0" fill="#172b3a" font-size="15" font-weight="normal" text-anchor="start">FDIC-insured institutions · unrealized securities loss stocks and loan performance · through Q3 2026</text>
+<text x="26.0" y="90.0" fill="#172b3a" font-size="17" font-weight="bold" text-anchor="start">Unrealized securities losses: selected quarter ends</text>
+<text x="304.0" y="108.0" fill="#172b3a" font-size="12" font-weight="normal" text-anchor="start">Nominal USD billion, loss magnitude</text>
+<line x1="378.7" x2="378.7" y1="111.0" y2="321.0" stroke="#8495a1" stroke-width="1.3"/>
+<line x1="378.7" x2="378.7" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="378.7" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">0</text>
+<line x1="514.0" x2="514.0" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="514.0" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">200</text>
+<line x1="649.2" x2="649.2" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="649.2" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">400</text>
+<line x1="784.5" x2="784.5" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="784.5" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">600</text>
+<line x1="919.8" x2="919.8" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="919.8" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">800</text>
+<text x="26.0" y="132.5" fill="#172b3a" font-size="13" font-weight="normal" text-anchor="start">2022 Q3</text>
+<rect x="378.7" y="119.5" width="466.7" height="18.0" fill="#C26727"/>
+<text x="851.3" y="132.5" fill="#C26727" font-size="12" font-weight="bold" text-anchor="start">$689.9B</text>
+<text x="26.0" y="167.5" fill="#172b3a" font-size="13" font-weight="normal" text-anchor="start">2023 Q3</text>
+<rect x="378.7" y="154.5" width="462.6" height="18.0" fill="#C26727"/>
+<text x="847.3" y="167.5" fill="#C26727" font-size="12" font-weight="bold" text-anchor="start">$683.9B</text>
+<text x="26.0" y="202.5" fill="#172b3a" font-size="13" font-weight="normal" text-anchor="start">2024 Q3</text>
+<rect x="378.7" y="189.5" width="246.2" height="18.0" fill="#C26727"/>
+<text x="630.9" y="202.5" fill="#C26727" font-size="12" font-weight="bold" text-anchor="start">$364.0B</text>
+<text x="26.0" y="237.5" fill="#172b3a" font-size="13" font-weight="normal" text-anchor="start">2025 Q3</text>
+<rect x="378.7" y="224.5" width="228.0" height="18.0" fill="#C26727"/>
+<text x="612.7" y="237.5" fill="#C26727" font-size="12" font-weight="bold" text-anchor="start">$337.1B</text>
+<text x="26.0" y="272.5" fill="#172b3a" font-size="13" font-weight="normal" text-anchor="start">2026 Q2</text>
+<rect x="378.7" y="259.5" width="221.0" height="18.0" fill="#C26727"/>
+<text x="605.7" y="272.5" fill="#C26727" font-size="12" font-weight="bold" text-anchor="start">$326.7B</text>
+<text x="26.0" y="307.5" fill="#172b3a" font-size="13" font-weight="normal" text-anchor="start">2026 Q3</text>
+<rect x="378.7" y="294.5" width="328.7" height="18.0" fill="#C26727"/>
+<text x="713.4" y="307.5" fill="#C26727" font-size="12" font-weight="bold" text-anchor="start">$486.0B</text>
+<text x="26.0" y="380.0" fill="#172b3a" font-size="17" font-weight="bold" text-anchor="start">Industry loan performance</text>
+<text x="75.0" y="398.0" fill="#172b3a" font-size="12" font-weight="normal" text-anchor="start">Percent of loans (publisher ratios)</text>
+<line x1="75.0" x2="700.0" y1="611.0" y2="611.0" stroke="#8698a3" stroke-width="1"/>
+<text x="67.0" y="615.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">0</text>
+<line x1="75.0" x2="700.0" y1="558.5" y2="558.5" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="562.5" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">0.5</text>
+<line x1="75.0" x2="700.0" y1="506.0" y2="506.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="510.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">1</text>
+<line x1="75.0" x2="700.0" y1="453.5" y2="453.5" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="457.5" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">1.5</text>
+<line x1="75.0" x2="700.0" y1="401.0" y2="401.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="405.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">2</text>
+<line x1="75.0" x2="75.0" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="75.0" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2019</text>
+<line x1="158.3" x2="158.3" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="158.3" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2020</text>
+<line x1="241.7" x2="241.7" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="241.7" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2021</text>
+<line x1="325.0" x2="325.0" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="325.0" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2022</text>
+<line x1="408.3" x2="408.3" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="408.3" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2023</text>
+<line x1="491.7" x2="491.7" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="491.7" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2024</text>
+<line x1="575.0" x2="575.0" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="575.0" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2025</text>
+<line x1="658.3" x2="658.3" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="658.3" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2026</text>
+<polyline points="75.00,440.90 95.83,451.40 116.67,450.35 137.50,448.25 158.33,444.05 179.17,445.10 200.00,432.50 220.83,425.15 241.67,441.95 262.50,460.85 283.33,466.10 304.17,465.05 325.00,473.45 345.83,481.85 366.67,481.85 387.50,475.55 408.33,476.60 429.17,478.70 450.00,468.20 470.83,456.65 491.67,455.60 512.50,455.60 533.33,449.30 554.17,443.00 575.00,444.05 595.83,453.50 616.67,453.50 637.50,447.20 658.33,450.35 679.17,459.80 700.00,457.70" stroke="#C26727" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<circle cx="700.00" cy="457.70" r="3.3" fill="#C26727"/>
+<line x1="721.0" x2="741.0" y1="412.0" y2="412.0" stroke="#C26727" stroke-width="3"/>
+<text x="748.0" y="416.0" fill="#172b3a" font-size="13" font-weight="bold" text-anchor="start">30+ past-due / nonaccrual</text>
+<text x="748.0" y="431.0" fill="#C26727" font-size="12" font-weight="normal" text-anchor="start">2026 Q3: 1.46%</text>
+<polyline points="75.00,558.50 95.83,558.50 116.67,557.45 137.50,554.30 158.33,554.30 179.17,551.15 200.00,562.70 220.83,566.90 241.67,575.30 262.50,582.65 283.33,591.05 304.17,588.95 325.00,587.90 345.83,586.85 366.67,583.70 387.50,573.20 408.33,567.95 429.17,559.55 450.00,557.45 470.83,542.75 491.67,542.75 512.50,539.60 533.33,540.65 554.17,536.45 575.00,540.65 595.83,548.00 616.67,546.95 637.50,544.85 658.33,549.05 679.17,551.15 700.00,553.25" stroke="#364A91" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<circle cx="700.00" cy="553.25" r="3.3" fill="#364A91"/>
+<line x1="721.0" x2="741.0" y1="443.0" y2="443.0" stroke="#364A91" stroke-width="3"/>
+<text x="748.0" y="447.0" fill="#172b3a" font-size="13" font-weight="bold" text-anchor="start">Net charge-off (annualized)</text>
+<text x="748.0" y="462.0" fill="#364A91" font-size="12" font-weight="normal" text-anchor="start">2026 Q3: 0.55%</text>
+<line x1="26.0" x2="974.0" y1="673.0" y2="673.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="26.0" y="691.0" fill="#526674" font-size="12" font-weight="normal" text-anchor="start">Source: FDIC Q3 2022–25 original QBP prints; Q3 2026 statement, charts 2, 7 and 9.</text>
+<text x="26.0" y="710.0" fill="#526674" font-size="12" font-weight="normal" text-anchor="start">Unrealized AFS/HTM loss magnitude is an end-quarter stock, not realized losses or capital depletion.</text>
+<text x="26.0" y="729.0" fill="#526674" font-size="12" font-weight="normal" text-anchor="start">Q3 2026 realized securities gains/losses changed −$8.48B versus Q2; not added to unrealized losses.</text>
+</g></svg>
