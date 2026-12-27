@@ -2,7 +2,7 @@
 
 A recurring, vintage-locked assessment of the United States: output, population, labor, households, property, resources, trade, fiscal accounts, credit and markets. The inaugural snapshot studies the economy entering 2027; later snapshots support as-published comparisons, restatements and retrospective evaluation.
 
-**v2026.12 · cutoff December 26, 2026 (Pacific) · research in progress.** Foundation and CH-01–09 accepted; ADM-01 merged; CH-10 in review. See the chapter index and GitHub issues for subsequent work and current authorization. No integrated dataset, final dashboard or PDF is published yet. See [midpoint review](docs/MIDPOINT_REVIEW.md) and [work queue](config/backlog.json). [GitHub issues](https://github.com/crazysal/us-economic-observatory/issues) track current authorization and acceptance.
+**v2026.12 · cutoff December 26, 2026 (Pacific) · research in progress.** Foundation and CH-01–10 accepted; ADM-01 merged; CH-11 in review. See the chapter index and GitHub issues for subsequent work and current authorization. No integrated dataset, final dashboard or PDF is published yet. See [midpoint review](docs/MIDPOINT_REVIEW.md) and [work queue](config/backlog.json). [GitHub issues](https://github.com/crazysal/us-economic-observatory/issues) track current authorization and acceptance.
 
 ## Evidence completed
 
@@ -17,7 +17,8 @@ A recurring, vintage-locked assessment of the United States: output, population,
 | CH-07 | [Investment, technology CapEx and production](research/v2026.12/CH-07/README.md) | [#31](https://github.com/crazysal/us-economic-observatory/pull/31) |
 | CH-08 | [Energy, grid, household utilities and physical resources](research/v2026.12/CH-08/README.md) | [#32](https://github.com/crazysal/us-economic-observatory/pull/32) |
 | CH-09 | [Raw materials, trade and realized tariffs](research/v2026.12/CH-09/README.md) | [#33](https://github.com/crazysal/us-economic-observatory/pull/33) |
-| CH-10 | [Interest rates, banking and credit](research/v2026.12/CH-10/README.md) | [Issue #16](https://github.com/crazysal/us-economic-observatory/issues/16) |
+| CH-10 | [Interest rates, banking and credit](research/v2026.12/CH-10/README.md) | [#34](https://github.com/crazysal/us-economic-observatory/pull/34) |
+| CH-11 | [Federal fiscal standing and external spending](research/v2026.12/CH-11/README.md) | [Issue #13](https://github.com/crazysal/us-economic-observatory/issues/13) |
 
 ## Replay accepted evidence
 

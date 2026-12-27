@@ -1,0 +1,790 @@
+series_id,geography_id,period_start,period_end,value,status,release_date,source_url,notes
+mts_fy_receipts,US,2018-10-01,2019-09-30,3462196,observed,2019-11-30,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_201909.pdf,Original September print
+mts_fy_receipts,US,2019-10-01,2020-09-30,3419955,observed,2020-11-30,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202009.pdf,Original September print
+mts_fy_receipts,US,2020-10-01,2021-09-30,4045979,observed,2021-11-30,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202109.pdf,Original September print
+mts_fy_receipts,US,2021-10-01,2022-09-30,4896119,observed,2022-11-30,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202209.pdf,Original September print
+mts_fy_receipts,US,2022-10-01,2023-09-30,4439286,observed,2024-10-18,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202409.pdf,Prior FY column of September 2024
+mts_fy_receipts,US,2023-10-01,2024-09-30,4918736,observed,2024-10-18,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202409.pdf,Original September print
+mts_fy_receipts,US,2024-10-01,2025-09-30,5234616,observed,2025-10-31,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202509.pdf,Original September print
+mts_fy_receipts,US,2025-10-01,2026-09-30,5403327,observed,2026-10-16,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202609.pdf,Original September print
+mts_fy_outlays,US,2018-10-01,2019-09-30,4446584,observed,2019-11-30,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_201909.pdf,Original September print
+mts_fy_outlays,US,2019-10-01,2020-09-30,6551872,observed,2020-11-30,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202009.pdf,Original September print
+mts_fy_outlays,US,2020-10-01,2021-09-30,6818158,observed,2021-11-30,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202109.pdf,Original September print
+mts_fy_outlays,US,2021-10-01,2022-09-30,6271508,observed,2022-11-30,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202209.pdf,Original September print
+mts_fy_outlays,US,2022-10-01,2023-09-30,6134526,observed,2024-10-18,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202409.pdf,Prior FY column of September 2024
+mts_fy_outlays,US,2023-10-01,2024-09-30,6751552,observed,2024-10-18,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202409.pdf,Original September print
+mts_fy_outlays,US,2024-10-01,2025-09-30,7009974,observed,2025-10-31,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202509.pdf,Original September print
+mts_fy_outlays,US,2025-10-01,2026-09-30,7395800,observed,2026-10-16,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202609.pdf,Original September print
+mts_fy_individual_tax,US,2018-10-01,2019-09-30,1717857,observed,2019-11-30,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_201909.pdf,Original September print
+mts_fy_individual_tax,US,2019-10-01,2020-09-30,1608662,observed,2020-11-30,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202009.pdf,Original September print
+mts_fy_individual_tax,US,2020-10-01,2021-09-30,2044377,observed,2021-11-30,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202109.pdf,Original September print
+mts_fy_individual_tax,US,2021-10-01,2022-09-30,2632145,observed,2022-11-30,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202209.pdf,Original September print
+mts_fy_individual_tax,US,2022-10-01,2023-09-30,2176481,observed,2024-10-18,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202409.pdf,Prior FY column of September 2024
+mts_fy_individual_tax,US,2023-10-01,2024-09-30,2426067,observed,2024-10-18,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202409.pdf,Original September print
+mts_fy_individual_tax,US,2024-10-01,2025-09-30,2656044,observed,2025-10-31,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202509.pdf,Original September print
+mts_fy_individual_tax,US,2025-10-01,2026-09-30,2845527,observed,2026-10-16,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202609.pdf,Original September print
+mts_fy_corporate_tax,US,2018-10-01,2019-09-30,230245,observed,2019-11-30,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_201909.pdf,Original September print
+mts_fy_corporate_tax,US,2019-10-01,2020-09-30,211845,observed,2020-11-30,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202009.pdf,Original September print
+mts_fy_corporate_tax,US,2020-10-01,2021-09-30,371831,observed,2021-11-30,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202109.pdf,Original September print
+mts_fy_corporate_tax,US,2021-10-01,2022-09-30,424865,observed,2022-11-30,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202209.pdf,Original September print
+mts_fy_corporate_tax,US,2022-10-01,2023-09-30,419584,observed,2024-10-18,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202409.pdf,Prior FY column of September 2024
+mts_fy_corporate_tax,US,2023-10-01,2024-09-30,529867,observed,2024-10-18,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202409.pdf,Original September print
+mts_fy_corporate_tax,US,2024-10-01,2025-09-30,452089,observed,2025-10-31,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202509.pdf,Original September print
+mts_fy_corporate_tax,US,2025-10-01,2026-09-30,381415,observed,2026-10-16,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202609.pdf,Original September print
+mts_fy_employment_retirement,US,2018-10-01,2019-09-30,1197394,observed,2019-11-30,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_201909.pdf,Original September print
+mts_fy_employment_retirement,US,2019-10-01,2020-09-30,1261650,observed,2020-11-30,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202009.pdf,Original September print
+mts_fy_employment_retirement,US,2020-10-01,2021-09-30,1251858,observed,2021-11-30,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202109.pdf,Original September print
+mts_fy_employment_retirement,US,2021-10-01,2022-09-30,1410735,observed,2022-11-30,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202209.pdf,Original September print
+mts_fy_employment_retirement,US,2022-10-01,2023-09-30,1558148,observed,2024-10-18,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202409.pdf,Prior FY column of September 2024
+mts_fy_employment_retirement,US,2023-10-01,2024-09-30,1652998,observed,2024-10-18,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202409.pdf,Original September print
+mts_fy_employment_retirement,US,2024-10-01,2025-09-30,1685632,observed,2025-10-31,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202509.pdf,Original September print
+mts_fy_employment_retirement,US,2025-10-01,2026-09-30,1754273,observed,2026-10-16,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202609.pdf,Original September print
+mts_fy_unemployment_insurance,US,2018-10-01,2019-09-30,40934,observed,2019-11-30,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_201909.pdf,Original September print
+mts_fy_unemployment_insurance,US,2019-10-01,2020-09-30,43104,observed,2020-11-30,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202009.pdf,Original September print
+mts_fy_unemployment_insurance,US,2020-10-01,2021-09-30,56602,observed,2021-11-30,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202109.pdf,Original September print
+mts_fy_unemployment_insurance,US,2021-10-01,2022-09-30,66497,observed,2022-11-30,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202209.pdf,Original September print
+mts_fy_unemployment_insurance,US,2022-10-01,2023-09-30,49402,observed,2024-10-18,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202409.pdf,Prior FY column of September 2024
+mts_fy_unemployment_insurance,US,2023-10-01,2024-09-30,48607,observed,2024-10-18,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202409.pdf,Original September print
+mts_fy_unemployment_insurance,US,2024-10-01,2025-09-30,54049,observed,2025-10-31,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202509.pdf,Original September print
+mts_fy_unemployment_insurance,US,2025-10-01,2026-09-30,49090,observed,2026-10-16,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202609.pdf,Original September print
+mts_fy_other_retirement,US,2018-10-01,2019-09-30,4759,observed,2019-11-30,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_201909.pdf,Original September print
+mts_fy_other_retirement,US,2019-10-01,2020-09-30,5201,observed,2020-11-30,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202009.pdf,Original September print
+mts_fy_other_retirement,US,2020-10-01,2021-09-30,5629,observed,2021-11-30,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202109.pdf,Original September print
+mts_fy_other_retirement,US,2021-10-01,2022-09-30,6294,observed,2022-11-30,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202209.pdf,Original September print
+mts_fy_other_retirement,US,2022-10-01,2023-09-30,6904,observed,2024-10-18,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202409.pdf,Prior FY column of September 2024
+mts_fy_other_retirement,US,2023-10-01,2024-09-30,7954,observed,2024-10-18,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202409.pdf,Original September print
+mts_fy_other_retirement,US,2024-10-01,2025-09-30,8614,observed,2025-10-31,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202509.pdf,Original September print
+mts_fy_other_retirement,US,2025-10-01,2026-09-30,8431,observed,2026-10-16,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202609.pdf,Original September print
+mts_fy_excise,US,2018-10-01,2019-09-30,98915,observed,2019-11-30,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_201909.pdf,Original September print
+mts_fy_excise,US,2019-10-01,2020-09-30,86782,observed,2020-11-30,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202009.pdf,Original September print
+mts_fy_excise,US,2020-10-01,2021-09-30,75271,observed,2021-11-30,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202109.pdf,Original September print
+mts_fy_excise,US,2021-10-01,2022-09-30,87726,observed,2022-11-30,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202209.pdf,Original September print
+mts_fy_excise,US,2022-10-01,2023-09-30,75804,observed,2024-10-18,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202409.pdf,Prior FY column of September 2024
+mts_fy_excise,US,2023-10-01,2024-09-30,101435,observed,2024-10-18,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202409.pdf,Original September print
+mts_fy_excise,US,2024-10-01,2025-09-30,105936,observed,2025-10-31,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202509.pdf,Original September print
+mts_fy_excise,US,2025-10-01,2026-09-30,105995,observed,2026-10-16,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202609.pdf,Original September print
+mts_fy_estate_gift,US,2018-10-01,2019-09-30,16672,observed,2019-11-30,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_201909.pdf,Original September print
+mts_fy_estate_gift,US,2019-10-01,2020-09-30,17624,observed,2020-11-30,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202009.pdf,Original September print
+mts_fy_estate_gift,US,2020-10-01,2021-09-30,27140,observed,2021-11-30,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202109.pdf,Original September print
+mts_fy_estate_gift,US,2021-10-01,2022-09-30,32550,observed,2022-11-30,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202209.pdf,Original September print
+mts_fy_estate_gift,US,2022-10-01,2023-09-30,33668,observed,2024-10-18,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202409.pdf,Prior FY column of September 2024
+mts_fy_estate_gift,US,2023-10-01,2024-09-30,31616,observed,2024-10-18,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202409.pdf,Original September print
+mts_fy_estate_gift,US,2024-10-01,2025-09-30,29462,observed,2025-10-31,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202509.pdf,Original September print
+mts_fy_estate_gift,US,2025-10-01,2026-09-30,38720,observed,2026-10-16,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202609.pdf,Original September print
+mts_fy_misc_receipts,US,2018-10-01,2019-09-30,84637,observed,2019-11-30,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_201909.pdf,Original September print
+mts_fy_misc_receipts,US,2019-10-01,2020-09-30,116538,observed,2020-11-30,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202009.pdf,Original September print
+mts_fy_misc_receipts,US,2020-10-01,2021-09-30,133285,observed,2021-11-30,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202109.pdf,Original September print
+mts_fy_misc_receipts,US,2021-10-01,2022-09-30,135397,observed,2022-11-30,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202209.pdf,Original September print
+mts_fy_misc_receipts,US,2022-10-01,2023-09-30,38959,observed,2024-10-18,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202409.pdf,Prior FY column of September 2024
+mts_fy_misc_receipts,US,2023-10-01,2024-09-30,43155,observed,2024-10-18,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202409.pdf,Original September print
+mts_fy_misc_receipts,US,2024-10-01,2025-09-30,47925,observed,2025-10-31,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202509.pdf,Original September print
+mts_fy_misc_receipts,US,2025-10-01,2026-09-30,46657,observed,2026-10-16,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202609.pdf,Original September print
+mts_fy_defense,US,2018-10-01,2019-09-30,687603,observed,2019-11-30,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_201909.pdf,Original September print
+mts_fy_defense,US,2019-10-01,2020-09-30,726151,observed,2020-11-30,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202009.pdf,Original September print
+mts_fy_defense,US,2020-10-01,2021-09-30,754849,observed,2021-11-30,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202109.pdf,Original September print
+mts_fy_defense,US,2021-10-01,2022-09-30,766657,observed,2022-11-30,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202209.pdf,Original September print
+mts_fy_defense,US,2022-10-01,2023-09-30,820734,observed,2024-10-18,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202409.pdf,Prior FY column of September 2024
+mts_fy_defense,US,2023-10-01,2024-09-30,874041,observed,2024-10-18,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202409.pdf,Original September print
+mts_fy_defense,US,2024-10-01,2025-09-30,916649,observed,2025-10-31,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202509.pdf,Original September print
+mts_fy_defense,US,2025-10-01,2026-09-30,965160,observed,2026-10-16,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202609.pdf,Original September print
+mts_fy_intl_affairs,US,2018-10-01,2019-09-30,52748,observed,2019-11-30,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_201909.pdf,Original September print
+mts_fy_intl_affairs,US,2019-10-01,2020-09-30,67660,observed,2020-11-30,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202009.pdf,Original September print
+mts_fy_intl_affairs,US,2020-10-01,2021-09-30,46946,observed,2021-11-30,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202109.pdf,Original September print
+mts_fy_intl_affairs,US,2021-10-01,2022-09-30,71678,observed,2022-11-30,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202209.pdf,Original September print
+mts_fy_intl_affairs,US,2022-10-01,2023-09-30,69306,observed,2024-10-18,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202409.pdf,Prior FY column of September 2024
+mts_fy_intl_affairs,US,2023-10-01,2024-09-30,71992,observed,2024-10-18,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202409.pdf,Original September print
+mts_fy_intl_affairs,US,2024-10-01,2025-09-30,45170,observed,2025-10-31,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202509.pdf,Original September print
+mts_fy_intl_affairs,US,2025-10-01,2026-09-30,48015,observed,2026-10-16,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202609.pdf,Original September print
+mts_fy_science,US,2018-10-01,2019-09-30,32464,observed,2019-11-30,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_201909.pdf,Original September print
+mts_fy_science,US,2019-10-01,2020-09-30,34059,observed,2020-11-30,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202009.pdf,Original September print
+mts_fy_science,US,2020-10-01,2021-09-30,35576,observed,2021-11-30,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202109.pdf,Original September print
+mts_fy_science,US,2021-10-01,2022-09-30,37482,observed,2022-11-30,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202209.pdf,Original September print
+mts_fy_science,US,2022-10-01,2023-09-30,41376,observed,2024-10-18,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202409.pdf,Prior FY column of September 2024
+mts_fy_science,US,2023-10-01,2024-09-30,41562,observed,2024-10-18,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202409.pdf,Original September print
+mts_fy_science,US,2024-10-01,2025-09-30,42084,observed,2025-10-31,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202509.pdf,Original September print
+mts_fy_science,US,2025-10-01,2026-09-30,39877,observed,2026-10-16,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202609.pdf,Original September print
+mts_fy_energy,US,2018-10-01,2019-09-30,5109,observed,2019-11-30,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_201909.pdf,Original September print
+mts_fy_energy,US,2019-10-01,2020-09-30,7168,observed,2020-11-30,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202009.pdf,Original September print
+mts_fy_energy,US,2020-10-01,2021-09-30,6074,observed,2021-11-30,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202109.pdf,Original September print
+mts_fy_energy,US,2021-10-01,2022-09-30,-9058,observed,2022-11-30,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202209.pdf,Original September print
+mts_fy_energy,US,2022-10-01,2023-09-30,-334,observed,2024-10-18,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202409.pdf,Prior FY column of September 2024
+mts_fy_energy,US,2023-10-01,2024-09-30,13790,observed,2024-10-18,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202409.pdf,Original September print
+mts_fy_energy,US,2024-10-01,2025-09-30,20892,observed,2025-10-31,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202509.pdf,Original September print
+mts_fy_energy,US,2025-10-01,2026-09-30,20971,observed,2026-10-16,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202609.pdf,Original September print
+mts_fy_natural_resources,US,2018-10-01,2019-09-30,35873,observed,2019-11-30,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_201909.pdf,Original September print
+mts_fy_natural_resources,US,2019-10-01,2020-09-30,40691,observed,2020-11-30,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202009.pdf,Original September print
+mts_fy_natural_resources,US,2020-10-01,2021-09-30,42073,observed,2021-11-30,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202109.pdf,Original September print
+mts_fy_natural_resources,US,2021-10-01,2022-09-30,39631,observed,2022-11-30,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202209.pdf,Original September print
+mts_fy_natural_resources,US,2022-10-01,2023-09-30,45890,observed,2024-10-18,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202409.pdf,Prior FY column of September 2024
+mts_fy_natural_resources,US,2023-10-01,2024-09-30,56892,observed,2024-10-18,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202409.pdf,Original September print
+mts_fy_natural_resources,US,2024-10-01,2025-09-30,88312,observed,2025-10-31,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202509.pdf,Original September print
+mts_fy_natural_resources,US,2025-10-01,2026-09-30,57098,observed,2026-10-16,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202609.pdf,Original September print
+mts_fy_agriculture,US,2018-10-01,2019-09-30,40158,observed,2019-11-30,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_201909.pdf,Original September print
+mts_fy_agriculture,US,2019-10-01,2020-09-30,49153,observed,2020-11-30,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202009.pdf,Original September print
+mts_fy_agriculture,US,2020-10-01,2021-09-30,49505,observed,2021-11-30,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202109.pdf,Original September print
+mts_fy_agriculture,US,2021-10-01,2022-09-30,34887,observed,2022-11-30,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202209.pdf,Original September print
+mts_fy_agriculture,US,2022-10-01,2023-09-30,35554,observed,2024-10-18,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202409.pdf,Prior FY column of September 2024
+mts_fy_agriculture,US,2023-10-01,2024-09-30,34747,observed,2024-10-18,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202409.pdf,Original September print
+mts_fy_agriculture,US,2024-10-01,2025-09-30,49338,observed,2025-10-31,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202509.pdf,Original September print
+mts_fy_agriculture,US,2025-10-01,2026-09-30,52566,observed,2026-10-16,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202609.pdf,Original September print
+mts_fy_commerce_housing,US,2018-10-01,2019-09-30,-26139,observed,2019-11-30,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_201909.pdf,Original September print
+mts_fy_commerce_housing,US,2019-10-01,2020-09-30,571657,observed,2020-11-30,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202009.pdf,Original September print
+mts_fy_commerce_housing,US,2020-10-01,2021-09-30,304147,observed,2021-11-30,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202109.pdf,Original September print
+mts_fy_commerce_housing,US,2021-10-01,2022-09-30,-19493,observed,2022-11-30,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202209.pdf,Original September print
+mts_fy_commerce_housing,US,2022-10-01,2023-09-30,100310,observed,2024-10-18,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202409.pdf,Prior FY column of September 2024
+mts_fy_commerce_housing,US,2023-10-01,2024-09-30,35568,observed,2024-10-18,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202409.pdf,Original September print
+mts_fy_commerce_housing,US,2024-10-01,2025-09-30,-28621,observed,2025-10-31,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202509.pdf,Original September print
+mts_fy_commerce_housing,US,2025-10-01,2026-09-30,-15465,observed,2026-10-16,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202609.pdf,Original September print
+mts_fy_transportation,US,2018-10-01,2019-09-30,96220,observed,2019-11-30,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_201909.pdf,Original September print
+mts_fy_transportation,US,2019-10-01,2020-09-30,146156,observed,2020-11-30,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202009.pdf,Original September print
+mts_fy_transportation,US,2020-10-01,2021-09-30,154792,observed,2021-11-30,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202109.pdf,Original September print
+mts_fy_transportation,US,2021-10-01,2022-09-30,131573,observed,2022-11-30,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202209.pdf,Original September print
+mts_fy_transportation,US,2022-10-01,2023-09-30,126971,observed,2024-10-18,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202409.pdf,Prior FY column of September 2024
+mts_fy_transportation,US,2023-10-01,2024-09-30,137122,observed,2024-10-18,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202409.pdf,Original September print
+mts_fy_transportation,US,2024-10-01,2025-09-30,145804,observed,2025-10-31,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202509.pdf,Original September print
+mts_fy_transportation,US,2025-10-01,2026-09-30,142864,observed,2026-10-16,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202609.pdf,Original September print
+mts_fy_community,US,2018-10-01,2019-09-30,29148,observed,2019-11-30,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_201909.pdf,Original September print
+mts_fy_community,US,2019-10-01,2020-09-30,83619,observed,2020-11-30,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202009.pdf,Original September print
+mts_fy_community,US,2020-10-01,2021-09-30,46517,observed,2021-11-30,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202109.pdf,Original September print
+mts_fy_community,US,2021-10-01,2022-09-30,72063,observed,2022-11-30,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202209.pdf,Original September print
+mts_fy_community,US,2022-10-01,2023-09-30,88905,observed,2024-10-18,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202409.pdf,Prior FY column of September 2024
+mts_fy_community,US,2023-10-01,2024-09-30,87766,observed,2024-10-18,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202409.pdf,Original September print
+mts_fy_community,US,2024-10-01,2025-09-30,84530,observed,2025-10-31,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202509.pdf,Original September print
+mts_fy_community,US,2025-10-01,2026-09-30,62430,observed,2026-10-16,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202609.pdf,Original September print
+mts_fy_education,US,2018-10-01,2019-09-30,134966,observed,2019-11-30,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_201909.pdf,Original September print
+mts_fy_education,US,2019-10-01,2020-09-30,236723,observed,2020-11-30,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202009.pdf,Original September print
+mts_fy_education,US,2020-10-01,2021-09-30,296593,observed,2021-11-30,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202109.pdf,Original September print
+mts_fy_education,US,2021-10-01,2022-09-30,676593,observed,2022-11-30,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202209.pdf,Original September print
+mts_fy_education,US,2022-10-01,2023-09-30,-3106,observed,2024-10-18,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202409.pdf,Prior FY column of September 2024
+mts_fy_education,US,2023-10-01,2024-09-30,305026,observed,2024-10-18,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202409.pdf,Original September print
+mts_fy_education,US,2024-10-01,2025-09-30,69194,observed,2025-10-31,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202509.pdf,Original September print
+mts_fy_education,US,2025-10-01,2026-09-30,107551,observed,2026-10-16,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202609.pdf,Original September print
+mts_fy_health,US,2018-10-01,2019-09-30,584764,observed,2019-11-30,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_201909.pdf,Original September print
+mts_fy_health,US,2019-10-01,2020-09-30,748293,observed,2020-11-30,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202009.pdf,Original September print
+mts_fy_health,US,2020-10-01,2021-09-30,796762,observed,2021-11-30,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202109.pdf,Original September print
+mts_fy_health,US,2021-10-01,2022-09-30,914466,observed,2022-11-30,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202209.pdf,Original September print
+mts_fy_health,US,2022-10-01,2023-09-30,889297,observed,2024-10-18,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202409.pdf,Prior FY column of September 2024
+mts_fy_health,US,2023-10-01,2024-09-30,911684,observed,2024-10-18,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202409.pdf,Original September print
+mts_fy_health,US,2024-10-01,2025-09-30,978877,observed,2025-10-31,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202509.pdf,Original September print
+mts_fy_health,US,2025-10-01,2026-09-30,1025587,observed,2026-10-16,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202609.pdf,Original September print
+mts_fy_medicare,US,2018-10-01,2019-09-30,650997,observed,2019-11-30,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_201909.pdf,Original September print
+mts_fy_medicare,US,2019-10-01,2020-09-30,776224,observed,2020-11-30,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202009.pdf,Original September print
+mts_fy_medicare,US,2020-10-01,2021-09-30,696461,observed,2021-11-30,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202109.pdf,Original September print
+mts_fy_medicare,US,2021-10-01,2022-09-30,755094,observed,2022-11-30,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202209.pdf,Original September print
+mts_fy_medicare,US,2022-10-01,2023-09-30,847544,observed,2024-10-18,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202409.pdf,Prior FY column of September 2024
+mts_fy_medicare,US,2023-10-01,2024-09-30,874134,observed,2024-10-18,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202409.pdf,Original September print
+mts_fy_medicare,US,2024-10-01,2025-09-30,996719,observed,2025-10-31,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202509.pdf,Original September print
+mts_fy_medicare,US,2025-10-01,2026-09-30,1072626,observed,2026-10-16,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202609.pdf,Original September print
+mts_fy_income_security,US,2018-10-01,2019-09-30,515433,observed,2019-11-30,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_201909.pdf,Original September print
+mts_fy_income_security,US,2019-10-01,2020-09-30,1262558,observed,2020-11-30,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202009.pdf,Original September print
+mts_fy_income_security,US,2020-10-01,2021-09-30,1648845,observed,2021-11-30,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202109.pdf,Original September print
+mts_fy_income_security,US,2021-10-01,2022-09-30,865449,observed,2022-11-30,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202209.pdf,Original September print
+mts_fy_income_security,US,2022-10-01,2023-09-30,774152,observed,2024-10-18,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202409.pdf,Prior FY column of September 2024
+mts_fy_income_security,US,2023-10-01,2024-09-30,671076,observed,2024-10-18,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202409.pdf,Original September print
+mts_fy_income_security,US,2024-10-01,2025-09-30,701584,observed,2025-10-31,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202509.pdf,Original September print
+mts_fy_income_security,US,2025-10-01,2026-09-30,694224,observed,2026-10-16,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202609.pdf,Original September print
+mts_fy_social_security,US,2018-10-01,2019-09-30,1044416,observed,2019-11-30,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_201909.pdf,Original September print
+mts_fy_social_security,US,2019-10-01,2020-09-30,1095817,observed,2020-11-30,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202009.pdf,Original September print
+mts_fy_social_security,US,2020-10-01,2021-09-30,1134593,observed,2021-11-30,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202109.pdf,Original September print
+mts_fy_social_security,US,2021-10-01,2022-09-30,1218674,observed,2022-11-30,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202209.pdf,Original September print
+mts_fy_social_security,US,2022-10-01,2023-09-30,1354319,observed,2024-10-18,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202409.pdf,Prior FY column of September 2024
+mts_fy_social_security,US,2023-10-01,2024-09-30,1460914,observed,2024-10-18,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202409.pdf,Original September print
+mts_fy_social_security,US,2024-10-01,2025-09-30,1580686,observed,2025-10-31,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202509.pdf,Original September print
+mts_fy_social_security,US,2025-10-01,2026-09-30,1667097,observed,2026-10-16,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202609.pdf,Original September print
+mts_fy_veterans,US,2018-10-01,2019-09-30,200036,observed,2019-11-30,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_201909.pdf,Original September print
+mts_fy_veterans,US,2019-10-01,2020-09-30,218674,observed,2020-11-30,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202009.pdf,Original September print
+mts_fy_veterans,US,2020-10-01,2021-09-30,234278,observed,2021-11-30,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202109.pdf,Original September print
+mts_fy_veterans,US,2021-10-01,2022-09-30,274410,observed,2022-11-30,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202209.pdf,Original September print
+mts_fy_veterans,US,2022-10-01,2023-09-30,301606,observed,2024-10-18,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202409.pdf,Prior FY column of September 2024
+mts_fy_veterans,US,2023-10-01,2024-09-30,325363,observed,2024-10-18,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202409.pdf,Original September print
+mts_fy_veterans,US,2024-10-01,2025-09-30,377162,observed,2025-10-31,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202509.pdf,Original September print
+mts_fy_veterans,US,2025-10-01,2026-09-30,416204,observed,2026-10-16,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202609.pdf,Original September print
+mts_fy_justice,US,2018-10-01,2019-09-30,65963,observed,2019-11-30,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_201909.pdf,Original September print
+mts_fy_justice,US,2019-10-01,2020-09-30,72102,observed,2020-11-30,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202009.pdf,Original September print
+mts_fy_justice,US,2020-10-01,2021-09-30,72152,observed,2021-11-30,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202109.pdf,Original September print
+mts_fy_justice,US,2021-10-01,2022-09-30,72091,observed,2022-11-30,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202209.pdf,Original September print
+mts_fy_justice,US,2022-10-01,2023-09-30,81173,observed,2024-10-18,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202409.pdf,Prior FY column of September 2024
+mts_fy_justice,US,2023-10-01,2024-09-30,85034,observed,2024-10-18,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202409.pdf,Original September print
+mts_fy_justice,US,2024-10-01,2025-09-30,85180,observed,2025-10-31,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202509.pdf,Original September print
+mts_fy_justice,US,2025-10-01,2026-09-30,109915,observed,2026-10-16,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202609.pdf,Original September print
+mts_fy_general_gov,US,2018-10-01,2019-09-30,19413,observed,2019-11-30,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_201909.pdf,Original September print
+mts_fy_general_gov,US,2019-10-01,2020-09-30,176825,observed,2020-11-30,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202009.pdf,Original September print
+mts_fy_general_gov,US,2020-10-01,2021-09-30,269592,observed,2021-11-30,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202109.pdf,Original September print
+mts_fy_general_gov,US,2021-10-01,2022-09-30,128654,observed,2022-11-30,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202209.pdf,Original September print
+mts_fy_general_gov,US,2022-10-01,2023-09-30,33572,observed,2024-10-18,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202409.pdf,Prior FY column of September 2024
+mts_fy_general_gov,US,2023-10-01,2024-09-30,29928,observed,2024-10-18,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202409.pdf,Original September print
+mts_fy_general_gov,US,2024-10-01,2025-09-30,36279,observed,2025-10-31,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202509.pdf,Original September print
+mts_fy_general_gov,US,2025-10-01,2026-09-30,32343,observed,2026-10-16,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202609.pdf,Original September print
+mts_fy_interest,US,2018-10-01,2019-09-30,375606,observed,2019-11-30,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_201909.pdf,Original September print
+mts_fy_interest,US,2019-10-01,2020-09-30,344705,observed,2020-11-30,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202009.pdf,Original September print
+mts_fy_interest,US,2020-10-01,2021-09-30,352264,observed,2021-11-30,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202109.pdf,Original September print
+mts_fy_interest,US,2021-10-01,2022-09-30,475121,observed,2022-11-30,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202209.pdf,Original September print
+mts_fy_interest,US,2022-10-01,2023-09-30,659182,observed,2024-10-18,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202409.pdf,Prior FY column of September 2024
+mts_fy_interest,US,2023-10-01,2024-09-30,881651,observed,2024-10-18,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202409.pdf,Original September print
+mts_fy_interest,US,2024-10-01,2025-09-30,970359,observed,2025-10-31,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202509.pdf,Original September print
+mts_fy_interest,US,2025-10-01,2026-09-30,1051754,observed,2026-10-16,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202609.pdf,Original September print
+mts_fy_offsetting,US,2018-10-01,2019-09-30,-98193,observed,2019-11-30,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_201909.pdf,Original September print
+mts_fy_offsetting,US,2019-10-01,2020-09-30,-106362,observed,2020-11-30,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202009.pdf,Original September print
+mts_fy_offsetting,US,2020-10-01,2021-09-30,-123860,observed,2021-11-30,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202109.pdf,Original September print
+mts_fy_offsetting,US,2021-10-01,2022-09-30,-234465,observed,2022-11-30,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202209.pdf,Original September print
+mts_fy_offsetting,US,2022-10-01,2023-09-30,-131926,observed,2024-10-18,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202409.pdf,Prior FY column of September 2024
+mts_fy_offsetting,US,2023-10-01,2024-09-30,-146738,observed,2024-10-18,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202409.pdf,Original September print
+mts_fy_offsetting,US,2024-10-01,2025-09-30,-150225,observed,2025-10-31,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202509.pdf,Original September print
+mts_fy_offsetting,US,2025-10-01,2026-09-30,-155019,observed,2026-10-16,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202609.pdf,Original September print
+mts_octnov_receipts,US,2022-10-01,2022-11-30,570611,observed,2023-12-31,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202311.pdf,Matched two-month YTD window
+mts_octnov_receipts,US,2023-10-01,2023-11-30,678264,observed,2023-12-31,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202311.pdf,Matched two-month YTD window
+mts_octnov_receipts,US,2024-10-01,2024-11-30,628525,observed,2024-12-11,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202411.pdf,Matched two-month YTD window
+mts_octnov_receipts,US,2025-10-01,2025-11-30,740373,observed,2026-12-10,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202611.pdf,Matched two-month YTD window
+mts_octnov_receipts,US,2026-10-01,2026-11-30,726040,observed,2026-12-10,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202611.pdf,Matched two-month YTD window
+mts_octnov_outlays,US,2022-10-01,2022-11-30,907020,observed,2023-12-31,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202311.pdf,Matched two-month YTD window
+mts_octnov_outlays,US,2023-10-01,2023-11-30,1058839,observed,2023-12-31,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202311.pdf,Matched two-month YTD window
+mts_octnov_outlays,US,2024-10-01,2024-11-30,1252738,observed,2024-12-11,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202411.pdf,Matched two-month YTD window
+mts_octnov_outlays,US,2025-10-01,2025-11-30,1197983,observed,2026-12-10,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202611.pdf,Matched two-month YTD window
+mts_octnov_outlays,US,2026-10-01,2026-11-30,1312681,observed,2026-12-10,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202611.pdf,Matched two-month YTD window
+mts_octnov_individual_tax,US,2022-10-01,2022-11-30,289050,observed,2023-12-31,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202311.pdf,Matched two-month YTD window
+mts_octnov_individual_tax,US,2023-10-01,2023-11-30,346801,observed,2023-12-31,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202311.pdf,Matched two-month YTD window
+mts_octnov_individual_tax,US,2024-10-01,2024-11-30,306489,observed,2024-12-11,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202411.pdf,Matched two-month YTD window
+mts_octnov_individual_tax,US,2025-10-01,2025-11-30,363911,observed,2026-12-10,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202611.pdf,Matched two-month YTD window
+mts_octnov_individual_tax,US,2026-10-01,2026-11-30,365975,observed,2026-12-10,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202611.pdf,Matched two-month YTD window
+mts_octnov_corporate_tax,US,2022-10-01,2022-11-30,17573,observed,2023-12-31,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202311.pdf,Matched two-month YTD window
+mts_octnov_corporate_tax,US,2023-10-01,2023-11-30,56009,observed,2023-12-31,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202311.pdf,Matched two-month YTD window
+mts_octnov_corporate_tax,US,2024-10-01,2024-11-30,22209,observed,2024-12-11,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202411.pdf,Matched two-month YTD window
+mts_octnov_corporate_tax,US,2025-10-01,2025-11-30,22237,observed,2026-12-10,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202611.pdf,Matched two-month YTD window
+mts_octnov_corporate_tax,US,2026-10-01,2026-11-30,16654,observed,2026-12-10,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202611.pdf,Matched two-month YTD window
+mts_octnov_employment_retirement,US,2022-10-01,2022-11-30,215530,observed,2023-12-31,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202311.pdf,Matched two-month YTD window
+mts_octnov_employment_retirement,US,2023-10-01,2023-11-30,228834,observed,2023-12-31,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202311.pdf,Matched two-month YTD window
+mts_octnov_employment_retirement,US,2024-10-01,2024-11-30,246642,observed,2024-12-11,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202411.pdf,Matched two-month YTD window
+mts_octnov_employment_retirement,US,2025-10-01,2025-11-30,258140,observed,2026-12-10,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202611.pdf,Matched two-month YTD window
+mts_octnov_employment_retirement,US,2026-10-01,2026-11-30,268147,observed,2026-12-10,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202611.pdf,Matched two-month YTD window
+mts_octnov_unemployment_insurance,US,2022-10-01,2022-11-30,6748,observed,2023-12-31,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202311.pdf,Matched two-month YTD window
+mts_octnov_unemployment_insurance,US,2023-10-01,2023-11-30,6172,observed,2023-12-31,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202311.pdf,Matched two-month YTD window
+mts_octnov_unemployment_insurance,US,2024-10-01,2024-11-30,5769,observed,2024-12-11,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202411.pdf,Matched two-month YTD window
+mts_octnov_unemployment_insurance,US,2025-10-01,2025-11-30,6162,observed,2026-12-10,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202611.pdf,Matched two-month YTD window
+mts_octnov_unemployment_insurance,US,2026-10-01,2026-11-30,6668,observed,2026-12-10,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202611.pdf,Matched two-month YTD window
+mts_octnov_other_retirement,US,2022-10-01,2022-11-30,1072,observed,2023-12-31,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202311.pdf,Matched two-month YTD window
+mts_octnov_other_retirement,US,2023-10-01,2023-11-30,1251,observed,2023-12-31,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202311.pdf,Matched two-month YTD window
+mts_octnov_other_retirement,US,2024-10-01,2024-11-30,1360,observed,2024-12-11,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202411.pdf,Matched two-month YTD window
+mts_octnov_other_retirement,US,2025-10-01,2025-11-30,1278,observed,2026-12-10,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202611.pdf,Matched two-month YTD window
+mts_octnov_other_retirement,US,2026-10-01,2026-11-30,1364,observed,2026-12-10,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202611.pdf,Matched two-month YTD window
+mts_octnov_excise,US,2022-10-01,2022-11-30,13855,observed,2023-12-31,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202311.pdf,Matched two-month YTD window
+mts_octnov_excise,US,2023-10-01,2023-11-30,14954,observed,2023-12-31,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202311.pdf,Matched two-month YTD window
+mts_octnov_excise,US,2024-10-01,2024-11-30,20036,observed,2024-12-11,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202411.pdf,Matched two-month YTD window
+mts_octnov_excise,US,2025-10-01,2025-11-30,14436,observed,2026-12-10,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202611.pdf,Matched two-month YTD window
+mts_octnov_excise,US,2026-10-01,2026-11-30,14515,observed,2026-12-10,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202611.pdf,Matched two-month YTD window
+mts_octnov_estate_gift,US,2022-10-01,2022-11-30,5424,observed,2023-12-31,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202311.pdf,Matched two-month YTD window
+mts_octnov_estate_gift,US,2023-10-01,2023-11-30,6781,observed,2023-12-31,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202311.pdf,Matched two-month YTD window
+mts_octnov_estate_gift,US,2024-10-01,2024-11-30,5021,observed,2024-12-11,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202411.pdf,Matched two-month YTD window
+mts_octnov_estate_gift,US,2025-10-01,2025-11-30,6714,observed,2026-12-10,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202611.pdf,Matched two-month YTD window
+mts_octnov_estate_gift,US,2026-10-01,2026-11-30,6105,observed,2026-12-10,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202611.pdf,Matched two-month YTD window
+mts_octnov_misc_receipts,US,2022-10-01,2022-11-30,6024,observed,2023-12-31,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202311.pdf,Matched two-month YTD window
+mts_octnov_misc_receipts,US,2023-10-01,2023-11-30,4262,observed,2023-12-31,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202311.pdf,Matched two-month YTD window
+mts_octnov_misc_receipts,US,2024-10-01,2024-11-30,6990,observed,2024-12-11,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202411.pdf,Matched two-month YTD window
+mts_octnov_misc_receipts,US,2025-10-01,2025-11-30,5386,observed,2026-12-10,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202611.pdf,Matched two-month YTD window
+mts_octnov_misc_receipts,US,2026-10-01,2026-11-30,7492,observed,2026-12-10,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202611.pdf,Matched two-month YTD window
+mts_octnov_defense,US,2022-10-01,2022-11-30,138339,observed,2023-12-31,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202311.pdf,Matched two-month YTD window
+mts_octnov_defense,US,2023-10-01,2023-11-30,157543,observed,2023-12-31,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202311.pdf,Matched two-month YTD window
+mts_octnov_defense,US,2024-10-01,2024-11-30,179132,observed,2024-12-11,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202411.pdf,Matched two-month YTD window
+mts_octnov_defense,US,2025-10-01,2025-11-30,165414,observed,2026-12-10,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202611.pdf,Matched two-month YTD window
+mts_octnov_defense,US,2026-10-01,2026-11-30,205649,observed,2026-12-10,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202611.pdf,Matched two-month YTD window
+mts_octnov_intl_affairs,US,2022-10-01,2022-11-30,14452,observed,2023-12-31,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202311.pdf,Matched two-month YTD window
+mts_octnov_intl_affairs,US,2023-10-01,2023-11-30,13089,observed,2023-12-31,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202311.pdf,Matched two-month YTD window
+mts_octnov_intl_affairs,US,2024-10-01,2024-11-30,11174,observed,2024-12-11,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202411.pdf,Matched two-month YTD window
+mts_octnov_intl_affairs,US,2025-10-01,2025-11-30,24921,observed,2026-12-10,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202611.pdf,Matched two-month YTD window
+mts_octnov_intl_affairs,US,2026-10-01,2026-11-30,7973,observed,2026-12-10,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202611.pdf,Matched two-month YTD window
+mts_octnov_science,US,2022-10-01,2022-11-30,6417,observed,2023-12-31,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202311.pdf,Matched two-month YTD window
+mts_octnov_science,US,2023-10-01,2023-11-30,6850,observed,2023-12-31,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202311.pdf,Matched two-month YTD window
+mts_octnov_science,US,2024-10-01,2024-11-30,7169,observed,2024-12-11,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202411.pdf,Matched two-month YTD window
+mts_octnov_science,US,2025-10-01,2025-11-30,6770,observed,2026-12-10,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202611.pdf,Matched two-month YTD window
+mts_octnov_science,US,2026-10-01,2026-11-30,6784,observed,2026-12-10,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202611.pdf,Matched two-month YTD window
+mts_octnov_energy,US,2022-10-01,2022-11-30,-2885,observed,2023-12-31,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202311.pdf,Matched two-month YTD window
+mts_octnov_energy,US,2023-10-01,2023-11-30,2415,observed,2023-12-31,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202311.pdf,Matched two-month YTD window
+mts_octnov_energy,US,2024-10-01,2024-11-30,4297,observed,2024-12-11,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202411.pdf,Matched two-month YTD window
+mts_octnov_energy,US,2025-10-01,2025-11-30,2744,observed,2026-12-10,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202611.pdf,Matched two-month YTD window
+mts_octnov_energy,US,2026-10-01,2026-11-30,4062,observed,2026-12-10,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202611.pdf,Matched two-month YTD window
+mts_octnov_natural_resources,US,2022-10-01,2022-11-30,7634,observed,2023-12-31,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202311.pdf,Matched two-month YTD window
+mts_octnov_natural_resources,US,2023-10-01,2023-11-30,9954,observed,2023-12-31,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202311.pdf,Matched two-month YTD window
+mts_octnov_natural_resources,US,2024-10-01,2024-11-30,28345,observed,2024-12-11,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202411.pdf,Matched two-month YTD window
+mts_octnov_natural_resources,US,2025-10-01,2025-11-30,9921,observed,2026-12-10,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202611.pdf,Matched two-month YTD window
+mts_octnov_natural_resources,US,2026-10-01,2026-11-30,11316,observed,2026-12-10,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202611.pdf,Matched two-month YTD window
+mts_octnov_agriculture,US,2022-10-01,2022-11-30,12145,observed,2023-12-31,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202311.pdf,Matched two-month YTD window
+mts_octnov_agriculture,US,2023-10-01,2023-11-30,10472,observed,2023-12-31,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202311.pdf,Matched two-month YTD window
+mts_octnov_agriculture,US,2024-10-01,2024-11-30,14960,observed,2024-12-11,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202411.pdf,Matched two-month YTD window
+mts_octnov_agriculture,US,2025-10-01,2025-11-30,12388,observed,2026-12-10,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202611.pdf,Matched two-month YTD window
+mts_octnov_agriculture,US,2026-10-01,2026-11-30,23066,observed,2026-12-10,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202611.pdf,Matched two-month YTD window
+mts_octnov_commerce_housing,US,2022-10-01,2022-11-30,5728,observed,2023-12-31,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202311.pdf,Matched two-month YTD window
+mts_octnov_commerce_housing,US,2023-10-01,2023-11-30,67596,observed,2023-12-31,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202311.pdf,Matched two-month YTD window
+mts_octnov_commerce_housing,US,2024-10-01,2024-11-30,2427,observed,2024-12-11,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202411.pdf,Matched two-month YTD window
+mts_octnov_commerce_housing,US,2025-10-01,2025-11-30,1832,observed,2026-12-10,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202611.pdf,Matched two-month YTD window
+mts_octnov_commerce_housing,US,2026-10-01,2026-11-30,2966,observed,2026-12-10,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202611.pdf,Matched two-month YTD window
+mts_octnov_transportation,US,2022-10-01,2022-11-30,20093,observed,2023-12-31,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202311.pdf,Matched two-month YTD window
+mts_octnov_transportation,US,2023-10-01,2023-11-30,21951,observed,2023-12-31,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202311.pdf,Matched two-month YTD window
+mts_octnov_transportation,US,2024-10-01,2024-11-30,22634,observed,2024-12-11,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202411.pdf,Matched two-month YTD window
+mts_octnov_transportation,US,2025-10-01,2025-11-30,21456,observed,2026-12-10,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202611.pdf,Matched two-month YTD window
+mts_octnov_transportation,US,2026-10-01,2026-11-30,24533,observed,2026-12-10,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202611.pdf,Matched two-month YTD window
+mts_octnov_community,US,2022-10-01,2022-11-30,9493,observed,2023-12-31,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202311.pdf,Matched two-month YTD window
+mts_octnov_community,US,2023-10-01,2023-11-30,8543,observed,2023-12-31,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202311.pdf,Matched two-month YTD window
+mts_octnov_community,US,2024-10-01,2024-11-30,13927,observed,2024-12-11,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202411.pdf,Matched two-month YTD window
+mts_octnov_community,US,2025-10-01,2025-11-30,7316,observed,2026-12-10,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202611.pdf,Matched two-month YTD window
+mts_octnov_community,US,2026-10-01,2026-11-30,6989,observed,2026-12-10,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202611.pdf,Matched two-month YTD window
+mts_octnov_education,US,2022-10-01,2022-11-30,43071,observed,2023-12-31,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202311.pdf,Matched two-month YTD window
+mts_octnov_education,US,2023-10-01,2023-11-30,36219,observed,2023-12-31,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202311.pdf,Matched two-month YTD window
+mts_octnov_education,US,2024-10-01,2024-11-30,38457,observed,2024-12-11,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202411.pdf,Matched two-month YTD window
+mts_octnov_education,US,2025-10-01,2025-11-30,30141,observed,2026-12-10,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202611.pdf,Matched two-month YTD window
+mts_octnov_education,US,2026-10-01,2026-11-30,22726,observed,2026-12-10,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202611.pdf,Matched two-month YTD window
+mts_octnov_health,US,2022-10-01,2022-11-30,146904,observed,2023-12-31,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202311.pdf,Matched two-month YTD window
+mts_octnov_health,US,2023-10-01,2023-11-30,146931,observed,2023-12-31,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202311.pdf,Matched two-month YTD window
+mts_octnov_health,US,2024-10-01,2024-11-30,164559,observed,2024-12-11,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202411.pdf,Matched two-month YTD window
+mts_octnov_health,US,2025-10-01,2025-11-30,169524,observed,2026-12-10,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202611.pdf,Matched two-month YTD window
+mts_octnov_health,US,2026-10-01,2026-11-30,173025,observed,2026-12-10,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202611.pdf,Matched two-month YTD window
+mts_octnov_medicare,US,2022-10-01,2022-11-30,88322,observed,2023-12-31,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202311.pdf,Matched two-month YTD window
+mts_octnov_medicare,US,2023-10-01,2023-11-30,102897,observed,2023-12-31,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202311.pdf,Matched two-month YTD window
+mts_octnov_medicare,US,2024-10-01,2024-11-30,205903,observed,2024-12-11,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202411.pdf,Matched two-month YTD window
+mts_octnov_medicare,US,2025-10-01,2025-11-30,175654,observed,2026-12-10,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202611.pdf,Matched two-month YTD window
+mts_octnov_medicare,US,2026-10-01,2026-11-30,201141,observed,2026-12-10,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202611.pdf,Matched two-month YTD window
+mts_octnov_income_security,US,2022-10-01,2022-11-30,96924,observed,2023-12-31,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202311.pdf,Matched two-month YTD window
+mts_octnov_income_security,US,2023-10-01,2023-11-30,82295,observed,2023-12-31,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202311.pdf,Matched two-month YTD window
+mts_octnov_income_security,US,2024-10-01,2024-11-30,108483,observed,2024-12-11,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202411.pdf,Matched two-month YTD window
+mts_octnov_income_security,US,2025-10-01,2025-11-30,100450,observed,2026-12-10,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202611.pdf,Matched two-month YTD window
+mts_octnov_income_security,US,2026-10-01,2026-11-30,96670,observed,2026-12-10,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202611.pdf,Matched two-month YTD window
+mts_octnov_social_security,US,2022-10-01,2022-11-30,208596,observed,2023-12-31,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202311.pdf,Matched two-month YTD window
+mts_octnov_social_security,US,2023-10-01,2023-11-30,233631,observed,2023-12-31,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202311.pdf,Matched two-month YTD window
+mts_octnov_social_security,US,2024-10-01,2024-11-30,249648,observed,2024-12-11,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202411.pdf,Matched two-month YTD window
+mts_octnov_social_security,US,2025-10-01,2025-11-30,268107,observed,2026-12-10,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202611.pdf,Matched two-month YTD window
+mts_octnov_social_security,US,2026-10-01,2026-11-30,284809,observed,2026-12-10,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202611.pdf,Matched two-month YTD window
+mts_octnov_veterans,US,2022-10-01,2022-11-30,33953,observed,2023-12-31,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202311.pdf,Matched two-month YTD window
+mts_octnov_veterans,US,2023-10-01,2023-11-30,40594,observed,2023-12-31,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202311.pdf,Matched two-month YTD window
+mts_octnov_veterans,US,2024-10-01,2024-11-30,75273,observed,2024-12-11,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202411.pdf,Matched two-month YTD window
+mts_octnov_veterans,US,2025-10-01,2025-11-30,63983,observed,2026-12-10,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202611.pdf,Matched two-month YTD window
+mts_octnov_veterans,US,2026-10-01,2026-11-30,70945,observed,2026-12-10,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202611.pdf,Matched two-month YTD window
+mts_octnov_justice,US,2022-10-01,2022-11-30,13465,observed,2023-12-31,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202311.pdf,Matched two-month YTD window
+mts_octnov_justice,US,2023-10-01,2023-11-30,14412,observed,2023-12-31,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202311.pdf,Matched two-month YTD window
+mts_octnov_justice,US,2024-10-01,2024-11-30,12116,observed,2024-12-11,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202411.pdf,Matched two-month YTD window
+mts_octnov_justice,US,2025-10-01,2025-11-30,14530,observed,2026-12-10,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202611.pdf,Matched two-month YTD window
+mts_octnov_justice,US,2026-10-01,2026-11-30,17159,observed,2026-12-10,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202611.pdf,Matched two-month YTD window
+mts_octnov_general_gov,US,2022-10-01,2022-11-30,12331,observed,2023-12-31,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202311.pdf,Matched two-month YTD window
+mts_octnov_general_gov,US,2023-10-01,2023-11-30,5393,observed,2023-12-31,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202311.pdf,Matched two-month YTD window
+mts_octnov_general_gov,US,2024-10-01,2024-11-30,6467,observed,2024-12-11,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202411.pdf,Matched two-month YTD window
+mts_octnov_general_gov,US,2025-10-01,2025-11-30,188,observed,2026-12-10,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202611.pdf,Matched two-month YTD window
+mts_octnov_general_gov,US,2026-10-01,2026-11-30,7082,observed,2026-12-10,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202611.pdf,Matched two-month YTD window
+mts_octnov_interest,US,2022-10-01,2022-11-30,90309,observed,2023-12-31,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202311.pdf,Matched two-month YTD window
+mts_octnov_interest,US,2023-10-01,2023-11-30,147808,observed,2023-12-31,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202311.pdf,Matched two-month YTD window
+mts_octnov_interest,US,2024-10-01,2024-11-30,159688,observed,2024-12-11,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202411.pdf,Matched two-month YTD window
+mts_octnov_interest,US,2025-10-01,2025-11-30,178724,observed,2026-12-10,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202611.pdf,Matched two-month YTD window
+mts_octnov_interest,US,2026-10-01,2026-11-30,210199,observed,2026-12-10,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202611.pdf,Matched two-month YTD window
+mts_octnov_offsetting,US,2022-10-01,2022-11-30,-38269,observed,2023-12-31,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202311.pdf,Matched two-month YTD window
+mts_octnov_offsetting,US,2023-10-01,2023-11-30,-49753,observed,2023-12-31,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202311.pdf,Matched two-month YTD window
+mts_octnov_offsetting,US,2024-10-01,2024-11-30,-51920,observed,2024-12-11,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202411.pdf,Matched two-month YTD window
+mts_octnov_offsetting,US,2025-10-01,2025-11-30,-56082,observed,2026-12-10,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202611.pdf,Matched two-month YTD window
+mts_octnov_offsetting,US,2026-10-01,2026-11-30,-64413,observed,2026-12-10,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202611.pdf,Matched two-month YTD window
+mts_fy_revised_receipts,US,2025-10-01,2026-09-30,5403328,observed,,,
+mts_fy_revised_outlays,US,2025-10-01,2026-09-30,7391654,observed,,,
+mts_monthly_receipts,US,2025-10-01,2025-10-31,404371,observed,,,
+mts_monthly_receipts,US,2025-11-01,2025-11-30,336002,observed,,,
+mts_monthly_receipts,US,2025-12-01,2025-12-31,484384,observed,,,
+mts_monthly_receipts,US,2026-01-01,2026-01-31,560052,observed,,,
+mts_monthly_receipts,US,2026-02-01,2026-02-28,313122,observed,,,
+mts_monthly_receipts,US,2026-03-01,2026-03-31,384863,observed,,,
+mts_monthly_receipts,US,2026-04-01,2026-04-30,837343,observed,,,
+mts_monthly_receipts,US,2026-05-01,2026-05-31,335512,observed,,,
+mts_monthly_receipts,US,2026-06-01,2026-06-30,495761,observed,,,
+mts_monthly_receipts,US,2026-07-01,2026-07-31,334010,observed,,,
+mts_monthly_receipts,US,2026-08-01,2026-08-31,360033,observed,,,
+mts_monthly_receipts,US,2026-09-01,2026-09-30,557876,observed,,,
+mts_monthly_receipts,US,2026-10-01,2026-10-31,368940,observed,,,
+mts_monthly_receipts,US,2026-11-01,2026-11-30,357099,observed,,,
+mts_monthly_outlays,US,2025-10-01,2025-10-31,688704,observed,,,
+mts_monthly_outlays,US,2025-11-01,2025-11-30,509279,observed,,,
+mts_monthly_outlays,US,2025-12-01,2025-12-31,629136,observed,,,
+mts_monthly_outlays,US,2026-01-01,2026-01-31,654667,observed,,,
+mts_monthly_outlays,US,2026-02-01,2026-02-28,620623,observed,,,
+mts_monthly_outlays,US,2026-03-01,2026-03-31,548963,observed,,,
+mts_monthly_outlays,US,2026-04-01,2026-04-30,622319,observed,,,
+mts_monthly_outlays,US,2026-05-01,2026-05-31,628160,observed,,,
+mts_monthly_outlays,US,2026-06-01,2026-06-30,616067,observed,,,
+mts_monthly_outlays,US,2026-07-01,2026-07-31,766296,observed,,,
+mts_monthly_outlays,US,2026-08-01,2026-08-31,526812,observed,,,
+mts_monthly_outlays,US,2026-09-01,2026-09-30,580629,observed,,,
+mts_monthly_outlays,US,2026-10-01,2026-10-31,773004,observed,,,
+mts_monthly_outlays,US,2026-11-01,2026-11-30,539677,observed,,,
+mts_debt_public,US,2019-09-30,2019-09-30,16809091,observed,2019-11-30,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_201909.pdf,September closing balance
+mts_debt_public,US,2020-09-30,2020-09-30,21018951,observed,2020-11-30,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202009.pdf,September closing balance
+mts_debt_public,US,2021-09-30,2021-09-30,22282899,observed,2021-11-30,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202109.pdf,September closing balance
+mts_debt_public,US,2022-09-30,2022-09-30,24299192,observed,2022-11-30,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202209.pdf,September closing balance
+mts_debt_public,US,2023-09-30,2023-09-30,26330142,observed,2024-10-18,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202409.pdf,FY2023 ending stock from beginning FY2024 column
+mts_debt_public,US,2024-09-30,2024-09-30,28307311,observed,2024-10-18,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202409.pdf,September closing balance
+mts_debt_public,US,2025-09-30,2025-09-30,30277766,observed,2025-10-31,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202509.pdf,September closing balance
+mts_debt_public,US,2026-09-30,2026-09-30,32425012,observed,2026-10-16,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202609.pdf,September closing balance
+mts_debt_public,US,2026-11-30,2026-11-30,33083223,observed,2026-12-15,https://fiscaldata.treasury.gov/static-data/published-reports/mspd-entire/MonthlyStatementPublicDebt_Entire_202611.pdf,MSPD Table I used: November MTS printed intragovernmental holdings $40B below MSPD and did not reconcile to gross; use consistent MSPD stocks
+mts_debt_intragovernmental,US,2019-09-30,2019-09-30,5910309,observed,2019-11-30,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_201909.pdf,September closing balance
+mts_debt_intragovernmental,US,2020-09-30,2020-09-30,5926439,observed,2020-11-30,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202009.pdf,September closing balance
+mts_debt_intragovernmental,US,2021-09-30,2021-09-30,6146018,observed,2021-11-30,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202109.pdf,September closing balance
+mts_debt_intragovernmental,US,2022-09-30,2022-09-30,6629719,observed,2022-11-30,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202209.pdf,September closing balance
+mts_debt_intragovernmental,US,2023-09-30,2023-09-30,6837192,observed,2024-10-18,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202409.pdf,FY2023 ending stock from beginning FY2024 column
+mts_debt_intragovernmental,US,2024-09-30,2024-09-30,7157362,observed,2024-10-18,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202409.pdf,September closing balance
+mts_debt_intragovernmental,US,2025-09-30,2025-09-30,7359787,observed,2025-10-31,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202509.pdf,September closing balance
+mts_debt_intragovernmental,US,2026-09-30,2026-09-30,7746813,observed,2026-10-16,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202609.pdf,September closing balance
+mts_debt_intragovernmental,US,2026-11-30,2026-11-30,7822821,observed,2026-12-15,https://fiscaldata.treasury.gov/static-data/published-reports/mspd-entire/MonthlyStatementPublicDebt_Entire_202611.pdf,MSPD Table I used: November MTS printed intragovernmental holdings $40B below MSPD and did not reconcile to gross; use consistent MSPD stocks
+mts_debt_gross,US,2019-09-30,2019-09-30,22719402,observed,2019-11-30,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_201909.pdf,September closing balance
+mts_debt_gross,US,2020-09-30,2020-09-30,26945391,observed,2020-11-30,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202009.pdf,September closing balance
+mts_debt_gross,US,2021-09-30,2021-09-30,28428919,observed,2021-11-30,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202109.pdf,September closing balance
+mts_debt_gross,US,2022-09-30,2022-09-30,30928912,observed,2022-11-30,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202209.pdf,September closing balance
+mts_debt_gross,US,2023-09-30,2023-09-30,33167334,observed,2024-10-18,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202409.pdf,FY2023 ending stock from beginning FY2024 column
+mts_debt_gross,US,2024-09-30,2024-09-30,35464674,observed,2024-10-18,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202409.pdf,September closing balance
+mts_debt_gross,US,2025-09-30,2025-09-30,37637553,observed,2025-10-31,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202509.pdf,September closing balance
+mts_debt_gross,US,2026-09-30,2026-09-30,40171825,observed,2026-10-16,https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202609.pdf,September closing balance
+mts_debt_gross,US,2026-11-30,2026-11-30,40906044,observed,2026-12-15,https://fiscaldata.treasury.gov/static-data/published-reports/mspd-entire/MonthlyStatementPublicDebt_Entire_202611.pdf,MSPD Table I used: November MTS printed intragovernmental holdings $40B below MSPD and did not reconcile to gross; use consistent MSPD stocks
+mspd_public_bills,US,2024-11-30,2024-11-30,6388881,observed,2024-12-15,https://fiscaldata.treasury.gov/static-data/published-reports/mspd-entire/MonthlyStatementPublicDebt_Entire_202411.pdf,
+mspd_public_bills,US,2025-11-30,2025-11-30,6722892,observed,2025-12-15,https://fiscaldata.treasury.gov/static-data/published-reports/mspd-entire/MonthlyStatementPublicDebt_Entire_202511.pdf,
+mspd_public_bills,US,2026-11-30,2026-11-30,7608236,observed,2026-12-15,https://fiscaldata.treasury.gov/static-data/published-reports/mspd-entire/MonthlyStatementPublicDebt_Entire_202611.pdf,
+mspd_public_notes,US,2024-11-30,2024-11-30,14404204,observed,2024-12-15,https://fiscaldata.treasury.gov/static-data/published-reports/mspd-entire/MonthlyStatementPublicDebt_Entire_202411.pdf,
+mspd_public_notes,US,2025-11-30,2025-11-30,15493447,observed,2025-12-15,https://fiscaldata.treasury.gov/static-data/published-reports/mspd-entire/MonthlyStatementPublicDebt_Entire_202511.pdf,
+mspd_public_notes,US,2026-11-30,2026-11-30,16416707,observed,2026-12-15,https://fiscaldata.treasury.gov/static-data/published-reports/mspd-entire/MonthlyStatementPublicDebt_Entire_202611.pdf,
+mspd_public_bonds,US,2024-11-30,2024-11-30,4751418,observed,2024-12-15,https://fiscaldata.treasury.gov/static-data/published-reports/mspd-entire/MonthlyStatementPublicDebt_Entire_202411.pdf,
+mspd_public_bonds,US,2025-11-30,2025-11-30,5188594,observed,2025-12-15,https://fiscaldata.treasury.gov/static-data/published-reports/mspd-entire/MonthlyStatementPublicDebt_Entire_202511.pdf,
+mspd_public_bonds,US,2026-11-30,2026-11-30,5579598,observed,2026-12-15,https://fiscaldata.treasury.gov/static-data/published-reports/mspd-entire/MonthlyStatementPublicDebt_Entire_202611.pdf,
+mspd_public_tips,US,2024-11-30,2024-11-30,2053248,observed,2024-12-15,https://fiscaldata.treasury.gov/static-data/published-reports/mspd-entire/MonthlyStatementPublicDebt_Entire_202411.pdf,
+mspd_public_tips,US,2025-11-30,2025-11-30,2101042,observed,2025-12-15,https://fiscaldata.treasury.gov/static-data/published-reports/mspd-entire/MonthlyStatementPublicDebt_Entire_202511.pdf,
+mspd_public_tips,US,2026-11-30,2026-11-30,2189952,observed,2026-12-15,https://fiscaldata.treasury.gov/static-data/published-reports/mspd-entire/MonthlyStatementPublicDebt_Entire_202611.pdf,
+mspd_public_frn,US,2024-11-30,2024-11-30,606036,observed,2024-12-15,https://fiscaldata.treasury.gov/static-data/published-reports/mspd-entire/MonthlyStatementPublicDebt_Entire_202411.pdf,
+mspd_public_frn,US,2025-11-30,2025-11-30,672150,observed,2025-12-15,https://fiscaldata.treasury.gov/static-data/published-reports/mspd-entire/MonthlyStatementPublicDebt_Entire_202511.pdf,
+mspd_public_frn,US,2026-11-30,2026-11-30,682718,observed,2026-12-15,https://fiscaldata.treasury.gov/static-data/published-reports/mspd-entire/MonthlyStatementPublicDebt_Entire_202611.pdf,
+mspd_public_marketable,US,2024-11-30,2024-11-30,28203788,observed,2024-12-15,https://fiscaldata.treasury.gov/static-data/published-reports/mspd-entire/MonthlyStatementPublicDebt_Entire_202411.pdf,
+mspd_public_marketable,US,2025-11-30,2025-11-30,30178125,observed,2025-12-15,https://fiscaldata.treasury.gov/static-data/published-reports/mspd-entire/MonthlyStatementPublicDebt_Entire_202511.pdf,
+mspd_public_marketable,US,2026-11-30,2026-11-30,32477211,observed,2026-12-15,https://fiscaldata.treasury.gov/static-data/published-reports/mspd-entire/MonthlyStatementPublicDebt_Entire_202611.pdf,
+treasury_wam,US,2023-10-31,2023-10-31,71.4,observed,2023-11-01,https://home.treasury.gov/system/files/221/CombinedChargesforArchivesQ42023.pdf,
+treasury_wam,US,2024-04-30,2024-04-30,71.1,observed,2024-07-31,https://home.treasury.gov/system/files/221/CombinedChargesforArchivesQ32024.pdf,
+treasury_wam,US,2026-07-31,2026-07-31,70,observed,2026-11-04,https://home.treasury.gov/system/files/221/CombinedChargesforArchivesQ42026.pdf,
+treasury_wam,US,2026-11-02,2026-11-02,69.1,observed,2026-11-04,https://home.treasury.gov/system/files/221/CombinedChargesforArchivesQ42026.pdf,
+treasury_avg_rate_bills,US,2026-11-01,2026-11-30,4.101,observed,,,
+treasury_avg_rate_notes,US,2026-11-01,2026-11-30,3.451,observed,,,
+treasury_avg_rate_bonds,US,2026-11-01,2026-11-30,3.495,observed,,,
+treasury_avg_rate_tips,US,2026-11-01,2026-11-30,1.243,observed,,,
+treasury_avg_rate_frn,US,2026-11-01,2026-11-30,4.293,observed,,,
+treasury_avg_rate_marketable,US,2026-11-01,2026-11-30,3.625,observed,,,
+jec_avg_rate_marketable_oct,US,2021-10-01,2021-10-31,1.455,observed,,,
+jec_avg_rate_marketable_oct,US,2025-10-01,2025-10-31,3.393,observed,,,
+jec_avg_rate_marketable_oct,US,2026-10-01,2026-10-31,3.57,observed,,,
+jec_due_12mo,US,2026-07-01,2026-09-30,33,observed,,,
+sl_current_exp,US,2019-01-01,2019-03-31,2916.52,observed,,,
+sl_current_exp,US,2019-04-01,2019-06-30,2976.827,observed,,,
+sl_current_exp,US,2019-07-01,2019-09-30,3022.679,observed,,,
+sl_current_exp,US,2019-10-01,2019-12-31,3061.029,observed,,,
+sl_current_exp,US,2020-01-01,2020-03-31,3084.255,observed,,,
+sl_current_exp,US,2020-04-01,2020-06-30,3109.192,observed,,,
+sl_current_exp,US,2020-07-01,2020-09-30,3165.3,observed,,,
+sl_current_exp,US,2020-10-01,2020-12-31,3162.018,observed,,,
+sl_current_exp,US,2021-01-01,2021-03-31,3242.47,observed,,,
+sl_current_exp,US,2021-04-01,2021-06-30,3328.285,observed,,,
+sl_current_exp,US,2021-07-01,2021-09-30,3413.947,observed,,,
+sl_current_exp,US,2021-10-01,2021-12-31,3435.06,observed,,,
+sl_current_exp,US,2022-01-01,2022-03-31,3476.575,observed,,,
+sl_current_exp,US,2022-04-01,2022-06-30,3585.078,observed,,,
+sl_current_exp,US,2022-07-01,2022-09-30,3618.982,observed,,,
+sl_current_exp,US,2022-10-01,2022-12-31,3732.903,observed,,,
+sl_current_exp,US,2023-01-01,2023-03-31,3754.51,observed,,,
+sl_current_exp,US,2023-04-01,2023-06-30,3809.566,observed,,,
+sl_current_exp,US,2023-07-01,2023-09-30,3858.904,observed,,,
+sl_current_exp,US,2023-10-01,2023-12-31,3887.467,observed,,,
+sl_current_exp,US,2024-01-01,2024-03-31,3983.702,observed,,,
+sl_current_exp,US,2024-04-01,2024-06-30,4040.122,observed,,,
+sl_current_exp,US,2024-07-01,2024-09-30,4092.462,observed,,,
+sl_current_exp,US,2024-10-01,2024-12-31,4137.68,observed,,,
+sl_current_exp,US,2025-01-01,2025-03-31,4180.12,observed,,,
+sl_current_exp,US,2025-04-01,2025-06-30,4245.937,observed,,,
+sl_current_exp,US,2025-07-01,2025-09-30,4346.571,observed,,,
+sl_current_exp,US,2025-10-01,2025-12-31,4375.891,observed,,,
+sl_current_exp,US,2026-01-01,2026-03-31,4420.897,observed,,,
+sl_current_exp,US,2026-04-01,2026-06-30,4579.267,observed,,,
+sl_current_exp,US,2026-07-01,2026-09-30,4644.183,observed,,,
+sl_tax,US,2019-01-01,2019-03-31,1878.828,observed,,,
+sl_tax,US,2019-04-01,2019-06-30,1958.878,observed,,,
+sl_tax,US,2019-07-01,2019-09-30,1946.395,observed,,,
+sl_tax,US,2019-10-01,2019-12-31,1933.92,observed,,,
+sl_tax,US,2020-01-01,2020-03-31,1932.238,observed,,,
+sl_tax,US,2020-04-01,2020-06-30,1846.651,observed,,,
+sl_tax,US,2020-07-01,2020-09-30,1986.214,observed,,,
+sl_tax,US,2020-10-01,2020-12-31,2019.496,observed,,,
+sl_tax,US,2021-01-01,2021-03-31,2072.738,observed,,,
+sl_tax,US,2021-04-01,2021-06-30,2202.287,observed,,,
+sl_tax,US,2021-07-01,2021-09-30,2231.102,observed,,,
+sl_tax,US,2021-10-01,2021-12-31,2348.253,observed,,,
+sl_tax,US,2022-01-01,2022-03-31,2447.735,observed,,,
+sl_tax,US,2022-04-01,2022-06-30,2501.264,observed,,,
+sl_tax,US,2022-07-01,2022-09-30,2419.502,observed,,,
+sl_tax,US,2022-10-01,2022-12-31,2420.668,observed,,,
+sl_tax,US,2023-01-01,2023-03-31,2393.7,observed,,,
+sl_tax,US,2023-04-01,2023-06-30,2391.102,observed,,,
+sl_tax,US,2023-07-01,2023-09-30,2419.906,observed,,,
+sl_tax,US,2023-10-01,2023-12-31,2450.235,observed,,,
+sl_tax,US,2024-01-01,2024-03-31,2478.39,observed,,,
+sl_tax,US,2024-04-01,2024-06-30,2523.664,observed,,,
+sl_tax,US,2024-07-01,2024-09-30,2568.445,observed,,,
+sl_tax,US,2024-10-01,2024-12-31,2592.427,observed,,,
+sl_tax,US,2025-01-01,2025-03-31,2623.178,observed,,,
+sl_tax,US,2025-04-01,2025-06-30,2647.503,observed,,,
+sl_tax,US,2025-07-01,2025-09-30,2675.503,observed,,,
+sl_tax,US,2025-10-01,2025-12-31,2725.027,observed,,,
+sl_tax,US,2026-01-01,2026-03-31,2743.623,observed,,,
+sl_tax,US,2026-04-01,2026-06-30,2793.599,observed,,,
+sl_tax,US,2026-07-01,2026-09-30,2817.643,observed,,,
+sl_net_saving,US,2019-01-01,2019-03-31,-199.7,observed,,,
+sl_net_saving,US,2019-04-01,2019-06-30,-157.954,observed,,,
+sl_net_saving,US,2019-07-01,2019-09-30,-217.845,observed,,,
+sl_net_saving,US,2019-10-01,2019-12-31,-247.698,observed,,,
+sl_net_saving,US,2020-01-01,2020-03-31,-257.107,observed,,,
+sl_net_saving,US,2020-04-01,2020-06-30,386.393,observed,,,
+sl_net_saving,US,2020-07-01,2020-09-30,-189.011,observed,,,
+sl_net_saving,US,2020-10-01,2020-12-31,-128.808,observed,,,
+sl_net_saving,US,2021-01-01,2021-03-31,-137.415,observed,,,
+sl_net_saving,US,2021-04-01,2021-06-30,772.073,observed,,,
+sl_net_saving,US,2021-07-01,2021-09-30,156.92,observed,,,
+sl_net_saving,US,2021-10-01,2021-12-31,103.042,observed,,,
+sl_net_saving,US,2022-01-01,2022-03-31,171.214,observed,,,
+sl_net_saving,US,2022-04-01,2022-06-30,166.228,observed,,,
+sl_net_saving,US,2022-07-01,2022-09-30,35.109,observed,,,
+sl_net_saving,US,2022-10-01,2022-12-31,-46.99,observed,,,
+sl_net_saving,US,2023-01-01,2023-03-31,-73.839,observed,,,
+sl_net_saving,US,2023-04-01,2023-06-30,-108.504,observed,,,
+sl_net_saving,US,2023-07-01,2023-09-30,-193.831,observed,,,
+sl_net_saving,US,2023-10-01,2023-12-31,-139.189,observed,,,
+sl_net_saving,US,2024-01-01,2024-03-31,-135.186,observed,,,
+sl_net_saving,US,2024-04-01,2024-06-30,-169.017,observed,,,
+sl_net_saving,US,2024-07-01,2024-09-30,-133.766,observed,,,
+sl_net_saving,US,2024-10-01,2024-12-31,-136.238,observed,,,
+sl_net_saving,US,2025-01-01,2025-03-31,-180.43,observed,,,
+sl_net_saving,US,2025-04-01,2025-06-30,-182.868,observed,,,
+sl_net_saving,US,2025-07-01,2025-09-30,-242.325,observed,,,
+sl_net_saving,US,2025-10-01,2025-12-31,-239.378,observed,,,
+sl_net_saving,US,2026-01-01,2026-03-31,-264.932,observed,,,
+sl_net_saving,US,2026-04-01,2026-06-30,-333.774,observed,,,
+sl_net_saving,US,2026-07-01,2026-09-30,-366.062,observed,,,
+sl_federal_grants,US,2019-01-01,2019-03-31,591.241,observed,,,
+sl_federal_grants,US,2019-04-01,2019-06-30,610.686,observed,,,
+sl_federal_grants,US,2019-07-01,2019-09-30,608.834,observed,,,
+sl_federal_grants,US,2019-10-01,2019-12-31,625.015,observed,,,
+sl_federal_grants,US,2020-01-01,2020-03-31,635.247,observed,,,
+sl_federal_grants,US,2020-04-01,2020-06-30,1389.302,observed,,,
+sl_federal_grants,US,2020-07-01,2020-09-30,736.622,observed,,,
+sl_federal_grants,US,2020-10-01,2020-12-31,753.639,observed,,,
+sl_federal_grants,US,2021-01-01,2021-03-31,777.86,observed,,,
+sl_federal_grants,US,2021-04-01,2021-06-30,1648.051,observed,,,
+sl_federal_grants,US,2021-07-01,2021-09-30,1085.458,observed,,,
+sl_federal_grants,US,2021-10-01,2021-12-31,929.013,observed,,,
+sl_federal_grants,US,2022-01-01,2022-03-31,931.307,observed,,,
+sl_federal_grants,US,2022-04-01,2022-06-30,964.128,observed,,,
+sl_federal_grants,US,2022-07-01,2022-09-30,949.992,observed,,,
+sl_federal_grants,US,2022-10-01,2022-12-31,947.665,observed,,,
+sl_federal_grants,US,2023-01-01,2023-03-31,980.893,observed,,,
+sl_federal_grants,US,2023-04-01,2023-06-30,986.351,observed,,,
+sl_federal_grants,US,2023-07-01,2023-09-30,903.225,observed,,,
+sl_federal_grants,US,2023-10-01,2023-12-31,934.028,observed,,,
+sl_federal_grants,US,2024-01-01,2024-03-31,937.358,observed,,,
+sl_federal_grants,US,2024-04-01,2024-06-30,944.137,observed,,,
+sl_federal_grants,US,2024-07-01,2024-09-30,969.031,observed,,,
+sl_federal_grants,US,2024-10-01,2024-12-31,985.592,observed,,,
+sl_federal_grants,US,2025-01-01,2025-03-31,950.231,observed,,,
+sl_federal_grants,US,2025-04-01,2025-06-30,984.173,observed,,,
+sl_federal_grants,US,2025-07-01,2025-09-30,1000.144,observed,,,
+sl_federal_grants,US,2025-10-01,2025-12-31,985.672,observed,,,
+sl_federal_grants,US,2026-01-01,2026-03-31,987.305,observed,,,
+sl_federal_grants,US,2026-04-01,2026-06-30,1026.257,observed,,,
+sl_federal_grants,US,2026-07-01,2026-09-30,1023.784,observed,,,
+sl_current_receipts,US,2025-07-01,2025-09-30,4104.247,observed,,,
+sl_current_receipts,US,2026-04-01,2026-06-30,4245.493,observed,,,
+sl_current_receipts,US,2026-07-01,2026-09-30,4278.121,observed,,,
+sl_property_tax,US,2025-07-01,2025-09-30,792.277,observed,,,
+sl_property_tax,US,2026-04-01,2026-06-30,815.459,observed,,,
+sl_property_tax,US,2026-07-01,2026-09-30,826.151,observed,,,
+sl_total_receipts,US,2025-07-01,2025-09-30,4219.071,observed,,,
+sl_total_receipts,US,2026-04-01,2026-06-30,4370.89,observed,,,
+sl_total_receipts,US,2026-07-01,2026-09-30,4452.226,observed,,,
+sl_total_expenditures,US,2025-07-01,2025-09-30,4580.487,observed,,,
+sl_total_expenditures,US,2026-04-01,2026-06-30,4821.414,observed,,,
+sl_total_expenditures,US,2026-07-01,2026-09-30,4890.415,observed,,,
+sl_net_borrowing,US,2025-07-01,2025-09-30,-361.416,observed,,,
+sl_net_borrowing,US,2026-04-01,2026-06-30,-450.524,observed,,,
+sl_net_borrowing,US,2026-07-01,2026-09-30,-438.189,observed,,,
+sl_investment,US,2025-07-01,2025-09-30,646.939,observed,,,
+sl_investment,US,2026-04-01,2026-06-30,675.545,observed,,,
+sl_investment,US,2026-07-01,2026-09-30,688.874,observed,,,
+sl_debt,US,2022-10-01,2022-12-31,3.3,observed,,,
+sl_debt,US,2023-10-01,2023-12-31,3.3,observed,,,
+sl_debt,US,2024-10-01,2024-12-31,3.4,observed,,,
+sl_debt,US,2025-10-01,2025-12-31,3.6,observed,,,
+sl_debt,US,2026-01-01,2026-03-31,3.6,observed,,,
+sl_debt,US,2026-04-01,2026-06-30,3.7,observed,,,
+sl_debt,US,2026-07-01,2026-09-30,3.7,observed,,,
+census_sl_total_revenue,US,2022-01-01,2022-12-31,4736971042,observed,,https://data.census.gov/table/GOVSLOCALFINTIMESERIES.GS00LOCALFIN?nkd=time~2022,"Fiscal reference year label, not a calendar-year cash total"
+census_sl_total_revenue,US,2023-01-01,2023-12-31,4846857322,observed,,https://data.census.gov/table/GOVSLOCALFINTIMESERIES.GS00LOCALFIN?nkd=time~2023,"Fiscal reference year label, not a calendar-year cash total"
+census_sl_total_revenue,US,2024-01-01,2024-12-31,,unavailable,,https://data.census.gov/table/GOVSLOCALFINTIMESERIES.GS00LOCALFIN?nkd=time~2024,Exact primary table value not verified in this run; not zero
+census_sl_general_revenue,US,2022-01-01,2022-12-31,,unavailable,,https://data.census.gov/table/GOVSLOCALFINTIMESERIES.GS00LOCALFIN?nkd=time~2022,Exact primary table value not verified in this run; not zero
+census_sl_general_revenue,US,2023-01-01,2023-12-31,4627778595,observed,,https://data.census.gov/table/GOVSLOCALFINTIMESERIES.GS00LOCALFIN?nkd=time~2023,"Fiscal reference year label, not a calendar-year cash total"
+census_sl_general_revenue,US,2024-01-01,2024-12-31,,unavailable,,https://data.census.gov/table/GOVSLOCALFINTIMESERIES.GS00LOCALFIN?nkd=time~2024,Exact primary table value not verified in this run; not zero
+census_sl_federal_intergov,US,2022-01-01,2022-12-31,,unavailable,,https://data.census.gov/table/GOVSLOCALFINTIMESERIES.GS00LOCALFIN?nkd=time~2022,Exact primary table value not verified in this run; not zero
+census_sl_federal_intergov,US,2023-01-01,2023-12-31,1239572413,observed,,https://data.census.gov/table/GOVSLOCALFINTIMESERIES.GS00LOCALFIN?nkd=time~2023,"Fiscal reference year label, not a calendar-year cash total"
+census_sl_federal_intergov,US,2024-01-01,2024-12-31,,unavailable,,https://data.census.gov/table/GOVSLOCALFINTIMESERIES.GS00LOCALFIN?nkd=time~2024,Exact primary table value not verified in this run; not zero
+census_sl_own_source_general,US,2022-01-01,2022-12-31,,unavailable,,https://data.census.gov/table/GOVSLOCALFINTIMESERIES.GS00LOCALFIN?nkd=time~2022,Exact primary table value not verified in this run; not zero
+census_sl_own_source_general,US,2023-01-01,2023-12-31,3388206182,observed,,https://data.census.gov/table/GOVSLOCALFINTIMESERIES.GS00LOCALFIN?nkd=time~2023,"Fiscal reference year label, not a calendar-year cash total"
+census_sl_own_source_general,US,2024-01-01,2024-12-31,,unavailable,,https://data.census.gov/table/GOVSLOCALFINTIMESERIES.GS00LOCALFIN?nkd=time~2024,Exact primary table value not verified in this run; not zero
+census_sl_tax,US,2022-01-01,2022-12-31,,unavailable,,https://data.census.gov/table/GOVSLOCALFINTIMESERIES.GS00LOCALFIN?nkd=time~2022,Exact primary table value not verified in this run; not zero
+census_sl_tax,US,2023-01-01,2023-12-31,2368464390,observed,,https://data.census.gov/table/GOVSLOCALFINTIMESERIES.GS00LOCALFIN?nkd=time~2023,"Fiscal reference year label, not a calendar-year cash total"
+census_sl_tax,US,2024-01-01,2024-12-31,,unavailable,,https://data.census.gov/table/GOVSLOCALFINTIMESERIES.GS00LOCALFIN?nkd=time~2024,Exact primary table value not verified in this run; not zero
+census_sl_property_tax,US,2022-01-01,2022-12-31,,unavailable,,https://data.census.gov/table/GOVSLOCALFINTIMESERIES.GS00LOCALFIN?nkd=time~2022,Exact primary table value not verified in this run; not zero
+census_sl_property_tax,US,2023-01-01,2023-12-31,684858401,observed,,https://data.census.gov/table/GOVSLOCALFINTIMESERIES.GS00LOCALFIN?nkd=time~2023,"Fiscal reference year label, not a calendar-year cash total"
+census_sl_property_tax,US,2024-01-01,2024-12-31,,unavailable,,https://data.census.gov/table/GOVSLOCALFINTIMESERIES.GS00LOCALFIN?nkd=time~2024,Exact primary table value not verified in this run; not zero
+aid_disbursement_real,US,2018-10-01,2019-09-30,59023593423,observed,,,
+aid_disbursement_real,US,2019-10-01,2020-09-30,58920046618,observed,,,
+aid_disbursement_real,US,2020-10-01,2021-09-30,58783234437,observed,,,
+aid_disbursement_real,US,2021-10-01,2022-09-30,81867562423,observed,,,
+aid_disbursement_real,US,2022-10-01,2023-09-30,85108137461,observed,,,
+aid_disbursement_real,US,2023-10-01,2024-09-30,73510670840,observed,,,
+aid_disbursement_real,US,2024-10-01,2025-09-30,47317850037,observed,,,
+aid_disbursement_nominal,US,2023-10-01,2024-09-30,71576179502,observed,,,
+aid_disbursement_nominal,US,2024-10-01,2025-09-30,47317850037,observed,,,
+aid_obligation_real,US,2021-10-01,2022-09-30,86645212040,observed,,,
+aid_obligation_real,US,2022-10-01,2023-09-30,105278875928,observed,,,
+aid_obligation_real,US,2023-10-01,2024-09-30,88033892404,observed,,,
+aid_obligation_real,US,2024-10-01,2025-09-30,48312981307,observed,,,
+aid_obligation_real,US,2025-10-01,2026-09-30,6806087570,preliminary,,,Incomplete reporting; not comparable to full years
+aid_official_obligations_fy25,US,2024-10-01,2025-09-30,48,observed,,,
+usaspending_foreign_pop_obligations,US,2018-10-01,2019-09-30,,unavailable,,,Point-in-time award transaction extract not verified; no imputation
+usaspending_foreign_pop_obligations,US,2019-10-01,2020-09-30,,unavailable,,,Point-in-time award transaction extract not verified; no imputation
+usaspending_foreign_pop_obligations,US,2020-10-01,2021-09-30,,unavailable,,,Point-in-time award transaction extract not verified; no imputation
+usaspending_foreign_pop_obligations,US,2021-10-01,2022-09-30,,unavailable,,,Point-in-time award transaction extract not verified; no imputation
+usaspending_foreign_pop_obligations,US,2022-10-01,2023-09-30,,unavailable,,,Point-in-time award transaction extract not verified; no imputation
+usaspending_foreign_pop_obligations,US,2023-10-01,2024-09-30,,unavailable,,,Point-in-time award transaction extract not verified; no imputation
+usaspending_foreign_pop_obligations,US,2024-10-01,2025-09-30,,unavailable,,,Point-in-time award transaction extract not verified; no imputation
+usaspending_foreign_pop_obligations,US,2025-10-01,2026-09-30,,unavailable,,,Point-in-time award transaction extract not verified; no imputation
+cbo_baseline_debt_gdp,US,2025-10-01,2026-09-30,100.6,scenario,,,
+cbo_baseline_debt_gdp,US,2026-10-01,2027-09-30,102.1,scenario,,,
+cbo_baseline_debt_gdp,US,2027-10-01,2028-09-30,104.1,scenario,,,
+cbo_baseline_debt_gdp,US,2028-10-01,2029-09-30,105.8,scenario,,,
+cbo_baseline_debt_gdp,US,2029-10-01,2030-09-30,107.7,scenario,,,
+cbo_baseline_debt_gdp,US,2030-10-01,2031-09-30,109.6,scenario,,,
+cbo_baseline_debt_gdp,US,2031-10-01,2032-09-30,111.5,scenario,,,
+cbo_baseline_debt_gdp,US,2032-10-01,2033-09-30,114.0,scenario,,,
+cbo_baseline_debt_gdp,US,2033-10-01,2034-09-30,116.2,scenario,,,
+cbo_baseline_debt_gdp,US,2034-10-01,2035-09-30,118.0,scenario,,,
+cbo_baseline_debt_gdp,US,2035-10-01,2036-09-30,120.2,scenario,,,
+cbo_baseline_deficit_gdp,US,2025-10-01,2026-09-30,5.8,scenario,,,
+cbo_baseline_deficit_gdp,US,2026-10-01,2027-09-30,5.7,scenario,,,
+cbo_baseline_deficit_gdp,US,2027-10-01,2028-09-30,6.0,scenario,,,
+cbo_baseline_deficit_gdp,US,2028-10-01,2029-09-30,5.6,scenario,,,
+cbo_baseline_deficit_gdp,US,2029-10-01,2030-09-30,5.9,scenario,,,
+cbo_baseline_deficit_gdp,US,2030-10-01,2031-09-30,5.9,scenario,,,
+cbo_baseline_deficit_gdp,US,2031-10-01,2032-09-30,6.1,scenario,,,
+cbo_baseline_deficit_gdp,US,2032-10-01,2033-09-30,6.7,scenario,,,
+cbo_baseline_deficit_gdp,US,2033-10-01,2034-09-30,6.5,scenario,,,
+cbo_baseline_deficit_gdp,US,2034-10-01,2035-09-30,6.2,scenario,,,
+cbo_baseline_deficit_gdp,US,2035-10-01,2036-09-30,6.7,scenario,,,
+cbo_baseline_net_interest_gdp,US,2025-10-01,2026-09-30,3.3,scenario,,,
+cbo_baseline_net_interest_gdp,US,2026-10-01,2027-09-30,3.3,scenario,,,
+cbo_baseline_net_interest_gdp,US,2027-10-01,2028-09-30,3.5,scenario,,,
+cbo_baseline_net_interest_gdp,US,2028-10-01,2029-09-30,3.7,scenario,,,
+cbo_baseline_net_interest_gdp,US,2029-10-01,2030-09-30,3.8,scenario,,,
+cbo_baseline_net_interest_gdp,US,2030-10-01,2031-09-30,4.0,scenario,,,
+cbo_baseline_net_interest_gdp,US,2031-10-01,2032-09-30,4.1,scenario,,,
+cbo_baseline_net_interest_gdp,US,2032-10-01,2033-09-30,4.3,scenario,,,
+cbo_baseline_net_interest_gdp,US,2033-10-01,2034-09-30,4.4,scenario,,,
+cbo_baseline_net_interest_gdp,US,2034-10-01,2035-09-30,4.5,scenario,,,
+cbo_baseline_net_interest_gdp,US,2035-10-01,2036-09-30,4.6,scenario,,,
+cbo_baseline_primary_deficit_gdp,US,2025-10-01,2026-09-30,2.6,scenario,,,
+cbo_baseline_primary_deficit_gdp,US,2026-10-01,2027-09-30,2.3,scenario,,,
+cbo_baseline_primary_deficit_gdp,US,2027-10-01,2028-09-30,2.5,scenario,,,
+cbo_baseline_primary_deficit_gdp,US,2028-10-01,2029-09-30,1.9,scenario,,,
+cbo_baseline_primary_deficit_gdp,US,2029-10-01,2030-09-30,2.1,scenario,,,
+cbo_baseline_primary_deficit_gdp,US,2030-10-01,2031-09-30,1.9,scenario,,,
+cbo_baseline_primary_deficit_gdp,US,2031-10-01,2032-09-30,1.9,scenario,,,
+cbo_baseline_primary_deficit_gdp,US,2032-10-01,2033-09-30,2.4,scenario,,,
+cbo_baseline_primary_deficit_gdp,US,2033-10-01,2034-09-30,2.1,scenario,,,
+cbo_baseline_primary_deficit_gdp,US,2034-10-01,2035-09-30,1.7,scenario,,,
+cbo_baseline_primary_deficit_gdp,US,2035-10-01,2036-09-30,2.1,scenario,,,
+cbo_baseline_receipts_gdp,US,2025-10-01,2026-09-30,17.5,scenario,,,
+cbo_baseline_receipts_gdp,US,2026-10-01,2027-09-30,17.7,scenario,,,
+cbo_baseline_receipts_gdp,US,2027-10-01,2028-09-30,17.5,scenario,,,
+cbo_baseline_receipts_gdp,US,2028-10-01,2029-09-30,17.6,scenario,,,
+cbo_baseline_receipts_gdp,US,2029-10-01,2030-09-30,17.6,scenario,,,
+cbo_baseline_receipts_gdp,US,2030-10-01,2031-09-30,17.7,scenario,,,
+cbo_baseline_receipts_gdp,US,2031-10-01,2032-09-30,17.7,scenario,,,
+cbo_baseline_receipts_gdp,US,2032-10-01,2033-09-30,17.7,scenario,,,
+cbo_baseline_receipts_gdp,US,2033-10-01,2034-09-30,17.7,scenario,,,
+cbo_baseline_receipts_gdp,US,2034-10-01,2035-09-30,17.7,scenario,,,
+cbo_baseline_receipts_gdp,US,2035-10-01,2036-09-30,17.8,scenario,,,
+cbo_baseline_outlays_gdp,US,2025-10-01,2026-09-30,23.3,scenario,,,
+cbo_baseline_outlays_gdp,US,2026-10-01,2027-09-30,23.3,scenario,,,
+cbo_baseline_outlays_gdp,US,2027-10-01,2028-09-30,23.5,scenario,,,
+cbo_baseline_outlays_gdp,US,2028-10-01,2029-09-30,23.2,scenario,,,
+cbo_baseline_outlays_gdp,US,2029-10-01,2030-09-30,23.5,scenario,,,
+cbo_baseline_outlays_gdp,US,2030-10-01,2031-09-30,23.6,scenario,,,
+cbo_baseline_outlays_gdp,US,2031-10-01,2032-09-30,23.8,scenario,,,
+cbo_baseline_outlays_gdp,US,2032-10-01,2033-09-30,24.3,scenario,,,
+cbo_baseline_outlays_gdp,US,2033-10-01,2034-09-30,24.2,scenario,,,
+cbo_baseline_outlays_gdp,US,2034-10-01,2035-09-30,23.9,scenario,,,
+cbo_baseline_outlays_gdp,US,2035-10-01,2036-09-30,24.4,scenario,,,
+cbo_baseline_mandatory_gdp,US,2025-10-01,2026-09-30,14.2,scenario,,,
+cbo_baseline_mandatory_gdp,US,2026-10-01,2027-09-30,14.4,scenario,,,
+cbo_baseline_mandatory_gdp,US,2027-10-01,2028-09-30,14.4,scenario,,,
+cbo_baseline_mandatory_gdp,US,2028-10-01,2029-09-30,14.1,scenario,,,
+cbo_baseline_mandatory_gdp,US,2029-10-01,2030-09-30,14.4,scenario,,,
+cbo_baseline_mandatory_gdp,US,2030-10-01,2031-09-30,14.4,scenario,,,
+cbo_baseline_mandatory_gdp,US,2031-10-01,2032-09-30,14.5,scenario,,,
+cbo_baseline_mandatory_gdp,US,2032-10-01,2033-09-30,15.0,scenario,,,
+cbo_baseline_mandatory_gdp,US,2033-10-01,2034-09-30,14.8,scenario,,,
+cbo_baseline_mandatory_gdp,US,2034-10-01,2035-09-30,14.5,scenario,,,
+cbo_baseline_mandatory_gdp,US,2035-10-01,2036-09-30,15.0,scenario,,,
+cbo_baseline_discretionary_gdp,US,2025-10-01,2026-09-30,5.9,scenario,,,
+cbo_baseline_discretionary_gdp,US,2026-10-01,2027-09-30,5.6,scenario,,,
+cbo_baseline_discretionary_gdp,US,2027-10-01,2028-09-30,5.6,scenario,,,
+cbo_baseline_discretionary_gdp,US,2028-10-01,2029-09-30,5.4,scenario,,,
+cbo_baseline_discretionary_gdp,US,2029-10-01,2030-09-30,5.3,scenario,,,
+cbo_baseline_discretionary_gdp,US,2030-10-01,2031-09-30,5.2,scenario,,,
+cbo_baseline_discretionary_gdp,US,2031-10-01,2032-09-30,5.1,scenario,,,
+cbo_baseline_discretionary_gdp,US,2032-10-01,2033-09-30,5.1,scenario,,,
+cbo_baseline_discretionary_gdp,US,2033-10-01,2034-09-30,5.0,scenario,,,
+cbo_baseline_discretionary_gdp,US,2034-10-01,2035-09-30,4.9,scenario,,,
+cbo_baseline_discretionary_gdp,US,2035-10-01,2036-09-30,4.8,scenario,,,
+cbo_baseline_customs_gdp,US,2025-10-01,2026-09-30,1.3,scenario,,,
+cbo_baseline_customs_gdp,US,2026-10-01,2027-09-30,1.3,scenario,,,
+cbo_baseline_customs_gdp,US,2027-10-01,2028-09-30,1.2,scenario,,,
+cbo_baseline_customs_gdp,US,2028-10-01,2029-09-30,1.2,scenario,,,
+cbo_baseline_customs_gdp,US,2029-10-01,2030-09-30,1.1,scenario,,,
+cbo_baseline_customs_gdp,US,2030-10-01,2031-09-30,1.0,scenario,,,
+cbo_baseline_customs_gdp,US,2031-10-01,2032-09-30,1.0,scenario,,,
+cbo_baseline_customs_gdp,US,2032-10-01,2033-09-30,0.9,scenario,,,
+cbo_baseline_customs_gdp,US,2033-10-01,2034-09-30,0.9,scenario,,,
+cbo_baseline_customs_gdp,US,2034-10-01,2035-09-30,0.9,scenario,,,
+cbo_baseline_customs_gdp,US,2035-10-01,2036-09-30,0.9,scenario,,,
+cbo_baseline_deficit,US,2025-10-01,2026-09-30,1853,scenario,,,
+cbo_baseline_deficit,US,2026-10-01,2027-09-30,1887,scenario,,,
+cbo_baseline_deficit,US,2027-10-01,2028-09-30,2080,scenario,,,
+cbo_baseline_deficit,US,2028-10-01,2029-09-30,2020,scenario,,,
+cbo_baseline_deficit,US,2029-10-01,2030-09-30,2201,scenario,,,
+cbo_baseline_deficit,US,2030-10-01,2031-09-30,2286,scenario,,,
+cbo_baseline_deficit,US,2031-10-01,2032-09-30,2439,scenario,,,
+cbo_baseline_deficit,US,2032-10-01,2033-09-30,2781,scenario,,,
+cbo_baseline_deficit,US,2033-10-01,2034-09-30,2819,scenario,,,
+cbo_baseline_deficit,US,2034-10-01,2035-09-30,2779,scenario,,,
+cbo_baseline_deficit,US,2035-10-01,2036-09-30,3115,scenario,,,
+cbo_baseline_net_interest,US,2025-10-01,2026-09-30,1039,scenario,,,
+cbo_baseline_net_interest,US,2026-10-01,2027-09-30,1108,scenario,,,
+cbo_baseline_net_interest,US,2027-10-01,2028-09-30,1218,scenario,,,
+cbo_baseline_net_interest,US,2028-10-01,2029-09-30,1324,scenario,,,
+cbo_baseline_net_interest,US,2029-10-01,2030-09-30,1432,scenario,,,
+cbo_baseline_net_interest,US,2030-10-01,2031-09-30,1548,scenario,,,
+cbo_baseline_net_interest,US,2031-10-01,2032-09-30,1670,scenario,,,
+cbo_baseline_net_interest,US,2032-10-01,2033-09-30,1784,scenario,,,
+cbo_baseline_net_interest,US,2033-10-01,2034-09-30,1904,scenario,,,
+cbo_baseline_net_interest,US,2034-10-01,2035-09-30,2019,scenario,,,
+cbo_baseline_net_interest,US,2035-10-01,2036-09-30,2144,scenario,,,
+cbo_baseline_public_debt,US,2025-10-01,2026-09-30,32095,scenario,,,
+cbo_baseline_public_debt,US,2026-10-01,2027-09-30,34005,scenario,,,
+cbo_baseline_public_debt,US,2027-10-01,2028-09-30,36093,scenario,,,
+cbo_baseline_public_debt,US,2028-10-01,2029-09-30,38103,scenario,,,
+cbo_baseline_public_debt,US,2029-10-01,2030-09-30,40280,scenario,,,
+cbo_baseline_public_debt,US,2030-10-01,2031-09-30,42528,scenario,,,
+cbo_baseline_public_debt,US,2031-10-01,2032-09-30,44922,scenario,,,
+cbo_baseline_public_debt,US,2032-10-01,2033-09-30,47644,scenario,,,
+cbo_baseline_public_debt,US,2033-10-01,2034-09-30,50394,scenario,,,
+cbo_baseline_public_debt,US,2034-10-01,2035-09-30,53103,scenario,,,
+cbo_baseline_public_debt,US,2035-10-01,2036-09-30,56152,scenario,,,
+aid_disbursement_real_partial,US,2025-10-01,2026-07-01,6969294181,preliminary,,,Partial window; not comparable with complete fiscal years.

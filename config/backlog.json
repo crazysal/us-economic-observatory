@@ -177,8 +177,9 @@
       ],
       "scope": "Fed rates/yield curve/liquidity/bank balance sheets/lending standards, FDIC profits/NIM/deposits/asset quality, CRE and consumer credit.",
       "acceptance": "Distinguish nominal/real and stock/flow; segment large/regional banks, realized/unrealized losses and risk-adjusted measures.",
-      "status": "IN_REVIEW",
-      "issue": 16
+      "status": "ACCEPTED",
+      "issue": 16,
+      "accepted_pr": 34
     },
     {
       "id": "CH-11",
@@ -190,7 +191,7 @@
       ],
       "scope": "Treasury receipts/outlays/deficit/debt/interest/maturity, CBO baseline, state/local finances; USAspending and foreign assistance obligations/disbursements.",
       "acceptance": "Match fiscal years; distinguish debt held by public/gross, primary/total deficit, cash/accrual, foreign aid/operations from private flows.",
-      "status": "HOLD",
+      "status": "IN_REVIEW",
       "issue": 13
     },
     {
@@ -282,5 +283,5 @@
   ],
   "run_config": "config/runs/v2026.12.json",
   "recurrence": "Repeat chapter/integration/release tasks per explicitly approved vintage; foundation tasks refresh catalog and update infrastructure as needed. Stable ID plus release ID is issue identity.",
-  "status_note": "Checkpoint at CH-10 review; issues record live authorization and acceptance. The run gate lives only in config/runs/v2026.12.json."
+  "status_note": "Checkpoint at CH-11 review; issues record live authorization and acceptance. The run gate lives only in config/runs/v2026.12.json."
 }

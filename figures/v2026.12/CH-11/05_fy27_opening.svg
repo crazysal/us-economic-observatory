@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="767" viewBox="0 0 1000 767">
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="26.0" y="38.0" fill="#172b3a" font-size="25" font-weight="bold" text-anchor="start">FY2027 started with a wider two-month deficit</text>
+<text x="26.0" y="62.0" fill="#172b3a" font-size="15" font-weight="normal" text-anchor="start">United States federal budget · matched Oct–Nov windows, FY2023–27; USD billions</text>
+<text x="26.0" y="90.0" fill="#172b3a" font-size="17" font-weight="bold" text-anchor="start">First two fiscal months: aggregate flows</text>
+<text x="75.0" y="108.0" fill="#172b3a" font-size="12" font-weight="normal" text-anchor="start">Nominal USD billion, 2-month total</text>
+<line x1="75.0" x2="700.0" y1="321.0" y2="321.0" stroke="#8698a3" stroke-width="1"/>
+<text x="67.0" y="325.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">0</text>
+<line x1="75.0" x2="700.0" y1="251.0" y2="251.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="255.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">500</text>
+<line x1="75.0" x2="700.0" y1="181.0" y2="181.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="185.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">1000</text>
+<line x1="75.0" x2="700.0" y1="111.0" y2="111.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="115.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">1500</text>
+<line x1="75.0" x2="75.0" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="75.0" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2023</text>
+<line x1="231.2" x2="231.2" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="231.2" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2024</text>
+<line x1="387.5" x2="387.5" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="387.5" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2025</text>
+<line x1="543.8" x2="543.8" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="543.8" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2026</text>
+<line x1="700.0" x2="700.0" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="700.0" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2027</text>
+<polyline points="75.00,241.11 231.25,226.04 387.50,233.01 543.75,217.35 700.00,219.35" stroke="#137C80" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<circle cx="700.00" cy="219.35" r="3.3" fill="#137C80"/>
+<line x1="721.0" x2="741.0" y1="122.0" y2="122.0" stroke="#137C80" stroke-width="3"/>
+<text x="748.0" y="126.0" fill="#172b3a" font-size="13" font-weight="bold" text-anchor="start">Receipts</text>
+<text x="748.0" y="141.0" fill="#137C80" font-size="12" font-weight="normal" text-anchor="start">2027: $726.0B</text>
+<polyline points="75.00,194.02 231.25,172.76 387.50,145.62 543.75,153.28 700.00,137.22" stroke="#364A91" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<circle cx="700.00" cy="137.22" r="3.3" fill="#364A91"/>
+<line x1="721.0" x2="741.0" y1="153.0" y2="153.0" stroke="#364A91" stroke-width="3"/>
+<text x="748.0" y="157.0" fill="#172b3a" font-size="13" font-weight="bold" text-anchor="start">Net outlays</text>
+<text x="748.0" y="172.0" fill="#364A91" font-size="12" font-weight="normal" text-anchor="start">2027: $1312.7B</text>
+<polyline points="75.00,273.90 231.25,267.72 387.50,233.61 543.75,256.93 700.00,238.87" stroke="#C26727" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<circle cx="700.00" cy="238.87" r="3.3" fill="#C26727"/>
+<line x1="721.0" x2="741.0" y1="184.0" y2="184.0" stroke="#C26727" stroke-width="3"/>
+<text x="748.0" y="188.0" fill="#172b3a" font-size="13" font-weight="bold" text-anchor="start">Deficit</text>
+<text x="748.0" y="203.0" fill="#C26727" font-size="12" font-weight="normal" text-anchor="start">2027: $586.6B</text>
+<text x="26.0" y="380.0" fill="#172b3a" font-size="17" font-weight="bold" text-anchor="start">Selected first-two-month outlay functions</text>
+<text x="75.0" y="398.0" fill="#172b3a" font-size="12" font-weight="normal" text-anchor="start">Nominal USD billion, 2-month total</text>
+<line x1="75.0" x2="700.0" y1="611.0" y2="611.0" stroke="#8698a3" stroke-width="1"/>
+<text x="67.0" y="615.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">0</text>
+<line x1="75.0" x2="700.0" y1="541.0" y2="541.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="545.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">100</text>
+<line x1="75.0" x2="700.0" y1="471.0" y2="471.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="475.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">200</text>
+<line x1="75.0" x2="700.0" y1="401.0" y2="401.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="405.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">300</text>
+<line x1="75.0" x2="75.0" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="75.0" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2023</text>
+<line x1="231.2" x2="231.2" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="231.2" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2024</text>
+<line x1="387.5" x2="387.5" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="387.5" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2025</text>
+<line x1="543.8" x2="543.8" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="543.8" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2026</text>
+<line x1="700.0" x2="700.0" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="700.0" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2027</text>
+<polyline points="75.00,464.98 231.25,447.46 387.50,436.25 543.75,423.33 700.00,411.63" stroke="#364A91" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<circle cx="700.00" cy="411.63" r="3.3" fill="#364A91"/>
+<line x1="721.0" x2="741.0" y1="412.0" y2="412.0" stroke="#364A91" stroke-width="3"/>
+<text x="748.0" y="416.0" fill="#172b3a" font-size="13" font-weight="bold" text-anchor="start">Social Security</text>
+<text x="748.0" y="431.0" fill="#364A91" font-size="12" font-weight="normal" text-anchor="start">2027: $284.8B</text>
+<polyline points="75.00,514.16 231.25,500.72 387.50,485.61 543.75,495.21 700.00,467.05" stroke="#C26727" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<circle cx="700.00" cy="467.05" r="3.3" fill="#C26727"/>
+<line x1="721.0" x2="741.0" y1="443.0" y2="443.0" stroke="#C26727" stroke-width="3"/>
+<text x="748.0" y="447.0" fill="#172b3a" font-size="13" font-weight="bold" text-anchor="start">National defense</text>
+<text x="748.0" y="462.0" fill="#C26727" font-size="12" font-weight="normal" text-anchor="start">2027: $205.6B</text>
+<polyline points="75.00,547.78 231.25,507.53 387.50,499.22 543.75,485.89 700.00,463.86" stroke="#137C80" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<circle cx="700.00" cy="463.86" r="3.3" fill="#137C80"/>
+<line x1="721.0" x2="741.0" y1="474.0" y2="474.0" stroke="#137C80" stroke-width="3"/>
+<text x="748.0" y="478.0" fill="#172b3a" font-size="13" font-weight="bold" text-anchor="start">Net interest</text>
+<text x="748.0" y="493.0" fill="#137C80" font-size="12" font-weight="normal" text-anchor="start">2027: $210.2B</text>
+<polyline points="75.00,549.17 231.25,538.97 387.50,466.87 543.75,488.04 700.00,470.20" stroke="#99648A" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<circle cx="700.00" cy="470.20" r="3.3" fill="#99648A"/>
+<line x1="721.0" x2="741.0" y1="505.0" y2="505.0" stroke="#99648A" stroke-width="3"/>
+<text x="748.0" y="509.0" fill="#172b3a" font-size="13" font-weight="bold" text-anchor="start">Medicare</text>
+<text x="748.0" y="524.0" fill="#99648A" font-size="12" font-weight="normal" text-anchor="start">2027: $201.1B</text>
+<polyline points="75.00,600.88 231.25,601.84 387.50,603.18 543.75,593.56 700.00,605.42" stroke="#607284" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<circle cx="700.00" cy="605.42" r="3.3" fill="#607284"/>
+<line x1="721.0" x2="741.0" y1="536.0" y2="536.0" stroke="#607284" stroke-width="3"/>
+<text x="748.0" y="540.0" fill="#172b3a" font-size="13" font-weight="bold" text-anchor="start">International Affairs</text>
+<text x="748.0" y="555.0" fill="#607284" font-size="12" font-weight="normal" text-anchor="start">2027: $8.0B</text>
+<line x1="26.0" x2="974.0" y1="673.0" y2="673.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="26.0" y="691.0" fill="#526674" font-size="12" font-weight="normal" text-anchor="start">Source: Treasury November MTS reports (FY2026 and FY2027 from Dec 10, 2026 release). Customs: accepted CH-09.</text>
+<text x="26.0" y="710.0" fill="#526674" font-size="12" font-weight="normal" text-anchor="start">Each point is only Oct–Nov, labeled by fiscal year ending the following September. No annualization.</text>
+<text x="26.0" y="729.0" fill="#526674" font-size="12" font-weight="normal" text-anchor="start">Payment calendar effects and reporting adjustments matter; International Affairs includes foreign military sales timing.</text>
+</g></svg>

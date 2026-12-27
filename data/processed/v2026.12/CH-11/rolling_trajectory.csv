@@ -1,0 +1,950 @@
+series_id,period_start,period_end,value,unit,seasonal_adjustment,status,observation_id
+GS10,2019-01-01,2019-01-31,2.71,percent,NSA,observed,GS10.US.2019-01-01.2019-01-31
+GS10,2019-02-01,2019-02-28,2.68,percent,NSA,observed,GS10.US.2019-02-01.2019-02-28
+GS10,2019-03-01,2019-03-31,2.57,percent,NSA,observed,GS10.US.2019-03-01.2019-03-31
+GS10,2019-04-01,2019-04-30,2.53,percent,NSA,observed,GS10.US.2019-04-01.2019-04-30
+GS10,2019-05-01,2019-05-31,2.40,percent,NSA,observed,GS10.US.2019-05-01.2019-05-31
+GS10,2019-06-01,2019-06-30,2.07,percent,NSA,observed,GS10.US.2019-06-01.2019-06-30
+GS10,2019-07-01,2019-07-31,2.06,percent,NSA,observed,GS10.US.2019-07-01.2019-07-31
+GS10,2019-08-01,2019-08-31,1.63,percent,NSA,observed,GS10.US.2019-08-01.2019-08-31
+GS10,2019-09-01,2019-09-30,1.70,percent,NSA,observed,GS10.US.2019-09-01.2019-09-30
+GS10,2019-10-01,2019-10-31,1.71,percent,NSA,observed,GS10.US.2019-10-01.2019-10-31
+GS10,2019-11-01,2019-11-30,1.81,percent,NSA,observed,GS10.US.2019-11-01.2019-11-30
+GS10,2019-12-01,2019-12-31,1.86,percent,NSA,observed,GS10.US.2019-12-01.2019-12-31
+GS10,2020-01-01,2020-01-31,1.76,percent,NSA,observed,GS10.US.2020-01-01.2020-01-31
+GS10,2020-02-01,2020-02-29,1.50,percent,NSA,observed,GS10.US.2020-02-01.2020-02-29
+GS10,2020-03-01,2020-03-31,0.87,percent,NSA,observed,GS10.US.2020-03-01.2020-03-31
+GS10,2020-04-01,2020-04-30,0.66,percent,NSA,observed,GS10.US.2020-04-01.2020-04-30
+GS10,2020-05-01,2020-05-31,0.67,percent,NSA,observed,GS10.US.2020-05-01.2020-05-31
+GS10,2020-06-01,2020-06-30,0.73,percent,NSA,observed,GS10.US.2020-06-01.2020-06-30
+GS10,2020-07-01,2020-07-31,0.62,percent,NSA,observed,GS10.US.2020-07-01.2020-07-31
+GS10,2020-08-01,2020-08-31,0.65,percent,NSA,observed,GS10.US.2020-08-01.2020-08-31
+GS10,2020-09-01,2020-09-30,0.68,percent,NSA,observed,GS10.US.2020-09-01.2020-09-30
+GS10,2020-10-01,2020-10-31,0.79,percent,NSA,observed,GS10.US.2020-10-01.2020-10-31
+GS10,2020-11-01,2020-11-30,0.87,percent,NSA,observed,GS10.US.2020-11-01.2020-11-30
+GS10,2020-12-01,2020-12-31,0.93,percent,NSA,observed,GS10.US.2020-12-01.2020-12-31
+GS10,2021-01-01,2021-01-31,1.08,percent,NSA,observed,GS10.US.2021-01-01.2021-01-31
+GS10,2021-02-01,2021-02-28,1.26,percent,NSA,observed,GS10.US.2021-02-01.2021-02-28
+GS10,2021-03-01,2021-03-31,1.61,percent,NSA,observed,GS10.US.2021-03-01.2021-03-31
+GS10,2021-04-01,2021-04-30,1.64,percent,NSA,observed,GS10.US.2021-04-01.2021-04-30
+GS10,2021-05-01,2021-05-31,1.62,percent,NSA,observed,GS10.US.2021-05-01.2021-05-31
+GS10,2021-06-01,2021-06-30,1.52,percent,NSA,observed,GS10.US.2021-06-01.2021-06-30
+GS10,2021-07-01,2021-07-31,1.32,percent,NSA,observed,GS10.US.2021-07-01.2021-07-31
+GS10,2021-08-01,2021-08-31,1.28,percent,NSA,observed,GS10.US.2021-08-01.2021-08-31
+GS10,2021-09-01,2021-09-30,1.37,percent,NSA,observed,GS10.US.2021-09-01.2021-09-30
+GS10,2021-10-01,2021-10-31,1.58,percent,NSA,observed,GS10.US.2021-10-01.2021-10-31
+GS10,2021-11-01,2021-11-30,1.56,percent,NSA,observed,GS10.US.2021-11-01.2021-11-30
+GS10,2021-12-01,2021-12-31,1.47,percent,NSA,observed,GS10.US.2021-12-01.2021-12-31
+GS10,2022-01-01,2022-01-31,1.76,percent,NSA,observed,GS10.US.2022-01-01.2022-01-31
+GS10,2022-02-01,2022-02-28,1.93,percent,NSA,observed,GS10.US.2022-02-01.2022-02-28
+GS10,2022-03-01,2022-03-31,2.13,percent,NSA,observed,GS10.US.2022-03-01.2022-03-31
+GS10,2022-04-01,2022-04-30,2.75,percent,NSA,observed,GS10.US.2022-04-01.2022-04-30
+GS10,2022-05-01,2022-05-31,2.90,percent,NSA,observed,GS10.US.2022-05-01.2022-05-31
+GS10,2022-06-01,2022-06-30,3.14,percent,NSA,observed,GS10.US.2022-06-01.2022-06-30
+GS10,2022-07-01,2022-07-31,2.90,percent,NSA,observed,GS10.US.2022-07-01.2022-07-31
+GS10,2022-08-01,2022-08-31,2.90,percent,NSA,observed,GS10.US.2022-08-01.2022-08-31
+GS10,2022-09-01,2022-09-30,3.52,percent,NSA,observed,GS10.US.2022-09-01.2022-09-30
+GS10,2022-10-01,2022-10-31,3.98,percent,NSA,observed,GS10.US.2022-10-01.2022-10-31
+GS10,2022-11-01,2022-11-30,3.89,percent,NSA,observed,GS10.US.2022-11-01.2022-11-30
+GS10,2022-12-01,2022-12-31,3.62,percent,NSA,observed,GS10.US.2022-12-01.2022-12-31
+GS10,2023-01-01,2023-01-31,3.53,percent,NSA,observed,GS10.US.2023-01-01.2023-01-31
+GS10,2023-02-01,2023-02-28,3.75,percent,NSA,observed,GS10.US.2023-02-01.2023-02-28
+GS10,2023-03-01,2023-03-31,3.66,percent,NSA,observed,GS10.US.2023-03-01.2023-03-31
+GS10,2023-04-01,2023-04-30,3.46,percent,NSA,observed,GS10.US.2023-04-01.2023-04-30
+GS10,2023-05-01,2023-05-31,3.57,percent,NSA,observed,GS10.US.2023-05-01.2023-05-31
+GS10,2023-06-01,2023-06-30,3.75,percent,NSA,observed,GS10.US.2023-06-01.2023-06-30
+GS10,2023-07-01,2023-07-31,3.90,percent,NSA,observed,GS10.US.2023-07-01.2023-07-31
+GS10,2023-08-01,2023-08-31,4.17,percent,NSA,observed,GS10.US.2023-08-01.2023-08-31
+GS10,2023-09-01,2023-09-30,4.38,percent,NSA,observed,GS10.US.2023-09-01.2023-09-30
+GS10,2023-10-01,2023-10-31,4.80,percent,NSA,observed,GS10.US.2023-10-01.2023-10-31
+GS10,2023-11-01,2023-11-30,4.50,percent,NSA,observed,GS10.US.2023-11-01.2023-11-30
+GS10,2023-12-01,2023-12-31,4.02,percent,NSA,observed,GS10.US.2023-12-01.2023-12-31
+GS10,2024-01-01,2024-01-31,4.06,percent,NSA,observed,GS10.US.2024-01-01.2024-01-31
+GS10,2024-02-01,2024-02-29,4.21,percent,NSA,observed,GS10.US.2024-02-01.2024-02-29
+GS10,2024-03-01,2024-03-31,4.21,percent,NSA,observed,GS10.US.2024-03-01.2024-03-31
+GS10,2024-04-01,2024-04-30,4.54,percent,NSA,observed,GS10.US.2024-04-01.2024-04-30
+GS10,2024-05-01,2024-05-31,4.48,percent,NSA,observed,GS10.US.2024-05-01.2024-05-31
+GS10,2024-06-01,2024-06-30,4.31,percent,NSA,observed,GS10.US.2024-06-01.2024-06-30
+GS10,2024-07-01,2024-07-31,4.25,percent,NSA,observed,GS10.US.2024-07-01.2024-07-31
+GS10,2024-08-01,2024-08-31,3.87,percent,NSA,observed,GS10.US.2024-08-01.2024-08-31
+GS10,2024-09-01,2024-09-30,3.72,percent,NSA,observed,GS10.US.2024-09-01.2024-09-30
+GS10,2024-10-01,2024-10-31,4.10,percent,NSA,observed,GS10.US.2024-10-01.2024-10-31
+GS10,2024-11-01,2024-11-30,4.36,percent,NSA,observed,GS10.US.2024-11-01.2024-11-30
+GS10,2024-12-01,2024-12-31,4.39,percent,NSA,observed,GS10.US.2024-12-01.2024-12-31
+GS10,2025-01-01,2025-01-31,4.63,percent,NSA,observed,GS10.US.2025-01-01.2025-01-31
+GS10,2025-02-01,2025-02-28,4.45,percent,NSA,observed,GS10.US.2025-02-01.2025-02-28
+GS10,2025-03-01,2025-03-31,4.28,percent,NSA,observed,GS10.US.2025-03-01.2025-03-31
+GS10,2025-04-01,2025-04-30,4.28,percent,NSA,observed,GS10.US.2025-04-01.2025-04-30
+GS10,2025-05-01,2025-05-31,4.42,percent,NSA,observed,GS10.US.2025-05-01.2025-05-31
+GS10,2025-06-01,2025-06-30,4.38,percent,NSA,observed,GS10.US.2025-06-01.2025-06-30
+GS10,2025-07-01,2025-07-31,4.39,percent,NSA,observed,GS10.US.2025-07-01.2025-07-31
+GS10,2025-08-01,2025-08-31,4.26,percent,NSA,observed,GS10.US.2025-08-01.2025-08-31
+GS10,2025-09-01,2025-09-30,4.12,percent,NSA,observed,GS10.US.2025-09-01.2025-09-30
+GS10,2025-10-01,2025-10-31,4.06,percent,NSA,observed,GS10.US.2025-10-01.2025-10-31
+GS10,2025-11-01,2025-11-30,4.09,percent,NSA,observed,GS10.US.2025-11-01.2025-11-30
+GS10,2025-12-01,2025-12-31,4.14,percent,NSA,observed,GS10.US.2025-12-01.2025-12-31
+GS10,2026-01-01,2026-01-31,4.21,percent,NSA,observed,GS10.US.2026-01-01.2026-01-31
+GS10,2026-02-01,2026-02-28,4.13,percent,NSA,observed,GS10.US.2026-02-01.2026-02-28
+GS10,2026-03-01,2026-03-31,4.25,percent,NSA,observed,GS10.US.2026-03-01.2026-03-31
+GS10,2026-04-01,2026-04-30,4.32,percent,NSA,observed,GS10.US.2026-04-01.2026-04-30
+GS10,2026-05-01,2026-05-31,4.48,percent,NSA,observed,GS10.US.2026-05-01.2026-05-31
+GS10,2026-06-01,2026-06-30,4.47,percent,NSA,observed,GS10.US.2026-06-01.2026-06-30
+GS10,2026-07-01,2026-07-31,4.60,percent,NSA,observed,GS10.US.2026-07-01.2026-07-31
+GS10,2026-08-01,2026-08-31,4.68,percent,NSA,observed,GS10.US.2026-08-01.2026-08-31
+GS10,2026-09-01,2026-09-30,4.99,percent,NSA,observed,GS10.US.2026-09-01.2026-09-30
+GS10,2026-10-01,2026-10-31,5.13,percent,NSA,observed,GS10.US.2026-10-01.2026-10-31
+GS10,2026-11-01,2026-11-30,4.97,percent,NSA,observed,GS10.US.2026-11-01.2026-11-30
+aid_disbursement_nominal,2023-10-01,2024-09-30,71576179502,USD,NSA,observed,aid_disbursement_nominal.US.2023-10-01.2024-09-30
+aid_disbursement_nominal,2024-10-01,2025-09-30,47317850037,USD,NSA,observed,aid_disbursement_nominal.US.2024-10-01.2025-09-30
+aid_disbursement_real,2018-10-01,2019-09-30,59023593423,USD,NSA,observed,aid_disbursement_real.US.2018-10-01.2019-09-30
+aid_disbursement_real,2019-10-01,2020-09-30,58920046618,USD,NSA,observed,aid_disbursement_real.US.2019-10-01.2020-09-30
+aid_disbursement_real,2020-10-01,2021-09-30,58783234437,USD,NSA,observed,aid_disbursement_real.US.2020-10-01.2021-09-30
+aid_disbursement_real,2021-10-01,2022-09-30,81867562423,USD,NSA,observed,aid_disbursement_real.US.2021-10-01.2022-09-30
+aid_disbursement_real,2022-10-01,2023-09-30,85108137461,USD,NSA,observed,aid_disbursement_real.US.2022-10-01.2023-09-30
+aid_disbursement_real,2023-10-01,2024-09-30,73510670840,USD,NSA,observed,aid_disbursement_real.US.2023-10-01.2024-09-30
+aid_disbursement_real,2024-10-01,2025-09-30,47317850037,USD,NSA,observed,aid_disbursement_real.US.2024-10-01.2025-09-30
+aid_disbursement_real_partial,2025-10-01,2026-07-01,6969294181,USD,NSA,preliminary,aid_disbursement_real_partial.US.2025-10-01.2026-07-01
+aid_obligation_real,2021-10-01,2022-09-30,86645212040,USD,NSA,observed,aid_obligation_real.US.2021-10-01.2022-09-30
+aid_obligation_real,2022-10-01,2023-09-30,105278875928,USD,NSA,observed,aid_obligation_real.US.2022-10-01.2023-09-30
+aid_obligation_real,2023-10-01,2024-09-30,88033892404,USD,NSA,observed,aid_obligation_real.US.2023-10-01.2024-09-30
+aid_obligation_real,2024-10-01,2025-09-30,48312981307,USD,NSA,observed,aid_obligation_real.US.2024-10-01.2025-09-30
+aid_obligation_real,2025-10-01,2026-09-30,6806087570,USD,NSA,preliminary,aid_obligation_real.US.2025-10-01.2026-09-30
+aid_official_obligations_fy25,2024-10-01,2025-09-30,48,USD billion,NSA,observed,aid_official_obligations_fy25.US.2024-10-01.2025-09-30
+cbo_baseline_customs_gdp,2025-10-01,2026-09-30,1.3,percent of GDP,NSA,scenario,cbo_baseline_customs_gdp.US.2025-10-01.2026-09-30
+cbo_baseline_customs_gdp,2026-10-01,2027-09-30,1.3,percent of GDP,NSA,scenario,cbo_baseline_customs_gdp.US.2026-10-01.2027-09-30
+cbo_baseline_customs_gdp,2027-10-01,2028-09-30,1.2,percent of GDP,NSA,scenario,cbo_baseline_customs_gdp.US.2027-10-01.2028-09-30
+cbo_baseline_customs_gdp,2028-10-01,2029-09-30,1.2,percent of GDP,NSA,scenario,cbo_baseline_customs_gdp.US.2028-10-01.2029-09-30
+cbo_baseline_customs_gdp,2029-10-01,2030-09-30,1.1,percent of GDP,NSA,scenario,cbo_baseline_customs_gdp.US.2029-10-01.2030-09-30
+cbo_baseline_customs_gdp,2030-10-01,2031-09-30,1.0,percent of GDP,NSA,scenario,cbo_baseline_customs_gdp.US.2030-10-01.2031-09-30
+cbo_baseline_customs_gdp,2031-10-01,2032-09-30,1.0,percent of GDP,NSA,scenario,cbo_baseline_customs_gdp.US.2031-10-01.2032-09-30
+cbo_baseline_customs_gdp,2032-10-01,2033-09-30,0.9,percent of GDP,NSA,scenario,cbo_baseline_customs_gdp.US.2032-10-01.2033-09-30
+cbo_baseline_customs_gdp,2033-10-01,2034-09-30,0.9,percent of GDP,NSA,scenario,cbo_baseline_customs_gdp.US.2033-10-01.2034-09-30
+cbo_baseline_customs_gdp,2034-10-01,2035-09-30,0.9,percent of GDP,NSA,scenario,cbo_baseline_customs_gdp.US.2034-10-01.2035-09-30
+cbo_baseline_customs_gdp,2035-10-01,2036-09-30,0.9,percent of GDP,NSA,scenario,cbo_baseline_customs_gdp.US.2035-10-01.2036-09-30
+cbo_baseline_debt_gdp,2025-10-01,2026-09-30,100.6,percent of GDP,NSA,scenario,cbo_baseline_debt_gdp.US.2025-10-01.2026-09-30
+cbo_baseline_debt_gdp,2026-10-01,2027-09-30,102.1,percent of GDP,NSA,scenario,cbo_baseline_debt_gdp.US.2026-10-01.2027-09-30
+cbo_baseline_debt_gdp,2027-10-01,2028-09-30,104.1,percent of GDP,NSA,scenario,cbo_baseline_debt_gdp.US.2027-10-01.2028-09-30
+cbo_baseline_debt_gdp,2028-10-01,2029-09-30,105.8,percent of GDP,NSA,scenario,cbo_baseline_debt_gdp.US.2028-10-01.2029-09-30
+cbo_baseline_debt_gdp,2029-10-01,2030-09-30,107.7,percent of GDP,NSA,scenario,cbo_baseline_debt_gdp.US.2029-10-01.2030-09-30
+cbo_baseline_debt_gdp,2030-10-01,2031-09-30,109.6,percent of GDP,NSA,scenario,cbo_baseline_debt_gdp.US.2030-10-01.2031-09-30
+cbo_baseline_debt_gdp,2031-10-01,2032-09-30,111.5,percent of GDP,NSA,scenario,cbo_baseline_debt_gdp.US.2031-10-01.2032-09-30
+cbo_baseline_debt_gdp,2032-10-01,2033-09-30,114.0,percent of GDP,NSA,scenario,cbo_baseline_debt_gdp.US.2032-10-01.2033-09-30
+cbo_baseline_debt_gdp,2033-10-01,2034-09-30,116.2,percent of GDP,NSA,scenario,cbo_baseline_debt_gdp.US.2033-10-01.2034-09-30
+cbo_baseline_debt_gdp,2034-10-01,2035-09-30,118.0,percent of GDP,NSA,scenario,cbo_baseline_debt_gdp.US.2034-10-01.2035-09-30
+cbo_baseline_debt_gdp,2035-10-01,2036-09-30,120.2,percent of GDP,NSA,scenario,cbo_baseline_debt_gdp.US.2035-10-01.2036-09-30
+cbo_baseline_deficit,2025-10-01,2026-09-30,1853,USD billion,NSA,scenario,cbo_baseline_deficit.US.2025-10-01.2026-09-30
+cbo_baseline_deficit,2026-10-01,2027-09-30,1887,USD billion,NSA,scenario,cbo_baseline_deficit.US.2026-10-01.2027-09-30
+cbo_baseline_deficit,2027-10-01,2028-09-30,2080,USD billion,NSA,scenario,cbo_baseline_deficit.US.2027-10-01.2028-09-30
+cbo_baseline_deficit,2028-10-01,2029-09-30,2020,USD billion,NSA,scenario,cbo_baseline_deficit.US.2028-10-01.2029-09-30
+cbo_baseline_deficit,2029-10-01,2030-09-30,2201,USD billion,NSA,scenario,cbo_baseline_deficit.US.2029-10-01.2030-09-30
+cbo_baseline_deficit,2030-10-01,2031-09-30,2286,USD billion,NSA,scenario,cbo_baseline_deficit.US.2030-10-01.2031-09-30
+cbo_baseline_deficit,2031-10-01,2032-09-30,2439,USD billion,NSA,scenario,cbo_baseline_deficit.US.2031-10-01.2032-09-30
+cbo_baseline_deficit,2032-10-01,2033-09-30,2781,USD billion,NSA,scenario,cbo_baseline_deficit.US.2032-10-01.2033-09-30
+cbo_baseline_deficit,2033-10-01,2034-09-30,2819,USD billion,NSA,scenario,cbo_baseline_deficit.US.2033-10-01.2034-09-30
+cbo_baseline_deficit,2034-10-01,2035-09-30,2779,USD billion,NSA,scenario,cbo_baseline_deficit.US.2034-10-01.2035-09-30
+cbo_baseline_deficit,2035-10-01,2036-09-30,3115,USD billion,NSA,scenario,cbo_baseline_deficit.US.2035-10-01.2036-09-30
+cbo_baseline_deficit_gdp,2025-10-01,2026-09-30,5.8,percent of GDP,NSA,scenario,cbo_baseline_deficit_gdp.US.2025-10-01.2026-09-30
+cbo_baseline_deficit_gdp,2026-10-01,2027-09-30,5.7,percent of GDP,NSA,scenario,cbo_baseline_deficit_gdp.US.2026-10-01.2027-09-30
+cbo_baseline_deficit_gdp,2027-10-01,2028-09-30,6.0,percent of GDP,NSA,scenario,cbo_baseline_deficit_gdp.US.2027-10-01.2028-09-30
+cbo_baseline_deficit_gdp,2028-10-01,2029-09-30,5.6,percent of GDP,NSA,scenario,cbo_baseline_deficit_gdp.US.2028-10-01.2029-09-30
+cbo_baseline_deficit_gdp,2029-10-01,2030-09-30,5.9,percent of GDP,NSA,scenario,cbo_baseline_deficit_gdp.US.2029-10-01.2030-09-30
+cbo_baseline_deficit_gdp,2030-10-01,2031-09-30,5.9,percent of GDP,NSA,scenario,cbo_baseline_deficit_gdp.US.2030-10-01.2031-09-30
+cbo_baseline_deficit_gdp,2031-10-01,2032-09-30,6.1,percent of GDP,NSA,scenario,cbo_baseline_deficit_gdp.US.2031-10-01.2032-09-30
+cbo_baseline_deficit_gdp,2032-10-01,2033-09-30,6.7,percent of GDP,NSA,scenario,cbo_baseline_deficit_gdp.US.2032-10-01.2033-09-30
+cbo_baseline_deficit_gdp,2033-10-01,2034-09-30,6.5,percent of GDP,NSA,scenario,cbo_baseline_deficit_gdp.US.2033-10-01.2034-09-30
+cbo_baseline_deficit_gdp,2034-10-01,2035-09-30,6.2,percent of GDP,NSA,scenario,cbo_baseline_deficit_gdp.US.2034-10-01.2035-09-30
+cbo_baseline_deficit_gdp,2035-10-01,2036-09-30,6.7,percent of GDP,NSA,scenario,cbo_baseline_deficit_gdp.US.2035-10-01.2036-09-30
+cbo_baseline_discretionary_gdp,2025-10-01,2026-09-30,5.9,percent of GDP,NSA,scenario,cbo_baseline_discretionary_gdp.US.2025-10-01.2026-09-30
+cbo_baseline_discretionary_gdp,2026-10-01,2027-09-30,5.6,percent of GDP,NSA,scenario,cbo_baseline_discretionary_gdp.US.2026-10-01.2027-09-30
+cbo_baseline_discretionary_gdp,2027-10-01,2028-09-30,5.6,percent of GDP,NSA,scenario,cbo_baseline_discretionary_gdp.US.2027-10-01.2028-09-30
+cbo_baseline_discretionary_gdp,2028-10-01,2029-09-30,5.4,percent of GDP,NSA,scenario,cbo_baseline_discretionary_gdp.US.2028-10-01.2029-09-30
+cbo_baseline_discretionary_gdp,2029-10-01,2030-09-30,5.3,percent of GDP,NSA,scenario,cbo_baseline_discretionary_gdp.US.2029-10-01.2030-09-30
+cbo_baseline_discretionary_gdp,2030-10-01,2031-09-30,5.2,percent of GDP,NSA,scenario,cbo_baseline_discretionary_gdp.US.2030-10-01.2031-09-30
+cbo_baseline_discretionary_gdp,2031-10-01,2032-09-30,5.1,percent of GDP,NSA,scenario,cbo_baseline_discretionary_gdp.US.2031-10-01.2032-09-30
+cbo_baseline_discretionary_gdp,2032-10-01,2033-09-30,5.1,percent of GDP,NSA,scenario,cbo_baseline_discretionary_gdp.US.2032-10-01.2033-09-30
+cbo_baseline_discretionary_gdp,2033-10-01,2034-09-30,5.0,percent of GDP,NSA,scenario,cbo_baseline_discretionary_gdp.US.2033-10-01.2034-09-30
+cbo_baseline_discretionary_gdp,2034-10-01,2035-09-30,4.9,percent of GDP,NSA,scenario,cbo_baseline_discretionary_gdp.US.2034-10-01.2035-09-30
+cbo_baseline_discretionary_gdp,2035-10-01,2036-09-30,4.8,percent of GDP,NSA,scenario,cbo_baseline_discretionary_gdp.US.2035-10-01.2036-09-30
+cbo_baseline_mandatory_gdp,2025-10-01,2026-09-30,14.2,percent of GDP,NSA,scenario,cbo_baseline_mandatory_gdp.US.2025-10-01.2026-09-30
+cbo_baseline_mandatory_gdp,2026-10-01,2027-09-30,14.4,percent of GDP,NSA,scenario,cbo_baseline_mandatory_gdp.US.2026-10-01.2027-09-30
+cbo_baseline_mandatory_gdp,2027-10-01,2028-09-30,14.4,percent of GDP,NSA,scenario,cbo_baseline_mandatory_gdp.US.2027-10-01.2028-09-30
+cbo_baseline_mandatory_gdp,2028-10-01,2029-09-30,14.1,percent of GDP,NSA,scenario,cbo_baseline_mandatory_gdp.US.2028-10-01.2029-09-30
+cbo_baseline_mandatory_gdp,2029-10-01,2030-09-30,14.4,percent of GDP,NSA,scenario,cbo_baseline_mandatory_gdp.US.2029-10-01.2030-09-30
+cbo_baseline_mandatory_gdp,2030-10-01,2031-09-30,14.4,percent of GDP,NSA,scenario,cbo_baseline_mandatory_gdp.US.2030-10-01.2031-09-30
+cbo_baseline_mandatory_gdp,2031-10-01,2032-09-30,14.5,percent of GDP,NSA,scenario,cbo_baseline_mandatory_gdp.US.2031-10-01.2032-09-30
+cbo_baseline_mandatory_gdp,2032-10-01,2033-09-30,15.0,percent of GDP,NSA,scenario,cbo_baseline_mandatory_gdp.US.2032-10-01.2033-09-30
+cbo_baseline_mandatory_gdp,2033-10-01,2034-09-30,14.8,percent of GDP,NSA,scenario,cbo_baseline_mandatory_gdp.US.2033-10-01.2034-09-30
+cbo_baseline_mandatory_gdp,2034-10-01,2035-09-30,14.5,percent of GDP,NSA,scenario,cbo_baseline_mandatory_gdp.US.2034-10-01.2035-09-30
+cbo_baseline_mandatory_gdp,2035-10-01,2036-09-30,15.0,percent of GDP,NSA,scenario,cbo_baseline_mandatory_gdp.US.2035-10-01.2036-09-30
+cbo_baseline_net_interest,2025-10-01,2026-09-30,1039,USD billion,NSA,scenario,cbo_baseline_net_interest.US.2025-10-01.2026-09-30
+cbo_baseline_net_interest,2026-10-01,2027-09-30,1108,USD billion,NSA,scenario,cbo_baseline_net_interest.US.2026-10-01.2027-09-30
+cbo_baseline_net_interest,2027-10-01,2028-09-30,1218,USD billion,NSA,scenario,cbo_baseline_net_interest.US.2027-10-01.2028-09-30
+cbo_baseline_net_interest,2028-10-01,2029-09-30,1324,USD billion,NSA,scenario,cbo_baseline_net_interest.US.2028-10-01.2029-09-30
+cbo_baseline_net_interest,2029-10-01,2030-09-30,1432,USD billion,NSA,scenario,cbo_baseline_net_interest.US.2029-10-01.2030-09-30
+cbo_baseline_net_interest,2030-10-01,2031-09-30,1548,USD billion,NSA,scenario,cbo_baseline_net_interest.US.2030-10-01.2031-09-30
+cbo_baseline_net_interest,2031-10-01,2032-09-30,1670,USD billion,NSA,scenario,cbo_baseline_net_interest.US.2031-10-01.2032-09-30
+cbo_baseline_net_interest,2032-10-01,2033-09-30,1784,USD billion,NSA,scenario,cbo_baseline_net_interest.US.2032-10-01.2033-09-30
+cbo_baseline_net_interest,2033-10-01,2034-09-30,1904,USD billion,NSA,scenario,cbo_baseline_net_interest.US.2033-10-01.2034-09-30
+cbo_baseline_net_interest,2034-10-01,2035-09-30,2019,USD billion,NSA,scenario,cbo_baseline_net_interest.US.2034-10-01.2035-09-30
+cbo_baseline_net_interest,2035-10-01,2036-09-30,2144,USD billion,NSA,scenario,cbo_baseline_net_interest.US.2035-10-01.2036-09-30
+cbo_baseline_net_interest_gdp,2025-10-01,2026-09-30,3.3,percent of GDP,NSA,scenario,cbo_baseline_net_interest_gdp.US.2025-10-01.2026-09-30
+cbo_baseline_net_interest_gdp,2026-10-01,2027-09-30,3.3,percent of GDP,NSA,scenario,cbo_baseline_net_interest_gdp.US.2026-10-01.2027-09-30
+cbo_baseline_net_interest_gdp,2027-10-01,2028-09-30,3.5,percent of GDP,NSA,scenario,cbo_baseline_net_interest_gdp.US.2027-10-01.2028-09-30
+cbo_baseline_net_interest_gdp,2028-10-01,2029-09-30,3.7,percent of GDP,NSA,scenario,cbo_baseline_net_interest_gdp.US.2028-10-01.2029-09-30
+cbo_baseline_net_interest_gdp,2029-10-01,2030-09-30,3.8,percent of GDP,NSA,scenario,cbo_baseline_net_interest_gdp.US.2029-10-01.2030-09-30
+cbo_baseline_net_interest_gdp,2030-10-01,2031-09-30,4.0,percent of GDP,NSA,scenario,cbo_baseline_net_interest_gdp.US.2030-10-01.2031-09-30
+cbo_baseline_net_interest_gdp,2031-10-01,2032-09-30,4.1,percent of GDP,NSA,scenario,cbo_baseline_net_interest_gdp.US.2031-10-01.2032-09-30
+cbo_baseline_net_interest_gdp,2032-10-01,2033-09-30,4.3,percent of GDP,NSA,scenario,cbo_baseline_net_interest_gdp.US.2032-10-01.2033-09-30
+cbo_baseline_net_interest_gdp,2033-10-01,2034-09-30,4.4,percent of GDP,NSA,scenario,cbo_baseline_net_interest_gdp.US.2033-10-01.2034-09-30
+cbo_baseline_net_interest_gdp,2034-10-01,2035-09-30,4.5,percent of GDP,NSA,scenario,cbo_baseline_net_interest_gdp.US.2034-10-01.2035-09-30
+cbo_baseline_net_interest_gdp,2035-10-01,2036-09-30,4.6,percent of GDP,NSA,scenario,cbo_baseline_net_interest_gdp.US.2035-10-01.2036-09-30
+cbo_baseline_outlays_gdp,2025-10-01,2026-09-30,23.3,percent of GDP,NSA,scenario,cbo_baseline_outlays_gdp.US.2025-10-01.2026-09-30
+cbo_baseline_outlays_gdp,2026-10-01,2027-09-30,23.3,percent of GDP,NSA,scenario,cbo_baseline_outlays_gdp.US.2026-10-01.2027-09-30
+cbo_baseline_outlays_gdp,2027-10-01,2028-09-30,23.5,percent of GDP,NSA,scenario,cbo_baseline_outlays_gdp.US.2027-10-01.2028-09-30
+cbo_baseline_outlays_gdp,2028-10-01,2029-09-30,23.2,percent of GDP,NSA,scenario,cbo_baseline_outlays_gdp.US.2028-10-01.2029-09-30
+cbo_baseline_outlays_gdp,2029-10-01,2030-09-30,23.5,percent of GDP,NSA,scenario,cbo_baseline_outlays_gdp.US.2029-10-01.2030-09-30
+cbo_baseline_outlays_gdp,2030-10-01,2031-09-30,23.6,percent of GDP,NSA,scenario,cbo_baseline_outlays_gdp.US.2030-10-01.2031-09-30
+cbo_baseline_outlays_gdp,2031-10-01,2032-09-30,23.8,percent of GDP,NSA,scenario,cbo_baseline_outlays_gdp.US.2031-10-01.2032-09-30
+cbo_baseline_outlays_gdp,2032-10-01,2033-09-30,24.3,percent of GDP,NSA,scenario,cbo_baseline_outlays_gdp.US.2032-10-01.2033-09-30
+cbo_baseline_outlays_gdp,2033-10-01,2034-09-30,24.2,percent of GDP,NSA,scenario,cbo_baseline_outlays_gdp.US.2033-10-01.2034-09-30
+cbo_baseline_outlays_gdp,2034-10-01,2035-09-30,23.9,percent of GDP,NSA,scenario,cbo_baseline_outlays_gdp.US.2034-10-01.2035-09-30
+cbo_baseline_outlays_gdp,2035-10-01,2036-09-30,24.4,percent of GDP,NSA,scenario,cbo_baseline_outlays_gdp.US.2035-10-01.2036-09-30
+cbo_baseline_primary_deficit_gdp,2025-10-01,2026-09-30,2.6,percent of GDP,NSA,scenario,cbo_baseline_primary_deficit_gdp.US.2025-10-01.2026-09-30
+cbo_baseline_primary_deficit_gdp,2026-10-01,2027-09-30,2.3,percent of GDP,NSA,scenario,cbo_baseline_primary_deficit_gdp.US.2026-10-01.2027-09-30
+cbo_baseline_primary_deficit_gdp,2027-10-01,2028-09-30,2.5,percent of GDP,NSA,scenario,cbo_baseline_primary_deficit_gdp.US.2027-10-01.2028-09-30
+cbo_baseline_primary_deficit_gdp,2028-10-01,2029-09-30,1.9,percent of GDP,NSA,scenario,cbo_baseline_primary_deficit_gdp.US.2028-10-01.2029-09-30
+cbo_baseline_primary_deficit_gdp,2029-10-01,2030-09-30,2.1,percent of GDP,NSA,scenario,cbo_baseline_primary_deficit_gdp.US.2029-10-01.2030-09-30
+cbo_baseline_primary_deficit_gdp,2030-10-01,2031-09-30,1.9,percent of GDP,NSA,scenario,cbo_baseline_primary_deficit_gdp.US.2030-10-01.2031-09-30
+cbo_baseline_primary_deficit_gdp,2031-10-01,2032-09-30,1.9,percent of GDP,NSA,scenario,cbo_baseline_primary_deficit_gdp.US.2031-10-01.2032-09-30
+cbo_baseline_primary_deficit_gdp,2032-10-01,2033-09-30,2.4,percent of GDP,NSA,scenario,cbo_baseline_primary_deficit_gdp.US.2032-10-01.2033-09-30
+cbo_baseline_primary_deficit_gdp,2033-10-01,2034-09-30,2.1,percent of GDP,NSA,scenario,cbo_baseline_primary_deficit_gdp.US.2033-10-01.2034-09-30
+cbo_baseline_primary_deficit_gdp,2034-10-01,2035-09-30,1.7,percent of GDP,NSA,scenario,cbo_baseline_primary_deficit_gdp.US.2034-10-01.2035-09-30
+cbo_baseline_primary_deficit_gdp,2035-10-01,2036-09-30,2.1,percent of GDP,NSA,scenario,cbo_baseline_primary_deficit_gdp.US.2035-10-01.2036-09-30
+cbo_baseline_public_debt,2025-10-01,2026-09-30,32095,USD billion,NSA,scenario,cbo_baseline_public_debt.US.2025-10-01.2026-09-30
+cbo_baseline_public_debt,2026-10-01,2027-09-30,34005,USD billion,NSA,scenario,cbo_baseline_public_debt.US.2026-10-01.2027-09-30
+cbo_baseline_public_debt,2027-10-01,2028-09-30,36093,USD billion,NSA,scenario,cbo_baseline_public_debt.US.2027-10-01.2028-09-30
+cbo_baseline_public_debt,2028-10-01,2029-09-30,38103,USD billion,NSA,scenario,cbo_baseline_public_debt.US.2028-10-01.2029-09-30
+cbo_baseline_public_debt,2029-10-01,2030-09-30,40280,USD billion,NSA,scenario,cbo_baseline_public_debt.US.2029-10-01.2030-09-30
+cbo_baseline_public_debt,2030-10-01,2031-09-30,42528,USD billion,NSA,scenario,cbo_baseline_public_debt.US.2030-10-01.2031-09-30
+cbo_baseline_public_debt,2031-10-01,2032-09-30,44922,USD billion,NSA,scenario,cbo_baseline_public_debt.US.2031-10-01.2032-09-30
+cbo_baseline_public_debt,2032-10-01,2033-09-30,47644,USD billion,NSA,scenario,cbo_baseline_public_debt.US.2032-10-01.2033-09-30
+cbo_baseline_public_debt,2033-10-01,2034-09-30,50394,USD billion,NSA,scenario,cbo_baseline_public_debt.US.2033-10-01.2034-09-30
+cbo_baseline_public_debt,2034-10-01,2035-09-30,53103,USD billion,NSA,scenario,cbo_baseline_public_debt.US.2034-10-01.2035-09-30
+cbo_baseline_public_debt,2035-10-01,2036-09-30,56152,USD billion,NSA,scenario,cbo_baseline_public_debt.US.2035-10-01.2036-09-30
+cbo_baseline_receipts_gdp,2025-10-01,2026-09-30,17.5,percent of GDP,NSA,scenario,cbo_baseline_receipts_gdp.US.2025-10-01.2026-09-30
+cbo_baseline_receipts_gdp,2026-10-01,2027-09-30,17.7,percent of GDP,NSA,scenario,cbo_baseline_receipts_gdp.US.2026-10-01.2027-09-30
+cbo_baseline_receipts_gdp,2027-10-01,2028-09-30,17.5,percent of GDP,NSA,scenario,cbo_baseline_receipts_gdp.US.2027-10-01.2028-09-30
+cbo_baseline_receipts_gdp,2028-10-01,2029-09-30,17.6,percent of GDP,NSA,scenario,cbo_baseline_receipts_gdp.US.2028-10-01.2029-09-30
+cbo_baseline_receipts_gdp,2029-10-01,2030-09-30,17.6,percent of GDP,NSA,scenario,cbo_baseline_receipts_gdp.US.2029-10-01.2030-09-30
+cbo_baseline_receipts_gdp,2030-10-01,2031-09-30,17.7,percent of GDP,NSA,scenario,cbo_baseline_receipts_gdp.US.2030-10-01.2031-09-30
+cbo_baseline_receipts_gdp,2031-10-01,2032-09-30,17.7,percent of GDP,NSA,scenario,cbo_baseline_receipts_gdp.US.2031-10-01.2032-09-30
+cbo_baseline_receipts_gdp,2032-10-01,2033-09-30,17.7,percent of GDP,NSA,scenario,cbo_baseline_receipts_gdp.US.2032-10-01.2033-09-30
+cbo_baseline_receipts_gdp,2033-10-01,2034-09-30,17.7,percent of GDP,NSA,scenario,cbo_baseline_receipts_gdp.US.2033-10-01.2034-09-30
+cbo_baseline_receipts_gdp,2034-10-01,2035-09-30,17.7,percent of GDP,NSA,scenario,cbo_baseline_receipts_gdp.US.2034-10-01.2035-09-30
+cbo_baseline_receipts_gdp,2035-10-01,2036-09-30,17.8,percent of GDP,NSA,scenario,cbo_baseline_receipts_gdp.US.2035-10-01.2036-09-30
+census_sl_federal_intergov,2022-01-01,2022-12-31,,USD thousand,NSA,unavailable,census_sl_federal_intergov.US.2022-01-01.2022-12-31
+census_sl_federal_intergov,2023-01-01,2023-12-31,1239572413,USD thousand,NSA,observed,census_sl_federal_intergov.US.2023-01-01.2023-12-31
+census_sl_federal_intergov,2024-01-01,2024-12-31,,USD thousand,NSA,unavailable,census_sl_federal_intergov.US.2024-01-01.2024-12-31
+census_sl_general_revenue,2022-01-01,2022-12-31,,USD thousand,NSA,unavailable,census_sl_general_revenue.US.2022-01-01.2022-12-31
+census_sl_general_revenue,2023-01-01,2023-12-31,4627778595,USD thousand,NSA,observed,census_sl_general_revenue.US.2023-01-01.2023-12-31
+census_sl_general_revenue,2024-01-01,2024-12-31,,USD thousand,NSA,unavailable,census_sl_general_revenue.US.2024-01-01.2024-12-31
+census_sl_own_source_general,2022-01-01,2022-12-31,,USD thousand,NSA,unavailable,census_sl_own_source_general.US.2022-01-01.2022-12-31
+census_sl_own_source_general,2023-01-01,2023-12-31,3388206182,USD thousand,NSA,observed,census_sl_own_source_general.US.2023-01-01.2023-12-31
+census_sl_own_source_general,2024-01-01,2024-12-31,,USD thousand,NSA,unavailable,census_sl_own_source_general.US.2024-01-01.2024-12-31
+census_sl_property_tax,2022-01-01,2022-12-31,,USD thousand,NSA,unavailable,census_sl_property_tax.US.2022-01-01.2022-12-31
+census_sl_property_tax,2023-01-01,2023-12-31,684858401,USD thousand,NSA,observed,census_sl_property_tax.US.2023-01-01.2023-12-31
+census_sl_property_tax,2024-01-01,2024-12-31,,USD thousand,NSA,unavailable,census_sl_property_tax.US.2024-01-01.2024-12-31
+census_sl_tax,2022-01-01,2022-12-31,,USD thousand,NSA,unavailable,census_sl_tax.US.2022-01-01.2022-12-31
+census_sl_tax,2023-01-01,2023-12-31,2368464390,USD thousand,NSA,observed,census_sl_tax.US.2023-01-01.2023-12-31
+census_sl_tax,2024-01-01,2024-12-31,,USD thousand,NSA,unavailable,census_sl_tax.US.2024-01-01.2024-12-31
+census_sl_total_revenue,2022-01-01,2022-12-31,4736971042,USD thousand,NSA,observed,census_sl_total_revenue.US.2022-01-01.2022-12-31
+census_sl_total_revenue,2023-01-01,2023-12-31,4846857322,USD thousand,NSA,observed,census_sl_total_revenue.US.2023-01-01.2023-12-31
+census_sl_total_revenue,2024-01-01,2024-12-31,,USD thousand,NSA,unavailable,census_sl_total_revenue.US.2024-01-01.2024-12-31
+customs_cash_fy,2018-10-01,2019-09-30,70784,USD million,NSA,observed,customs_cash_fy.US.2018-10-01.2019-09-30
+customs_cash_fy,2019-10-01,2020-09-30,68550,USD million,NSA,observed,customs_cash_fy.US.2019-10-01.2020-09-30
+customs_cash_fy,2020-10-01,2021-09-30,79985,USD million,NSA,observed,customs_cash_fy.US.2020-10-01.2021-09-30
+customs_cash_fy,2021-10-01,2022-09-30,99908,USD million,NSA,observed,customs_cash_fy.US.2021-10-01.2022-09-30
+customs_cash_fy,2022-10-01,2023-09-30,80337,USD million,NSA,observed,customs_cash_fy.US.2022-10-01.2023-09-30
+customs_cash_fy,2023-10-01,2024-09-30,77037,USD million,NSA,observed,customs_cash_fy.US.2023-10-01.2024-09-30
+customs_cash_fy,2024-10-01,2025-09-30,194866,USD million,NSA,observed,customs_cash_fy.US.2024-10-01.2025-09-30
+customs_cash_fy,2025-10-01,2026-09-30,173219,USD million,NSA,observed,customs_cash_fy.US.2025-10-01.2026-09-30
+customs_cash_monthly,2024-10-01,2024-10-31,7297,USD million,NSA,observed,customs_cash_monthly.US.2024-10-01.2024-10-31
+customs_cash_monthly,2024-11-01,2024-11-30,6712,USD million,NSA,observed,customs_cash_monthly.US.2024-11-01.2024-11-30
+customs_cash_monthly,2024-12-01,2024-12-31,6814,USD million,NSA,observed,customs_cash_monthly.US.2024-12-01.2024-12-31
+customs_cash_monthly,2025-01-01,2025-01-31,7341,USD million,NSA,observed,customs_cash_monthly.US.2025-01-01.2025-01-31
+customs_cash_monthly,2025-02-01,2025-02-28,7247,USD million,NSA,observed,customs_cash_monthly.US.2025-02-01.2025-02-28
+customs_cash_monthly,2025-03-01,2025-03-31,8168,USD million,NSA,observed,customs_cash_monthly.US.2025-03-01.2025-03-31
+customs_cash_monthly,2025-04-01,2025-04-30,15634,USD million,NSA,observed,customs_cash_monthly.US.2025-04-01.2025-04-30
+customs_cash_monthly,2025-05-01,2025-05-31,22173,USD million,NSA,observed,customs_cash_monthly.US.2025-05-01.2025-05-31
+customs_cash_monthly,2025-06-01,2025-06-30,26632,USD million,NSA,observed,customs_cash_monthly.US.2025-06-01.2025-06-30
+customs_cash_monthly,2025-07-01,2025-07-31,27670,USD million,NSA,observed,customs_cash_monthly.US.2025-07-01.2025-07-31
+customs_cash_monthly,2025-08-01,2025-08-31,29503,USD million,NSA,observed,customs_cash_monthly.US.2025-08-01.2025-08-31
+customs_cash_monthly,2025-09-01,2025-09-30,29675,USD million,NSA,observed,customs_cash_monthly.US.2025-09-01.2025-09-30
+customs_cash_monthly,2025-10-01,2025-10-31,31354,USD million,NSA,observed,customs_cash_monthly.US.2025-10-01.2025-10-31
+customs_cash_monthly,2025-11-01,2025-11-30,30756,USD million,NSA,observed,customs_cash_monthly.US.2025-11-01.2025-11-30
+customs_cash_monthly,2025-12-01,2025-12-31,27892,USD million,NSA,observed,customs_cash_monthly.US.2025-12-01.2025-12-31
+customs_cash_monthly,2026-01-01,2026-01-31,27742,USD million,NSA,observed,customs_cash_monthly.US.2026-01-01.2026-01-31
+customs_cash_monthly,2026-02-01,2026-02-28,26594,USD million,NSA,observed,customs_cash_monthly.US.2026-02-01.2026-02-28
+customs_cash_monthly,2026-03-01,2026-03-31,22155,USD million,NSA,observed,customs_cash_monthly.US.2026-03-01.2026-03-31
+customs_cash_monthly,2026-04-01,2026-04-30,22124,USD million,NSA,observed,customs_cash_monthly.US.2026-04-01.2026-04-30
+customs_cash_monthly,2026-05-01,2026-05-31,-42,USD million,NSA,observed,customs_cash_monthly.US.2026-05-01.2026-05-31
+customs_cash_monthly,2026-06-01,2026-06-30,-25556,USD million,NSA,observed,customs_cash_monthly.US.2026-06-01.2026-06-30
+customs_cash_monthly,2026-07-01,2026-07-31,-8546,USD million,NSA,observed,customs_cash_monthly.US.2026-07-01.2026-07-31
+customs_cash_monthly,2026-08-01,2026-08-31,12836,USD million,NSA,observed,customs_cash_monthly.US.2026-08-01.2026-08-31
+customs_cash_monthly,2026-09-01,2026-09-30,5910,USD million,NSA,observed,customs_cash_monthly.US.2026-09-01.2026-09-30
+customs_cash_monthly,2026-10-01,2026-10-31,19217,USD million,NSA,observed,customs_cash_monthly.US.2026-10-01.2026-10-31
+customs_cash_monthly,2026-11-01,2026-11-30,19903,USD million,NSA,observed,customs_cash_monthly.US.2026-11-01.2026-11-30
+gdp_nominal,2019-01-01,2019-03-31,21111.600,billion USD,SAAR,observed,gdp_nominal.2019Q1
+gdp_nominal,2019-04-01,2019-06-30,21397.938,billion USD,SAAR,observed,gdp_nominal.2019Q2
+gdp_nominal,2019-07-01,2019-09-30,21717.171,billion USD,SAAR,observed,gdp_nominal.2019Q3
+gdp_nominal,2019-10-01,2019-12-31,21933.217,billion USD,SAAR,observed,gdp_nominal.2019Q4
+gdp_nominal,2020-01-01,2020-03-31,21751.238,billion USD,SAAR,observed,gdp_nominal.2020Q1
+gdp_nominal,2020-04-01,2020-06-30,19958.291,billion USD,SAAR,observed,gdp_nominal.2020Q2
+gdp_nominal,2020-07-01,2020-09-30,21704.437,billion USD,SAAR,observed,gdp_nominal.2020Q3
+gdp_nominal,2020-10-01,2020-12-31,22087.160,billion USD,SAAR,observed,gdp_nominal.2020Q4
+gdp_nominal,2021-01-01,2021-03-31,22704.650,billion USD,SAAR,observed,gdp_nominal.2021Q1
+gdp_nominal,2021-04-01,2021-06-30,23456.708,billion USD,SAAR,observed,gdp_nominal.2021Q2
+gdp_nominal,2021-07-01,2021-09-30,23998.844,billion USD,SAAR,observed,gdp_nominal.2021Q3
+gdp_nominal,2021-10-01,2021-12-31,24823.190,billion USD,SAAR,observed,gdp_nominal.2021Q4
+gdp_nominal,2022-01-01,2022-03-31,25259.992,billion USD,SAAR,observed,gdp_nominal.2022Q1
+gdp_nominal,2022-04-01,2022-06-30,25869.353,billion USD,SAAR,observed,gdp_nominal.2022Q2
+gdp_nominal,2022-07-01,2022-09-30,26335.374,billion USD,SAAR,observed,gdp_nominal.2022Q3
+gdp_nominal,2022-10-01,2022-12-31,26774.117,billion USD,SAAR,observed,gdp_nominal.2022Q4
+gdp_nominal,2023-01-01,2023-03-31,27241.282,billion USD,SAAR,observed,gdp_nominal.2023Q1
+gdp_nominal,2023-04-01,2023-06-30,27533.925,billion USD,SAAR,observed,gdp_nominal.2023Q2
+gdp_nominal,2023-07-01,2023-09-30,28064.032,billion USD,SAAR,observed,gdp_nominal.2023Q3
+gdp_nominal,2023-10-01,2023-12-31,28464.306,billion USD,SAAR,observed,gdp_nominal.2023Q4
+gdp_nominal,2024-01-01,2024-03-31,28793.191,billion USD,SAAR,observed,gdp_nominal.2024Q1
+gdp_nominal,2024-04-01,2024-06-30,29232.964,billion USD,SAAR,observed,gdp_nominal.2024Q2
+gdp_nominal,2024-07-01,2024-09-30,29568.256,billion USD,SAAR,observed,gdp_nominal.2024Q3
+gdp_nominal,2024-10-01,2024-12-31,29929.552,billion USD,SAAR,observed,gdp_nominal.2024Q4
+gdp_nominal,2025-01-01,2025-03-31,30171.979,billion USD,SAAR,observed,gdp_nominal.2025Q1
+gdp_nominal,2025-04-01,2025-06-30,30630.174,billion USD,SAAR,observed,gdp_nominal.2025Q2
+gdp_nominal,2025-07-01,2025-09-30,31180.493,billion USD,SAAR,observed,gdp_nominal.2025Q3
+gdp_nominal,2025-10-01,2025-12-31,31462.523,billion USD,SAAR,observed,gdp_nominal.2025Q4
+gdp_nominal,2026-01-01,2026-03-31,31906.274,billion USD,SAAR,observed,gdp_nominal.2026Q1
+gdp_nominal,2026-04-01,2026-06-30,32563.030,billion USD,SAAR,observed,gdp_nominal.2026Q2
+gdp_nominal,2026-07-01,2026-09-30,33067.806,billion USD,SAAR,observed,gdp_nominal.2026Q3
+jec_avg_rate_marketable_oct,2021-10-01,2021-10-31,1.455,percent,NSA,observed,jec_avg_rate_marketable_oct.US.2021-10-01.2021-10-31
+jec_avg_rate_marketable_oct,2025-10-01,2025-10-31,3.393,percent,NSA,observed,jec_avg_rate_marketable_oct.US.2025-10-01.2025-10-31
+jec_avg_rate_marketable_oct,2026-10-01,2026-10-31,3.57,percent,NSA,observed,jec_avg_rate_marketable_oct.US.2026-10-01.2026-10-31
+jec_due_12mo,2026-07-01,2026-09-30,33,percent,NSA,observed,jec_due_12mo.US.2026-07-01.2026-09-30
+mspd_public_bills,2024-11-30,2024-11-30,6388881,USD million,NSA,observed,mspd_public_bills.US.2024-11-30.2024-11-30
+mspd_public_bills,2025-11-30,2025-11-30,6722892,USD million,NSA,observed,mspd_public_bills.US.2025-11-30.2025-11-30
+mspd_public_bills,2026-11-30,2026-11-30,7608236,USD million,NSA,observed,mspd_public_bills.US.2026-11-30.2026-11-30
+mspd_public_bonds,2024-11-30,2024-11-30,4751418,USD million,NSA,observed,mspd_public_bonds.US.2024-11-30.2024-11-30
+mspd_public_bonds,2025-11-30,2025-11-30,5188594,USD million,NSA,observed,mspd_public_bonds.US.2025-11-30.2025-11-30
+mspd_public_bonds,2026-11-30,2026-11-30,5579598,USD million,NSA,observed,mspd_public_bonds.US.2026-11-30.2026-11-30
+mspd_public_frn,2024-11-30,2024-11-30,606036,USD million,NSA,observed,mspd_public_frn.US.2024-11-30.2024-11-30
+mspd_public_frn,2025-11-30,2025-11-30,672150,USD million,NSA,observed,mspd_public_frn.US.2025-11-30.2025-11-30
+mspd_public_frn,2026-11-30,2026-11-30,682718,USD million,NSA,observed,mspd_public_frn.US.2026-11-30.2026-11-30
+mspd_public_marketable,2024-11-30,2024-11-30,28203788,USD million,NSA,observed,mspd_public_marketable.US.2024-11-30.2024-11-30
+mspd_public_marketable,2025-11-30,2025-11-30,30178125,USD million,NSA,observed,mspd_public_marketable.US.2025-11-30.2025-11-30
+mspd_public_marketable,2026-11-30,2026-11-30,32477211,USD million,NSA,observed,mspd_public_marketable.US.2026-11-30.2026-11-30
+mspd_public_notes,2024-11-30,2024-11-30,14404204,USD million,NSA,observed,mspd_public_notes.US.2024-11-30.2024-11-30
+mspd_public_notes,2025-11-30,2025-11-30,15493447,USD million,NSA,observed,mspd_public_notes.US.2025-11-30.2025-11-30
+mspd_public_notes,2026-11-30,2026-11-30,16416707,USD million,NSA,observed,mspd_public_notes.US.2026-11-30.2026-11-30
+mspd_public_tips,2024-11-30,2024-11-30,2053248,USD million,NSA,observed,mspd_public_tips.US.2024-11-30.2024-11-30
+mspd_public_tips,2025-11-30,2025-11-30,2101042,USD million,NSA,observed,mspd_public_tips.US.2025-11-30.2025-11-30
+mspd_public_tips,2026-11-30,2026-11-30,2189952,USD million,NSA,observed,mspd_public_tips.US.2026-11-30.2026-11-30
+mts_debt_gross,2019-09-30,2019-09-30,22719402,USD million,NSA,observed,mts_debt_gross.US.2019-09-30.2019-09-30
+mts_debt_gross,2020-09-30,2020-09-30,26945391,USD million,NSA,observed,mts_debt_gross.US.2020-09-30.2020-09-30
+mts_debt_gross,2021-09-30,2021-09-30,28428919,USD million,NSA,observed,mts_debt_gross.US.2021-09-30.2021-09-30
+mts_debt_gross,2022-09-30,2022-09-30,30928912,USD million,NSA,observed,mts_debt_gross.US.2022-09-30.2022-09-30
+mts_debt_gross,2023-09-30,2023-09-30,33167334,USD million,NSA,observed,mts_debt_gross.US.2023-09-30.2023-09-30
+mts_debt_gross,2024-09-30,2024-09-30,35464674,USD million,NSA,observed,mts_debt_gross.US.2024-09-30.2024-09-30
+mts_debt_gross,2025-09-30,2025-09-30,37637553,USD million,NSA,observed,mts_debt_gross.US.2025-09-30.2025-09-30
+mts_debt_gross,2026-09-30,2026-09-30,40171825,USD million,NSA,observed,mts_debt_gross.US.2026-09-30.2026-09-30
+mts_debt_gross,2026-11-30,2026-11-30,40906044,USD million,NSA,observed,mts_debt_gross.US.2026-11-30.2026-11-30
+mts_debt_intragovernmental,2019-09-30,2019-09-30,5910309,USD million,NSA,observed,mts_debt_intragovernmental.US.2019-09-30.2019-09-30
+mts_debt_intragovernmental,2020-09-30,2020-09-30,5926439,USD million,NSA,observed,mts_debt_intragovernmental.US.2020-09-30.2020-09-30
+mts_debt_intragovernmental,2021-09-30,2021-09-30,6146018,USD million,NSA,observed,mts_debt_intragovernmental.US.2021-09-30.2021-09-30
+mts_debt_intragovernmental,2022-09-30,2022-09-30,6629719,USD million,NSA,observed,mts_debt_intragovernmental.US.2022-09-30.2022-09-30
+mts_debt_intragovernmental,2023-09-30,2023-09-30,6837192,USD million,NSA,observed,mts_debt_intragovernmental.US.2023-09-30.2023-09-30
+mts_debt_intragovernmental,2024-09-30,2024-09-30,7157362,USD million,NSA,observed,mts_debt_intragovernmental.US.2024-09-30.2024-09-30
+mts_debt_intragovernmental,2025-09-30,2025-09-30,7359787,USD million,NSA,observed,mts_debt_intragovernmental.US.2025-09-30.2025-09-30
+mts_debt_intragovernmental,2026-09-30,2026-09-30,7746813,USD million,NSA,observed,mts_debt_intragovernmental.US.2026-09-30.2026-09-30
+mts_debt_intragovernmental,2026-11-30,2026-11-30,7822821,USD million,NSA,observed,mts_debt_intragovernmental.US.2026-11-30.2026-11-30
+mts_debt_public,2019-09-30,2019-09-30,16809091,USD million,NSA,observed,mts_debt_public.US.2019-09-30.2019-09-30
+mts_debt_public,2020-09-30,2020-09-30,21018951,USD million,NSA,observed,mts_debt_public.US.2020-09-30.2020-09-30
+mts_debt_public,2021-09-30,2021-09-30,22282899,USD million,NSA,observed,mts_debt_public.US.2021-09-30.2021-09-30
+mts_debt_public,2022-09-30,2022-09-30,24299192,USD million,NSA,observed,mts_debt_public.US.2022-09-30.2022-09-30
+mts_debt_public,2023-09-30,2023-09-30,26330142,USD million,NSA,observed,mts_debt_public.US.2023-09-30.2023-09-30
+mts_debt_public,2024-09-30,2024-09-30,28307311,USD million,NSA,observed,mts_debt_public.US.2024-09-30.2024-09-30
+mts_debt_public,2025-09-30,2025-09-30,30277766,USD million,NSA,observed,mts_debt_public.US.2025-09-30.2025-09-30
+mts_debt_public,2026-09-30,2026-09-30,32425012,USD million,NSA,observed,mts_debt_public.US.2026-09-30.2026-09-30
+mts_debt_public,2026-11-30,2026-11-30,33083223,USD million,NSA,observed,mts_debt_public.US.2026-11-30.2026-11-30
+mts_fy_agriculture,2018-10-01,2019-09-30,40158,USD million,NSA,observed,mts_fy_agriculture.US.2018-10-01.2019-09-30
+mts_fy_agriculture,2019-10-01,2020-09-30,49153,USD million,NSA,observed,mts_fy_agriculture.US.2019-10-01.2020-09-30
+mts_fy_agriculture,2020-10-01,2021-09-30,49505,USD million,NSA,observed,mts_fy_agriculture.US.2020-10-01.2021-09-30
+mts_fy_agriculture,2021-10-01,2022-09-30,34887,USD million,NSA,observed,mts_fy_agriculture.US.2021-10-01.2022-09-30
+mts_fy_agriculture,2022-10-01,2023-09-30,35554,USD million,NSA,observed,mts_fy_agriculture.US.2022-10-01.2023-09-30
+mts_fy_agriculture,2023-10-01,2024-09-30,34747,USD million,NSA,observed,mts_fy_agriculture.US.2023-10-01.2024-09-30
+mts_fy_agriculture,2024-10-01,2025-09-30,49338,USD million,NSA,observed,mts_fy_agriculture.US.2024-10-01.2025-09-30
+mts_fy_agriculture,2025-10-01,2026-09-30,52566,USD million,NSA,observed,mts_fy_agriculture.US.2025-10-01.2026-09-30
+mts_fy_commerce_housing,2018-10-01,2019-09-30,-26139,USD million,NSA,observed,mts_fy_commerce_housing.US.2018-10-01.2019-09-30
+mts_fy_commerce_housing,2019-10-01,2020-09-30,571657,USD million,NSA,observed,mts_fy_commerce_housing.US.2019-10-01.2020-09-30
+mts_fy_commerce_housing,2020-10-01,2021-09-30,304147,USD million,NSA,observed,mts_fy_commerce_housing.US.2020-10-01.2021-09-30
+mts_fy_commerce_housing,2021-10-01,2022-09-30,-19493,USD million,NSA,observed,mts_fy_commerce_housing.US.2021-10-01.2022-09-30
+mts_fy_commerce_housing,2022-10-01,2023-09-30,100310,USD million,NSA,observed,mts_fy_commerce_housing.US.2022-10-01.2023-09-30
+mts_fy_commerce_housing,2023-10-01,2024-09-30,35568,USD million,NSA,observed,mts_fy_commerce_housing.US.2023-10-01.2024-09-30
+mts_fy_commerce_housing,2024-10-01,2025-09-30,-28621,USD million,NSA,observed,mts_fy_commerce_housing.US.2024-10-01.2025-09-30
+mts_fy_commerce_housing,2025-10-01,2026-09-30,-15465,USD million,NSA,observed,mts_fy_commerce_housing.US.2025-10-01.2026-09-30
+mts_fy_community,2018-10-01,2019-09-30,29148,USD million,NSA,observed,mts_fy_community.US.2018-10-01.2019-09-30
+mts_fy_community,2019-10-01,2020-09-30,83619,USD million,NSA,observed,mts_fy_community.US.2019-10-01.2020-09-30
+mts_fy_community,2020-10-01,2021-09-30,46517,USD million,NSA,observed,mts_fy_community.US.2020-10-01.2021-09-30
+mts_fy_community,2021-10-01,2022-09-30,72063,USD million,NSA,observed,mts_fy_community.US.2021-10-01.2022-09-30
+mts_fy_community,2022-10-01,2023-09-30,88905,USD million,NSA,observed,mts_fy_community.US.2022-10-01.2023-09-30
+mts_fy_community,2023-10-01,2024-09-30,87766,USD million,NSA,observed,mts_fy_community.US.2023-10-01.2024-09-30
+mts_fy_community,2024-10-01,2025-09-30,84530,USD million,NSA,observed,mts_fy_community.US.2024-10-01.2025-09-30
+mts_fy_community,2025-10-01,2026-09-30,62430,USD million,NSA,observed,mts_fy_community.US.2025-10-01.2026-09-30
+mts_fy_corporate_tax,2018-10-01,2019-09-30,230245,USD million,NSA,observed,mts_fy_corporate_tax.US.2018-10-01.2019-09-30
+mts_fy_corporate_tax,2019-10-01,2020-09-30,211845,USD million,NSA,observed,mts_fy_corporate_tax.US.2019-10-01.2020-09-30
+mts_fy_corporate_tax,2020-10-01,2021-09-30,371831,USD million,NSA,observed,mts_fy_corporate_tax.US.2020-10-01.2021-09-30
+mts_fy_corporate_tax,2021-10-01,2022-09-30,424865,USD million,NSA,observed,mts_fy_corporate_tax.US.2021-10-01.2022-09-30
+mts_fy_corporate_tax,2022-10-01,2023-09-30,419584,USD million,NSA,observed,mts_fy_corporate_tax.US.2022-10-01.2023-09-30
+mts_fy_corporate_tax,2023-10-01,2024-09-30,529867,USD million,NSA,observed,mts_fy_corporate_tax.US.2023-10-01.2024-09-30
+mts_fy_corporate_tax,2024-10-01,2025-09-30,452089,USD million,NSA,observed,mts_fy_corporate_tax.US.2024-10-01.2025-09-30
+mts_fy_corporate_tax,2025-10-01,2026-09-30,381415,USD million,NSA,observed,mts_fy_corporate_tax.US.2025-10-01.2026-09-30
+mts_fy_defense,2018-10-01,2019-09-30,687603,USD million,NSA,observed,mts_fy_defense.US.2018-10-01.2019-09-30
+mts_fy_defense,2019-10-01,2020-09-30,726151,USD million,NSA,observed,mts_fy_defense.US.2019-10-01.2020-09-30
+mts_fy_defense,2020-10-01,2021-09-30,754849,USD million,NSA,observed,mts_fy_defense.US.2020-10-01.2021-09-30
+mts_fy_defense,2021-10-01,2022-09-30,766657,USD million,NSA,observed,mts_fy_defense.US.2021-10-01.2022-09-30
+mts_fy_defense,2022-10-01,2023-09-30,820734,USD million,NSA,observed,mts_fy_defense.US.2022-10-01.2023-09-30
+mts_fy_defense,2023-10-01,2024-09-30,874041,USD million,NSA,observed,mts_fy_defense.US.2023-10-01.2024-09-30
+mts_fy_defense,2024-10-01,2025-09-30,916649,USD million,NSA,observed,mts_fy_defense.US.2024-10-01.2025-09-30
+mts_fy_defense,2025-10-01,2026-09-30,965160,USD million,NSA,observed,mts_fy_defense.US.2025-10-01.2026-09-30
+mts_fy_education,2018-10-01,2019-09-30,134966,USD million,NSA,observed,mts_fy_education.US.2018-10-01.2019-09-30
+mts_fy_education,2019-10-01,2020-09-30,236723,USD million,NSA,observed,mts_fy_education.US.2019-10-01.2020-09-30
+mts_fy_education,2020-10-01,2021-09-30,296593,USD million,NSA,observed,mts_fy_education.US.2020-10-01.2021-09-30
+mts_fy_education,2021-10-01,2022-09-30,676593,USD million,NSA,observed,mts_fy_education.US.2021-10-01.2022-09-30
+mts_fy_education,2022-10-01,2023-09-30,-3106,USD million,NSA,observed,mts_fy_education.US.2022-10-01.2023-09-30
+mts_fy_education,2023-10-01,2024-09-30,305026,USD million,NSA,observed,mts_fy_education.US.2023-10-01.2024-09-30
+mts_fy_education,2024-10-01,2025-09-30,69194,USD million,NSA,observed,mts_fy_education.US.2024-10-01.2025-09-30
+mts_fy_education,2025-10-01,2026-09-30,107551,USD million,NSA,observed,mts_fy_education.US.2025-10-01.2026-09-30
+mts_fy_employment_retirement,2018-10-01,2019-09-30,1197394,USD million,NSA,observed,mts_fy_employment_retirement.US.2018-10-01.2019-09-30
+mts_fy_employment_retirement,2019-10-01,2020-09-30,1261650,USD million,NSA,observed,mts_fy_employment_retirement.US.2019-10-01.2020-09-30
+mts_fy_employment_retirement,2020-10-01,2021-09-30,1251858,USD million,NSA,observed,mts_fy_employment_retirement.US.2020-10-01.2021-09-30
+mts_fy_employment_retirement,2021-10-01,2022-09-30,1410735,USD million,NSA,observed,mts_fy_employment_retirement.US.2021-10-01.2022-09-30
+mts_fy_employment_retirement,2022-10-01,2023-09-30,1558148,USD million,NSA,observed,mts_fy_employment_retirement.US.2022-10-01.2023-09-30
+mts_fy_employment_retirement,2023-10-01,2024-09-30,1652998,USD million,NSA,observed,mts_fy_employment_retirement.US.2023-10-01.2024-09-30
+mts_fy_employment_retirement,2024-10-01,2025-09-30,1685632,USD million,NSA,observed,mts_fy_employment_retirement.US.2024-10-01.2025-09-30
+mts_fy_employment_retirement,2025-10-01,2026-09-30,1754273,USD million,NSA,observed,mts_fy_employment_retirement.US.2025-10-01.2026-09-30
+mts_fy_energy,2018-10-01,2019-09-30,5109,USD million,NSA,observed,mts_fy_energy.US.2018-10-01.2019-09-30
+mts_fy_energy,2019-10-01,2020-09-30,7168,USD million,NSA,observed,mts_fy_energy.US.2019-10-01.2020-09-30
+mts_fy_energy,2020-10-01,2021-09-30,6074,USD million,NSA,observed,mts_fy_energy.US.2020-10-01.2021-09-30
+mts_fy_energy,2021-10-01,2022-09-30,-9058,USD million,NSA,observed,mts_fy_energy.US.2021-10-01.2022-09-30
+mts_fy_energy,2022-10-01,2023-09-30,-334,USD million,NSA,observed,mts_fy_energy.US.2022-10-01.2023-09-30
+mts_fy_energy,2023-10-01,2024-09-30,13790,USD million,NSA,observed,mts_fy_energy.US.2023-10-01.2024-09-30
+mts_fy_energy,2024-10-01,2025-09-30,20892,USD million,NSA,observed,mts_fy_energy.US.2024-10-01.2025-09-30
+mts_fy_energy,2025-10-01,2026-09-30,20971,USD million,NSA,observed,mts_fy_energy.US.2025-10-01.2026-09-30
+mts_fy_estate_gift,2018-10-01,2019-09-30,16672,USD million,NSA,observed,mts_fy_estate_gift.US.2018-10-01.2019-09-30
+mts_fy_estate_gift,2019-10-01,2020-09-30,17624,USD million,NSA,observed,mts_fy_estate_gift.US.2019-10-01.2020-09-30
+mts_fy_estate_gift,2020-10-01,2021-09-30,27140,USD million,NSA,observed,mts_fy_estate_gift.US.2020-10-01.2021-09-30
+mts_fy_estate_gift,2021-10-01,2022-09-30,32550,USD million,NSA,observed,mts_fy_estate_gift.US.2021-10-01.2022-09-30
+mts_fy_estate_gift,2022-10-01,2023-09-30,33668,USD million,NSA,observed,mts_fy_estate_gift.US.2022-10-01.2023-09-30
+mts_fy_estate_gift,2023-10-01,2024-09-30,31616,USD million,NSA,observed,mts_fy_estate_gift.US.2023-10-01.2024-09-30
+mts_fy_estate_gift,2024-10-01,2025-09-30,29462,USD million,NSA,observed,mts_fy_estate_gift.US.2024-10-01.2025-09-30
+mts_fy_estate_gift,2025-10-01,2026-09-30,38720,USD million,NSA,observed,mts_fy_estate_gift.US.2025-10-01.2026-09-30
+mts_fy_excise,2018-10-01,2019-09-30,98915,USD million,NSA,observed,mts_fy_excise.US.2018-10-01.2019-09-30
+mts_fy_excise,2019-10-01,2020-09-30,86782,USD million,NSA,observed,mts_fy_excise.US.2019-10-01.2020-09-30
+mts_fy_excise,2020-10-01,2021-09-30,75271,USD million,NSA,observed,mts_fy_excise.US.2020-10-01.2021-09-30
+mts_fy_excise,2021-10-01,2022-09-30,87726,USD million,NSA,observed,mts_fy_excise.US.2021-10-01.2022-09-30
+mts_fy_excise,2022-10-01,2023-09-30,75804,USD million,NSA,observed,mts_fy_excise.US.2022-10-01.2023-09-30
+mts_fy_excise,2023-10-01,2024-09-30,101435,USD million,NSA,observed,mts_fy_excise.US.2023-10-01.2024-09-30
+mts_fy_excise,2024-10-01,2025-09-30,105936,USD million,NSA,observed,mts_fy_excise.US.2024-10-01.2025-09-30
+mts_fy_excise,2025-10-01,2026-09-30,105995,USD million,NSA,observed,mts_fy_excise.US.2025-10-01.2026-09-30
+mts_fy_general_gov,2018-10-01,2019-09-30,19413,USD million,NSA,observed,mts_fy_general_gov.US.2018-10-01.2019-09-30
+mts_fy_general_gov,2019-10-01,2020-09-30,176825,USD million,NSA,observed,mts_fy_general_gov.US.2019-10-01.2020-09-30
+mts_fy_general_gov,2020-10-01,2021-09-30,269592,USD million,NSA,observed,mts_fy_general_gov.US.2020-10-01.2021-09-30
+mts_fy_general_gov,2021-10-01,2022-09-30,128654,USD million,NSA,observed,mts_fy_general_gov.US.2021-10-01.2022-09-30
+mts_fy_general_gov,2022-10-01,2023-09-30,33572,USD million,NSA,observed,mts_fy_general_gov.US.2022-10-01.2023-09-30
+mts_fy_general_gov,2023-10-01,2024-09-30,29928,USD million,NSA,observed,mts_fy_general_gov.US.2023-10-01.2024-09-30
+mts_fy_general_gov,2024-10-01,2025-09-30,36279,USD million,NSA,observed,mts_fy_general_gov.US.2024-10-01.2025-09-30
+mts_fy_general_gov,2025-10-01,2026-09-30,32343,USD million,NSA,observed,mts_fy_general_gov.US.2025-10-01.2026-09-30
+mts_fy_health,2018-10-01,2019-09-30,584764,USD million,NSA,observed,mts_fy_health.US.2018-10-01.2019-09-30
+mts_fy_health,2019-10-01,2020-09-30,748293,USD million,NSA,observed,mts_fy_health.US.2019-10-01.2020-09-30
+mts_fy_health,2020-10-01,2021-09-30,796762,USD million,NSA,observed,mts_fy_health.US.2020-10-01.2021-09-30
+mts_fy_health,2021-10-01,2022-09-30,914466,USD million,NSA,observed,mts_fy_health.US.2021-10-01.2022-09-30
+mts_fy_health,2022-10-01,2023-09-30,889297,USD million,NSA,observed,mts_fy_health.US.2022-10-01.2023-09-30
+mts_fy_health,2023-10-01,2024-09-30,911684,USD million,NSA,observed,mts_fy_health.US.2023-10-01.2024-09-30
+mts_fy_health,2024-10-01,2025-09-30,978877,USD million,NSA,observed,mts_fy_health.US.2024-10-01.2025-09-30
+mts_fy_health,2025-10-01,2026-09-30,1025587,USD million,NSA,observed,mts_fy_health.US.2025-10-01.2026-09-30
+mts_fy_income_security,2018-10-01,2019-09-30,515433,USD million,NSA,observed,mts_fy_income_security.US.2018-10-01.2019-09-30
+mts_fy_income_security,2019-10-01,2020-09-30,1262558,USD million,NSA,observed,mts_fy_income_security.US.2019-10-01.2020-09-30
+mts_fy_income_security,2020-10-01,2021-09-30,1648845,USD million,NSA,observed,mts_fy_income_security.US.2020-10-01.2021-09-30
+mts_fy_income_security,2021-10-01,2022-09-30,865449,USD million,NSA,observed,mts_fy_income_security.US.2021-10-01.2022-09-30
+mts_fy_income_security,2022-10-01,2023-09-30,774152,USD million,NSA,observed,mts_fy_income_security.US.2022-10-01.2023-09-30
+mts_fy_income_security,2023-10-01,2024-09-30,671076,USD million,NSA,observed,mts_fy_income_security.US.2023-10-01.2024-09-30
+mts_fy_income_security,2024-10-01,2025-09-30,701584,USD million,NSA,observed,mts_fy_income_security.US.2024-10-01.2025-09-30
+mts_fy_income_security,2025-10-01,2026-09-30,694224,USD million,NSA,observed,mts_fy_income_security.US.2025-10-01.2026-09-30
+mts_fy_individual_tax,2018-10-01,2019-09-30,1717857,USD million,NSA,observed,mts_fy_individual_tax.US.2018-10-01.2019-09-30
+mts_fy_individual_tax,2019-10-01,2020-09-30,1608662,USD million,NSA,observed,mts_fy_individual_tax.US.2019-10-01.2020-09-30
+mts_fy_individual_tax,2020-10-01,2021-09-30,2044377,USD million,NSA,observed,mts_fy_individual_tax.US.2020-10-01.2021-09-30
+mts_fy_individual_tax,2021-10-01,2022-09-30,2632145,USD million,NSA,observed,mts_fy_individual_tax.US.2021-10-01.2022-09-30
+mts_fy_individual_tax,2022-10-01,2023-09-30,2176481,USD million,NSA,observed,mts_fy_individual_tax.US.2022-10-01.2023-09-30
+mts_fy_individual_tax,2023-10-01,2024-09-30,2426067,USD million,NSA,observed,mts_fy_individual_tax.US.2023-10-01.2024-09-30
+mts_fy_individual_tax,2024-10-01,2025-09-30,2656044,USD million,NSA,observed,mts_fy_individual_tax.US.2024-10-01.2025-09-30
+mts_fy_individual_tax,2025-10-01,2026-09-30,2845527,USD million,NSA,observed,mts_fy_individual_tax.US.2025-10-01.2026-09-30
+mts_fy_interest,2018-10-01,2019-09-30,375606,USD million,NSA,observed,mts_fy_interest.US.2018-10-01.2019-09-30
+mts_fy_interest,2019-10-01,2020-09-30,344705,USD million,NSA,observed,mts_fy_interest.US.2019-10-01.2020-09-30
+mts_fy_interest,2020-10-01,2021-09-30,352264,USD million,NSA,observed,mts_fy_interest.US.2020-10-01.2021-09-30
+mts_fy_interest,2021-10-01,2022-09-30,475121,USD million,NSA,observed,mts_fy_interest.US.2021-10-01.2022-09-30
+mts_fy_interest,2022-10-01,2023-09-30,659182,USD million,NSA,observed,mts_fy_interest.US.2022-10-01.2023-09-30
+mts_fy_interest,2023-10-01,2024-09-30,881651,USD million,NSA,observed,mts_fy_interest.US.2023-10-01.2024-09-30
+mts_fy_interest,2024-10-01,2025-09-30,970359,USD million,NSA,observed,mts_fy_interest.US.2024-10-01.2025-09-30
+mts_fy_interest,2025-10-01,2026-09-30,1051754,USD million,NSA,observed,mts_fy_interest.US.2025-10-01.2026-09-30
+mts_fy_intl_affairs,2018-10-01,2019-09-30,52748,USD million,NSA,observed,mts_fy_intl_affairs.US.2018-10-01.2019-09-30
+mts_fy_intl_affairs,2019-10-01,2020-09-30,67660,USD million,NSA,observed,mts_fy_intl_affairs.US.2019-10-01.2020-09-30
+mts_fy_intl_affairs,2020-10-01,2021-09-30,46946,USD million,NSA,observed,mts_fy_intl_affairs.US.2020-10-01.2021-09-30
+mts_fy_intl_affairs,2021-10-01,2022-09-30,71678,USD million,NSA,observed,mts_fy_intl_affairs.US.2021-10-01.2022-09-30
+mts_fy_intl_affairs,2022-10-01,2023-09-30,69306,USD million,NSA,observed,mts_fy_intl_affairs.US.2022-10-01.2023-09-30
+mts_fy_intl_affairs,2023-10-01,2024-09-30,71992,USD million,NSA,observed,mts_fy_intl_affairs.US.2023-10-01.2024-09-30
+mts_fy_intl_affairs,2024-10-01,2025-09-30,45170,USD million,NSA,observed,mts_fy_intl_affairs.US.2024-10-01.2025-09-30
+mts_fy_intl_affairs,2025-10-01,2026-09-30,48015,USD million,NSA,observed,mts_fy_intl_affairs.US.2025-10-01.2026-09-30
+mts_fy_justice,2018-10-01,2019-09-30,65963,USD million,NSA,observed,mts_fy_justice.US.2018-10-01.2019-09-30
+mts_fy_justice,2019-10-01,2020-09-30,72102,USD million,NSA,observed,mts_fy_justice.US.2019-10-01.2020-09-30
+mts_fy_justice,2020-10-01,2021-09-30,72152,USD million,NSA,observed,mts_fy_justice.US.2020-10-01.2021-09-30
+mts_fy_justice,2021-10-01,2022-09-30,72091,USD million,NSA,observed,mts_fy_justice.US.2021-10-01.2022-09-30
+mts_fy_justice,2022-10-01,2023-09-30,81173,USD million,NSA,observed,mts_fy_justice.US.2022-10-01.2023-09-30
+mts_fy_justice,2023-10-01,2024-09-30,85034,USD million,NSA,observed,mts_fy_justice.US.2023-10-01.2024-09-30
+mts_fy_justice,2024-10-01,2025-09-30,85180,USD million,NSA,observed,mts_fy_justice.US.2024-10-01.2025-09-30
+mts_fy_justice,2025-10-01,2026-09-30,109915,USD million,NSA,observed,mts_fy_justice.US.2025-10-01.2026-09-30
+mts_fy_medicare,2018-10-01,2019-09-30,650997,USD million,NSA,observed,mts_fy_medicare.US.2018-10-01.2019-09-30
+mts_fy_medicare,2019-10-01,2020-09-30,776224,USD million,NSA,observed,mts_fy_medicare.US.2019-10-01.2020-09-30
+mts_fy_medicare,2020-10-01,2021-09-30,696461,USD million,NSA,observed,mts_fy_medicare.US.2020-10-01.2021-09-30
+mts_fy_medicare,2021-10-01,2022-09-30,755094,USD million,NSA,observed,mts_fy_medicare.US.2021-10-01.2022-09-30
+mts_fy_medicare,2022-10-01,2023-09-30,847544,USD million,NSA,observed,mts_fy_medicare.US.2022-10-01.2023-09-30
+mts_fy_medicare,2023-10-01,2024-09-30,874134,USD million,NSA,observed,mts_fy_medicare.US.2023-10-01.2024-09-30
+mts_fy_medicare,2024-10-01,2025-09-30,996719,USD million,NSA,observed,mts_fy_medicare.US.2024-10-01.2025-09-30
+mts_fy_medicare,2025-10-01,2026-09-30,1072626,USD million,NSA,observed,mts_fy_medicare.US.2025-10-01.2026-09-30
+mts_fy_misc_receipts,2018-10-01,2019-09-30,84637,USD million,NSA,observed,mts_fy_misc_receipts.US.2018-10-01.2019-09-30
+mts_fy_misc_receipts,2019-10-01,2020-09-30,116538,USD million,NSA,observed,mts_fy_misc_receipts.US.2019-10-01.2020-09-30
+mts_fy_misc_receipts,2020-10-01,2021-09-30,133285,USD million,NSA,observed,mts_fy_misc_receipts.US.2020-10-01.2021-09-30
+mts_fy_misc_receipts,2021-10-01,2022-09-30,135397,USD million,NSA,observed,mts_fy_misc_receipts.US.2021-10-01.2022-09-30
+mts_fy_misc_receipts,2022-10-01,2023-09-30,38959,USD million,NSA,observed,mts_fy_misc_receipts.US.2022-10-01.2023-09-30
+mts_fy_misc_receipts,2023-10-01,2024-09-30,43155,USD million,NSA,observed,mts_fy_misc_receipts.US.2023-10-01.2024-09-30
+mts_fy_misc_receipts,2024-10-01,2025-09-30,47925,USD million,NSA,observed,mts_fy_misc_receipts.US.2024-10-01.2025-09-30
+mts_fy_misc_receipts,2025-10-01,2026-09-30,46657,USD million,NSA,observed,mts_fy_misc_receipts.US.2025-10-01.2026-09-30
+mts_fy_natural_resources,2018-10-01,2019-09-30,35873,USD million,NSA,observed,mts_fy_natural_resources.US.2018-10-01.2019-09-30
+mts_fy_natural_resources,2019-10-01,2020-09-30,40691,USD million,NSA,observed,mts_fy_natural_resources.US.2019-10-01.2020-09-30
+mts_fy_natural_resources,2020-10-01,2021-09-30,42073,USD million,NSA,observed,mts_fy_natural_resources.US.2020-10-01.2021-09-30
+mts_fy_natural_resources,2021-10-01,2022-09-30,39631,USD million,NSA,observed,mts_fy_natural_resources.US.2021-10-01.2022-09-30
+mts_fy_natural_resources,2022-10-01,2023-09-30,45890,USD million,NSA,observed,mts_fy_natural_resources.US.2022-10-01.2023-09-30
+mts_fy_natural_resources,2023-10-01,2024-09-30,56892,USD million,NSA,observed,mts_fy_natural_resources.US.2023-10-01.2024-09-30
+mts_fy_natural_resources,2024-10-01,2025-09-30,88312,USD million,NSA,observed,mts_fy_natural_resources.US.2024-10-01.2025-09-30
+mts_fy_natural_resources,2025-10-01,2026-09-30,57098,USD million,NSA,observed,mts_fy_natural_resources.US.2025-10-01.2026-09-30
+mts_fy_offsetting,2018-10-01,2019-09-30,-98193,USD million,NSA,observed,mts_fy_offsetting.US.2018-10-01.2019-09-30
+mts_fy_offsetting,2019-10-01,2020-09-30,-106362,USD million,NSA,observed,mts_fy_offsetting.US.2019-10-01.2020-09-30
+mts_fy_offsetting,2020-10-01,2021-09-30,-123860,USD million,NSA,observed,mts_fy_offsetting.US.2020-10-01.2021-09-30
+mts_fy_offsetting,2021-10-01,2022-09-30,-234465,USD million,NSA,observed,mts_fy_offsetting.US.2021-10-01.2022-09-30
+mts_fy_offsetting,2022-10-01,2023-09-30,-131926,USD million,NSA,observed,mts_fy_offsetting.US.2022-10-01.2023-09-30
+mts_fy_offsetting,2023-10-01,2024-09-30,-146738,USD million,NSA,observed,mts_fy_offsetting.US.2023-10-01.2024-09-30
+mts_fy_offsetting,2024-10-01,2025-09-30,-150225,USD million,NSA,observed,mts_fy_offsetting.US.2024-10-01.2025-09-30
+mts_fy_offsetting,2025-10-01,2026-09-30,-155019,USD million,NSA,observed,mts_fy_offsetting.US.2025-10-01.2026-09-30
+mts_fy_other_retirement,2018-10-01,2019-09-30,4759,USD million,NSA,observed,mts_fy_other_retirement.US.2018-10-01.2019-09-30
+mts_fy_other_retirement,2019-10-01,2020-09-30,5201,USD million,NSA,observed,mts_fy_other_retirement.US.2019-10-01.2020-09-30
+mts_fy_other_retirement,2020-10-01,2021-09-30,5629,USD million,NSA,observed,mts_fy_other_retirement.US.2020-10-01.2021-09-30
+mts_fy_other_retirement,2021-10-01,2022-09-30,6294,USD million,NSA,observed,mts_fy_other_retirement.US.2021-10-01.2022-09-30
+mts_fy_other_retirement,2022-10-01,2023-09-30,6904,USD million,NSA,observed,mts_fy_other_retirement.US.2022-10-01.2023-09-30
+mts_fy_other_retirement,2023-10-01,2024-09-30,7954,USD million,NSA,observed,mts_fy_other_retirement.US.2023-10-01.2024-09-30
+mts_fy_other_retirement,2024-10-01,2025-09-30,8614,USD million,NSA,observed,mts_fy_other_retirement.US.2024-10-01.2025-09-30
+mts_fy_other_retirement,2025-10-01,2026-09-30,8431,USD million,NSA,observed,mts_fy_other_retirement.US.2025-10-01.2026-09-30
+mts_fy_outlays,2018-10-01,2019-09-30,4446584,USD million,NSA,observed,mts_fy_outlays.US.2018-10-01.2019-09-30
+mts_fy_outlays,2019-10-01,2020-09-30,6551872,USD million,NSA,observed,mts_fy_outlays.US.2019-10-01.2020-09-30
+mts_fy_outlays,2020-10-01,2021-09-30,6818158,USD million,NSA,observed,mts_fy_outlays.US.2020-10-01.2021-09-30
+mts_fy_outlays,2021-10-01,2022-09-30,6271508,USD million,NSA,observed,mts_fy_outlays.US.2021-10-01.2022-09-30
+mts_fy_outlays,2022-10-01,2023-09-30,6134526,USD million,NSA,observed,mts_fy_outlays.US.2022-10-01.2023-09-30
+mts_fy_outlays,2023-10-01,2024-09-30,6751552,USD million,NSA,observed,mts_fy_outlays.US.2023-10-01.2024-09-30
+mts_fy_outlays,2024-10-01,2025-09-30,7009974,USD million,NSA,observed,mts_fy_outlays.US.2024-10-01.2025-09-30
+mts_fy_outlays,2025-10-01,2026-09-30,7395800,USD million,NSA,observed,mts_fy_outlays.US.2025-10-01.2026-09-30
+mts_fy_receipts,2018-10-01,2019-09-30,3462196,USD million,NSA,observed,mts_fy_receipts.US.2018-10-01.2019-09-30
+mts_fy_receipts,2019-10-01,2020-09-30,3419955,USD million,NSA,observed,mts_fy_receipts.US.2019-10-01.2020-09-30
+mts_fy_receipts,2020-10-01,2021-09-30,4045979,USD million,NSA,observed,mts_fy_receipts.US.2020-10-01.2021-09-30
+mts_fy_receipts,2021-10-01,2022-09-30,4896119,USD million,NSA,observed,mts_fy_receipts.US.2021-10-01.2022-09-30
+mts_fy_receipts,2022-10-01,2023-09-30,4439286,USD million,NSA,observed,mts_fy_receipts.US.2022-10-01.2023-09-30
+mts_fy_receipts,2023-10-01,2024-09-30,4918736,USD million,NSA,observed,mts_fy_receipts.US.2023-10-01.2024-09-30
+mts_fy_receipts,2024-10-01,2025-09-30,5234616,USD million,NSA,observed,mts_fy_receipts.US.2024-10-01.2025-09-30
+mts_fy_receipts,2025-10-01,2026-09-30,5403327,USD million,NSA,observed,mts_fy_receipts.US.2025-10-01.2026-09-30
+mts_fy_revised_outlays,2025-10-01,2026-09-30,7391654,USD million,NSA,observed,mts_fy_revised_outlays.US.2025-10-01.2026-09-30
+mts_fy_revised_receipts,2025-10-01,2026-09-30,5403328,USD million,NSA,observed,mts_fy_revised_receipts.US.2025-10-01.2026-09-30
+mts_fy_science,2018-10-01,2019-09-30,32464,USD million,NSA,observed,mts_fy_science.US.2018-10-01.2019-09-30
+mts_fy_science,2019-10-01,2020-09-30,34059,USD million,NSA,observed,mts_fy_science.US.2019-10-01.2020-09-30
+mts_fy_science,2020-10-01,2021-09-30,35576,USD million,NSA,observed,mts_fy_science.US.2020-10-01.2021-09-30
+mts_fy_science,2021-10-01,2022-09-30,37482,USD million,NSA,observed,mts_fy_science.US.2021-10-01.2022-09-30
+mts_fy_science,2022-10-01,2023-09-30,41376,USD million,NSA,observed,mts_fy_science.US.2022-10-01.2023-09-30
+mts_fy_science,2023-10-01,2024-09-30,41562,USD million,NSA,observed,mts_fy_science.US.2023-10-01.2024-09-30
+mts_fy_science,2024-10-01,2025-09-30,42084,USD million,NSA,observed,mts_fy_science.US.2024-10-01.2025-09-30
+mts_fy_science,2025-10-01,2026-09-30,39877,USD million,NSA,observed,mts_fy_science.US.2025-10-01.2026-09-30
+mts_fy_social_security,2018-10-01,2019-09-30,1044416,USD million,NSA,observed,mts_fy_social_security.US.2018-10-01.2019-09-30
+mts_fy_social_security,2019-10-01,2020-09-30,1095817,USD million,NSA,observed,mts_fy_social_security.US.2019-10-01.2020-09-30
+mts_fy_social_security,2020-10-01,2021-09-30,1134593,USD million,NSA,observed,mts_fy_social_security.US.2020-10-01.2021-09-30
+mts_fy_social_security,2021-10-01,2022-09-30,1218674,USD million,NSA,observed,mts_fy_social_security.US.2021-10-01.2022-09-30
+mts_fy_social_security,2022-10-01,2023-09-30,1354319,USD million,NSA,observed,mts_fy_social_security.US.2022-10-01.2023-09-30
+mts_fy_social_security,2023-10-01,2024-09-30,1460914,USD million,NSA,observed,mts_fy_social_security.US.2023-10-01.2024-09-30
+mts_fy_social_security,2024-10-01,2025-09-30,1580686,USD million,NSA,observed,mts_fy_social_security.US.2024-10-01.2025-09-30
+mts_fy_social_security,2025-10-01,2026-09-30,1667097,USD million,NSA,observed,mts_fy_social_security.US.2025-10-01.2026-09-30
+mts_fy_transportation,2018-10-01,2019-09-30,96220,USD million,NSA,observed,mts_fy_transportation.US.2018-10-01.2019-09-30
+mts_fy_transportation,2019-10-01,2020-09-30,146156,USD million,NSA,observed,mts_fy_transportation.US.2019-10-01.2020-09-30
+mts_fy_transportation,2020-10-01,2021-09-30,154792,USD million,NSA,observed,mts_fy_transportation.US.2020-10-01.2021-09-30
+mts_fy_transportation,2021-10-01,2022-09-30,131573,USD million,NSA,observed,mts_fy_transportation.US.2021-10-01.2022-09-30
+mts_fy_transportation,2022-10-01,2023-09-30,126971,USD million,NSA,observed,mts_fy_transportation.US.2022-10-01.2023-09-30
+mts_fy_transportation,2023-10-01,2024-09-30,137122,USD million,NSA,observed,mts_fy_transportation.US.2023-10-01.2024-09-30
+mts_fy_transportation,2024-10-01,2025-09-30,145804,USD million,NSA,observed,mts_fy_transportation.US.2024-10-01.2025-09-30
+mts_fy_transportation,2025-10-01,2026-09-30,142864,USD million,NSA,observed,mts_fy_transportation.US.2025-10-01.2026-09-30
+mts_fy_unemployment_insurance,2018-10-01,2019-09-30,40934,USD million,NSA,observed,mts_fy_unemployment_insurance.US.2018-10-01.2019-09-30
+mts_fy_unemployment_insurance,2019-10-01,2020-09-30,43104,USD million,NSA,observed,mts_fy_unemployment_insurance.US.2019-10-01.2020-09-30
+mts_fy_unemployment_insurance,2020-10-01,2021-09-30,56602,USD million,NSA,observed,mts_fy_unemployment_insurance.US.2020-10-01.2021-09-30
+mts_fy_unemployment_insurance,2021-10-01,2022-09-30,66497,USD million,NSA,observed,mts_fy_unemployment_insurance.US.2021-10-01.2022-09-30
+mts_fy_unemployment_insurance,2022-10-01,2023-09-30,49402,USD million,NSA,observed,mts_fy_unemployment_insurance.US.2022-10-01.2023-09-30
+mts_fy_unemployment_insurance,2023-10-01,2024-09-30,48607,USD million,NSA,observed,mts_fy_unemployment_insurance.US.2023-10-01.2024-09-30
+mts_fy_unemployment_insurance,2024-10-01,2025-09-30,54049,USD million,NSA,observed,mts_fy_unemployment_insurance.US.2024-10-01.2025-09-30
+mts_fy_unemployment_insurance,2025-10-01,2026-09-30,49090,USD million,NSA,observed,mts_fy_unemployment_insurance.US.2025-10-01.2026-09-30
+mts_fy_veterans,2018-10-01,2019-09-30,200036,USD million,NSA,observed,mts_fy_veterans.US.2018-10-01.2019-09-30
+mts_fy_veterans,2019-10-01,2020-09-30,218674,USD million,NSA,observed,mts_fy_veterans.US.2019-10-01.2020-09-30
+mts_fy_veterans,2020-10-01,2021-09-30,234278,USD million,NSA,observed,mts_fy_veterans.US.2020-10-01.2021-09-30
+mts_fy_veterans,2021-10-01,2022-09-30,274410,USD million,NSA,observed,mts_fy_veterans.US.2021-10-01.2022-09-30
+mts_fy_veterans,2022-10-01,2023-09-30,301606,USD million,NSA,observed,mts_fy_veterans.US.2022-10-01.2023-09-30
+mts_fy_veterans,2023-10-01,2024-09-30,325363,USD million,NSA,observed,mts_fy_veterans.US.2023-10-01.2024-09-30
+mts_fy_veterans,2024-10-01,2025-09-30,377162,USD million,NSA,observed,mts_fy_veterans.US.2024-10-01.2025-09-30
+mts_fy_veterans,2025-10-01,2026-09-30,416204,USD million,NSA,observed,mts_fy_veterans.US.2025-10-01.2026-09-30
+mts_monthly_outlays,2025-10-01,2025-10-31,688704,USD million,NSA,observed,mts_monthly_outlays.US.2025-10-01.2025-10-31
+mts_monthly_outlays,2025-11-01,2025-11-30,509279,USD million,NSA,observed,mts_monthly_outlays.US.2025-11-01.2025-11-30
+mts_monthly_outlays,2025-12-01,2025-12-31,629136,USD million,NSA,observed,mts_monthly_outlays.US.2025-12-01.2025-12-31
+mts_monthly_outlays,2026-01-01,2026-01-31,654667,USD million,NSA,observed,mts_monthly_outlays.US.2026-01-01.2026-01-31
+mts_monthly_outlays,2026-02-01,2026-02-28,620623,USD million,NSA,observed,mts_monthly_outlays.US.2026-02-01.2026-02-28
+mts_monthly_outlays,2026-03-01,2026-03-31,548963,USD million,NSA,observed,mts_monthly_outlays.US.2026-03-01.2026-03-31
+mts_monthly_outlays,2026-04-01,2026-04-30,622319,USD million,NSA,observed,mts_monthly_outlays.US.2026-04-01.2026-04-30
+mts_monthly_outlays,2026-05-01,2026-05-31,628160,USD million,NSA,observed,mts_monthly_outlays.US.2026-05-01.2026-05-31
+mts_monthly_outlays,2026-06-01,2026-06-30,616067,USD million,NSA,observed,mts_monthly_outlays.US.2026-06-01.2026-06-30
+mts_monthly_outlays,2026-07-01,2026-07-31,766296,USD million,NSA,observed,mts_monthly_outlays.US.2026-07-01.2026-07-31
+mts_monthly_outlays,2026-08-01,2026-08-31,526812,USD million,NSA,observed,mts_monthly_outlays.US.2026-08-01.2026-08-31
+mts_monthly_outlays,2026-09-01,2026-09-30,580629,USD million,NSA,observed,mts_monthly_outlays.US.2026-09-01.2026-09-30
+mts_monthly_outlays,2026-10-01,2026-10-31,773004,USD million,NSA,observed,mts_monthly_outlays.US.2026-10-01.2026-10-31
+mts_monthly_outlays,2026-11-01,2026-11-30,539677,USD million,NSA,observed,mts_monthly_outlays.US.2026-11-01.2026-11-30
+mts_monthly_receipts,2025-10-01,2025-10-31,404371,USD million,NSA,observed,mts_monthly_receipts.US.2025-10-01.2025-10-31
+mts_monthly_receipts,2025-11-01,2025-11-30,336002,USD million,NSA,observed,mts_monthly_receipts.US.2025-11-01.2025-11-30
+mts_monthly_receipts,2025-12-01,2025-12-31,484384,USD million,NSA,observed,mts_monthly_receipts.US.2025-12-01.2025-12-31
+mts_monthly_receipts,2026-01-01,2026-01-31,560052,USD million,NSA,observed,mts_monthly_receipts.US.2026-01-01.2026-01-31
+mts_monthly_receipts,2026-02-01,2026-02-28,313122,USD million,NSA,observed,mts_monthly_receipts.US.2026-02-01.2026-02-28
+mts_monthly_receipts,2026-03-01,2026-03-31,384863,USD million,NSA,observed,mts_monthly_receipts.US.2026-03-01.2026-03-31
+mts_monthly_receipts,2026-04-01,2026-04-30,837343,USD million,NSA,observed,mts_monthly_receipts.US.2026-04-01.2026-04-30
+mts_monthly_receipts,2026-05-01,2026-05-31,335512,USD million,NSA,observed,mts_monthly_receipts.US.2026-05-01.2026-05-31
+mts_monthly_receipts,2026-06-01,2026-06-30,495761,USD million,NSA,observed,mts_monthly_receipts.US.2026-06-01.2026-06-30
+mts_monthly_receipts,2026-07-01,2026-07-31,334010,USD million,NSA,observed,mts_monthly_receipts.US.2026-07-01.2026-07-31
+mts_monthly_receipts,2026-08-01,2026-08-31,360033,USD million,NSA,observed,mts_monthly_receipts.US.2026-08-01.2026-08-31
+mts_monthly_receipts,2026-09-01,2026-09-30,557876,USD million,NSA,observed,mts_monthly_receipts.US.2026-09-01.2026-09-30
+mts_monthly_receipts,2026-10-01,2026-10-31,368940,USD million,NSA,observed,mts_monthly_receipts.US.2026-10-01.2026-10-31
+mts_monthly_receipts,2026-11-01,2026-11-30,357099,USD million,NSA,observed,mts_monthly_receipts.US.2026-11-01.2026-11-30
+mts_octnov_agriculture,2022-10-01,2022-11-30,12145,USD million,NSA,observed,mts_octnov_agriculture.US.2022-10-01.2022-11-30
+mts_octnov_agriculture,2023-10-01,2023-11-30,10472,USD million,NSA,observed,mts_octnov_agriculture.US.2023-10-01.2023-11-30
+mts_octnov_agriculture,2024-10-01,2024-11-30,14960,USD million,NSA,observed,mts_octnov_agriculture.US.2024-10-01.2024-11-30
+mts_octnov_agriculture,2025-10-01,2025-11-30,12388,USD million,NSA,observed,mts_octnov_agriculture.US.2025-10-01.2025-11-30
+mts_octnov_agriculture,2026-10-01,2026-11-30,23066,USD million,NSA,observed,mts_octnov_agriculture.US.2026-10-01.2026-11-30
+mts_octnov_commerce_housing,2022-10-01,2022-11-30,5728,USD million,NSA,observed,mts_octnov_commerce_housing.US.2022-10-01.2022-11-30
+mts_octnov_commerce_housing,2023-10-01,2023-11-30,67596,USD million,NSA,observed,mts_octnov_commerce_housing.US.2023-10-01.2023-11-30
+mts_octnov_commerce_housing,2024-10-01,2024-11-30,2427,USD million,NSA,observed,mts_octnov_commerce_housing.US.2024-10-01.2024-11-30
+mts_octnov_commerce_housing,2025-10-01,2025-11-30,1832,USD million,NSA,observed,mts_octnov_commerce_housing.US.2025-10-01.2025-11-30
+mts_octnov_commerce_housing,2026-10-01,2026-11-30,2966,USD million,NSA,observed,mts_octnov_commerce_housing.US.2026-10-01.2026-11-30
+mts_octnov_community,2022-10-01,2022-11-30,9493,USD million,NSA,observed,mts_octnov_community.US.2022-10-01.2022-11-30
+mts_octnov_community,2023-10-01,2023-11-30,8543,USD million,NSA,observed,mts_octnov_community.US.2023-10-01.2023-11-30
+mts_octnov_community,2024-10-01,2024-11-30,13927,USD million,NSA,observed,mts_octnov_community.US.2024-10-01.2024-11-30
+mts_octnov_community,2025-10-01,2025-11-30,7316,USD million,NSA,observed,mts_octnov_community.US.2025-10-01.2025-11-30
+mts_octnov_community,2026-10-01,2026-11-30,6989,USD million,NSA,observed,mts_octnov_community.US.2026-10-01.2026-11-30
+mts_octnov_corporate_tax,2022-10-01,2022-11-30,17573,USD million,NSA,observed,mts_octnov_corporate_tax.US.2022-10-01.2022-11-30
+mts_octnov_corporate_tax,2023-10-01,2023-11-30,56009,USD million,NSA,observed,mts_octnov_corporate_tax.US.2023-10-01.2023-11-30
+mts_octnov_corporate_tax,2024-10-01,2024-11-30,22209,USD million,NSA,observed,mts_octnov_corporate_tax.US.2024-10-01.2024-11-30
+mts_octnov_corporate_tax,2025-10-01,2025-11-30,22237,USD million,NSA,observed,mts_octnov_corporate_tax.US.2025-10-01.2025-11-30
+mts_octnov_corporate_tax,2026-10-01,2026-11-30,16654,USD million,NSA,observed,mts_octnov_corporate_tax.US.2026-10-01.2026-11-30
+mts_octnov_defense,2022-10-01,2022-11-30,138339,USD million,NSA,observed,mts_octnov_defense.US.2022-10-01.2022-11-30
+mts_octnov_defense,2023-10-01,2023-11-30,157543,USD million,NSA,observed,mts_octnov_defense.US.2023-10-01.2023-11-30
+mts_octnov_defense,2024-10-01,2024-11-30,179132,USD million,NSA,observed,mts_octnov_defense.US.2024-10-01.2024-11-30
+mts_octnov_defense,2025-10-01,2025-11-30,165414,USD million,NSA,observed,mts_octnov_defense.US.2025-10-01.2025-11-30
+mts_octnov_defense,2026-10-01,2026-11-30,205649,USD million,NSA,observed,mts_octnov_defense.US.2026-10-01.2026-11-30
+mts_octnov_education,2022-10-01,2022-11-30,43071,USD million,NSA,observed,mts_octnov_education.US.2022-10-01.2022-11-30
+mts_octnov_education,2023-10-01,2023-11-30,36219,USD million,NSA,observed,mts_octnov_education.US.2023-10-01.2023-11-30
+mts_octnov_education,2024-10-01,2024-11-30,38457,USD million,NSA,observed,mts_octnov_education.US.2024-10-01.2024-11-30
+mts_octnov_education,2025-10-01,2025-11-30,30141,USD million,NSA,observed,mts_octnov_education.US.2025-10-01.2025-11-30
+mts_octnov_education,2026-10-01,2026-11-30,22726,USD million,NSA,observed,mts_octnov_education.US.2026-10-01.2026-11-30
+mts_octnov_employment_retirement,2022-10-01,2022-11-30,215530,USD million,NSA,observed,mts_octnov_employment_retirement.US.2022-10-01.2022-11-30
+mts_octnov_employment_retirement,2023-10-01,2023-11-30,228834,USD million,NSA,observed,mts_octnov_employment_retirement.US.2023-10-01.2023-11-30
+mts_octnov_employment_retirement,2024-10-01,2024-11-30,246642,USD million,NSA,observed,mts_octnov_employment_retirement.US.2024-10-01.2024-11-30
+mts_octnov_employment_retirement,2025-10-01,2025-11-30,258140,USD million,NSA,observed,mts_octnov_employment_retirement.US.2025-10-01.2025-11-30
+mts_octnov_employment_retirement,2026-10-01,2026-11-30,268147,USD million,NSA,observed,mts_octnov_employment_retirement.US.2026-10-01.2026-11-30
+mts_octnov_energy,2022-10-01,2022-11-30,-2885,USD million,NSA,observed,mts_octnov_energy.US.2022-10-01.2022-11-30
+mts_octnov_energy,2023-10-01,2023-11-30,2415,USD million,NSA,observed,mts_octnov_energy.US.2023-10-01.2023-11-30
+mts_octnov_energy,2024-10-01,2024-11-30,4297,USD million,NSA,observed,mts_octnov_energy.US.2024-10-01.2024-11-30
+mts_octnov_energy,2025-10-01,2025-11-30,2744,USD million,NSA,observed,mts_octnov_energy.US.2025-10-01.2025-11-30
+mts_octnov_energy,2026-10-01,2026-11-30,4062,USD million,NSA,observed,mts_octnov_energy.US.2026-10-01.2026-11-30
+mts_octnov_estate_gift,2022-10-01,2022-11-30,5424,USD million,NSA,observed,mts_octnov_estate_gift.US.2022-10-01.2022-11-30
+mts_octnov_estate_gift,2023-10-01,2023-11-30,6781,USD million,NSA,observed,mts_octnov_estate_gift.US.2023-10-01.2023-11-30
+mts_octnov_estate_gift,2024-10-01,2024-11-30,5021,USD million,NSA,observed,mts_octnov_estate_gift.US.2024-10-01.2024-11-30
+mts_octnov_estate_gift,2025-10-01,2025-11-30,6714,USD million,NSA,observed,mts_octnov_estate_gift.US.2025-10-01.2025-11-30
+mts_octnov_estate_gift,2026-10-01,2026-11-30,6105,USD million,NSA,observed,mts_octnov_estate_gift.US.2026-10-01.2026-11-30
+mts_octnov_excise,2022-10-01,2022-11-30,13855,USD million,NSA,observed,mts_octnov_excise.US.2022-10-01.2022-11-30
+mts_octnov_excise,2023-10-01,2023-11-30,14954,USD million,NSA,observed,mts_octnov_excise.US.2023-10-01.2023-11-30
+mts_octnov_excise,2024-10-01,2024-11-30,20036,USD million,NSA,observed,mts_octnov_excise.US.2024-10-01.2024-11-30
+mts_octnov_excise,2025-10-01,2025-11-30,14436,USD million,NSA,observed,mts_octnov_excise.US.2025-10-01.2025-11-30
+mts_octnov_excise,2026-10-01,2026-11-30,14515,USD million,NSA,observed,mts_octnov_excise.US.2026-10-01.2026-11-30
+mts_octnov_general_gov,2022-10-01,2022-11-30,12331,USD million,NSA,observed,mts_octnov_general_gov.US.2022-10-01.2022-11-30
+mts_octnov_general_gov,2023-10-01,2023-11-30,5393,USD million,NSA,observed,mts_octnov_general_gov.US.2023-10-01.2023-11-30
+mts_octnov_general_gov,2024-10-01,2024-11-30,6467,USD million,NSA,observed,mts_octnov_general_gov.US.2024-10-01.2024-11-30
+mts_octnov_general_gov,2025-10-01,2025-11-30,188,USD million,NSA,observed,mts_octnov_general_gov.US.2025-10-01.2025-11-30
+mts_octnov_general_gov,2026-10-01,2026-11-30,7082,USD million,NSA,observed,mts_octnov_general_gov.US.2026-10-01.2026-11-30
+mts_octnov_health,2022-10-01,2022-11-30,146904,USD million,NSA,observed,mts_octnov_health.US.2022-10-01.2022-11-30
+mts_octnov_health,2023-10-01,2023-11-30,146931,USD million,NSA,observed,mts_octnov_health.US.2023-10-01.2023-11-30
+mts_octnov_health,2024-10-01,2024-11-30,164559,USD million,NSA,observed,mts_octnov_health.US.2024-10-01.2024-11-30
+mts_octnov_health,2025-10-01,2025-11-30,169524,USD million,NSA,observed,mts_octnov_health.US.2025-10-01.2025-11-30
+mts_octnov_health,2026-10-01,2026-11-30,173025,USD million,NSA,observed,mts_octnov_health.US.2026-10-01.2026-11-30
+mts_octnov_income_security,2022-10-01,2022-11-30,96924,USD million,NSA,observed,mts_octnov_income_security.US.2022-10-01.2022-11-30
+mts_octnov_income_security,2023-10-01,2023-11-30,82295,USD million,NSA,observed,mts_octnov_income_security.US.2023-10-01.2023-11-30
+mts_octnov_income_security,2024-10-01,2024-11-30,108483,USD million,NSA,observed,mts_octnov_income_security.US.2024-10-01.2024-11-30
+mts_octnov_income_security,2025-10-01,2025-11-30,100450,USD million,NSA,observed,mts_octnov_income_security.US.2025-10-01.2025-11-30
+mts_octnov_income_security,2026-10-01,2026-11-30,96670,USD million,NSA,observed,mts_octnov_income_security.US.2026-10-01.2026-11-30
+mts_octnov_individual_tax,2022-10-01,2022-11-30,289050,USD million,NSA,observed,mts_octnov_individual_tax.US.2022-10-01.2022-11-30
+mts_octnov_individual_tax,2023-10-01,2023-11-30,346801,USD million,NSA,observed,mts_octnov_individual_tax.US.2023-10-01.2023-11-30
+mts_octnov_individual_tax,2024-10-01,2024-11-30,306489,USD million,NSA,observed,mts_octnov_individual_tax.US.2024-10-01.2024-11-30
+mts_octnov_individual_tax,2025-10-01,2025-11-30,363911,USD million,NSA,observed,mts_octnov_individual_tax.US.2025-10-01.2025-11-30
+mts_octnov_individual_tax,2026-10-01,2026-11-30,365975,USD million,NSA,observed,mts_octnov_individual_tax.US.2026-10-01.2026-11-30
+mts_octnov_interest,2022-10-01,2022-11-30,90309,USD million,NSA,observed,mts_octnov_interest.US.2022-10-01.2022-11-30
+mts_octnov_interest,2023-10-01,2023-11-30,147808,USD million,NSA,observed,mts_octnov_interest.US.2023-10-01.2023-11-30
+mts_octnov_interest,2024-10-01,2024-11-30,159688,USD million,NSA,observed,mts_octnov_interest.US.2024-10-01.2024-11-30
+mts_octnov_interest,2025-10-01,2025-11-30,178724,USD million,NSA,observed,mts_octnov_interest.US.2025-10-01.2025-11-30
+mts_octnov_interest,2026-10-01,2026-11-30,210199,USD million,NSA,observed,mts_octnov_interest.US.2026-10-01.2026-11-30
+mts_octnov_intl_affairs,2022-10-01,2022-11-30,14452,USD million,NSA,observed,mts_octnov_intl_affairs.US.2022-10-01.2022-11-30
+mts_octnov_intl_affairs,2023-10-01,2023-11-30,13089,USD million,NSA,observed,mts_octnov_intl_affairs.US.2023-10-01.2023-11-30
+mts_octnov_intl_affairs,2024-10-01,2024-11-30,11174,USD million,NSA,observed,mts_octnov_intl_affairs.US.2024-10-01.2024-11-30
+mts_octnov_intl_affairs,2025-10-01,2025-11-30,24921,USD million,NSA,observed,mts_octnov_intl_affairs.US.2025-10-01.2025-11-30
+mts_octnov_intl_affairs,2026-10-01,2026-11-30,7973,USD million,NSA,observed,mts_octnov_intl_affairs.US.2026-10-01.2026-11-30
+mts_octnov_justice,2022-10-01,2022-11-30,13465,USD million,NSA,observed,mts_octnov_justice.US.2022-10-01.2022-11-30
+mts_octnov_justice,2023-10-01,2023-11-30,14412,USD million,NSA,observed,mts_octnov_justice.US.2023-10-01.2023-11-30
+mts_octnov_justice,2024-10-01,2024-11-30,12116,USD million,NSA,observed,mts_octnov_justice.US.2024-10-01.2024-11-30
+mts_octnov_justice,2025-10-01,2025-11-30,14530,USD million,NSA,observed,mts_octnov_justice.US.2025-10-01.2025-11-30
+mts_octnov_justice,2026-10-01,2026-11-30,17159,USD million,NSA,observed,mts_octnov_justice.US.2026-10-01.2026-11-30
+mts_octnov_medicare,2022-10-01,2022-11-30,88322,USD million,NSA,observed,mts_octnov_medicare.US.2022-10-01.2022-11-30
+mts_octnov_medicare,2023-10-01,2023-11-30,102897,USD million,NSA,observed,mts_octnov_medicare.US.2023-10-01.2023-11-30
+mts_octnov_medicare,2024-10-01,2024-11-30,205903,USD million,NSA,observed,mts_octnov_medicare.US.2024-10-01.2024-11-30
+mts_octnov_medicare,2025-10-01,2025-11-30,175654,USD million,NSA,observed,mts_octnov_medicare.US.2025-10-01.2025-11-30
+mts_octnov_medicare,2026-10-01,2026-11-30,201141,USD million,NSA,observed,mts_octnov_medicare.US.2026-10-01.2026-11-30
+mts_octnov_misc_receipts,2022-10-01,2022-11-30,6024,USD million,NSA,observed,mts_octnov_misc_receipts.US.2022-10-01.2022-11-30
+mts_octnov_misc_receipts,2023-10-01,2023-11-30,4262,USD million,NSA,observed,mts_octnov_misc_receipts.US.2023-10-01.2023-11-30
+mts_octnov_misc_receipts,2024-10-01,2024-11-30,6990,USD million,NSA,observed,mts_octnov_misc_receipts.US.2024-10-01.2024-11-30
+mts_octnov_misc_receipts,2025-10-01,2025-11-30,5386,USD million,NSA,observed,mts_octnov_misc_receipts.US.2025-10-01.2025-11-30
+mts_octnov_misc_receipts,2026-10-01,2026-11-30,7492,USD million,NSA,observed,mts_octnov_misc_receipts.US.2026-10-01.2026-11-30
+mts_octnov_natural_resources,2022-10-01,2022-11-30,7634,USD million,NSA,observed,mts_octnov_natural_resources.US.2022-10-01.2022-11-30
+mts_octnov_natural_resources,2023-10-01,2023-11-30,9954,USD million,NSA,observed,mts_octnov_natural_resources.US.2023-10-01.2023-11-30
+mts_octnov_natural_resources,2024-10-01,2024-11-30,28345,USD million,NSA,observed,mts_octnov_natural_resources.US.2024-10-01.2024-11-30
+mts_octnov_natural_resources,2025-10-01,2025-11-30,9921,USD million,NSA,observed,mts_octnov_natural_resources.US.2025-10-01.2025-11-30
+mts_octnov_natural_resources,2026-10-01,2026-11-30,11316,USD million,NSA,observed,mts_octnov_natural_resources.US.2026-10-01.2026-11-30
+mts_octnov_offsetting,2022-10-01,2022-11-30,-38269,USD million,NSA,observed,mts_octnov_offsetting.US.2022-10-01.2022-11-30
+mts_octnov_offsetting,2023-10-01,2023-11-30,-49753,USD million,NSA,observed,mts_octnov_offsetting.US.2023-10-01.2023-11-30
+mts_octnov_offsetting,2024-10-01,2024-11-30,-51920,USD million,NSA,observed,mts_octnov_offsetting.US.2024-10-01.2024-11-30
+mts_octnov_offsetting,2025-10-01,2025-11-30,-56082,USD million,NSA,observed,mts_octnov_offsetting.US.2025-10-01.2025-11-30
+mts_octnov_offsetting,2026-10-01,2026-11-30,-64413,USD million,NSA,observed,mts_octnov_offsetting.US.2026-10-01.2026-11-30
+mts_octnov_other_retirement,2022-10-01,2022-11-30,1072,USD million,NSA,observed,mts_octnov_other_retirement.US.2022-10-01.2022-11-30
+mts_octnov_other_retirement,2023-10-01,2023-11-30,1251,USD million,NSA,observed,mts_octnov_other_retirement.US.2023-10-01.2023-11-30
+mts_octnov_other_retirement,2024-10-01,2024-11-30,1360,USD million,NSA,observed,mts_octnov_other_retirement.US.2024-10-01.2024-11-30
+mts_octnov_other_retirement,2025-10-01,2025-11-30,1278,USD million,NSA,observed,mts_octnov_other_retirement.US.2025-10-01.2025-11-30
+mts_octnov_other_retirement,2026-10-01,2026-11-30,1364,USD million,NSA,observed,mts_octnov_other_retirement.US.2026-10-01.2026-11-30
+mts_octnov_outlays,2022-10-01,2022-11-30,907020,USD million,NSA,observed,mts_octnov_outlays.US.2022-10-01.2022-11-30
+mts_octnov_outlays,2023-10-01,2023-11-30,1058839,USD million,NSA,observed,mts_octnov_outlays.US.2023-10-01.2023-11-30
+mts_octnov_outlays,2024-10-01,2024-11-30,1252738,USD million,NSA,observed,mts_octnov_outlays.US.2024-10-01.2024-11-30
+mts_octnov_outlays,2025-10-01,2025-11-30,1197983,USD million,NSA,observed,mts_octnov_outlays.US.2025-10-01.2025-11-30
+mts_octnov_outlays,2026-10-01,2026-11-30,1312681,USD million,NSA,observed,mts_octnov_outlays.US.2026-10-01.2026-11-30
+mts_octnov_receipts,2022-10-01,2022-11-30,570611,USD million,NSA,observed,mts_octnov_receipts.US.2022-10-01.2022-11-30
+mts_octnov_receipts,2023-10-01,2023-11-30,678264,USD million,NSA,observed,mts_octnov_receipts.US.2023-10-01.2023-11-30
+mts_octnov_receipts,2024-10-01,2024-11-30,628525,USD million,NSA,observed,mts_octnov_receipts.US.2024-10-01.2024-11-30
+mts_octnov_receipts,2025-10-01,2025-11-30,740373,USD million,NSA,observed,mts_octnov_receipts.US.2025-10-01.2025-11-30
+mts_octnov_receipts,2026-10-01,2026-11-30,726040,USD million,NSA,observed,mts_octnov_receipts.US.2026-10-01.2026-11-30
+mts_octnov_science,2022-10-01,2022-11-30,6417,USD million,NSA,observed,mts_octnov_science.US.2022-10-01.2022-11-30
+mts_octnov_science,2023-10-01,2023-11-30,6850,USD million,NSA,observed,mts_octnov_science.US.2023-10-01.2023-11-30
+mts_octnov_science,2024-10-01,2024-11-30,7169,USD million,NSA,observed,mts_octnov_science.US.2024-10-01.2024-11-30
+mts_octnov_science,2025-10-01,2025-11-30,6770,USD million,NSA,observed,mts_octnov_science.US.2025-10-01.2025-11-30
+mts_octnov_science,2026-10-01,2026-11-30,6784,USD million,NSA,observed,mts_octnov_science.US.2026-10-01.2026-11-30
+mts_octnov_social_security,2022-10-01,2022-11-30,208596,USD million,NSA,observed,mts_octnov_social_security.US.2022-10-01.2022-11-30
+mts_octnov_social_security,2023-10-01,2023-11-30,233631,USD million,NSA,observed,mts_octnov_social_security.US.2023-10-01.2023-11-30
+mts_octnov_social_security,2024-10-01,2024-11-30,249648,USD million,NSA,observed,mts_octnov_social_security.US.2024-10-01.2024-11-30
+mts_octnov_social_security,2025-10-01,2025-11-30,268107,USD million,NSA,observed,mts_octnov_social_security.US.2025-10-01.2025-11-30
+mts_octnov_social_security,2026-10-01,2026-11-30,284809,USD million,NSA,observed,mts_octnov_social_security.US.2026-10-01.2026-11-30
+mts_octnov_transportation,2022-10-01,2022-11-30,20093,USD million,NSA,observed,mts_octnov_transportation.US.2022-10-01.2022-11-30
+mts_octnov_transportation,2023-10-01,2023-11-30,21951,USD million,NSA,observed,mts_octnov_transportation.US.2023-10-01.2023-11-30
+mts_octnov_transportation,2024-10-01,2024-11-30,22634,USD million,NSA,observed,mts_octnov_transportation.US.2024-10-01.2024-11-30
+mts_octnov_transportation,2025-10-01,2025-11-30,21456,USD million,NSA,observed,mts_octnov_transportation.US.2025-10-01.2025-11-30
+mts_octnov_transportation,2026-10-01,2026-11-30,24533,USD million,NSA,observed,mts_octnov_transportation.US.2026-10-01.2026-11-30
+mts_octnov_unemployment_insurance,2022-10-01,2022-11-30,6748,USD million,NSA,observed,mts_octnov_unemployment_insurance.US.2022-10-01.2022-11-30
+mts_octnov_unemployment_insurance,2023-10-01,2023-11-30,6172,USD million,NSA,observed,mts_octnov_unemployment_insurance.US.2023-10-01.2023-11-30
+mts_octnov_unemployment_insurance,2024-10-01,2024-11-30,5769,USD million,NSA,observed,mts_octnov_unemployment_insurance.US.2024-10-01.2024-11-30
+mts_octnov_unemployment_insurance,2025-10-01,2025-11-30,6162,USD million,NSA,observed,mts_octnov_unemployment_insurance.US.2025-10-01.2025-11-30
+mts_octnov_unemployment_insurance,2026-10-01,2026-11-30,6668,USD million,NSA,observed,mts_octnov_unemployment_insurance.US.2026-10-01.2026-11-30
+mts_octnov_veterans,2022-10-01,2022-11-30,33953,USD million,NSA,observed,mts_octnov_veterans.US.2022-10-01.2022-11-30
+mts_octnov_veterans,2023-10-01,2023-11-30,40594,USD million,NSA,observed,mts_octnov_veterans.US.2023-10-01.2023-11-30
+mts_octnov_veterans,2024-10-01,2024-11-30,75273,USD million,NSA,observed,mts_octnov_veterans.US.2024-10-01.2024-11-30
+mts_octnov_veterans,2025-10-01,2025-11-30,63983,USD million,NSA,observed,mts_octnov_veterans.US.2025-10-01.2025-11-30
+mts_octnov_veterans,2026-10-01,2026-11-30,70945,USD million,NSA,observed,mts_octnov_veterans.US.2026-10-01.2026-11-30
+sl_current_exp,2019-01-01,2019-03-31,2916.52,billion USD,SAAR,observed,sl_current_exp.US.2019-01-01.2019-03-31
+sl_current_exp,2019-04-01,2019-06-30,2976.827,billion USD,SAAR,observed,sl_current_exp.US.2019-04-01.2019-06-30
+sl_current_exp,2019-07-01,2019-09-30,3022.679,billion USD,SAAR,observed,sl_current_exp.US.2019-07-01.2019-09-30
+sl_current_exp,2019-10-01,2019-12-31,3061.029,billion USD,SAAR,observed,sl_current_exp.US.2019-10-01.2019-12-31
+sl_current_exp,2020-01-01,2020-03-31,3084.255,billion USD,SAAR,observed,sl_current_exp.US.2020-01-01.2020-03-31
+sl_current_exp,2020-04-01,2020-06-30,3109.192,billion USD,SAAR,observed,sl_current_exp.US.2020-04-01.2020-06-30
+sl_current_exp,2020-07-01,2020-09-30,3165.3,billion USD,SAAR,observed,sl_current_exp.US.2020-07-01.2020-09-30
+sl_current_exp,2020-10-01,2020-12-31,3162.018,billion USD,SAAR,observed,sl_current_exp.US.2020-10-01.2020-12-31
+sl_current_exp,2021-01-01,2021-03-31,3242.47,billion USD,SAAR,observed,sl_current_exp.US.2021-01-01.2021-03-31
+sl_current_exp,2021-04-01,2021-06-30,3328.285,billion USD,SAAR,observed,sl_current_exp.US.2021-04-01.2021-06-30
+sl_current_exp,2021-07-01,2021-09-30,3413.947,billion USD,SAAR,observed,sl_current_exp.US.2021-07-01.2021-09-30
+sl_current_exp,2021-10-01,2021-12-31,3435.06,billion USD,SAAR,observed,sl_current_exp.US.2021-10-01.2021-12-31
+sl_current_exp,2022-01-01,2022-03-31,3476.575,billion USD,SAAR,observed,sl_current_exp.US.2022-01-01.2022-03-31
+sl_current_exp,2022-04-01,2022-06-30,3585.078,billion USD,SAAR,observed,sl_current_exp.US.2022-04-01.2022-06-30
+sl_current_exp,2022-07-01,2022-09-30,3618.982,billion USD,SAAR,observed,sl_current_exp.US.2022-07-01.2022-09-30
+sl_current_exp,2022-10-01,2022-12-31,3732.903,billion USD,SAAR,observed,sl_current_exp.US.2022-10-01.2022-12-31
+sl_current_exp,2023-01-01,2023-03-31,3754.51,billion USD,SAAR,observed,sl_current_exp.US.2023-01-01.2023-03-31
+sl_current_exp,2023-04-01,2023-06-30,3809.566,billion USD,SAAR,observed,sl_current_exp.US.2023-04-01.2023-06-30
+sl_current_exp,2023-07-01,2023-09-30,3858.904,billion USD,SAAR,observed,sl_current_exp.US.2023-07-01.2023-09-30
+sl_current_exp,2023-10-01,2023-12-31,3887.467,billion USD,SAAR,observed,sl_current_exp.US.2023-10-01.2023-12-31
+sl_current_exp,2024-01-01,2024-03-31,3983.702,billion USD,SAAR,observed,sl_current_exp.US.2024-01-01.2024-03-31
+sl_current_exp,2024-04-01,2024-06-30,4040.122,billion USD,SAAR,observed,sl_current_exp.US.2024-04-01.2024-06-30
+sl_current_exp,2024-07-01,2024-09-30,4092.462,billion USD,SAAR,observed,sl_current_exp.US.2024-07-01.2024-09-30
+sl_current_exp,2024-10-01,2024-12-31,4137.68,billion USD,SAAR,observed,sl_current_exp.US.2024-10-01.2024-12-31
+sl_current_exp,2025-01-01,2025-03-31,4180.12,billion USD,SAAR,observed,sl_current_exp.US.2025-01-01.2025-03-31
+sl_current_exp,2025-04-01,2025-06-30,4245.937,billion USD,SAAR,observed,sl_current_exp.US.2025-04-01.2025-06-30
+sl_current_exp,2025-07-01,2025-09-30,4346.571,billion USD,SAAR,observed,sl_current_exp.US.2025-07-01.2025-09-30
+sl_current_exp,2025-10-01,2025-12-31,4375.891,billion USD,SAAR,observed,sl_current_exp.US.2025-10-01.2025-12-31
+sl_current_exp,2026-01-01,2026-03-31,4420.897,billion USD,SAAR,observed,sl_current_exp.US.2026-01-01.2026-03-31
+sl_current_exp,2026-04-01,2026-06-30,4579.267,billion USD,SAAR,observed,sl_current_exp.US.2026-04-01.2026-06-30
+sl_current_exp,2026-07-01,2026-09-30,4644.183,billion USD,SAAR,observed,sl_current_exp.US.2026-07-01.2026-09-30
+sl_current_receipts,2025-07-01,2025-09-30,4104.247,billion USD,SAAR,observed,sl_current_receipts.US.2025-07-01.2025-09-30
+sl_current_receipts,2026-04-01,2026-06-30,4245.493,billion USD,SAAR,observed,sl_current_receipts.US.2026-04-01.2026-06-30
+sl_current_receipts,2026-07-01,2026-09-30,4278.121,billion USD,SAAR,observed,sl_current_receipts.US.2026-07-01.2026-09-30
+sl_debt,2022-10-01,2022-12-31,3.3,USD trillion,SA,observed,sl_debt.US.2022-10-01.2022-12-31
+sl_debt,2023-10-01,2023-12-31,3.3,USD trillion,SA,observed,sl_debt.US.2023-10-01.2023-12-31
+sl_debt,2024-10-01,2024-12-31,3.4,USD trillion,SA,observed,sl_debt.US.2024-10-01.2024-12-31
+sl_debt,2025-10-01,2025-12-31,3.6,USD trillion,SA,observed,sl_debt.US.2025-10-01.2025-12-31
+sl_debt,2026-01-01,2026-03-31,3.6,USD trillion,SA,observed,sl_debt.US.2026-01-01.2026-03-31
+sl_debt,2026-04-01,2026-06-30,3.7,USD trillion,SA,observed,sl_debt.US.2026-04-01.2026-06-30
+sl_debt,2026-07-01,2026-09-30,3.7,USD trillion,SA,observed,sl_debt.US.2026-07-01.2026-09-30
+sl_federal_grants,2019-01-01,2019-03-31,591.241,billion USD,SAAR,observed,sl_federal_grants.US.2019-01-01.2019-03-31
+sl_federal_grants,2019-04-01,2019-06-30,610.686,billion USD,SAAR,observed,sl_federal_grants.US.2019-04-01.2019-06-30
+sl_federal_grants,2019-07-01,2019-09-30,608.834,billion USD,SAAR,observed,sl_federal_grants.US.2019-07-01.2019-09-30
+sl_federal_grants,2019-10-01,2019-12-31,625.015,billion USD,SAAR,observed,sl_federal_grants.US.2019-10-01.2019-12-31
+sl_federal_grants,2020-01-01,2020-03-31,635.247,billion USD,SAAR,observed,sl_federal_grants.US.2020-01-01.2020-03-31
+sl_federal_grants,2020-04-01,2020-06-30,1389.302,billion USD,SAAR,observed,sl_federal_grants.US.2020-04-01.2020-06-30
+sl_federal_grants,2020-07-01,2020-09-30,736.622,billion USD,SAAR,observed,sl_federal_grants.US.2020-07-01.2020-09-30
+sl_federal_grants,2020-10-01,2020-12-31,753.639,billion USD,SAAR,observed,sl_federal_grants.US.2020-10-01.2020-12-31
+sl_federal_grants,2021-01-01,2021-03-31,777.86,billion USD,SAAR,observed,sl_federal_grants.US.2021-01-01.2021-03-31
+sl_federal_grants,2021-04-01,2021-06-30,1648.051,billion USD,SAAR,observed,sl_federal_grants.US.2021-04-01.2021-06-30
+sl_federal_grants,2021-07-01,2021-09-30,1085.458,billion USD,SAAR,observed,sl_federal_grants.US.2021-07-01.2021-09-30
+sl_federal_grants,2021-10-01,2021-12-31,929.013,billion USD,SAAR,observed,sl_federal_grants.US.2021-10-01.2021-12-31
+sl_federal_grants,2022-01-01,2022-03-31,931.307,billion USD,SAAR,observed,sl_federal_grants.US.2022-01-01.2022-03-31
+sl_federal_grants,2022-04-01,2022-06-30,964.128,billion USD,SAAR,observed,sl_federal_grants.US.2022-04-01.2022-06-30
+sl_federal_grants,2022-07-01,2022-09-30,949.992,billion USD,SAAR,observed,sl_federal_grants.US.2022-07-01.2022-09-30
+sl_federal_grants,2022-10-01,2022-12-31,947.665,billion USD,SAAR,observed,sl_federal_grants.US.2022-10-01.2022-12-31
+sl_federal_grants,2023-01-01,2023-03-31,980.893,billion USD,SAAR,observed,sl_federal_grants.US.2023-01-01.2023-03-31
+sl_federal_grants,2023-04-01,2023-06-30,986.351,billion USD,SAAR,observed,sl_federal_grants.US.2023-04-01.2023-06-30
+sl_federal_grants,2023-07-01,2023-09-30,903.225,billion USD,SAAR,observed,sl_federal_grants.US.2023-07-01.2023-09-30
+sl_federal_grants,2023-10-01,2023-12-31,934.028,billion USD,SAAR,observed,sl_federal_grants.US.2023-10-01.2023-12-31
+sl_federal_grants,2024-01-01,2024-03-31,937.358,billion USD,SAAR,observed,sl_federal_grants.US.2024-01-01.2024-03-31
+sl_federal_grants,2024-04-01,2024-06-30,944.137,billion USD,SAAR,observed,sl_federal_grants.US.2024-04-01.2024-06-30
+sl_federal_grants,2024-07-01,2024-09-30,969.031,billion USD,SAAR,observed,sl_federal_grants.US.2024-07-01.2024-09-30
+sl_federal_grants,2024-10-01,2024-12-31,985.592,billion USD,SAAR,observed,sl_federal_grants.US.2024-10-01.2024-12-31
+sl_federal_grants,2025-01-01,2025-03-31,950.231,billion USD,SAAR,observed,sl_federal_grants.US.2025-01-01.2025-03-31
+sl_federal_grants,2025-04-01,2025-06-30,984.173,billion USD,SAAR,observed,sl_federal_grants.US.2025-04-01.2025-06-30
+sl_federal_grants,2025-07-01,2025-09-30,1000.144,billion USD,SAAR,observed,sl_federal_grants.US.2025-07-01.2025-09-30
+sl_federal_grants,2025-10-01,2025-12-31,985.672,billion USD,SAAR,observed,sl_federal_grants.US.2025-10-01.2025-12-31
+sl_federal_grants,2026-01-01,2026-03-31,987.305,billion USD,SAAR,observed,sl_federal_grants.US.2026-01-01.2026-03-31
+sl_federal_grants,2026-04-01,2026-06-30,1026.257,billion USD,SAAR,observed,sl_federal_grants.US.2026-04-01.2026-06-30
+sl_federal_grants,2026-07-01,2026-09-30,1023.784,billion USD,SAAR,observed,sl_federal_grants.US.2026-07-01.2026-09-30
+sl_investment,2025-07-01,2025-09-30,646.939,billion USD,SAAR,observed,sl_investment.US.2025-07-01.2025-09-30
+sl_investment,2026-04-01,2026-06-30,675.545,billion USD,SAAR,observed,sl_investment.US.2026-04-01.2026-06-30
+sl_investment,2026-07-01,2026-09-30,688.874,billion USD,SAAR,observed,sl_investment.US.2026-07-01.2026-09-30
+sl_net_borrowing,2025-07-01,2025-09-30,-361.416,billion USD,SAAR,observed,sl_net_borrowing.US.2025-07-01.2025-09-30
+sl_net_borrowing,2026-04-01,2026-06-30,-450.524,billion USD,SAAR,observed,sl_net_borrowing.US.2026-04-01.2026-06-30
+sl_net_borrowing,2026-07-01,2026-09-30,-438.189,billion USD,SAAR,observed,sl_net_borrowing.US.2026-07-01.2026-09-30
+sl_net_saving,2019-01-01,2019-03-31,-199.7,billion USD,SAAR,observed,sl_net_saving.US.2019-01-01.2019-03-31
+sl_net_saving,2019-04-01,2019-06-30,-157.954,billion USD,SAAR,observed,sl_net_saving.US.2019-04-01.2019-06-30
+sl_net_saving,2019-07-01,2019-09-30,-217.845,billion USD,SAAR,observed,sl_net_saving.US.2019-07-01.2019-09-30
+sl_net_saving,2019-10-01,2019-12-31,-247.698,billion USD,SAAR,observed,sl_net_saving.US.2019-10-01.2019-12-31
+sl_net_saving,2020-01-01,2020-03-31,-257.107,billion USD,SAAR,observed,sl_net_saving.US.2020-01-01.2020-03-31
+sl_net_saving,2020-04-01,2020-06-30,386.393,billion USD,SAAR,observed,sl_net_saving.US.2020-04-01.2020-06-30
+sl_net_saving,2020-07-01,2020-09-30,-189.011,billion USD,SAAR,observed,sl_net_saving.US.2020-07-01.2020-09-30
+sl_net_saving,2020-10-01,2020-12-31,-128.808,billion USD,SAAR,observed,sl_net_saving.US.2020-10-01.2020-12-31
+sl_net_saving,2021-01-01,2021-03-31,-137.415,billion USD,SAAR,observed,sl_net_saving.US.2021-01-01.2021-03-31
+sl_net_saving,2021-04-01,2021-06-30,772.073,billion USD,SAAR,observed,sl_net_saving.US.2021-04-01.2021-06-30
+sl_net_saving,2021-07-01,2021-09-30,156.92,billion USD,SAAR,observed,sl_net_saving.US.2021-07-01.2021-09-30
+sl_net_saving,2021-10-01,2021-12-31,103.042,billion USD,SAAR,observed,sl_net_saving.US.2021-10-01.2021-12-31
+sl_net_saving,2022-01-01,2022-03-31,171.214,billion USD,SAAR,observed,sl_net_saving.US.2022-01-01.2022-03-31
+sl_net_saving,2022-04-01,2022-06-30,166.228,billion USD,SAAR,observed,sl_net_saving.US.2022-04-01.2022-06-30
+sl_net_saving,2022-07-01,2022-09-30,35.109,billion USD,SAAR,observed,sl_net_saving.US.2022-07-01.2022-09-30
+sl_net_saving,2022-10-01,2022-12-31,-46.99,billion USD,SAAR,observed,sl_net_saving.US.2022-10-01.2022-12-31
+sl_net_saving,2023-01-01,2023-03-31,-73.839,billion USD,SAAR,observed,sl_net_saving.US.2023-01-01.2023-03-31
+sl_net_saving,2023-04-01,2023-06-30,-108.504,billion USD,SAAR,observed,sl_net_saving.US.2023-04-01.2023-06-30
+sl_net_saving,2023-07-01,2023-09-30,-193.831,billion USD,SAAR,observed,sl_net_saving.US.2023-07-01.2023-09-30
+sl_net_saving,2023-10-01,2023-12-31,-139.189,billion USD,SAAR,observed,sl_net_saving.US.2023-10-01.2023-12-31
+sl_net_saving,2024-01-01,2024-03-31,-135.186,billion USD,SAAR,observed,sl_net_saving.US.2024-01-01.2024-03-31
+sl_net_saving,2024-04-01,2024-06-30,-169.017,billion USD,SAAR,observed,sl_net_saving.US.2024-04-01.2024-06-30
+sl_net_saving,2024-07-01,2024-09-30,-133.766,billion USD,SAAR,observed,sl_net_saving.US.2024-07-01.2024-09-30
+sl_net_saving,2024-10-01,2024-12-31,-136.238,billion USD,SAAR,observed,sl_net_saving.US.2024-10-01.2024-12-31
+sl_net_saving,2025-01-01,2025-03-31,-180.43,billion USD,SAAR,observed,sl_net_saving.US.2025-01-01.2025-03-31
+sl_net_saving,2025-04-01,2025-06-30,-182.868,billion USD,SAAR,observed,sl_net_saving.US.2025-04-01.2025-06-30
+sl_net_saving,2025-07-01,2025-09-30,-242.325,billion USD,SAAR,observed,sl_net_saving.US.2025-07-01.2025-09-30
+sl_net_saving,2025-10-01,2025-12-31,-239.378,billion USD,SAAR,observed,sl_net_saving.US.2025-10-01.2025-12-31
+sl_net_saving,2026-01-01,2026-03-31,-264.932,billion USD,SAAR,observed,sl_net_saving.US.2026-01-01.2026-03-31
+sl_net_saving,2026-04-01,2026-06-30,-333.774,billion USD,SAAR,observed,sl_net_saving.US.2026-04-01.2026-06-30
+sl_net_saving,2026-07-01,2026-09-30,-366.062,billion USD,SAAR,observed,sl_net_saving.US.2026-07-01.2026-09-30
+sl_property_tax,2025-07-01,2025-09-30,792.277,billion USD,SAAR,observed,sl_property_tax.US.2025-07-01.2025-09-30
+sl_property_tax,2026-04-01,2026-06-30,815.459,billion USD,SAAR,observed,sl_property_tax.US.2026-04-01.2026-06-30
+sl_property_tax,2026-07-01,2026-09-30,826.151,billion USD,SAAR,observed,sl_property_tax.US.2026-07-01.2026-09-30
+sl_tax,2019-01-01,2019-03-31,1878.828,billion USD,SAAR,observed,sl_tax.US.2019-01-01.2019-03-31
+sl_tax,2019-04-01,2019-06-30,1958.878,billion USD,SAAR,observed,sl_tax.US.2019-04-01.2019-06-30
+sl_tax,2019-07-01,2019-09-30,1946.395,billion USD,SAAR,observed,sl_tax.US.2019-07-01.2019-09-30
+sl_tax,2019-10-01,2019-12-31,1933.92,billion USD,SAAR,observed,sl_tax.US.2019-10-01.2019-12-31
+sl_tax,2020-01-01,2020-03-31,1932.238,billion USD,SAAR,observed,sl_tax.US.2020-01-01.2020-03-31
+sl_tax,2020-04-01,2020-06-30,1846.651,billion USD,SAAR,observed,sl_tax.US.2020-04-01.2020-06-30
+sl_tax,2020-07-01,2020-09-30,1986.214,billion USD,SAAR,observed,sl_tax.US.2020-07-01.2020-09-30
+sl_tax,2020-10-01,2020-12-31,2019.496,billion USD,SAAR,observed,sl_tax.US.2020-10-01.2020-12-31
+sl_tax,2021-01-01,2021-03-31,2072.738,billion USD,SAAR,observed,sl_tax.US.2021-01-01.2021-03-31
+sl_tax,2021-04-01,2021-06-30,2202.287,billion USD,SAAR,observed,sl_tax.US.2021-04-01.2021-06-30
+sl_tax,2021-07-01,2021-09-30,2231.102,billion USD,SAAR,observed,sl_tax.US.2021-07-01.2021-09-30
+sl_tax,2021-10-01,2021-12-31,2348.253,billion USD,SAAR,observed,sl_tax.US.2021-10-01.2021-12-31
+sl_tax,2022-01-01,2022-03-31,2447.735,billion USD,SAAR,observed,sl_tax.US.2022-01-01.2022-03-31
+sl_tax,2022-04-01,2022-06-30,2501.264,billion USD,SAAR,observed,sl_tax.US.2022-04-01.2022-06-30
+sl_tax,2022-07-01,2022-09-30,2419.502,billion USD,SAAR,observed,sl_tax.US.2022-07-01.2022-09-30
+sl_tax,2022-10-01,2022-12-31,2420.668,billion USD,SAAR,observed,sl_tax.US.2022-10-01.2022-12-31
+sl_tax,2023-01-01,2023-03-31,2393.7,billion USD,SAAR,observed,sl_tax.US.2023-01-01.2023-03-31
+sl_tax,2023-04-01,2023-06-30,2391.102,billion USD,SAAR,observed,sl_tax.US.2023-04-01.2023-06-30
+sl_tax,2023-07-01,2023-09-30,2419.906,billion USD,SAAR,observed,sl_tax.US.2023-07-01.2023-09-30
+sl_tax,2023-10-01,2023-12-31,2450.235,billion USD,SAAR,observed,sl_tax.US.2023-10-01.2023-12-31
+sl_tax,2024-01-01,2024-03-31,2478.39,billion USD,SAAR,observed,sl_tax.US.2024-01-01.2024-03-31
+sl_tax,2024-04-01,2024-06-30,2523.664,billion USD,SAAR,observed,sl_tax.US.2024-04-01.2024-06-30
+sl_tax,2024-07-01,2024-09-30,2568.445,billion USD,SAAR,observed,sl_tax.US.2024-07-01.2024-09-30
+sl_tax,2024-10-01,2024-12-31,2592.427,billion USD,SAAR,observed,sl_tax.US.2024-10-01.2024-12-31
+sl_tax,2025-01-01,2025-03-31,2623.178,billion USD,SAAR,observed,sl_tax.US.2025-01-01.2025-03-31
+sl_tax,2025-04-01,2025-06-30,2647.503,billion USD,SAAR,observed,sl_tax.US.2025-04-01.2025-06-30
+sl_tax,2025-07-01,2025-09-30,2675.503,billion USD,SAAR,observed,sl_tax.US.2025-07-01.2025-09-30
+sl_tax,2025-10-01,2025-12-31,2725.027,billion USD,SAAR,observed,sl_tax.US.2025-10-01.2025-12-31
+sl_tax,2026-01-01,2026-03-31,2743.623,billion USD,SAAR,observed,sl_tax.US.2026-01-01.2026-03-31
+sl_tax,2026-04-01,2026-06-30,2793.599,billion USD,SAAR,observed,sl_tax.US.2026-04-01.2026-06-30
+sl_tax,2026-07-01,2026-09-30,2817.643,billion USD,SAAR,observed,sl_tax.US.2026-07-01.2026-09-30
+sl_total_expenditures,2025-07-01,2025-09-30,4580.487,billion USD,SAAR,observed,sl_total_expenditures.US.2025-07-01.2025-09-30
+sl_total_expenditures,2026-04-01,2026-06-30,4821.414,billion USD,SAAR,observed,sl_total_expenditures.US.2026-04-01.2026-06-30
+sl_total_expenditures,2026-07-01,2026-09-30,4890.415,billion USD,SAAR,observed,sl_total_expenditures.US.2026-07-01.2026-09-30
+sl_total_receipts,2025-07-01,2025-09-30,4219.071,billion USD,SAAR,observed,sl_total_receipts.US.2025-07-01.2025-09-30
+sl_total_receipts,2026-04-01,2026-06-30,4370.89,billion USD,SAAR,observed,sl_total_receipts.US.2026-04-01.2026-06-30
+sl_total_receipts,2026-07-01,2026-09-30,4452.226,billion USD,SAAR,observed,sl_total_receipts.US.2026-07-01.2026-09-30
+treasury_avg_rate_bills,2026-11-01,2026-11-30,4.101,percent,NSA,observed,treasury_avg_rate_bills.US.2026-11-01.2026-11-30
+treasury_avg_rate_bonds,2026-11-01,2026-11-30,3.495,percent,NSA,observed,treasury_avg_rate_bonds.US.2026-11-01.2026-11-30
+treasury_avg_rate_frn,2026-11-01,2026-11-30,4.293,percent,NSA,observed,treasury_avg_rate_frn.US.2026-11-01.2026-11-30
+treasury_avg_rate_marketable,2026-11-01,2026-11-30,3.625,percent,NSA,observed,treasury_avg_rate_marketable.US.2026-11-01.2026-11-30
+treasury_avg_rate_notes,2026-11-01,2026-11-30,3.451,percent,NSA,observed,treasury_avg_rate_notes.US.2026-11-01.2026-11-30
+treasury_avg_rate_tips,2026-11-01,2026-11-30,1.243,percent,NSA,observed,treasury_avg_rate_tips.US.2026-11-01.2026-11-30
+treasury_wam,2023-10-31,2023-10-31,71.4,months,NSA,observed,treasury_wam.US.2023-10-31.2023-10-31
+treasury_wam,2024-04-30,2024-04-30,71.1,months,NSA,observed,treasury_wam.US.2024-04-30.2024-04-30
+treasury_wam,2026-07-31,2026-07-31,70,months,NSA,observed,treasury_wam.US.2026-07-31.2026-07-31
+treasury_wam,2026-11-02,2026-11-02,69.1,months,NSA,observed,treasury_wam.US.2026-11-02.2026-11-02
+usaspending_foreign_pop_obligations,2018-10-01,2019-09-30,,USD,NSA,unavailable,usaspending_foreign_pop_obligations.US.2018-10-01.2019-09-30
+usaspending_foreign_pop_obligations,2019-10-01,2020-09-30,,USD,NSA,unavailable,usaspending_foreign_pop_obligations.US.2019-10-01.2020-09-30
+usaspending_foreign_pop_obligations,2020-10-01,2021-09-30,,USD,NSA,unavailable,usaspending_foreign_pop_obligations.US.2020-10-01.2021-09-30
+usaspending_foreign_pop_obligations,2021-10-01,2022-09-30,,USD,NSA,unavailable,usaspending_foreign_pop_obligations.US.2021-10-01.2022-09-30
+usaspending_foreign_pop_obligations,2022-10-01,2023-09-30,,USD,NSA,unavailable,usaspending_foreign_pop_obligations.US.2022-10-01.2023-09-30
+usaspending_foreign_pop_obligations,2023-10-01,2024-09-30,,USD,NSA,unavailable,usaspending_foreign_pop_obligations.US.2023-10-01.2024-09-30
+usaspending_foreign_pop_obligations,2024-10-01,2025-09-30,,USD,NSA,unavailable,usaspending_foreign_pop_obligations.US.2024-10-01.2025-09-30
+usaspending_foreign_pop_obligations,2025-10-01,2026-09-30,,USD,NSA,unavailable,usaspending_foreign_pop_obligations.US.2025-10-01.2026-09-30

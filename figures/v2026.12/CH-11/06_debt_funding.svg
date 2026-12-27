@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="767" viewBox="0 0 1000 767">
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="26.0" y="38.0" fill="#172b3a" font-size="25" font-weight="bold" text-anchor="start">More Treasury bills outstanding increase short-term rollover exposure</text>
+<text x="26.0" y="62.0" fill="#172b3a" font-size="15" font-weight="normal" text-anchor="start">United States public-held marketable Treasury stocks · matched November 2024–26</text>
+<text x="26.0" y="90.0" fill="#172b3a" font-size="17" font-weight="bold" text-anchor="start">Public-held marketable securities by instrument</text>
+<text x="75.0" y="108.0" fill="#172b3a" font-size="12" font-weight="normal" text-anchor="start">Nominal USD trillion, end-Nov</text>
+<line x1="75.0" x2="700.0" y1="321.0" y2="321.0" stroke="#8698a3" stroke-width="1"/>
+<text x="67.0" y="325.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">0</text>
+<line x1="75.0" x2="700.0" y1="268.5" y2="268.5" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="272.5" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">5</text>
+<line x1="75.0" x2="700.0" y1="216.0" y2="216.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="220.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">10</text>
+<line x1="75.0" x2="700.0" y1="163.5" y2="163.5" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="167.5" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">15</text>
+<line x1="75.0" x2="700.0" y1="111.0" y2="111.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="115.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">20</text>
+<line x1="75.0" x2="75.0" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="75.0" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2024</text>
+<line x1="387.5" x2="387.5" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="387.5" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2025</text>
+<line x1="700.0" x2="700.0" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="700.0" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2026</text>
+<polyline points="75.00,169.76 387.50,158.32 700.00,148.62" stroke="#364A91" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<circle cx="700.00" cy="148.62" r="3.3" fill="#364A91"/>
+<line x1="721.0" x2="741.0" y1="122.0" y2="122.0" stroke="#364A91" stroke-width="3"/>
+<text x="748.0" y="126.0" fill="#172b3a" font-size="13" font-weight="bold" text-anchor="start">Notes</text>
+<text x="748.0" y="141.0" fill="#364A91" font-size="12" font-weight="normal" text-anchor="start">2026: $16.42T</text>
+<polyline points="75.00,253.92 387.50,250.41 700.00,241.11" stroke="#C26727" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<circle cx="700.00" cy="241.11" r="3.3" fill="#C26727"/>
+<line x1="721.0" x2="741.0" y1="153.0" y2="153.0" stroke="#C26727" stroke-width="3"/>
+<text x="748.0" y="157.0" fill="#172b3a" font-size="13" font-weight="bold" text-anchor="start">Bills</text>
+<text x="748.0" y="172.0" fill="#C26727" font-size="12" font-weight="normal" text-anchor="start">2026: $7.61T</text>
+<polyline points="75.00,271.11 387.50,266.52 700.00,262.41" stroke="#137C80" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<circle cx="700.00" cy="262.41" r="3.3" fill="#137C80"/>
+<line x1="721.0" x2="741.0" y1="184.0" y2="184.0" stroke="#137C80" stroke-width="3"/>
+<text x="748.0" y="188.0" fill="#172b3a" font-size="13" font-weight="bold" text-anchor="start">Bonds</text>
+<text x="748.0" y="203.0" fill="#137C80" font-size="12" font-weight="normal" text-anchor="start">2026: $5.58T</text>
+<polyline points="75.00,299.44 387.50,298.94 700.00,298.01" stroke="#99648A" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<circle cx="700.00" cy="298.01" r="3.3" fill="#99648A"/>
+<line x1="721.0" x2="741.0" y1="215.0" y2="215.0" stroke="#99648A" stroke-width="3"/>
+<text x="748.0" y="219.0" fill="#172b3a" font-size="13" font-weight="bold" text-anchor="start">TIPS</text>
+<text x="748.0" y="234.0" fill="#99648A" font-size="12" font-weight="normal" text-anchor="start">2026: $2.19T</text>
+<polyline points="75.00,314.64 387.50,313.94 700.00,313.83" stroke="#607284" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<circle cx="700.00" cy="313.83" r="3.3" fill="#607284"/>
+<line x1="721.0" x2="741.0" y1="246.0" y2="246.0" stroke="#607284" stroke-width="3"/>
+<text x="748.0" y="250.0" fill="#172b3a" font-size="13" font-weight="bold" text-anchor="start">Floating-rate notes</text>
+<text x="748.0" y="265.0" fill="#607284" font-size="12" font-weight="normal" text-anchor="start">2026: $0.68T</text>
+<text x="26.0" y="380.0" fill="#172b3a" font-size="17" font-weight="bold" text-anchor="start">Average interest rate on outstanding securities, November 2026</text>
+<text x="304.0" y="398.0" fill="#172b3a" font-size="12" font-weight="normal" text-anchor="start">Percent, Treasury published rates</text>
+<line x1="378.7" x2="378.7" y1="401.0" y2="611.0" stroke="#8495a1" stroke-width="1.3"/>
+<line x1="378.7" x2="378.7" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="378.7" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">0</text>
+<line x1="596.1" x2="596.1" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="596.1" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2</text>
+<line x1="813.5" x2="813.5" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="813.5" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">4</text>
+<text x="26.0" y="422.5" fill="#172b3a" font-size="13" font-weight="normal" text-anchor="start">Total marketable</text>
+<rect x="378.7" y="409.5" width="394.1" height="18.0" fill="#364A91"/>
+<text x="778.7" y="422.5" fill="#364A91" font-size="12" font-weight="bold" text-anchor="start">3.625%</text>
+<text x="26.0" y="457.5" fill="#172b3a" font-size="13" font-weight="normal" text-anchor="start">Bills</text>
+<rect x="378.7" y="444.5" width="445.8" height="18.0" fill="#C26727"/>
+<text x="830.5" y="457.5" fill="#C26727" font-size="12" font-weight="bold" text-anchor="start">4.101%</text>
+<text x="26.0" y="492.5" fill="#172b3a" font-size="13" font-weight="normal" text-anchor="start">Notes</text>
+<rect x="378.7" y="479.5" width="375.1" height="18.0" fill="#137C80"/>
+<text x="759.8" y="492.5" fill="#137C80" font-size="12" font-weight="bold" text-anchor="start">3.451%</text>
+<text x="26.0" y="527.5" fill="#172b3a" font-size="13" font-weight="normal" text-anchor="start">Bonds</text>
+<rect x="378.7" y="514.5" width="379.9" height="18.0" fill="#137C80"/>
+<text x="764.6" y="527.5" fill="#137C80" font-size="12" font-weight="bold" text-anchor="start">3.495%</text>
+<text x="26.0" y="562.5" fill="#172b3a" font-size="13" font-weight="normal" text-anchor="start">TIPS (coupon)</text>
+<rect x="378.7" y="549.5" width="135.1" height="18.0" fill="#99648A"/>
+<text x="519.8" y="562.5" fill="#99648A" font-size="12" font-weight="bold" text-anchor="start">1.243%</text>
+<text x="26.0" y="597.5" fill="#172b3a" font-size="13" font-weight="normal" text-anchor="start">Floating-rate notes</text>
+<rect x="378.7" y="584.5" width="466.7" height="18.0" fill="#607284"/>
+<text x="851.3" y="597.5" fill="#607284" font-size="12" font-weight="bold" text-anchor="start">4.293%</text>
+<line x1="26.0" x2="974.0" y1="673.0" y2="673.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="26.0" y="691.0" fill="#526674" font-size="12" font-weight="normal" text-anchor="start">Source: MSPD Table I Nov 2024–26; Nov 2026 Treasury average-rate table; Nov 4 Treasury TBAC refunding.</text>
+<text x="26.0" y="710.0" fill="#526674" font-size="12" font-weight="normal" text-anchor="start">Bills are 23.4% of public-held marketable debt in Nov 2026; this is not the share of all debt maturing within a year.</text>
+<text x="26.0" y="729.0" fill="#526674" font-size="12" font-weight="normal" text-anchor="start">Weighted average maturity 69.1 months on Nov 2. Average contractual rates differ from new-issue market yields.</text>
+</g></svg>
