@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="767" viewBox="0 0 1000 767">
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="26.0" y="38.0" fill="#172b3a" font-size="25" font-weight="bold" text-anchor="start">Fed assets turn upward from their 2025 December level</text>
+<text x="26.0" y="62.0" fill="#172b3a" font-size="15" font-weight="normal" text-anchor="start">Federal Reserve H.4.1 · selected mid-December Wednesdays 2019–26 · USD trillions, NSA</text>
+<text x="26.0" y="90.0" fill="#172b3a" font-size="17" font-weight="bold" text-anchor="start">Selected December Federal Reserve total assets</text>
+<text x="75.0" y="108.0" fill="#172b3a" font-size="12" font-weight="normal" text-anchor="start">USD trillion</text>
+<line x1="75.0" x2="700.0" y1="321.0" y2="321.0" stroke="#8698a3" stroke-width="1"/>
+<text x="67.0" y="325.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">0</text>
+<line x1="75.0" x2="700.0" y1="279.0" y2="279.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="283.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">2</text>
+<line x1="75.0" x2="700.0" y1="237.0" y2="237.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="241.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">4</text>
+<line x1="75.0" x2="700.0" y1="195.0" y2="195.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="199.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">6</text>
+<line x1="75.0" x2="700.0" y1="153.0" y2="153.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="157.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">8</text>
+<line x1="75.0" x2="700.0" y1="111.0" y2="111.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="115.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">10</text>
+<line x1="75.0" x2="75.0" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="75.0" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2019</text>
+<line x1="164.3" x2="164.3" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="164.3" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2020</text>
+<line x1="253.6" x2="253.6" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="253.6" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2021</text>
+<line x1="342.9" x2="342.9" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="342.9" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2022</text>
+<line x1="432.1" x2="432.1" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="432.1" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2023</text>
+<line x1="521.4" x2="521.4" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="521.4" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2024</text>
+<line x1="610.7" x2="610.7" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="610.7" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2025</text>
+<line x1="700.0" x2="700.0" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="700.0" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2026</text>
+<polyline points="75.00,234.12 164.29,166.39 253.57,137.11 342.86,140.75 432.14,158.79 521.43,176.32 610.71,183.31 700.00,179.26" stroke="#364A91" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<circle cx="700.00" cy="179.26" r="3.3" fill="#364A91"/>
+<line x1="721.0" x2="741.0" y1="122.0" y2="122.0" stroke="#364A91" stroke-width="3"/>
+<text x="748.0" y="126.0" fill="#172b3a" font-size="13" font-weight="bold" text-anchor="start">Consolidated assets</text>
+<text x="748.0" y="141.0" fill="#364A91" font-size="12" font-weight="normal" text-anchor="start">2026: $6.75T</text>
+<text x="26.0" y="380.0" fill="#172b3a" font-size="17" font-weight="bold" text-anchor="start">Selected December reserve balances and reverse repos</text>
+<text x="75.0" y="398.0" fill="#172b3a" font-size="12" font-weight="normal" text-anchor="start">USD trillion</text>
+<line x1="75.0" x2="700.0" y1="611.0" y2="611.0" stroke="#8698a3" stroke-width="1"/>
+<text x="67.0" y="615.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">0</text>
+<line x1="75.0" x2="700.0" y1="569.0" y2="569.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="573.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">1</text>
+<line x1="75.0" x2="700.0" y1="527.0" y2="527.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="531.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">2</text>
+<line x1="75.0" x2="700.0" y1="485.0" y2="485.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="489.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">3</text>
+<line x1="75.0" x2="700.0" y1="443.0" y2="443.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="447.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">4</text>
+<line x1="75.0" x2="700.0" y1="401.0" y2="401.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="405.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">5</text>
+<line x1="75.0" x2="75.0" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="75.0" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2019</text>
+<line x1="164.3" x2="164.3" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="164.3" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2020</text>
+<line x1="253.6" x2="253.6" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="253.6" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2021</text>
+<line x1="342.9" x2="342.9" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="342.9" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2022</text>
+<line x1="432.1" x2="432.1" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="432.1" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2023</text>
+<line x1="521.4" x2="521.4" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="521.4" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2024</text>
+<line x1="610.7" x2="610.7" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="610.7" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2025</text>
+<line x1="700.0" x2="700.0" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="700.0" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2026</text>
+<polyline points="75.00,542.48 164.29,477.91 253.57,431.51 342.86,477.83 432.14,464.95 521.43,475.03 610.71,487.79 700.00,488.38" stroke="#137C80" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<circle cx="700.00" cy="488.38" r="3.3" fill="#137C80"/>
+<line x1="721.0" x2="741.0" y1="412.0" y2="412.0" stroke="#137C80" stroke-width="3"/>
+<text x="748.0" y="416.0" fill="#172b3a" font-size="13" font-weight="bold" text-anchor="start">Reserve balances</text>
+<text x="748.0" y="431.0" fill="#137C80" font-size="12" font-weight="normal" text-anchor="start">2026: $2.92T</text>
+<polyline points="75.00,599.91 164.29,602.98 253.57,530.03 342.86,503.84 432.14,563.78 521.43,589.07 610.71,597.05 700.00,596.74" stroke="#C26727" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<circle cx="700.00" cy="596.74" r="3.3" fill="#C26727"/>
+<line x1="721.0" x2="741.0" y1="443.0" y2="443.0" stroke="#C26727" stroke-width="3"/>
+<text x="748.0" y="447.0" fill="#172b3a" font-size="13" font-weight="bold" text-anchor="start">Total reverse repos</text>
+<text x="748.0" y="462.0" fill="#C26727" font-size="12" font-weight="normal" text-anchor="start">2026: $0.34T</text>
+<line x1="26.0" x2="974.0" y1="673.0" y2="673.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="26.0" y="691.0" fill="#526674" font-size="12" font-weight="normal" text-anchor="start">Source: Federal Reserve H.4.1 dated releases 2019–26; latest Dec 17 release (Dec 16 Wednesday).</text>
+<text x="26.0" y="710.0" fill="#526674" font-size="12" font-weight="normal" text-anchor="start">These are actual Wednesday stocks, not monthly averages or summed balances. Total reverse repos include foreign official accounts.</text>
+<text x="26.0" y="729.0" fill="#526674" font-size="12" font-weight="normal" text-anchor="start">Reserve balances and reverse repos are Fed liabilities; total assets not additive with these measures.</text>
+</g></svg>

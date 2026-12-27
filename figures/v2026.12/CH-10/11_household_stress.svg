@@ -1,0 +1,135 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1076" viewBox="0 0 1000 1076">
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="26.0" y="38.0" fill="#172b3a" font-size="25" font-weight="bold" text-anchor="start">Consumer repayment stress is not one measure</text>
+<text x="26.0" y="62.0" fill="#172b3a" font-size="15" font-weight="normal" text-anchor="start">U.S. household debt service burden and loan delinquency · accepted CH-04 quarterly history</text>
+<text x="26.0" y="90.0" fill="#172b3a" font-size="17" font-weight="bold" text-anchor="start">Required household debt payments relative to income</text>
+<text x="75.0" y="108.0" fill="#172b3a" font-size="12" font-weight="normal" text-anchor="start">Percent of disposable personal income, SA</text>
+<line x1="75.0" x2="700.0" y1="321.0" y2="321.0" stroke="#8698a3" stroke-width="1"/>
+<text x="67.0" y="325.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">0</text>
+<line x1="75.0" x2="700.0" y1="279.0" y2="279.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="283.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">2.5</text>
+<line x1="75.0" x2="700.0" y1="237.0" y2="237.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="241.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">5</text>
+<line x1="75.0" x2="700.0" y1="195.0" y2="195.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="199.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">7.5</text>
+<line x1="75.0" x2="700.0" y1="153.0" y2="153.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="157.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">10</text>
+<line x1="75.0" x2="700.0" y1="111.0" y2="111.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="115.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">12.5</text>
+<line x1="75.0" x2="75.0" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="75.0" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2019</text>
+<line x1="158.3" x2="158.3" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="158.3" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2020</text>
+<line x1="241.7" x2="241.7" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="241.7" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2021</text>
+<line x1="325.0" x2="325.0" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="325.0" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2022</text>
+<line x1="408.3" x2="408.3" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="408.3" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2023</text>
+<line x1="491.7" x2="491.7" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="491.7" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2024</text>
+<line x1="575.0" x2="575.0" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="575.0" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2025</text>
+<line x1="658.3" x2="658.3" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="658.3" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2026</text>
+<polyline points="75.00,127.80 95.83,125.67 116.67,125.34 137.50,123.98 158.33,126.27 179.17,157.37 200.00,152.02 220.83,146.46 241.67,168.86 262.50,155.48 283.33,153.02 304.17,149.45 325.00,145.15 345.83,141.53 366.67,143.45 387.50,140.69 408.33,143.46 429.17,143.49 450.00,141.14 470.83,135.81 491.67,136.18 512.50,137.00 533.33,135.02 554.17,135.21 575.00,134.87 595.83,135.07 616.67,133.31 637.50,132.33 658.33,135.55 679.17,136.67 700.00,135.06" stroke="#364A91" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<circle cx="700.00" cy="135.06" r="3.3" fill="#364A91"/>
+<line x1="721.0" x2="741.0" y1="122.0" y2="122.0" stroke="#364A91" stroke-width="3"/>
+<text x="748.0" y="126.0" fill="#172b3a" font-size="13" font-weight="bold" text-anchor="start">Total debt service</text>
+<text x="748.0" y="141.0" fill="#364A91" font-size="12" font-weight="normal" text-anchor="start">2026 Q3: 11.07%</text>
+<polyline points="75.00,225.94 95.83,225.35 116.67,224.41 137.50,223.40 158.33,225.66 179.17,241.85 200.00,239.66 220.83,237.18 241.67,248.89 262.50,242.92 283.33,241.86 304.17,240.51 325.00,239.66 345.83,237.15 366.67,237.18 387.50,235.13 408.33,237.21 429.17,236.47 450.00,235.13 470.83,229.87 491.67,230.81 512.50,232.19 533.33,230.93 554.17,230.25 575.00,231.44 595.83,232.45 616.67,231.48 637.50,231.02 658.33,233.17 679.17,233.39 700.00,232.86" stroke="#137C80" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<circle cx="700.00" cy="232.86" r="3.3" fill="#137C80"/>
+<line x1="721.0" x2="741.0" y1="153.0" y2="153.0" stroke="#137C80" stroke-width="3"/>
+<text x="748.0" y="157.0" fill="#172b3a" font-size="13" font-weight="bold" text-anchor="start">Consumer debt service</text>
+<text x="748.0" y="172.0" fill="#137C80" font-size="12" font-weight="normal" text-anchor="start">2026 Q3: 5.25%</text>
+<text x="26.0" y="380.0" fill="#172b3a" font-size="17" font-weight="bold" text-anchor="start">Bank loan delinquency: outstanding balances 30+ days past due or nonaccrual</text>
+<text x="75.0" y="398.0" fill="#172b3a" font-size="12" font-weight="normal" text-anchor="start">Percent of loans, SA</text>
+<line x1="75.0" x2="700.0" y1="611.0" y2="611.0" stroke="#8698a3" stroke-width="1"/>
+<text x="67.0" y="615.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">0</text>
+<line x1="75.0" x2="700.0" y1="558.5" y2="558.5" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="562.5" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">1</text>
+<line x1="75.0" x2="700.0" y1="506.0" y2="506.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="510.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">2</text>
+<line x1="75.0" x2="700.0" y1="453.5" y2="453.5" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="457.5" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">3</text>
+<line x1="75.0" x2="700.0" y1="401.0" y2="401.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="405.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">4</text>
+<line x1="75.0" x2="75.0" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="75.0" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2019</text>
+<line x1="158.3" x2="158.3" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="158.3" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2020</text>
+<line x1="241.7" x2="241.7" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="241.7" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2021</text>
+<line x1="325.0" x2="325.0" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="325.0" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2022</text>
+<line x1="408.3" x2="408.3" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="408.3" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2023</text>
+<line x1="491.7" x2="491.7" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="491.7" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2024</text>
+<line x1="575.0" x2="575.0" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="575.0" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2025</text>
+<line x1="658.3" x2="658.3" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="658.3" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2026</text>
+<polyline points="75.00,477.65 95.83,475.02 116.67,474.50 137.50,473.98 158.33,469.77 179.17,482.38 200.00,506.52 220.83,500.75 241.67,512.30 262.50,527.52 283.33,530.67 304.17,528.58 325.00,522.27 345.83,514.92 366.67,503.38 387.50,492.35 408.33,481.32 429.17,466.62 450.00,456.65 470.83,448.25 491.67,444.58 512.50,441.43 533.33,443.00 554.17,449.30 575.00,450.88 595.83,451.40 616.67,454.55 637.50,456.65 658.33,458.23 679.17,461.38 700.00,462.42" stroke="#364A91" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<circle cx="700.00" cy="462.42" r="3.3" fill="#364A91"/>
+<line x1="721.0" x2="741.0" y1="412.0" y2="412.0" stroke="#364A91" stroke-width="3"/>
+<text x="748.0" y="416.0" fill="#172b3a" font-size="13" font-weight="bold" text-anchor="start">Bank cards</text>
+<text x="748.0" y="431.0" fill="#364A91" font-size="12" font-weight="normal" text-anchor="start">2026 Q3: 2.83%</text>
+<polyline points="75.00,489.20 95.83,487.62 116.67,488.68 137.50,487.62 158.33,481.85 179.17,506.00 200.00,515.98 220.83,509.15 241.67,522.27 262.50,530.67 283.33,531.20 304.17,529.62 325.00,524.38 345.83,516.50 366.67,510.20 387.50,502.32 408.33,494.45 429.17,486.57 450.00,478.70 470.83,473.45 491.67,470.30 512.50,468.20 533.33,467.68 554.17,466.10 575.00,465.57 595.83,466.62 616.67,468.20 637.50,472.93 658.33,472.40 679.17,472.93 700.00,473.45" stroke="#137C80" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<circle cx="700.00" cy="473.45" r="3.3" fill="#137C80"/>
+<line x1="721.0" x2="741.0" y1="443.0" y2="443.0" stroke="#137C80" stroke-width="3"/>
+<text x="748.0" y="447.0" fill="#172b3a" font-size="13" font-weight="bold" text-anchor="start">Bank consumer</text>
+<text x="748.0" y="462.0" fill="#137C80" font-size="12" font-weight="normal" text-anchor="start">2026 Q3: 2.62%</text>
+<polyline points="75.00,469.77 95.83,474.50 116.67,482.90 137.50,488.15 158.33,487.62 179.17,477.65 200.00,461.90 220.83,466.62 241.67,470.83 262.50,481.32 283.33,490.25 304.17,490.77 325.00,501.27 345.83,508.62 366.67,513.88 387.50,517.02 408.33,519.65 429.17,520.70 450.00,520.17 470.83,521.75 491.67,521.75 512.50,520.70 533.33,519.65 554.17,517.55 575.00,518.08 595.83,517.55 616.67,517.02 637.50,516.50 658.33,512.30 679.17,513.88 700.00,515.98" stroke="#99648A" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<circle cx="700.00" cy="515.98" r="3.3" fill="#99648A"/>
+<line x1="721.0" x2="741.0" y1="474.0" y2="474.0" stroke="#99648A" stroke-width="3"/>
+<text x="748.0" y="478.0" fill="#172b3a" font-size="13" font-weight="bold" text-anchor="start">Bank residential mortgage</text>
+<text x="748.0" y="493.0" fill="#99648A" font-size="12" font-weight="normal" text-anchor="start">2026 Q3: 1.81%</text>
+<text x="26.0" y="670.0" fill="#172b3a" font-size="17" font-weight="bold" text-anchor="start">NY Fed CCP: annualized flow into serious delinquency, matched Q3</text>
+<text x="75.0" y="688.0" fill="#172b3a" font-size="12" font-weight="normal" text-anchor="start">Percent of eligible balance, annualized</text>
+<line x1="75.0" x2="700.0" y1="901.0" y2="901.0" stroke="#8698a3" stroke-width="1"/>
+<text x="67.0" y="905.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">0</text>
+<line x1="75.0" x2="700.0" y1="831.0" y2="831.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="835.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">5</text>
+<line x1="75.0" x2="700.0" y1="761.0" y2="761.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="765.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">10</text>
+<line x1="75.0" x2="700.0" y1="691.0" y2="691.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="695.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">15</text>
+<line x1="75.0" x2="75.0" y1="901.0" y2="906.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="75.0" y="920.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2019</text>
+<line x1="164.3" x2="164.3" y1="901.0" y2="906.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="164.3" y="920.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2020</text>
+<line x1="253.6" x2="253.6" y1="901.0" y2="906.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="253.6" y="920.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2021</text>
+<line x1="342.9" x2="342.9" y1="901.0" y2="906.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="342.9" y="920.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2022</text>
+<line x1="432.1" x2="432.1" y1="901.0" y2="906.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="432.1" y="920.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2023</text>
+<line x1="521.4" x2="521.4" y1="901.0" y2="906.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="521.4" y="920.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2024</text>
+<line x1="610.7" x2="610.7" y1="901.0" y2="906.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="610.7" y="920.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2025</text>
+<line x1="700.0" x2="700.0" y1="901.0" y2="906.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="700.0" y="920.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2026</text>
+<polyline points="75.00,828.76 164.29,834.78 253.57,856.20 342.86,849.34 432.14,820.08 521.43,801.60 610.71,802.30 700.00,804.82" stroke="#C26727" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<circle cx="700.00" cy="804.82" r="3.3" fill="#C26727"/>
+<line x1="721.0" x2="741.0" y1="702.0" y2="702.0" stroke="#C26727" stroke-width="3"/>
+<text x="748.0" y="706.0" fill="#172b3a" font-size="13" font-weight="bold" text-anchor="start">Credit cards</text>
+<text x="748.0" y="721.0" fill="#C26727" font-size="12" font-weight="normal" text-anchor="start">2026: 6.87%</text>
+<polyline points="75.00,868.24 164.29,871.74 253.57,878.60 342.86,872.72 432.14,865.58 521.43,860.40 610.71,859.14 700.00,858.72" stroke="#137C80" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<circle cx="700.00" cy="858.72" r="3.3" fill="#137C80"/>
+<line x1="721.0" x2="741.0" y1="733.0" y2="733.0" stroke="#137C80" stroke-width="3"/>
+<text x="748.0" y="737.0" fill="#172b3a" font-size="13" font-weight="bold" text-anchor="start">Auto loans</text>
+<text x="748.0" y="752.0" fill="#137C80" font-size="12" font-weight="normal" text-anchor="start">2026: 3.02%</text>
+<polyline points="75.00,771.36 164.29,839.96 253.57,885.60 342.86,886.44 432.14,890.22 521.43,890.22 610.71,701.36 700.00,792.92" stroke="#99648A" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<circle cx="700.00" cy="792.92" r="3.3" fill="#99648A"/>
+<line x1="721.0" x2="741.0" y1="764.0" y2="764.0" stroke="#99648A" stroke-width="3"/>
+<text x="748.0" y="768.0" fill="#172b3a" font-size="13" font-weight="bold" text-anchor="start">Student loans</text>
+<text x="748.0" y="783.0" fill="#99648A" font-size="12" font-weight="normal" text-anchor="start">2026: 7.72%</text>
+<line x1="26.0" x2="974.0" y1="963.0" y2="963.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="26.0" y="981.0" fill="#526674" font-size="12" font-weight="normal" text-anchor="start">Source: accepted CH-04, Fed household debt service and bank delinquency rates; NY Fed CCP Q3 2026.</text>
+<text x="26.0" y="1000.0" fill="#526674" font-size="12" font-weight="normal" text-anchor="start">Debt service denominator = disposable personal income; bank delinquency is 30+ days past due/nonaccrual balance share.</text>
+<text x="26.0" y="1019.0" fill="#526674" font-size="12" font-weight="normal" text-anchor="start">NY Fed 90+ transition is annualized flow into serious delinquency, not stock delinquency or charge-off.</text>
+<text x="26.0" y="1038.0" fill="#526674" font-size="12" font-weight="normal" text-anchor="start">Student-loan repayment and credit reporting disrupted in 2020–24; resumed in 2025. Interpret the break accordingly.</text>
+</g></svg>

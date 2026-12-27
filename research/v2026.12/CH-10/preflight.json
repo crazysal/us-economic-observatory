@@ -1,0 +1,1600 @@
+{
+  "schema_version": 1,
+  "release_id": "v2026.12",
+  "chapter": "CH-10",
+  "mode": "real",
+  "approval_status": "approved",
+  "approval_ref": "https://github.com/crazysal/us-economic-observatory/issues/16",
+  "series": [
+    {
+      "series_id": "CDSP",
+      "definition_version": "1",
+      "source_key": "Board of Governors of the Federal Reserve System (US)",
+      "selector": "CDSP",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed matched Q3 release facts as published; SCF/SHED latest report vintage. Preserve selected factual values only.",
+      "coverage_note": "Required debt payments / DPI. New credit-bureau-based methodology released 2024Q2 with historical back series; old DSR not spliced. Exact accepted CH-04 definition and observation IDs retained.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/CDSP",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/CDSP",
+      "rights_evidence_url": "https://www.federalreserve.gov/disclaimer.htm"
+    },
+    {
+      "series_id": "CPIAUCSL",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Labor Statistics",
+      "selector": "CPIAUCSL",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed matched Q3 release facts as published; SCF/SHED latest report vintage. Preserve selected factual values only.",
+      "coverage_note": "All-items CPI-U; October 2025 observation unavailable; no interpolation. Exact accepted CH-04 definition and observation IDs retained.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/CPIAUCSL",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/CPIAUCSL",
+      "rights_evidence_url": "https://www.bls.gov/bls/linksite.htm"
+    },
+    {
+      "series_id": "DRCCLACBS",
+      "definition_version": "1",
+      "source_key": "Board of Governors of the Federal Reserve System (US)",
+      "selector": "DRCCLACBS",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed matched Q3 release facts as published; SCF/SHED latest report vintage. Preserve selected factual values only.",
+      "coverage_note": "Commercial-bank delinquent balances / loans outstanding (30+ days past due or nonaccrual); not NY Fed consumer credit panel. Exact accepted CH-04 definition and observation IDs retained.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/DRCCLACBS",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/DRCCLACBS",
+      "rights_evidence_url": "https://www.federalreserve.gov/disclaimer.htm"
+    },
+    {
+      "series_id": "DRCLACBS",
+      "definition_version": "1",
+      "source_key": "Board of Governors of the Federal Reserve System (US)",
+      "selector": "DRCLACBS",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed matched Q3 release facts as published; SCF/SHED latest report vintage. Preserve selected factual values only.",
+      "coverage_note": "Commercial-bank delinquent balances / loans outstanding (30+ days past due or nonaccrual); not NY Fed consumer credit panel. Exact accepted CH-04 definition and observation IDs retained.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/DRCLACBS",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/DRCLACBS",
+      "rights_evidence_url": "https://www.federalreserve.gov/disclaimer.htm"
+    },
+    {
+      "series_id": "DRSFRMACBS",
+      "definition_version": "1",
+      "source_key": "Board of Governors of the Federal Reserve System (US)",
+      "selector": "DRSFRMACBS",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed matched Q3 release facts as published; SCF/SHED latest report vintage. Preserve selected factual values only.",
+      "coverage_note": "Commercial-bank delinquent balances / loans outstanding (30+ days past due or nonaccrual); not NY Fed consumer credit panel. Exact accepted CH-04 definition and observation IDs retained.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/DRSFRMACBS",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/DRSFRMACBS",
+      "rights_evidence_url": "https://www.federalreserve.gov/disclaimer.htm"
+    },
+    {
+      "series_id": "TDSP",
+      "definition_version": "1",
+      "source_key": "Board of Governors of the Federal Reserve System (US)",
+      "selector": "TDSP",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed matched Q3 release facts as published; SCF/SHED latest report vintage. Preserve selected factual values only.",
+      "coverage_note": "Required debt payments / DPI. New credit-bureau-based methodology released 2024Q2 with historical back series; old DSR not spliced. Exact accepted CH-04 definition and observation IDs retained.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/TDSP",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/TDSP",
+      "rights_evidence_url": "https://www.federalreserve.gov/disclaimer.htm"
+    },
+    {
+      "series_id": "ny_student_serious_flow",
+      "definition_version": "1",
+      "source_key": "Federal Reserve Bank of New York",
+      "selector": "Q3 serious delinquency table: student",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "reference_only",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed matched Q3 release facts as published; SCF/SHED latest report vintage. Preserve selected factual values only.",
+      "coverage_note": "Annualized transition of previously <90-days-late balances to 90+ days late; not a stock delinquency rate. Student repayment/reporting disruptions 2020\u201324; resumption in 2025. Exact accepted CH-04 definition and observation IDs retained.",
+      "definition_evidence_url": "https://www.newyorkfed.org/newsevents/news/research/2026/20261110",
+      "vintage_evidence_url": "https://www.newyorkfed.org/newsevents/news/research/2026/20261110",
+      "rights_evidence_url": "https://www.newyorkfed.org/privacy/termsofuse"
+    },
+    {
+      "series_id": "ny_auto_balance",
+      "definition_version": "1",
+      "source_key": "Federal Reserve Bank of New York",
+      "selector": "Q3 debt table: auto",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "reference_only",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed matched Q3 release facts as published; SCF/SHED latest report vintage. Preserve selected factual values only.",
+      "coverage_note": "End-September credit-report debt; selected press-release facts as published; rounding varies. 2026 mortgage reporting gap/re-reporting affects quarter change. Exact accepted CH-04 definition and observation IDs retained.",
+      "definition_evidence_url": "https://www.newyorkfed.org/newsevents/news/research/2026/20261110",
+      "vintage_evidence_url": "https://www.newyorkfed.org/newsevents/news/research/2026/20261110",
+      "rights_evidence_url": "https://www.newyorkfed.org/privacy/termsofuse"
+    },
+    {
+      "series_id": "ny_auto_serious_flow",
+      "definition_version": "1",
+      "source_key": "Federal Reserve Bank of New York",
+      "selector": "Q3 serious delinquency table: auto",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "reference_only",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed matched Q3 release facts as published; SCF/SHED latest report vintage. Preserve selected factual values only.",
+      "coverage_note": "Annualized transition of previously <90-days-late balances to 90+ days late; not a stock delinquency rate. Student repayment/reporting disruptions 2020\u201324; resumption in 2025. Exact accepted CH-04 definition and observation IDs retained.",
+      "definition_evidence_url": "https://www.newyorkfed.org/newsevents/news/research/2026/20261110",
+      "vintage_evidence_url": "https://www.newyorkfed.org/newsevents/news/research/2026/20261110",
+      "rights_evidence_url": "https://www.newyorkfed.org/privacy/termsofuse"
+    },
+    {
+      "series_id": "ny_card_balance",
+      "definition_version": "1",
+      "source_key": "Federal Reserve Bank of New York",
+      "selector": "Q3 debt table: card",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "reference_only",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed matched Q3 release facts as published; SCF/SHED latest report vintage. Preserve selected factual values only.",
+      "coverage_note": "End-September credit-report debt; selected press-release facts as published; rounding varies. 2026 mortgage reporting gap/re-reporting affects quarter change. Exact accepted CH-04 definition and observation IDs retained.",
+      "definition_evidence_url": "https://www.newyorkfed.org/newsevents/news/research/2026/20261110",
+      "vintage_evidence_url": "https://www.newyorkfed.org/newsevents/news/research/2026/20261110",
+      "rights_evidence_url": "https://www.newyorkfed.org/privacy/termsofuse"
+    },
+    {
+      "series_id": "ny_card_serious_flow",
+      "definition_version": "1",
+      "source_key": "Federal Reserve Bank of New York",
+      "selector": "Q3 serious delinquency table: card",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "reference_only",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed matched Q3 release facts as published; SCF/SHED latest report vintage. Preserve selected factual values only.",
+      "coverage_note": "Annualized transition of previously <90-days-late balances to 90+ days late; not a stock delinquency rate. Student repayment/reporting disruptions 2020\u201324; resumption in 2025. Exact accepted CH-04 definition and observation IDs retained.",
+      "definition_evidence_url": "https://www.newyorkfed.org/newsevents/news/research/2026/20261110",
+      "vintage_evidence_url": "https://www.newyorkfed.org/newsevents/news/research/2026/20261110",
+      "rights_evidence_url": "https://www.newyorkfed.org/privacy/termsofuse"
+    },
+    {
+      "series_id": "ny_total_balance",
+      "definition_version": "1",
+      "source_key": "Federal Reserve Bank of New York",
+      "selector": "Q3 debt table: total",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "reference_only",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed matched Q3 release facts as published; SCF/SHED latest report vintage. Preserve selected factual values only.",
+      "coverage_note": "End-September credit-report debt; selected press-release facts as published; rounding varies. 2026 mortgage reporting gap/re-reporting affects quarter change. Exact accepted CH-04 definition and observation IDs retained.",
+      "definition_evidence_url": "https://www.newyorkfed.org/newsevents/news/research/2026/20261110",
+      "vintage_evidence_url": "https://www.newyorkfed.org/newsevents/news/research/2026/20261110",
+      "rights_evidence_url": "https://www.newyorkfed.org/privacy/termsofuse"
+    },
+    {
+      "series_id": "ny_delinquent_stock",
+      "definition_version": "1",
+      "source_key": "Federal Reserve Bank of New York",
+      "selector": "Q3 summary: aggregate delinquency",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "reference_only",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; NY Fed matched Q3 release facts as published; SCF/SHED latest report vintage. Preserve selected factual values only.",
+      "coverage_note": "Share of outstanding credit-report balances delinquent at quarter end; not annualized transition or fraction of borrowers. Exact accepted CH-04 definition and observation IDs retained.",
+      "definition_evidence_url": "https://www.newyorkfed.org/newsevents/news/research/2026/20261110",
+      "vintage_evidence_url": "https://www.newyorkfed.org/newsevents/news/research/2026/20261110",
+      "rights_evidence_url": "https://www.newyorkfed.org/privacy/termsofuse"
+    },
+    {
+      "series_id": "CREACBM027NBOG",
+      "definition_version": "1",
+      "source_key": "Board of Governors of the Federal Reserve System (US)",
+      "selector": "CREACBM027NBOG",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; Selected PMMS, ACS, NAR, FSR and Zillow factual observations as published; no bulk proprietary dataset.",
+      "coverage_note": "Federal Reserve commercial bank balance or delinquency series; delinquency = 30+ days past due or nonaccrual. CRE loans exclude nonbank lenders; all-bank CRE delinquency excludes farmland; not identical universe to outstanding CRE balance. Exact accepted CH-05 definition and observation IDs retained.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/CREACBM027NBOG",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/CREACBM027NBOG",
+      "rights_evidence_url": "https://www.federalreserve.gov/disclaimer.htm"
+    },
+    {
+      "series_id": "DRCRELEXFACBS",
+      "definition_version": "1",
+      "source_key": "Board of Governors of the Federal Reserve System (US)",
+      "selector": "DRCRELEXFACBS",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; Selected PMMS, ACS, NAR, FSR and Zillow factual observations as published; no bulk proprietary dataset.",
+      "coverage_note": "Federal Reserve commercial bank balance or delinquency series; delinquency = 30+ days past due or nonaccrual. CRE loans exclude nonbank lenders; all-bank CRE delinquency excludes farmland; not identical universe to outstanding CRE balance. Exact accepted CH-05 definition and observation IDs retained.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/DRCRELEXFACBS",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/DRCRELEXFACBS",
+      "rights_evidence_url": "https://www.federalreserve.gov/disclaimer.htm"
+    },
+    {
+      "series_id": "pmms_30yr",
+      "definition_version": "1",
+      "source_key": "Freddie Mac",
+      "selector": "PMMS 30-year FRM",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "reference_only",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; Selected PMMS, ACS, NAR, FSR and Zillow factual observations as published; no bulk proprietary dataset.",
+      "coverage_note": "Last published week of November, plus Dec 24 2026. Weekly release-ending interval marker; holiday weeks may have different collection windows. PMMS revised methodology Nov 2022 from lender survey to loan applications; contemporary observations retained. Quoted rate, not APR; selected facts only. Exact accepted CH-05 definition and observation IDs retained.",
+      "definition_evidence_url": "https://www.freddiemac.com/pmms/pmms_archives",
+      "vintage_evidence_url": "https://www.freddiemac.com/pmms/pmms_archives",
+      "rights_evidence_url": "https://www.freddiemac.com/pmms/pmms_archives"
+    },
+    {
+      "series_id": "FEDFUNDS",
+      "definition_version": "1",
+      "source_key": "Board of Governors of the Federal Reserve System (US)",
+      "selector": "FEDFUNDS",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Monthly averages of daily rates; Treasury constant maturities are quoted yields, not bond returns. FII10 is inflation-indexed TIPS real market yield, not ex-post policy rate.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/FEDFUNDS",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/FEDFUNDS",
+      "rights_evidence_url": "https://fred.stlouisfed.org/legal/"
+    },
+    {
+      "series_id": "GS2",
+      "definition_version": "1",
+      "source_key": "Board of Governors of the Federal Reserve System (US)",
+      "selector": "GS2",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Monthly averages of daily rates; Treasury constant maturities are quoted yields, not bond returns. FII10 is inflation-indexed TIPS real market yield, not ex-post policy rate.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/GS2",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/GS2",
+      "rights_evidence_url": "https://fred.stlouisfed.org/legal/"
+    },
+    {
+      "series_id": "GS10",
+      "definition_version": "1",
+      "source_key": "Board of Governors of the Federal Reserve System (US)",
+      "selector": "GS10",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Monthly averages of daily rates; Treasury constant maturities are quoted yields, not bond returns. FII10 is inflation-indexed TIPS real market yield, not ex-post policy rate.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/GS10",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/GS10",
+      "rights_evidence_url": "https://fred.stlouisfed.org/legal/"
+    },
+    {
+      "series_id": "FII10",
+      "definition_version": "1",
+      "source_key": "Board of Governors of the Federal Reserve System (US)",
+      "selector": "FII10",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Monthly averages of daily rates; Treasury constant maturities are quoted yields, not bond returns. FII10 is inflation-indexed TIPS real market yield, not ex-post policy rate.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/FII10",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/FII10",
+      "rights_evidence_url": "https://fred.stlouisfed.org/legal/"
+    },
+    {
+      "series_id": "LOANS",
+      "definition_version": "1",
+      "source_key": "Board of Governors of the Federal Reserve System (US)",
+      "selector": "LOANS",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "H.8 all commercial banks (including foreign-related institutions); monthly averages of weekly Wednesday balances, SA, not end-month stock. Dec 18 vintage benchmarked through September 2026 Call Report; changes reflect balance-sheet changes and possible classification/structure revisions.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/LOANS",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/LOANS",
+      "rights_evidence_url": "https://fred.stlouisfed.org/legal/"
+    },
+    {
+      "series_id": "BUSLOANS",
+      "definition_version": "1",
+      "source_key": "Board of Governors of the Federal Reserve System (US)",
+      "selector": "BUSLOANS",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "H.8 all commercial banks (including foreign-related institutions); monthly averages of weekly Wednesday balances, SA, not end-month stock. Dec 18 vintage benchmarked through September 2026 Call Report; changes reflect balance-sheet changes and possible classification/structure revisions.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/BUSLOANS",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/BUSLOANS",
+      "rights_evidence_url": "https://fred.stlouisfed.org/legal/"
+    },
+    {
+      "series_id": "DPSACBM027SBOG",
+      "definition_version": "1",
+      "source_key": "Board of Governors of the Federal Reserve System (US)",
+      "selector": "DPSACBM027SBOG",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "H.8 all commercial banks (including foreign-related institutions); monthly averages of weekly Wednesday balances, SA, not end-month stock. Dec 18 vintage benchmarked through September 2026 Call Report; changes reflect balance-sheet changes and possible classification/structure revisions.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/DPSACBM027SBOG",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/DPSACBM027SBOG",
+      "rights_evidence_url": "https://fred.stlouisfed.org/legal/"
+    },
+    {
+      "series_id": "CASACBM027SBOG",
+      "definition_version": "1",
+      "source_key": "Board of Governors of the Federal Reserve System (US)",
+      "selector": "CASACBM027SBOG",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "H.8 all commercial banks (including foreign-related institutions); monthly averages of weekly Wednesday balances, SA, not end-month stock. Dec 18 vintage benchmarked through September 2026 Call Report; changes reflect balance-sheet changes and possible classification/structure revisions.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/CASACBM027SBOG",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/CASACBM027SBOG",
+      "rights_evidence_url": "https://fred.stlouisfed.org/legal/"
+    },
+    {
+      "series_id": "CONSUMER",
+      "definition_version": "1",
+      "source_key": "Board of Governors of the Federal Reserve System (US)",
+      "selector": "CONSUMER",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "H.8 all commercial banks (including foreign-related institutions); monthly averages of weekly Wednesday balances, SA, not end-month stock. Dec 18 vintage benchmarked through September 2026 Call Report; changes reflect balance-sheet changes and possible classification/structure revisions.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/CONSUMER",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/CONSUMER",
+      "rights_evidence_url": "https://fred.stlouisfed.org/legal/"
+    },
+    {
+      "series_id": "CREACBM027SBOG",
+      "definition_version": "1",
+      "source_key": "Board of Governors of the Federal Reserve System (US)",
+      "selector": "CREACBM027SBOG",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "H.8 all commercial banks (including foreign-related institutions); monthly averages of weekly Wednesday balances, SA, not end-month stock. Dec 18 vintage benchmarked through September 2026 Call Report; changes reflect balance-sheet changes and possible classification/structure revisions.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/CREACBM027SBOG",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/CREACBM027SBOG",
+      "rights_evidence_url": "https://fred.stlouisfed.org/legal/"
+    },
+    {
+      "series_id": "DRTSCILM",
+      "definition_version": "1",
+      "source_key": "Board of Governors of the Federal Reserve System (US)",
+      "selector": "DRTSCILM",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "SLOOS net percentage of responding domestic banks; not share of outstanding loans. FRED labels survey quarter; this series is aligned to the preceding calendar quarter discussed in survey (e.g. October 2026 survey describes 2026Q3). Latest survey 61 domestic banks, not weighted by loan volume.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/DRTSCILM",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/DRTSCILM",
+      "rights_evidence_url": "https://fred.stlouisfed.org/legal/"
+    },
+    {
+      "series_id": "DRTSCIS",
+      "definition_version": "1",
+      "source_key": "Board of Governors of the Federal Reserve System (US)",
+      "selector": "DRTSCIS",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "SLOOS net percentage of responding domestic banks; not share of outstanding loans. FRED labels survey quarter; this series is aligned to the preceding calendar quarter discussed in survey (e.g. October 2026 survey describes 2026Q3). Latest survey 61 domestic banks, not weighted by loan volume.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/DRTSCIS",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/DRTSCIS",
+      "rights_evidence_url": "https://fred.stlouisfed.org/legal/"
+    },
+    {
+      "series_id": "DRSDCILM",
+      "definition_version": "1",
+      "source_key": "Board of Governors of the Federal Reserve System (US)",
+      "selector": "DRSDCILM",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "SLOOS net percentage of responding domestic banks; not share of outstanding loans. FRED labels survey quarter; this series is aligned to the preceding calendar quarter discussed in survey (e.g. October 2026 survey describes 2026Q3). Latest survey 61 domestic banks, not weighted by loan volume.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/DRSDCILM",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/DRSDCILM",
+      "rights_evidence_url": "https://fred.stlouisfed.org/legal/"
+    },
+    {
+      "series_id": "DRSDCIS",
+      "definition_version": "1",
+      "source_key": "Board of Governors of the Federal Reserve System (US)",
+      "selector": "DRSDCIS",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "SLOOS net percentage of responding domestic banks; not share of outstanding loans. FRED labels survey quarter; this series is aligned to the preceding calendar quarter discussed in survey (e.g. October 2026 survey describes 2026Q3). Latest survey 61 domestic banks, not weighted by loan volume.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/DRSDCIS",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/DRSDCIS",
+      "rights_evidence_url": "https://fred.stlouisfed.org/legal/"
+    },
+    {
+      "series_id": "DRTSCLCC",
+      "definition_version": "1",
+      "source_key": "Board of Governors of the Federal Reserve System (US)",
+      "selector": "DRTSCLCC",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "SLOOS net percentage of responding domestic banks; not share of outstanding loans. FRED labels survey quarter; this series is aligned to the preceding calendar quarter discussed in survey (e.g. October 2026 survey describes 2026Q3). Latest survey 61 domestic banks, not weighted by loan volume.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/DRTSCLCC",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/DRTSCLCC",
+      "rights_evidence_url": "https://fred.stlouisfed.org/legal/"
+    },
+    {
+      "series_id": "SUBLPDRCSN",
+      "definition_version": "1",
+      "source_key": "Board of Governors of the Federal Reserve System (US)",
+      "selector": "SUBLPDRCSN",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "SLOOS net percentage of responding domestic banks; not share of outstanding loans. FRED labels survey quarter; this series is aligned to the preceding calendar quarter discussed in survey (e.g. October 2026 survey describes 2026Q3). Latest survey 61 domestic banks, not weighted by loan volume.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/SUBLPDRCSN",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/SUBLPDRCSN",
+      "rights_evidence_url": "https://fred.stlouisfed.org/legal/"
+    },
+    {
+      "series_id": "SUBLPDRCDN",
+      "definition_version": "1",
+      "source_key": "Board of Governors of the Federal Reserve System (US)",
+      "selector": "SUBLPDRCDN",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "SLOOS net percentage of responding domestic banks; not share of outstanding loans. FRED labels survey quarter; this series is aligned to the preceding calendar quarter discussed in survey (e.g. October 2026 survey describes 2026Q3). Latest survey 61 domestic banks, not weighted by loan volume.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/SUBLPDRCDN",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/SUBLPDRCDN",
+      "rights_evidence_url": "https://fred.stlouisfed.org/legal/"
+    },
+    {
+      "series_id": "SUBLPDRCSC",
+      "definition_version": "1",
+      "source_key": "Board of Governors of the Federal Reserve System (US)",
+      "selector": "SUBLPDRCSC",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "SLOOS net percentage of responding domestic banks; not share of outstanding loans. FRED labels survey quarter; this series is aligned to the preceding calendar quarter discussed in survey (e.g. October 2026 survey describes 2026Q3). Latest survey 61 domestic banks, not weighted by loan volume.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/SUBLPDRCSC",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/SUBLPDRCSC",
+      "rights_evidence_url": "https://fred.stlouisfed.org/legal/"
+    },
+    {
+      "series_id": "SUBLPDRCSM",
+      "definition_version": "1",
+      "source_key": "Board of Governors of the Federal Reserve System (US)",
+      "selector": "SUBLPDRCSM",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "SLOOS net percentage of responding domestic banks; not share of outstanding loans. FRED labels survey quarter; this series is aligned to the preceding calendar quarter discussed in survey (e.g. October 2026 survey describes 2026Q3). Latest survey 61 domestic banks, not weighted by loan volume.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/SUBLPDRCSM",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/SUBLPDRCSM",
+      "rights_evidence_url": "https://fred.stlouisfed.org/legal/"
+    },
+    {
+      "series_id": "TOTALSL",
+      "definition_version": "1",
+      "source_key": "Board of Governors of the Federal Reserve System (US)",
+      "selector": "TOTALSL",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "G.19 credit owned and securitized across lenders; excludes loans secured by real estate. Month-end outstanding, SA. Latest release Dec 7. Total/nonrevolving historical FRED display ends Apr 2026 in retrieval; subsequent displayed G.19 August, September and preliminary October and June values converted billion to million; May/July not retrieved; no interpolation.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/TOTALSL",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/TOTALSL",
+      "rights_evidence_url": "https://fred.stlouisfed.org/legal/"
+    },
+    {
+      "series_id": "REVOLSL",
+      "definition_version": "1",
+      "source_key": "Board of Governors of the Federal Reserve System (US)",
+      "selector": "REVOLSL",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "G.19 credit owned and securitized across lenders; excludes loans secured by real estate. Month-end outstanding, SA. Latest release Dec 7. Total/nonrevolving historical FRED display ends Apr 2026 in retrieval; subsequent displayed G.19 August, September and preliminary October and June values converted billion to million; May/July not retrieved; no interpolation.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/REVOLSL",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/REVOLSL",
+      "rights_evidence_url": "https://fred.stlouisfed.org/legal/"
+    },
+    {
+      "series_id": "NONREVSL",
+      "definition_version": "1",
+      "source_key": "Board of Governors of the Federal Reserve System (US)",
+      "selector": "NONREVSL",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "G.19 credit owned and securitized across lenders; excludes loans secured by real estate. Month-end outstanding, SA. Latest release Dec 7. Total/nonrevolving historical FRED display ends Apr 2026 in retrieval; subsequent displayed G.19 August, September and preliminary October and June values converted billion to million; May/July not retrieved; no interpolation.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/NONREVSL",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/NONREVSL",
+      "rights_evidence_url": "https://fred.stlouisfed.org/legal/"
+    },
+    {
+      "series_id": "TERMCBCCALLNS",
+      "definition_version": "1",
+      "source_key": "Board of Governors of the Federal Reserve System (US)",
+      "selector": "TERMCBCCALLNS",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "G.19 commercial bank terms surveyed in February, May, August and November; only reported months retained, not all months or all lenders. Latest figures August 2026; interest rate is nominal.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/TERMCBCCALLNS",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/TERMCBCCALLNS",
+      "rights_evidence_url": "https://fred.stlouisfed.org/legal/"
+    },
+    {
+      "series_id": "TERMCBCCINTNS",
+      "definition_version": "1",
+      "source_key": "Board of Governors of the Federal Reserve System (US)",
+      "selector": "TERMCBCCINTNS",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "G.19 commercial bank terms surveyed in February, May, August and November; only reported months retained, not all months or all lenders. Latest figures August 2026; interest rate is nominal.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/TERMCBCCINTNS",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/TERMCBCCINTNS",
+      "rights_evidence_url": "https://fred.stlouisfed.org/legal/"
+    },
+    {
+      "series_id": "TERMCBAUTO48NS",
+      "definition_version": "1",
+      "source_key": "Board of Governors of the Federal Reserve System (US)",
+      "selector": "TERMCBAUTO48NS",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "G.19 commercial bank terms surveyed in February, May, August and November; only reported months retained, not all months or all lenders. Latest figures August 2026; interest rate is nominal.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/TERMCBAUTO48NS",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/TERMCBAUTO48NS",
+      "rights_evidence_url": "https://fred.stlouisfed.org/legal/"
+    },
+    {
+      "series_id": "g19_total_growth",
+      "definition_version": "1",
+      "source_key": "Board of Governors of the Federal Reserve System (US)",
+      "selector": "G.19 Oct 2026 percent change annual rate",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Annualized monthly growth rate as published, not YoY; preliminary.",
+      "definition_evidence_url": "https://www.federalreserve.gov/releases/g19/20261207/",
+      "vintage_evidence_url": "https://www.federalreserve.gov/releases/g19/20261207/",
+      "rights_evidence_url": "https://www.federalreserve.gov/website-privacy-policy.htm"
+    },
+    {
+      "series_id": "g19_revolving_growth",
+      "definition_version": "1",
+      "source_key": "Board of Governors of the Federal Reserve System (US)",
+      "selector": "G.19 Oct 2026 percent change annual rate",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Annualized monthly growth rate as published, not YoY; preliminary.",
+      "definition_evidence_url": "https://www.federalreserve.gov/releases/g19/20261207/",
+      "vintage_evidence_url": "https://www.federalreserve.gov/releases/g19/20261207/",
+      "rights_evidence_url": "https://www.federalreserve.gov/website-privacy-policy.htm"
+    },
+    {
+      "series_id": "g19_nonrevolving_growth",
+      "definition_version": "1",
+      "source_key": "Board of Governors of the Federal Reserve System (US)",
+      "selector": "G.19 Oct 2026 percent change annual rate",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Annualized monthly growth rate as published, not YoY; preliminary.",
+      "definition_evidence_url": "https://www.federalreserve.gov/releases/g19/20261207/",
+      "vintage_evidence_url": "https://www.federalreserve.gov/releases/g19/20261207/",
+      "rights_evidence_url": "https://www.federalreserve.gov/website-privacy-policy.htm"
+    },
+    {
+      "series_id": "fomc_target_lower",
+      "definition_version": "1",
+      "source_key": "Board of Governors of the Federal Reserve System (US)",
+      "selector": "Dec 9 implementation note",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Announced December 9; effective December 10, 2026. Decision date, not realized transaction rate.",
+      "definition_evidence_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a1.htm",
+      "vintage_evidence_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a1.htm",
+      "rights_evidence_url": "https://www.federalreserve.gov/website-privacy-policy.htm"
+    },
+    {
+      "series_id": "fomc_target_upper",
+      "definition_version": "1",
+      "source_key": "Board of Governors of the Federal Reserve System (US)",
+      "selector": "Dec 9 implementation note",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Announced December 9; effective December 10, 2026. Decision date, not realized transaction rate.",
+      "definition_evidence_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a1.htm",
+      "vintage_evidence_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a1.htm",
+      "rights_evidence_url": "https://www.federalreserve.gov/website-privacy-policy.htm"
+    },
+    {
+      "series_id": "fomc_iorb",
+      "definition_version": "1",
+      "source_key": "Board of Governors of the Federal Reserve System (US)",
+      "selector": "Dec 9 implementation note",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Announced December 9; effective December 10, 2026. Decision date, not realized transaction rate.",
+      "definition_evidence_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a1.htm",
+      "vintage_evidence_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a1.htm",
+      "rights_evidence_url": "https://www.federalreserve.gov/website-privacy-policy.htm"
+    },
+    {
+      "series_id": "fomc_onrrp_offer",
+      "definition_version": "1",
+      "source_key": "Board of Governors of the Federal Reserve System (US)",
+      "selector": "Dec 9 implementation note",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Announced December 9; effective December 10, 2026. Decision date, not realized transaction rate.",
+      "definition_evidence_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a1.htm",
+      "vintage_evidence_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a1.htm",
+      "rights_evidence_url": "https://www.federalreserve.gov/website-privacy-policy.htm"
+    },
+    {
+      "series_id": "fomc_primary_credit",
+      "definition_version": "1",
+      "source_key": "Board of Governors of the Federal Reserve System (US)",
+      "selector": "Dec 9 implementation note",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Announced December 9; effective December 10, 2026. Decision date, not realized transaction rate.",
+      "definition_evidence_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a1.htm",
+      "vintage_evidence_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a1.htm",
+      "rights_evidence_url": "https://www.federalreserve.gov/website-privacy-policy.htm"
+    },
+    {
+      "series_id": "h41_total_assets",
+      "definition_version": "1",
+      "source_key": "Board of Governors of the Federal Reserve System (US)",
+      "selector": "Table 5 Total assets",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Actual Wednesday level, selected mid-December observation each year, each original dated release. Total reverse repos include foreign official and other counterparties; not NY Fed ON RRP alone.",
+      "definition_evidence_url": "https://www.federalreserve.gov/releases/h41/20261217/",
+      "vintage_evidence_url": "https://www.federalreserve.gov/releases/h41/20261217/",
+      "rights_evidence_url": "https://www.federalreserve.gov/website-privacy-policy.htm"
+    },
+    {
+      "series_id": "h41_reserves",
+      "definition_version": "1",
+      "source_key": "Board of Governors of the Federal Reserve System (US)",
+      "selector": "Table 1 Wednesday level",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Actual Wednesday level, selected mid-December observation each year, each original dated release. Total reverse repos include foreign official and other counterparties; not NY Fed ON RRP alone.",
+      "definition_evidence_url": "https://www.federalreserve.gov/releases/h41/20261217/",
+      "vintage_evidence_url": "https://www.federalreserve.gov/releases/h41/20261217/",
+      "rights_evidence_url": "https://www.federalreserve.gov/website-privacy-policy.htm"
+    },
+    {
+      "series_id": "h41_reverse_repo",
+      "definition_version": "1",
+      "source_key": "Board of Governors of the Federal Reserve System (US)",
+      "selector": "Table 1 Wednesday level",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Actual Wednesday level, selected mid-December observation each year, each original dated release. Total reverse repos include foreign official and other counterparties; not NY Fed ON RRP alone.",
+      "definition_evidence_url": "https://www.federalreserve.gov/releases/h41/20261217/",
+      "vintage_evidence_url": "https://www.federalreserve.gov/releases/h41/20261217/",
+      "rights_evidence_url": "https://www.federalreserve.gov/website-privacy-policy.htm"
+    },
+    {
+      "series_id": "h8_all_ndfi",
+      "definition_version": "1",
+      "source_key": "Board of Governors of the Federal Reserve System (US)",
+      "selector": "H.8 table 2, line 26",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Monthly average weekly balances SA, Dec 18 benchmark. Large=25 largest domestic commercial banks by domestic assets at previous Call Report benchmark, small=remaining domestic; not fixed panel, not regulatory regional category. Foreign-related banks excluded from size groups; no sum to all. NDFI classification as displayed; not all private credit.",
+      "definition_evidence_url": "https://www.federalreserve.gov/releases/h8/20261218/",
+      "vintage_evidence_url": "https://www.federalreserve.gov/releases/h8/20261218/",
+      "rights_evidence_url": "https://www.federalreserve.gov/website-privacy-policy.htm"
+    },
+    {
+      "series_id": "h8_all_assets",
+      "definition_version": "1",
+      "source_key": "Board of Governors of the Federal Reserve System (US)",
+      "selector": "H.8 table 2, line 33",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Monthly average weekly balances SA, Dec 18 benchmark. Large=25 largest domestic commercial banks by domestic assets at previous Call Report benchmark, small=remaining domestic; not fixed panel, not regulatory regional category. Foreign-related banks excluded from size groups; no sum to all. NDFI classification as displayed; not all private credit.",
+      "definition_evidence_url": "https://www.federalreserve.gov/releases/h8/20261218/",
+      "vintage_evidence_url": "https://www.federalreserve.gov/releases/h8/20261218/",
+      "rights_evidence_url": "https://www.federalreserve.gov/website-privacy-policy.htm"
+    },
+    {
+      "series_id": "h8_all_borrowings",
+      "definition_version": "1",
+      "source_key": "Board of Governors of the Federal Reserve System (US)",
+      "selector": "H.8 table 2, line 37",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Monthly average weekly balances SA, Dec 18 benchmark. Large=25 largest domestic commercial banks by domestic assets at previous Call Report benchmark, small=remaining domestic; not fixed panel, not regulatory regional category. Foreign-related banks excluded from size groups; no sum to all. NDFI classification as displayed; not all private credit.",
+      "definition_evidence_url": "https://www.federalreserve.gov/releases/h8/20261218/",
+      "vintage_evidence_url": "https://www.federalreserve.gov/releases/h8/20261218/",
+      "rights_evidence_url": "https://www.federalreserve.gov/website-privacy-policy.htm"
+    },
+    {
+      "series_id": "h8_large_loans",
+      "definition_version": "1",
+      "source_key": "Board of Governors of the Federal Reserve System (US)",
+      "selector": "H.8 table 6, line 9",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Monthly average weekly balances SA, Dec 18 benchmark. Large=25 largest domestic commercial banks by domestic assets at previous Call Report benchmark, small=remaining domestic; not fixed panel, not regulatory regional category. Foreign-related banks excluded from size groups; no sum to all. NDFI classification as displayed; not all private credit.",
+      "definition_evidence_url": "https://www.federalreserve.gov/releases/h8/20261218/",
+      "vintage_evidence_url": "https://www.federalreserve.gov/releases/h8/20261218/",
+      "rights_evidence_url": "https://www.federalreserve.gov/website-privacy-policy.htm"
+    },
+    {
+      "series_id": "h8_large_ci",
+      "definition_version": "1",
+      "source_key": "Board of Governors of the Federal Reserve System (US)",
+      "selector": "H.8 table 6, line 10",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Monthly average weekly balances SA, Dec 18 benchmark. Large=25 largest domestic commercial banks by domestic assets at previous Call Report benchmark, small=remaining domestic; not fixed panel, not regulatory regional category. Foreign-related banks excluded from size groups; no sum to all. NDFI classification as displayed; not all private credit.",
+      "definition_evidence_url": "https://www.federalreserve.gov/releases/h8/20261218/",
+      "vintage_evidence_url": "https://www.federalreserve.gov/releases/h8/20261218/",
+      "rights_evidence_url": "https://www.federalreserve.gov/website-privacy-policy.htm"
+    },
+    {
+      "series_id": "h8_large_cre",
+      "definition_version": "1",
+      "source_key": "Board of Governors of the Federal Reserve System (US)",
+      "selector": "H.8 table 6, line 15",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Monthly average weekly balances SA, Dec 18 benchmark. Large=25 largest domestic commercial banks by domestic assets at previous Call Report benchmark, small=remaining domestic; not fixed panel, not regulatory regional category. Foreign-related banks excluded from size groups; no sum to all. NDFI classification as displayed; not all private credit.",
+      "definition_evidence_url": "https://www.federalreserve.gov/releases/h8/20261218/",
+      "vintage_evidence_url": "https://www.federalreserve.gov/releases/h8/20261218/",
+      "rights_evidence_url": "https://www.federalreserve.gov/website-privacy-policy.htm"
+    },
+    {
+      "series_id": "h8_large_ndfi",
+      "definition_version": "1",
+      "source_key": "Board of Governors of the Federal Reserve System (US)",
+      "selector": "H.8 table 6, line 26",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Monthly average weekly balances SA, Dec 18 benchmark. Large=25 largest domestic commercial banks by domestic assets at previous Call Report benchmark, small=remaining domestic; not fixed panel, not regulatory regional category. Foreign-related banks excluded from size groups; no sum to all. NDFI classification as displayed; not all private credit.",
+      "definition_evidence_url": "https://www.federalreserve.gov/releases/h8/20261218/",
+      "vintage_evidence_url": "https://www.federalreserve.gov/releases/h8/20261218/",
+      "rights_evidence_url": "https://www.federalreserve.gov/website-privacy-policy.htm"
+    },
+    {
+      "series_id": "h8_large_cash",
+      "definition_version": "1",
+      "source_key": "Board of Governors of the Federal Reserve System (US)",
+      "selector": "H.8 table 6, line 29",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Monthly average weekly balances SA, Dec 18 benchmark. Large=25 largest domestic commercial banks by domestic assets at previous Call Report benchmark, small=remaining domestic; not fixed panel, not regulatory regional category. Foreign-related banks excluded from size groups; no sum to all. NDFI classification as displayed; not all private credit.",
+      "definition_evidence_url": "https://www.federalreserve.gov/releases/h8/20261218/",
+      "vintage_evidence_url": "https://www.federalreserve.gov/releases/h8/20261218/",
+      "rights_evidence_url": "https://www.federalreserve.gov/website-privacy-policy.htm"
+    },
+    {
+      "series_id": "h8_large_assets",
+      "definition_version": "1",
+      "source_key": "Board of Governors of the Federal Reserve System (US)",
+      "selector": "H.8 table 6, line 33",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Monthly average weekly balances SA, Dec 18 benchmark. Large=25 largest domestic commercial banks by domestic assets at previous Call Report benchmark, small=remaining domestic; not fixed panel, not regulatory regional category. Foreign-related banks excluded from size groups; no sum to all. NDFI classification as displayed; not all private credit.",
+      "definition_evidence_url": "https://www.federalreserve.gov/releases/h8/20261218/",
+      "vintage_evidence_url": "https://www.federalreserve.gov/releases/h8/20261218/",
+      "rights_evidence_url": "https://www.federalreserve.gov/website-privacy-policy.htm"
+    },
+    {
+      "series_id": "h8_large_deposits",
+      "definition_version": "1",
+      "source_key": "Board of Governors of the Federal Reserve System (US)",
+      "selector": "H.8 table 6, line 34",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Monthly average weekly balances SA, Dec 18 benchmark. Large=25 largest domestic commercial banks by domestic assets at previous Call Report benchmark, small=remaining domestic; not fixed panel, not regulatory regional category. Foreign-related banks excluded from size groups; no sum to all. NDFI classification as displayed; not all private credit.",
+      "definition_evidence_url": "https://www.federalreserve.gov/releases/h8/20261218/",
+      "vintage_evidence_url": "https://www.federalreserve.gov/releases/h8/20261218/",
+      "rights_evidence_url": "https://www.federalreserve.gov/website-privacy-policy.htm"
+    },
+    {
+      "series_id": "h8_large_borrowings",
+      "definition_version": "1",
+      "source_key": "Board of Governors of the Federal Reserve System (US)",
+      "selector": "H.8 table 6, line 37",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Monthly average weekly balances SA, Dec 18 benchmark. Large=25 largest domestic commercial banks by domestic assets at previous Call Report benchmark, small=remaining domestic; not fixed panel, not regulatory regional category. Foreign-related banks excluded from size groups; no sum to all. NDFI classification as displayed; not all private credit.",
+      "definition_evidence_url": "https://www.federalreserve.gov/releases/h8/20261218/",
+      "vintage_evidence_url": "https://www.federalreserve.gov/releases/h8/20261218/",
+      "rights_evidence_url": "https://www.federalreserve.gov/website-privacy-policy.htm"
+    },
+    {
+      "series_id": "h8_small_loans",
+      "definition_version": "1",
+      "source_key": "Board of Governors of the Federal Reserve System (US)",
+      "selector": "H.8 table 8, line 9",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Monthly average weekly balances SA, Dec 18 benchmark. Large=25 largest domestic commercial banks by domestic assets at previous Call Report benchmark, small=remaining domestic; not fixed panel, not regulatory regional category. Foreign-related banks excluded from size groups; no sum to all. NDFI classification as displayed; not all private credit.",
+      "definition_evidence_url": "https://www.federalreserve.gov/releases/h8/20261218/",
+      "vintage_evidence_url": "https://www.federalreserve.gov/releases/h8/20261218/",
+      "rights_evidence_url": "https://www.federalreserve.gov/website-privacy-policy.htm"
+    },
+    {
+      "series_id": "h8_small_ci",
+      "definition_version": "1",
+      "source_key": "Board of Governors of the Federal Reserve System (US)",
+      "selector": "H.8 table 8, line 10",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Monthly average weekly balances SA, Dec 18 benchmark. Large=25 largest domestic commercial banks by domestic assets at previous Call Report benchmark, small=remaining domestic; not fixed panel, not regulatory regional category. Foreign-related banks excluded from size groups; no sum to all. NDFI classification as displayed; not all private credit.",
+      "definition_evidence_url": "https://www.federalreserve.gov/releases/h8/20261218/",
+      "vintage_evidence_url": "https://www.federalreserve.gov/releases/h8/20261218/",
+      "rights_evidence_url": "https://www.federalreserve.gov/website-privacy-policy.htm"
+    },
+    {
+      "series_id": "h8_small_cre",
+      "definition_version": "1",
+      "source_key": "Board of Governors of the Federal Reserve System (US)",
+      "selector": "H.8 table 8, line 15",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Monthly average weekly balances SA, Dec 18 benchmark. Large=25 largest domestic commercial banks by domestic assets at previous Call Report benchmark, small=remaining domestic; not fixed panel, not regulatory regional category. Foreign-related banks excluded from size groups; no sum to all. NDFI classification as displayed; not all private credit.",
+      "definition_evidence_url": "https://www.federalreserve.gov/releases/h8/20261218/",
+      "vintage_evidence_url": "https://www.federalreserve.gov/releases/h8/20261218/",
+      "rights_evidence_url": "https://www.federalreserve.gov/website-privacy-policy.htm"
+    },
+    {
+      "series_id": "h8_small_ndfi",
+      "definition_version": "1",
+      "source_key": "Board of Governors of the Federal Reserve System (US)",
+      "selector": "H.8 table 8, line 26",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Monthly average weekly balances SA, Dec 18 benchmark. Large=25 largest domestic commercial banks by domestic assets at previous Call Report benchmark, small=remaining domestic; not fixed panel, not regulatory regional category. Foreign-related banks excluded from size groups; no sum to all. NDFI classification as displayed; not all private credit.",
+      "definition_evidence_url": "https://www.federalreserve.gov/releases/h8/20261218/",
+      "vintage_evidence_url": "https://www.federalreserve.gov/releases/h8/20261218/",
+      "rights_evidence_url": "https://www.federalreserve.gov/website-privacy-policy.htm"
+    },
+    {
+      "series_id": "h8_small_cash",
+      "definition_version": "1",
+      "source_key": "Board of Governors of the Federal Reserve System (US)",
+      "selector": "H.8 table 8, line 29",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Monthly average weekly balances SA, Dec 18 benchmark. Large=25 largest domestic commercial banks by domestic assets at previous Call Report benchmark, small=remaining domestic; not fixed panel, not regulatory regional category. Foreign-related banks excluded from size groups; no sum to all. NDFI classification as displayed; not all private credit.",
+      "definition_evidence_url": "https://www.federalreserve.gov/releases/h8/20261218/",
+      "vintage_evidence_url": "https://www.federalreserve.gov/releases/h8/20261218/",
+      "rights_evidence_url": "https://www.federalreserve.gov/website-privacy-policy.htm"
+    },
+    {
+      "series_id": "h8_small_assets",
+      "definition_version": "1",
+      "source_key": "Board of Governors of the Federal Reserve System (US)",
+      "selector": "H.8 table 8, line 33",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Monthly average weekly balances SA, Dec 18 benchmark. Large=25 largest domestic commercial banks by domestic assets at previous Call Report benchmark, small=remaining domestic; not fixed panel, not regulatory regional category. Foreign-related banks excluded from size groups; no sum to all. NDFI classification as displayed; not all private credit.",
+      "definition_evidence_url": "https://www.federalreserve.gov/releases/h8/20261218/",
+      "vintage_evidence_url": "https://www.federalreserve.gov/releases/h8/20261218/",
+      "rights_evidence_url": "https://www.federalreserve.gov/website-privacy-policy.htm"
+    },
+    {
+      "series_id": "h8_small_deposits",
+      "definition_version": "1",
+      "source_key": "Board of Governors of the Federal Reserve System (US)",
+      "selector": "H.8 table 8, line 34",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Monthly average weekly balances SA, Dec 18 benchmark. Large=25 largest domestic commercial banks by domestic assets at previous Call Report benchmark, small=remaining domestic; not fixed panel, not regulatory regional category. Foreign-related banks excluded from size groups; no sum to all. NDFI classification as displayed; not all private credit.",
+      "definition_evidence_url": "https://www.federalreserve.gov/releases/h8/20261218/",
+      "vintage_evidence_url": "https://www.federalreserve.gov/releases/h8/20261218/",
+      "rights_evidence_url": "https://www.federalreserve.gov/website-privacy-policy.htm"
+    },
+    {
+      "series_id": "h8_small_borrowings",
+      "definition_version": "1",
+      "source_key": "Board of Governors of the Federal Reserve System (US)",
+      "selector": "H.8 table 8, line 37",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Monthly average weekly balances SA, Dec 18 benchmark. Large=25 largest domestic commercial banks by domestic assets at previous Call Report benchmark, small=remaining domestic; not fixed panel, not regulatory regional category. Foreign-related banks excluded from size groups; no sum to all. NDFI classification as displayed; not all private credit.",
+      "definition_evidence_url": "https://www.federalreserve.gov/releases/h8/20261218/",
+      "vintage_evidence_url": "https://www.federalreserve.gov/releases/h8/20261218/",
+      "rights_evidence_url": "https://www.federalreserve.gov/website-privacy-policy.htm"
+    },
+    {
+      "series_id": "fdic_net_income",
+      "definition_version": "1",
+      "source_key": "Federal Deposit Insurance Corporation",
+      "selector": "FDIC Q3 2026 statement chart 1, column 1",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "FDIC-insured commercial banks and savings institutions; displayed Q3 2026 historical vintage.",
+      "definition_evidence_url": "https://www.fdic.gov/news/speeches/2026/fdic-quarterly-banking-profile-third-quarter-2026",
+      "vintage_evidence_url": "https://www.fdic.gov/news/speeches/2026/fdic-quarterly-banking-profile-third-quarter-2026",
+      "rights_evidence_url": "https://www.fdic.gov/policies"
+    },
+    {
+      "series_id": "fdic_roa",
+      "definition_version": "1",
+      "source_key": "Federal Deposit Insurance Corporation",
+      "selector": "FDIC Q3 2026 statement chart 1, column 2",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "FDIC-insured commercial banks and savings institutions; displayed Q3 2026 historical vintage. ROA annualized, not risk-adjusted return.",
+      "definition_evidence_url": "https://www.fdic.gov/news/speeches/2026/fdic-quarterly-banking-profile-third-quarter-2026",
+      "vintage_evidence_url": "https://www.fdic.gov/news/speeches/2026/fdic-quarterly-banking-profile-third-quarter-2026",
+      "rights_evidence_url": "https://www.fdic.gov/policies"
+    },
+    {
+      "series_id": "fdic_nim_industry",
+      "definition_version": "1",
+      "source_key": "Federal Deposit Insurance Corporation",
+      "selector": "FDIC Q3 2026 statement chart 3, column 1",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "FDIC-insured commercial banks and savings institutions; displayed Q3 2026 historical vintage. Annualized net interest income / average earning assets; contemporaneous QBP nominal asset size groups, composition may change.",
+      "definition_evidence_url": "https://www.fdic.gov/news/speeches/2026/fdic-quarterly-banking-profile-third-quarter-2026",
+      "vintage_evidence_url": "https://www.fdic.gov/news/speeches/2026/fdic-quarterly-banking-profile-third-quarter-2026",
+      "rights_evidence_url": "https://www.fdic.gov/policies"
+    },
+    {
+      "series_id": "fdic_nim_gt250b",
+      "definition_version": "1",
+      "source_key": "Federal Deposit Insurance Corporation",
+      "selector": "FDIC Q3 2026 statement chart 3, column 2",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "FDIC-insured commercial banks and savings institutions; displayed Q3 2026 historical vintage. Annualized net interest income / average earning assets; contemporaneous QBP nominal asset size groups, composition may change.",
+      "definition_evidence_url": "https://www.fdic.gov/news/speeches/2026/fdic-quarterly-banking-profile-third-quarter-2026",
+      "vintage_evidence_url": "https://www.fdic.gov/news/speeches/2026/fdic-quarterly-banking-profile-third-quarter-2026",
+      "rights_evidence_url": "https://www.fdic.gov/policies"
+    },
+    {
+      "series_id": "fdic_nim_100to250b",
+      "definition_version": "1",
+      "source_key": "Federal Deposit Insurance Corporation",
+      "selector": "FDIC Q3 2026 statement chart 3, column 3",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "FDIC-insured commercial banks and savings institutions; displayed Q3 2026 historical vintage. Annualized net interest income / average earning assets; contemporaneous QBP nominal asset size groups, composition may change.",
+      "definition_evidence_url": "https://www.fdic.gov/news/speeches/2026/fdic-quarterly-banking-profile-third-quarter-2026",
+      "vintage_evidence_url": "https://www.fdic.gov/news/speeches/2026/fdic-quarterly-banking-profile-third-quarter-2026",
+      "rights_evidence_url": "https://www.fdic.gov/policies"
+    },
+    {
+      "series_id": "fdic_nim_10to100b",
+      "definition_version": "1",
+      "source_key": "Federal Deposit Insurance Corporation",
+      "selector": "FDIC Q3 2026 statement chart 3, column 4",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "FDIC-insured commercial banks and savings institutions; displayed Q3 2026 historical vintage. Annualized net interest income / average earning assets; contemporaneous QBP nominal asset size groups, composition may change.",
+      "definition_evidence_url": "https://www.fdic.gov/news/speeches/2026/fdic-quarterly-banking-profile-third-quarter-2026",
+      "vintage_evidence_url": "https://www.fdic.gov/news/speeches/2026/fdic-quarterly-banking-profile-third-quarter-2026",
+      "rights_evidence_url": "https://www.fdic.gov/policies"
+    },
+    {
+      "series_id": "fdic_nim_1to10b",
+      "definition_version": "1",
+      "source_key": "Federal Deposit Insurance Corporation",
+      "selector": "FDIC Q3 2026 statement chart 3, column 5",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "FDIC-insured commercial banks and savings institutions; displayed Q3 2026 historical vintage. Annualized net interest income / average earning assets; contemporaneous QBP nominal asset size groups, composition may change.",
+      "definition_evidence_url": "https://www.fdic.gov/news/speeches/2026/fdic-quarterly-banking-profile-third-quarter-2026",
+      "vintage_evidence_url": "https://www.fdic.gov/news/speeches/2026/fdic-quarterly-banking-profile-third-quarter-2026",
+      "rights_evidence_url": "https://www.fdic.gov/policies"
+    },
+    {
+      "series_id": "fdic_nim_lt1b",
+      "definition_version": "1",
+      "source_key": "Federal Deposit Insurance Corporation",
+      "selector": "FDIC Q3 2026 statement chart 3, column 6",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "FDIC-insured commercial banks and savings institutions; displayed Q3 2026 historical vintage. Annualized net interest income / average earning assets; contemporaneous QBP nominal asset size groups, composition may change.",
+      "definition_evidence_url": "https://www.fdic.gov/news/speeches/2026/fdic-quarterly-banking-profile-third-quarter-2026",
+      "vintage_evidence_url": "https://www.fdic.gov/news/speeches/2026/fdic-quarterly-banking-profile-third-quarter-2026",
+      "rights_evidence_url": "https://www.fdic.gov/policies"
+    },
+    {
+      "series_id": "fdic_yield_change",
+      "definition_version": "1",
+      "source_key": "Federal Deposit Insurance Corporation",
+      "selector": "FDIC Q3 2026 statement chart 4, column 1",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "FDIC-insured commercial banks and savings institutions; displayed Q3 2026 historical vintage. Quarterly change of annualized yield, not level.",
+      "definition_evidence_url": "https://www.fdic.gov/news/speeches/2026/fdic-quarterly-banking-profile-third-quarter-2026",
+      "vintage_evidence_url": "https://www.fdic.gov/news/speeches/2026/fdic-quarterly-banking-profile-third-quarter-2026",
+      "rights_evidence_url": "https://www.fdic.gov/policies"
+    },
+    {
+      "series_id": "fdic_funding_cost_change",
+      "definition_version": "1",
+      "source_key": "Federal Deposit Insurance Corporation",
+      "selector": "FDIC Q3 2026 statement chart 4, column 2",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "FDIC-insured commercial banks and savings institutions; displayed Q3 2026 historical vintage. Quarterly change of annualized cost, not level.",
+      "definition_evidence_url": "https://www.fdic.gov/news/speeches/2026/fdic-quarterly-banking-profile-third-quarter-2026",
+      "vintage_evidence_url": "https://www.fdic.gov/news/speeches/2026/fdic-quarterly-banking-profile-third-quarter-2026",
+      "rights_evidence_url": "https://www.fdic.gov/policies"
+    },
+    {
+      "series_id": "fdic_allowance_loans",
+      "definition_version": "1",
+      "source_key": "Federal Deposit Insurance Corporation",
+      "selector": "FDIC Q3 2026 statement chart 5, column 1",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "FDIC-insured commercial banks and savings institutions; displayed Q3 2026 historical vintage. Accounting allowance as a share of loans; CECL transition affects 2020 comparability.",
+      "definition_evidence_url": "https://www.fdic.gov/news/speeches/2026/fdic-quarterly-banking-profile-third-quarter-2026",
+      "vintage_evidence_url": "https://www.fdic.gov/news/speeches/2026/fdic-quarterly-banking-profile-third-quarter-2026",
+      "rights_evidence_url": "https://www.fdic.gov/policies"
+    },
+    {
+      "series_id": "fdic_provisions",
+      "definition_version": "1",
+      "source_key": "Federal Deposit Insurance Corporation",
+      "selector": "FDIC Q3 2026 statement chart 5, column 2",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "FDIC-insured commercial banks and savings institutions; displayed Q3 2026 historical vintage. Provision expense can be negative (release of reserves); not charge-offs or securities losses.",
+      "definition_evidence_url": "https://www.fdic.gov/news/speeches/2026/fdic-quarterly-banking-profile-third-quarter-2026",
+      "vintage_evidence_url": "https://www.fdic.gov/news/speeches/2026/fdic-quarterly-banking-profile-third-quarter-2026",
+      "rights_evidence_url": "https://www.fdic.gov/policies"
+    },
+    {
+      "series_id": "fdic_loan_change",
+      "definition_version": "1",
+      "source_key": "Federal Deposit Insurance Corporation",
+      "selector": "FDIC Q3 2026 statement chart 8, column 1",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "FDIC-insured commercial banks and savings institutions; displayed Q3 2026 historical vintage. Change in stock, not gross originations.",
+      "definition_evidence_url": "https://www.fdic.gov/news/speeches/2026/fdic-quarterly-banking-profile-third-quarter-2026",
+      "vintage_evidence_url": "https://www.fdic.gov/news/speeches/2026/fdic-quarterly-banking-profile-third-quarter-2026",
+      "rights_evidence_url": "https://www.fdic.gov/policies"
+    },
+    {
+      "series_id": "fdic_loan_yoy",
+      "definition_version": "1",
+      "source_key": "Federal Deposit Insurance Corporation",
+      "selector": "FDIC Q3 2026 statement chart 8, column 2",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "FDIC-insured commercial banks and savings institutions; displayed Q3 2026 historical vintage. Publisher year-over-year growth rate.",
+      "definition_evidence_url": "https://www.fdic.gov/news/speeches/2026/fdic-quarterly-banking-profile-third-quarter-2026",
+      "vintage_evidence_url": "https://www.fdic.gov/news/speeches/2026/fdic-quarterly-banking-profile-third-quarter-2026",
+      "rights_evidence_url": "https://www.fdic.gov/policies"
+    },
+    {
+      "series_id": "fdic_pdna",
+      "definition_version": "1",
+      "source_key": "Federal Deposit Insurance Corporation",
+      "selector": "FDIC Q3 2026 statement chart 9, column 1",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "FDIC-insured commercial banks and savings institutions; displayed Q3 2026 historical vintage. At least 30 days past due or nonaccrual as share of loans.",
+      "definition_evidence_url": "https://www.fdic.gov/news/speeches/2026/fdic-quarterly-banking-profile-third-quarter-2026",
+      "vintage_evidence_url": "https://www.fdic.gov/news/speeches/2026/fdic-quarterly-banking-profile-third-quarter-2026",
+      "rights_evidence_url": "https://www.fdic.gov/policies"
+    },
+    {
+      "series_id": "fdic_nco",
+      "definition_version": "1",
+      "source_key": "Federal Deposit Insurance Corporation",
+      "selector": "FDIC Q3 2026 statement chart 9, column 2",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "FDIC-insured commercial banks and savings institutions; displayed Q3 2026 historical vintage. Annualized realized loan charge-offs net of recoveries / average loans; not unrealized securities losses.",
+      "definition_evidence_url": "https://www.fdic.gov/news/speeches/2026/fdic-quarterly-banking-profile-third-quarter-2026",
+      "vintage_evidence_url": "https://www.fdic.gov/news/speeches/2026/fdic-quarterly-banking-profile-third-quarter-2026",
+      "rights_evidence_url": "https://www.fdic.gov/policies"
+    },
+    {
+      "series_id": "fdic_cre_pdna_gt250b",
+      "definition_version": "1",
+      "source_key": "Federal Deposit Insurance Corporation",
+      "selector": "FDIC Q3 2026 statement chart 10, column 1",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "FDIC-insured commercial banks and savings institutions; displayed Q3 2026 historical vintage. 30+ days or nonaccrual; denominator is this CRE loan category only, not all CRE; size cohorts may migrate.",
+      "definition_evidence_url": "https://www.fdic.gov/news/speeches/2026/fdic-quarterly-banking-profile-third-quarter-2026",
+      "vintage_evidence_url": "https://www.fdic.gov/news/speeches/2026/fdic-quarterly-banking-profile-third-quarter-2026",
+      "rights_evidence_url": "https://www.fdic.gov/policies"
+    },
+    {
+      "series_id": "fdic_cre_pdna_100to250b",
+      "definition_version": "1",
+      "source_key": "Federal Deposit Insurance Corporation",
+      "selector": "FDIC Q3 2026 statement chart 10, column 2",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "FDIC-insured commercial banks and savings institutions; displayed Q3 2026 historical vintage. 30+ days or nonaccrual; denominator is this CRE loan category only, not all CRE; size cohorts may migrate.",
+      "definition_evidence_url": "https://www.fdic.gov/news/speeches/2026/fdic-quarterly-banking-profile-third-quarter-2026",
+      "vintage_evidence_url": "https://www.fdic.gov/news/speeches/2026/fdic-quarterly-banking-profile-third-quarter-2026",
+      "rights_evidence_url": "https://www.fdic.gov/policies"
+    },
+    {
+      "series_id": "fdic_cre_pdna_10to100b",
+      "definition_version": "1",
+      "source_key": "Federal Deposit Insurance Corporation",
+      "selector": "FDIC Q3 2026 statement chart 10, column 3",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "FDIC-insured commercial banks and savings institutions; displayed Q3 2026 historical vintage. 30+ days or nonaccrual; denominator is this CRE loan category only, not all CRE; size cohorts may migrate.",
+      "definition_evidence_url": "https://www.fdic.gov/news/speeches/2026/fdic-quarterly-banking-profile-third-quarter-2026",
+      "vintage_evidence_url": "https://www.fdic.gov/news/speeches/2026/fdic-quarterly-banking-profile-third-quarter-2026",
+      "rights_evidence_url": "https://www.fdic.gov/policies"
+    },
+    {
+      "series_id": "fdic_cre_pdna_1to10b",
+      "definition_version": "1",
+      "source_key": "Federal Deposit Insurance Corporation",
+      "selector": "FDIC Q3 2026 statement chart 10, column 4",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "FDIC-insured commercial banks and savings institutions; displayed Q3 2026 historical vintage. 30+ days or nonaccrual; denominator is this CRE loan category only, not all CRE; size cohorts may migrate.",
+      "definition_evidence_url": "https://www.fdic.gov/news/speeches/2026/fdic-quarterly-banking-profile-third-quarter-2026",
+      "vintage_evidence_url": "https://www.fdic.gov/news/speeches/2026/fdic-quarterly-banking-profile-third-quarter-2026",
+      "rights_evidence_url": "https://www.fdic.gov/policies"
+    },
+    {
+      "series_id": "fdic_cre_pdna_lt1b",
+      "definition_version": "1",
+      "source_key": "Federal Deposit Insurance Corporation",
+      "selector": "FDIC Q3 2026 statement chart 10, column 5",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "FDIC-insured commercial banks and savings institutions; displayed Q3 2026 historical vintage. 30+ days or nonaccrual; denominator is this CRE loan category only, not all CRE; size cohorts may migrate.",
+      "definition_evidence_url": "https://www.fdic.gov/news/speeches/2026/fdic-quarterly-banking-profile-third-quarter-2026",
+      "vintage_evidence_url": "https://www.fdic.gov/news/speeches/2026/fdic-quarterly-banking-profile-third-quarter-2026",
+      "rights_evidence_url": "https://www.fdic.gov/policies"
+    },
+    {
+      "series_id": "fdic_allowance",
+      "definition_version": "1",
+      "source_key": "Federal Deposit Insurance Corporation",
+      "selector": "FDIC Q3 2026 statement chart 11, column 1",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "FDIC-insured commercial banks and savings institutions; displayed Q3 2026 historical vintage.",
+      "definition_evidence_url": "https://www.fdic.gov/news/speeches/2026/fdic-quarterly-banking-profile-third-quarter-2026",
+      "vintage_evidence_url": "https://www.fdic.gov/news/speeches/2026/fdic-quarterly-banking-profile-third-quarter-2026",
+      "rights_evidence_url": "https://www.fdic.gov/policies"
+    },
+    {
+      "series_id": "fdic_noncurrent",
+      "definition_version": "1",
+      "source_key": "Federal Deposit Insurance Corporation",
+      "selector": "FDIC Q3 2026 statement chart 11, column 2",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "FDIC-insured commercial banks and savings institutions; displayed Q3 2026 historical vintage.",
+      "definition_evidence_url": "https://www.fdic.gov/news/speeches/2026/fdic-quarterly-banking-profile-third-quarter-2026",
+      "vintage_evidence_url": "https://www.fdic.gov/news/speeches/2026/fdic-quarterly-banking-profile-third-quarter-2026",
+      "rights_evidence_url": "https://www.fdic.gov/policies"
+    },
+    {
+      "series_id": "fdic_reserve_coverage",
+      "definition_version": "1",
+      "source_key": "Federal Deposit Insurance Corporation",
+      "selector": "FDIC Q3 2026 statement chart 11, column 3",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "FDIC-insured commercial banks and savings institutions; displayed Q3 2026 historical vintage. Reserve coverage ratio; noncurrent means 90+ days or nonaccrual, not PDNA 30+.",
+      "definition_evidence_url": "https://www.fdic.gov/news/speeches/2026/fdic-quarterly-banking-profile-third-quarter-2026",
+      "vintage_evidence_url": "https://www.fdic.gov/news/speeches/2026/fdic-quarterly-banking-profile-third-quarter-2026",
+      "rights_evidence_url": "https://www.fdic.gov/policies"
+    },
+    {
+      "series_id": "fdic_deposit_change",
+      "definition_version": "1",
+      "source_key": "Federal Deposit Insurance Corporation",
+      "selector": "FDIC Q3 2026 statement chart 12, column 2",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "FDIC-insured commercial banks and savings institutions; displayed Q3 2026 historical vintage. Change in stock, not gross deposits; not gross deposits.",
+      "definition_evidence_url": "https://www.fdic.gov/news/speeches/2026/fdic-quarterly-banking-profile-third-quarter-2026",
+      "vintage_evidence_url": "https://www.fdic.gov/news/speeches/2026/fdic-quarterly-banking-profile-third-quarter-2026",
+      "rights_evidence_url": "https://www.fdic.gov/policies"
+    },
+    {
+      "series_id": "fdic_nondeposit_change",
+      "definition_version": "1",
+      "source_key": "Federal Deposit Insurance Corporation",
+      "selector": "FDIC Q3 2026 statement chart 12, column 1",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "FDIC-insured commercial banks and savings institutions; displayed Q3 2026 historical vintage. Change in stock.",
+      "definition_evidence_url": "https://www.fdic.gov/news/speeches/2026/fdic-quarterly-banking-profile-third-quarter-2026",
+      "vintage_evidence_url": "https://www.fdic.gov/news/speeches/2026/fdic-quarterly-banking-profile-third-quarter-2026",
+      "rights_evidence_url": "https://www.fdic.gov/policies"
+    },
+    {
+      "series_id": "fdic_problem_banks",
+      "definition_version": "1",
+      "source_key": "Federal Deposit Insurance Corporation",
+      "selector": "FDIC Q3 2026 statement chart 13, column 1",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "FDIC-insured commercial banks and savings institutions; displayed Q3 2026 historical vintage. Confidential supervisory problem list aggregate; not failures.",
+      "definition_evidence_url": "https://www.fdic.gov/news/speeches/2026/fdic-quarterly-banking-profile-third-quarter-2026",
+      "vintage_evidence_url": "https://www.fdic.gov/news/speeches/2026/fdic-quarterly-banking-profile-third-quarter-2026",
+      "rights_evidence_url": "https://www.fdic.gov/policies"
+    },
+    {
+      "series_id": "fdic_problem_share",
+      "definition_version": "1",
+      "source_key": "Federal Deposit Insurance Corporation",
+      "selector": "FDIC Q3 2026 statement chart 13, column 2",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "FDIC-insured commercial banks and savings institutions; displayed Q3 2026 historical vintage.",
+      "definition_evidence_url": "https://www.fdic.gov/news/speeches/2026/fdic-quarterly-banking-profile-third-quarter-2026",
+      "vintage_evidence_url": "https://www.fdic.gov/news/speeches/2026/fdic-quarterly-banking-profile-third-quarter-2026",
+      "rights_evidence_url": "https://www.fdic.gov/policies"
+    },
+    {
+      "series_id": "fdic_unrealized_losses",
+      "definition_version": "1",
+      "source_key": "Federal Deposit Insurance Corporation",
+      "selector": "FDIC QBP chart 7 / original Q3 release statements",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "End-quarter difference of fair and book value on non-equity AFS and HTM securities. Positive loss magnitude. 2022\u201325 original prints, not restated 2026; 2026 Q2/Q3 from Nov statement. No realized-loss addition; FDIC chart 7 accessibility header denominator order appears inconsistent, so ratios not extracted.",
+      "definition_evidence_url": "https://www.fdic.gov/news/speeches/2026/fdic-quarterly-banking-profile-third-quarter-2026",
+      "vintage_evidence_url": "https://www.fdic.gov/news/speeches/2026/fdic-quarterly-banking-profile-third-quarter-2026",
+      "rights_evidence_url": "https://www.fdic.gov/policies"
+    },
+    {
+      "series_id": "fdic_realized_securities_swing",
+      "definition_version": "1",
+      "source_key": "Federal Deposit Insurance Corporation",
+      "selector": "FDIC statement chart 2",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Actual Q3 2026 minus Q2 2026 contribution; not total realized securities loss or unrealized stock.",
+      "definition_evidence_url": "https://www.fdic.gov/news/speeches/2026/fdic-quarterly-banking-profile-third-quarter-2026",
+      "vintage_evidence_url": "https://www.fdic.gov/news/speeches/2026/fdic-quarterly-banking-profile-third-quarter-2026",
+      "rights_evidence_url": "https://www.fdic.gov/policies"
+    },
+    {
+      "series_id": "fsr_cet1_gsib",
+      "definition_version": "1",
+      "source_key": "Board of Governors of the Federal Reserve System (US)",
+      "selector": "FSR November 2026 accessible figure 3.1",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "CET1 capital / risk-weighted assets; domestic BHCs and IHCs with substantial U.S. commercial banking presence. Large non-GSIBs >$100B assets; other BHCs not an FDIC asset-size group.",
+      "definition_evidence_url": "https://www.federalreserve.gov/publications/2026-november-financial-stability-report-accessibility-tables.htm",
+      "vintage_evidence_url": "https://www.federalreserve.gov/publications/2026-november-financial-stability-report-accessibility-tables.htm",
+      "rights_evidence_url": "https://www.federalreserve.gov/website-privacy-policy.htm"
+    },
+    {
+      "series_id": "fsr_cet1_large_non_gsib",
+      "definition_version": "1",
+      "source_key": "Board of Governors of the Federal Reserve System (US)",
+      "selector": "FSR November 2026 accessible figure 3.1",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "CET1 capital / risk-weighted assets; domestic BHCs and IHCs with substantial U.S. commercial banking presence. Large non-GSIBs >$100B assets; other BHCs not an FDIC asset-size group.",
+      "definition_evidence_url": "https://www.federalreserve.gov/publications/2026-november-financial-stability-report-accessibility-tables.htm",
+      "vintage_evidence_url": "https://www.federalreserve.gov/publications/2026-november-financial-stability-report-accessibility-tables.htm",
+      "rights_evidence_url": "https://www.federalreserve.gov/website-privacy-policy.htm"
+    },
+    {
+      "series_id": "fsr_cet1_other",
+      "definition_version": "1",
+      "source_key": "Board of Governors of the Federal Reserve System (US)",
+      "selector": "FSR November 2026 accessible figure 3.1",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "CET1 capital / risk-weighted assets; domestic BHCs and IHCs with substantial U.S. commercial banking presence. Large non-GSIBs >$100B assets; other BHCs not an FDIC asset-size group.",
+      "definition_evidence_url": "https://www.federalreserve.gov/publications/2026-november-financial-stability-report-accessibility-tables.htm",
+      "vintage_evidence_url": "https://www.federalreserve.gov/publications/2026-november-financial-stability-report-accessibility-tables.htm",
+      "rights_evidence_url": "https://www.federalreserve.gov/website-privacy-policy.htm"
+    },
+    {
+      "series_id": "fsr_uninsured_assets",
+      "definition_version": "1",
+      "source_key": "Board of Governors of the Federal Reserve System (US)",
+      "selector": "FSR November 2026 accessible figure 4.3",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Fed FSR bank funding structures: percent of total assets; wholesale includes short-term large time deposits, repos, certain foreign deposits, trading liabilities and borrowed money; do not add to uninsured due overlap.",
+      "definition_evidence_url": "https://www.federalreserve.gov/publications/2026-november-financial-stability-report-accessibility-tables.htm",
+      "vintage_evidence_url": "https://www.federalreserve.gov/publications/2026-november-financial-stability-report-accessibility-tables.htm",
+      "rights_evidence_url": "https://www.federalreserve.gov/website-privacy-policy.htm"
+    },
+    {
+      "series_id": "fsr_wholesale_assets",
+      "definition_version": "1",
+      "source_key": "Board of Governors of the Federal Reserve System (US)",
+      "selector": "FSR November 2026 accessible figure 4.3",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Fed FSR bank funding structures: percent of total assets; wholesale includes short-term large time deposits, repos, certain foreign deposits, trading liabilities and borrowed money; do not add to uninsured due overlap.",
+      "definition_evidence_url": "https://www.federalreserve.gov/publications/2026-november-financial-stability-report-accessibility-tables.htm",
+      "vintage_evidence_url": "https://www.federalreserve.gov/publications/2026-november-financial-stability-report-accessibility-tables.htm",
+      "rights_evidence_url": "https://www.federalreserve.gov/website-privacy-policy.htm"
+    }
+  ]
+}

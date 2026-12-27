@@ -1,0 +1,4 @@
+{
+  "CH-04": ["CPIAUCSL", "TDSP", "CDSP", "DRCCLACBS", "DRCLACBS", "DRSFRMACBS", "ny_total_balance", "ny_card_balance", "ny_auto_balance", "ny_card_serious_flow", "ny_auto_serious_flow", "ny_student_serious_flow", "ny_delinquent_stock"],
+  "CH-05": ["DRCRELEXFACBS", "CREACBM027NBOG", "pmms_30yr"]
+}
