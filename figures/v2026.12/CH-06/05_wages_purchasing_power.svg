@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1095" viewBox="0 0 1000 1095">
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="26.0" y="38.0" fill="#172b3a" font-size="25" font-weight="bold" text-anchor="start">Wage purchasing power vs consumer prices</text>
+<text x="26.0" y="62.0" fill="#172b3a" font-size="15" font-weight="normal" text-anchor="start">Private hourly earnings, real disposable income per person, and private-industry wage-cost benchmark · U.S.</text>
+<text x="26.0" y="90.0" fill="#172b3a" font-size="17" font-weight="bold" text-anchor="start">Nominal wage and CPI price level</text>
+<text x="75.0" y="108.0" fill="#172b3a" font-size="12" font-weight="normal" text-anchor="start">November 2019 = 100</text>
+<line x1="75.0" x2="700.0" y1="321.0" y2="321.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="325.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">90</text>
+<line x1="75.0" x2="700.0" y1="279.0" y2="279.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="283.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">100</text>
+<line x1="75.0" x2="700.0" y1="237.0" y2="237.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="241.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">110</text>
+<line x1="75.0" x2="700.0" y1="195.0" y2="195.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="199.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">120</text>
+<line x1="75.0" x2="700.0" y1="153.0" y2="153.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="157.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">130</text>
+<line x1="75.0" x2="700.0" y1="111.0" y2="111.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="115.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">140</text>
+<line x1="75.0" x2="75.0" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="75.0" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2019</text>
+<line x1="154.8" x2="154.8" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="154.8" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2020</text>
+<line x1="234.6" x2="234.6" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="234.6" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2021</text>
+<line x1="314.4" x2="314.4" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="314.4" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2022</text>
+<line x1="394.1" x2="394.1" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="394.1" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2023</text>
+<line x1="473.9" x2="473.9" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="473.9" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2024</text>
+<line x1="553.7" x2="553.7" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="553.7" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2025</text>
+<line x1="633.5" x2="633.5" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="633.5" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2026</text>
+<polyline points="75.00,290.12 81.65,288.63 88.30,287.45 94.95,287.15 101.60,285.82 108.24,284.48 114.89,283.59 121.54,281.96 128.19,281.67 134.84,280.48 141.49,279.00 148.14,278.41 154.79,277.67 161.44,276.04 168.09,273.22 174.73,253.81 181.38,258.55 188.03,263.59 194.68,263.44 201.33,261.96 207.98,261.66 214.63,261.22 221.28,259.73 227.93,255.73 234.57,255.44 241.22,253.66 247.87,253.95 254.52,251.14 261.17,248.32 267.82,246.40 274.47,244.62 281.12,242.84 287.77,239.88 294.41,237.50 301.06,236.17 307.71,233.80 314.36,230.69 321.01,230.09 327.66,227.72 334.31,225.35 340.96,223.28 347.61,221.94 354.26,219.72 360.90,218.24 367.55,216.31 374.20,214.38 380.85,212.61 387.50,210.83 394.15,209.64 400.80,207.72 407.45,205.94 414.10,203.57 420.74,202.53 427.39,199.71 434.04,197.34 440.69,196.75 447.34,194.97 453.99,193.93 460.64,192.60 467.29,190.82 473.94,188.15 480.59,187.41 487.23,185.49 493.88,183.86 500.53,181.93 507.18,180.15 513.83,179.11 520.48,177.04 527.13,175.26 533.78,173.48 540.43,171.41 547.07,170.07 553.72,167.85 560.37,166.37 567.02,163.85 573.67,163.70 580.32,161.33 586.97,160.14 593.62,158.51 600.27,156.29 606.91,155.10 613.56,152.88 620.21,150.66 626.86,150.36 633.51,148.44 640.16,146.66 646.81,145.47 653.46,144.58 660.11,143.40 666.76,141.91 673.40,141.17 680.05,139.40 686.70,137.62 693.35,135.54 700.00,134.36" stroke="#137C80" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<circle cx="700.00" cy="134.36" r="3.3" fill="#137C80"/>
+<line x1="721.0" x2="741.0" y1="122.0" y2="122.0" stroke="#137C80" stroke-width="3"/>
+<text x="748.0" y="126.0" fill="#172b3a" font-size="13" font-weight="bold" text-anchor="start">Nominal hourly wage</text>
+<text x="748.0" y="141.0" fill="#137C80" font-size="12" font-weight="normal" text-anchor="start">2026-11: 134.4</text>
+<polyline points="75.00,287.66 81.65,286.43 88.30,284.87 94.95,283.31 101.60,283.21 108.24,283.34 114.89,282.38 121.54,282.00 128.19,281.36 134.84,280.18 141.49,279.00 148.14,277.78 154.79,276.97 161.44,276.77 168.09,278.68 174.73,282.01 181.38,282.38 188.03,280.36 194.68,278.23 201.33,276.66 207.98,275.55 214.63,275.03 221.28,274.06 227.93,272.21 234.57,271.17 241.22,269.72 247.87,267.47 254.52,264.77 261.17,261.89 267.82,258.19 274.47,256.16 281.12,254.90 287.77,252.89 294.41,248.59 301.06,244.73 307.71,241.60 314.36,238.83 321.01,235.64 327.66,230.47 334.31,229.03 340.96,224.57 347.61,218.61 354.26,218.68 360.90,218.38 367.55,216.35 374.20,213.64 380.85,212.38 387.50,212.30 394.15,209.71 400.80,208.04 407.45,207.43 414.10,205.77 420.74,204.97 427.39,203.86 434.04,202.89 440.69,200.49 447.34,198.55 453.99,197.86 460.64,197.13 467.29,196.16 473.94,194.60 480.59,192.54 487.23,190.29 493.88,189.19 500.53,188.94 507.18,189.15 513.83,188.30 520.48,187.50 527.13,186.41 533.78,184.94 540.43,183.48 547.07,181.73 553.72,179.52 560.37,178.35 567.02,178.18 573.67,177.33 580.32,176.82 586.97,175.49 593.62,174.29 600.27,172.47 606.91,170.91" stroke="#C26727" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<polyline points="620.21,169.58 626.86,168.00 633.51,167.10 640.16,165.68 646.81,161.06 653.46,157.62 660.11,155.06 666.76,157.36 673.40,156.96 680.05,154.81 686.70,151.28 693.35,149.36 700.00,149.82" stroke="#C26727" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<circle cx="700.00" cy="149.82" r="3.3" fill="#C26727"/>
+<line x1="721.0" x2="741.0" y1="153.0" y2="153.0" stroke="#C26727" stroke-width="3"/>
+<text x="748.0" y="157.0" fill="#172b3a" font-size="13" font-weight="bold" text-anchor="start">CPI-U</text>
+<text x="748.0" y="172.0" fill="#C26727" font-size="12" font-weight="normal" text-anchor="start">2026-11: 130.8</text>
+<text x="26.0" y="380.0" fill="#172b3a" font-size="17" font-weight="bold" text-anchor="start">Real purchasing power measures</text>
+<text x="75.0" y="398.0" fill="#172b3a" font-size="12" font-weight="normal" text-anchor="start">November 2019 = 100</text>
+<line x1="75.0" x2="700.0" y1="611.0" y2="611.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="615.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">90</text>
+<line x1="75.0" x2="700.0" y1="558.5" y2="558.5" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="562.5" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">100</text>
+<line x1="75.0" x2="700.0" y1="506.0" y2="506.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="510.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">110</text>
+<line x1="75.0" x2="700.0" y1="453.5" y2="453.5" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="457.5" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">120</text>
+<line x1="75.0" x2="700.0" y1="401.0" y2="401.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="405.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">130</text>
+<line x1="75.0" x2="75.0" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="75.0" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2019</text>
+<line x1="154.8" x2="154.8" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="154.8" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2020</text>
+<line x1="234.6" x2="234.6" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="234.6" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2021</text>
+<line x1="314.4" x2="314.4" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="314.4" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2022</text>
+<line x1="394.1" x2="394.1" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="394.1" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2023</text>
+<line x1="473.9" x2="473.9" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="473.9" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2024</text>
+<line x1="553.7" x2="553.7" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="553.7" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2025</text>
+<line x1="633.5" x2="633.5" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="633.5" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2026</text>
+<polyline points="75.00,561.63 81.65,561.31 88.30,561.77 94.95,563.35 101.60,561.80 108.24,559.94 114.89,560.03 121.54,558.45 128.19,558.89 134.84,558.88 141.49,558.50 148.14,559.29 154.79,559.37 161.44,557.59 168.09,551.68 174.73,522.99 181.38,528.47 188.03,537.46 194.68,540.05 201.33,540.22 207.98,541.28 214.63,541.40 221.28,540.80 227.93,538.22 234.57,539.19 241.22,538.86 247.87,542.06 254.52,542.01 261.17,542.20 267.82,544.45 274.47,544.82 281.12,544.24 287.77,543.18 294.41,545.58 301.06,548.60 307.71,549.55 314.36,549.21 321.01,552.21 327.66,555.42 334.31,554.39 340.96,557.07 347.61,562.14 354.26,559.63 360.90,558.34 367.55,558.46 374.20,559.30 380.85,558.75 387.50,556.91 394.15,558.42 400.80,558.16 407.45,556.90 414.10,556.16 420.74,555.91 427.39,554.10 434.04,552.63 440.69,554.56 447.34,554.75 453.99,554.38 460.64,553.76 467.29,552.92 473.94,551.79 480.59,553.19 487.23,553.54 493.88,553.01 500.53,551.28 507.18,549.23 513.83,549.06 520.48,547.77 527.13,547.08 533.78,546.80 540.43,546.20 547.07,546.67 553.72,546.71 560.37,546.42 567.02,544.06 573.67,544.78 580.32,542.93 586.97,543.11 593.62,542.71 600.27,542.37 606.91,542.79" stroke="#137C80" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<polyline points="620.21,539.74 626.86,541.06 633.51,540.08 640.16,539.78 646.81,543.28 653.46,545.86 660.11,547.24 666.76,543.53 673.40,543.21 680.05,543.63 686.70,545.40 693.35,545.30 700.00,543.72" stroke="#137C80" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<circle cx="700.00" cy="543.72" r="3.3" fill="#137C80"/>
+<line x1="721.0" x2="741.0" y1="412.0" y2="412.0" stroke="#137C80" stroke-width="3"/>
+<text x="748.0" y="416.0" fill="#172b3a" font-size="13" font-weight="bold" text-anchor="start">Real hourly wage proxy</text>
+<text x="748.0" y="431.0" fill="#137C80" font-size="12" font-weight="normal" text-anchor="start">2026-11: 102.8</text>
+<polyline points="75.00,563.90 81.65,563.25 88.30,563.23 94.95,564.50 101.60,564.78 108.24,564.03 114.89,563.64 121.54,561.15 128.19,560.32 134.84,559.89 141.49,558.50 148.14,561.47 154.79,556.33 161.44,554.55 168.09,561.36 174.73,484.60 181.38,514.69 188.03,516.76 194.68,511.79 201.33,533.88 207.98,530.97 214.63,533.09 221.28,539.53 227.93,538.97 234.57,478.77 241.22,528.94 247.87,402.32 254.52,505.53 261.17,521.91 267.82,524.62 274.47,520.61 281.12,521.52 287.77,527.69 294.41,527.83 301.06,529.69 307.71,532.57 314.36,546.35 321.01,546.78 327.66,549.90 334.31,549.99 340.96,551.03 347.61,552.72 354.26,547.03 360.90,543.98 367.55,542.33 374.20,541.15 380.85,540.50 387.50,538.24 394.15,528.02 400.80,525.33 407.45,522.77 414.10,521.27 420.74,519.46 427.39,518.54 434.04,517.42 440.69,516.50 447.34,516.30 453.99,514.62 460.64,512.18 467.29,510.50 473.94,507.97 480.59,508.33 487.23,508.18 493.88,507.07 500.53,505.15 507.18,504.03 513.83,504.65 520.48,504.87 527.13,504.85 533.78,503.86 540.43,502.80 547.07,502.76 553.72,503.24 560.37,503.36 567.02,499.83 573.67,496.28 580.32,500.35 586.97,500.09 593.62,498.51 600.27,497.73 606.91,497.30 613.56,498.24 620.21,497.30 626.86,497.16 633.51,493.57 640.16,494.85 646.81,494.40 653.46,497.07 660.11,495.47 666.76,493.65 673.40,491.63 680.05,491.52 686.70,493.09 693.35,490.43 700.00,488.82" stroke="#364A91" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<circle cx="700.00" cy="488.82" r="3.3" fill="#364A91"/>
+<line x1="721.0" x2="741.0" y1="443.0" y2="443.0" stroke="#364A91" stroke-width="3"/>
+<text x="748.0" y="447.0" fill="#172b3a" font-size="13" font-weight="bold" text-anchor="start">Real DPI per capita</text>
+<text x="748.0" y="462.0" fill="#364A91" font-size="12" font-weight="normal" text-anchor="start">2026-11: 113.3</text>
+<text x="26.0" y="670.0" fill="#172b3a" font-size="17" font-weight="bold" text-anchor="start">Real ECI wage-cost benchmark (quarterly)</text>
+<text x="75.0" y="688.0" fill="#172b3a" font-size="12" font-weight="normal" text-anchor="start">2019 Q3 = 100</text>
+<line x1="75.0" x2="700.0" y1="901.0" y2="901.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="905.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">97</text>
+<line x1="75.0" x2="700.0" y1="866.0" y2="866.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="870.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">98</text>
+<line x1="75.0" x2="700.0" y1="831.0" y2="831.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="835.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">99</text>
+<line x1="75.0" x2="700.0" y1="796.0" y2="796.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="800.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">100</text>
+<line x1="75.0" x2="700.0" y1="761.0" y2="761.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="765.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">101</text>
+<line x1="75.0" x2="700.0" y1="726.0" y2="726.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="730.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">102</text>
+<line x1="75.0" x2="700.0" y1="691.0" y2="691.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="695.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">103</text>
+<line x1="75.0" x2="75.0" y1="901.0" y2="906.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="75.0" y="920.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2019</text>
+<line x1="158.3" x2="158.3" y1="901.0" y2="906.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="158.3" y="920.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2020</text>
+<line x1="241.7" x2="241.7" y1="901.0" y2="906.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="241.7" y="920.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2021</text>
+<line x1="325.0" x2="325.0" y1="901.0" y2="906.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="325.0" y="920.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2022</text>
+<line x1="408.3" x2="408.3" y1="901.0" y2="906.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="408.3" y="920.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2023</text>
+<line x1="491.7" x2="491.7" y1="901.0" y2="906.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="491.7" y="920.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2024</text>
+<line x1="575.0" x2="575.0" y1="901.0" y2="906.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="575.0" y="920.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2025</text>
+<line x1="658.3" x2="658.3" y1="901.0" y2="906.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="658.3" y="920.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2026</text>
+<polyline points="75.00,812.52 95.83,812.47 116.67,796.00 137.50,795.21 158.33,772.62 179.17,725.22 200.00,745.52 220.83,741.07 241.67,734.91 262.50,767.20 283.33,770.14 304.17,800.99 325.00,835.17 345.83,863.42 366.67,868.52 387.50,864.80 408.33,856.58 429.17,844.73 450.00,837.85 470.83,828.86 491.67,822.55 512.50,816.53 533.33,801.15 554.17,795.54 575.00,800.72 595.83,779.28 616.67,778.08" stroke="#364A91" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<polyline points="658.33,779.87 679.17,801.80 700.00,789.68" stroke="#364A91" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<circle cx="700.00" cy="789.68" r="3.3" fill="#364A91"/>
+<line x1="721.0" x2="741.0" y1="702.0" y2="702.0" stroke="#364A91" stroke-width="3"/>
+<text x="748.0" y="706.0" fill="#172b3a" font-size="13" font-weight="bold" text-anchor="start">Real ECI wage cost</text>
+<text x="748.0" y="721.0" fill="#364A91" font-size="12" font-weight="normal" text-anchor="start">2026 Q3: 100.2</text>
+<line x1="26.0" x2="974.0" y1="963.0" y2="963.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="26.0" y="981.0" fill="#526674" font-size="12" font-weight="normal" text-anchor="start">Sources: BLS CES0500000003, ECIWAG, CPIAUCSL; BEA A229RX0; FRED. Same accepted CH-03/04 evidence.</text>
+<text x="26.0" y="1000.0" fill="#526674" font-size="12" font-weight="normal" text-anchor="start">Real hourly proxy = nominal hourly earnings / CPI-U, rebased. Wage mix, taxes and benefits not controlled.</text>
+<text x="26.0" y="1019.0" fill="#526674" font-size="12" font-weight="normal" text-anchor="start">Real DPI is national per-capita disposable income in chained 2017 dollars at annual rate.</text>
+<text x="26.0" y="1038.0" fill="#526674" font-size="12" font-weight="normal" text-anchor="start">ECI wages/salaries: fixed-composition private-industry wage-cost index / complete quarterly mean CPI.</text>
+<text x="26.0" y="1057.0" fill="#526674" font-size="12" font-weight="normal" text-anchor="start">Vintage: December 2026, through November. Gaps not interpolated (including October 2025).</text>
+</g></svg>

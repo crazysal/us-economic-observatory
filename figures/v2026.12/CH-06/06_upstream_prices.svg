@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="786" viewBox="0 0 1000 786">
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="26.0" y="38.0" fill="#172b3a" font-size="25" font-weight="bold" text-anchor="start">Upstream price pressure: producer and import prices</text>
+<text x="26.0" y="62.0" fill="#172b3a" font-size="15" font-weight="normal" text-anchor="start">U.S. PPI and import/export price indexes, January 2019–November 2026</text>
+<text x="26.0" y="90.0" fill="#172b3a" font-size="17" font-weight="bold" text-anchor="start">Final-demand producer prices</text>
+<text x="75.0" y="108.0" fill="#172b3a" font-size="12" font-weight="normal" text-anchor="start">12-month percent change</text>
+<line x1="75.0" x2="700.0" y1="321.0" y2="321.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="325.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">-10</text>
+<line x1="75.0" x2="700.0" y1="286.0" y2="286.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="290.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">-5</text>
+<line x1="75.0" x2="700.0" y1="251.0" y2="251.0" stroke="#8698a3" stroke-width="1"/>
+<text x="67.0" y="255.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">0</text>
+<line x1="75.0" x2="700.0" y1="216.0" y2="216.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="220.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">5</text>
+<line x1="75.0" x2="700.0" y1="181.0" y2="181.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="185.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">10</text>
+<line x1="75.0" x2="700.0" y1="146.0" y2="146.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="150.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">15</text>
+<line x1="75.0" x2="700.0" y1="111.0" y2="111.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="115.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">20</text>
+<line x1="75.0" x2="75.0" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="75.0" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2019</text>
+<line x1="154.8" x2="154.8" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="154.8" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2020</text>
+<line x1="234.6" x2="234.6" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="234.6" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2021</text>
+<line x1="314.4" x2="314.4" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="314.4" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2022</text>
+<line x1="394.1" x2="394.1" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="394.1" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2023</text>
+<line x1="473.9" x2="473.9" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="473.9" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2024</text>
+<line x1="553.7" x2="553.7" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="553.7" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2025</text>
+<line x1="633.5" x2="633.5" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="633.5" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2026</text>
+<polyline points="75.00,237.59 81.65,238.23 88.30,237.04 94.95,234.64 101.60,236.50 108.24,239.56 114.89,238.37 121.54,238.38 128.19,241.40 134.84,243.26 141.49,243.84 148.14,241.46 154.79,237.84 161.44,242.64 168.09,248.62 174.73,260.48 181.38,257.51 188.03,255.15 194.68,252.77 201.33,252.18 207.98,248.04 214.63,247.46 221.28,245.69 227.93,245.12 234.57,239.26 241.22,230.93 247.87,222.53 254.52,206.57 261.17,202.62 267.82,199.17 274.47,196.01 281.12,190.68 287.77,189.57 294.41,188.59 301.06,180.85 307.71,179.48 314.36,179.79 321.01,177.72 327.66,169.84 334.31,173.25 340.96,174.39 347.61,172.94 354.26,183.18 360.90,190.30 367.55,191.56 374.20,193.75 380.85,199.44 387.50,206.36 394.15,210.77 400.80,217.95 407.45,232.11 414.10,234.94 420.74,242.94 427.39,248.88 434.04,242.75 440.69,237.71 447.34,238.30 453.99,243.20 460.64,245.18 467.29,243.68 473.94,244.19 480.59,239.98 487.23,237.15 493.88,234.79 500.53,233.03 507.18,230.25 513.83,234.00 520.48,236.25 527.13,236.00 533.78,231.09 540.43,230.77 547.07,226.94 553.72,224.49 560.37,227.19 567.02,228.89 573.67,234.21 580.32,231.93 586.97,233.97 593.62,228.42 600.27,232.14 606.91,229.67 613.56,231.17 620.21,228.98 626.86,229.39 633.51,229.75 640.16,227.53 646.81,221.03 653.46,211.15 660.11,209.79 666.76,211.93 673.40,216.76 680.05,212.45 686.70,206.52 693.35,206.83 700.00,210.79" stroke="#137C80" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<circle cx="700.00" cy="210.79" r="3.3" fill="#137C80"/>
+<line x1="721.0" x2="741.0" y1="122.0" y2="122.0" stroke="#137C80" stroke-width="3"/>
+<text x="748.0" y="126.0" fill="#172b3a" font-size="13" font-weight="bold" text-anchor="start">Final demand (SA)</text>
+<text x="748.0" y="141.0" fill="#137C80" font-size="12" font-weight="normal" text-anchor="start">2026-11: 5.7</text>
+<polyline points="75.00,246.67 81.65,246.07 88.30,242.40 94.95,239.37 101.60,245.55 108.24,251.00 114.89,249.19 121.54,251.60 128.19,254.63 134.84,255.21 141.49,249.79 148.14,243.65 154.79,238.09 161.44,246.71 168.09,263.13 174.73,287.11 181.38,276.26 188.03,269.10 194.68,266.06 201.33,262.50 207.98,257.68 214.63,258.27 221.28,256.45 227.93,251.00 234.57,241.95 241.22,226.65 247.87,202.23 254.52,174.84 261.17,173.01 267.82,167.37 274.47,166.21 281.12,161.83 287.77,157.48 294.41,150.80 301.06,147.02 307.71,157.08 314.36,155.87 321.01,150.26 327.66,140.22 334.31,136.33 340.96,134.43 347.61,127.48 354.26,148.40 360.90,164.98 367.55,171.97 374.20,177.41 380.85,183.97 387.50,195.44 394.15,197.42 400.80,213.86 407.45,237.66 414.10,246.05 420.74,267.43 427.39,281.31 434.04,268.06 440.69,248.29 447.34,245.68 453.99,258.71 460.64,262.27 467.29,254.48 473.94,261.31 480.59,249.77 487.23,245.48 493.88,242.65 500.53,239.93 507.18,241.67 513.83,239.31 520.48,251.42 527.13,259.17 533.78,249.57 540.43,243.16 547.07,238.03 553.72,234.33 560.37,239.03 567.02,245.21 573.67,248.05 580.32,243.31 586.97,238.97 593.62,238.03 600.27,236.18 606.91,228.71 613.56,232.03 620.21,229.66 626.86,232.73 633.51,237.82 640.16,233.37 646.81,213.62 653.46,198.85 660.11,182.40 666.76,197.60 673.40,203.79 680.05,197.33 686.70,184.30 693.35,178.01 700.00,195.44" stroke="#C26727" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<circle cx="700.00" cy="195.44" r="3.3" fill="#C26727"/>
+<line x1="721.0" x2="741.0" y1="153.0" y2="153.0" stroke="#C26727" stroke-width="3"/>
+<text x="748.0" y="157.0" fill="#172b3a" font-size="13" font-weight="bold" text-anchor="start">Goods (NSA)</text>
+<text x="748.0" y="172.0" fill="#C26727" font-size="12" font-weight="normal" text-anchor="start">2026-11: 7.9</text>
+<polyline points="75.00,232.71 81.65,234.00 88.30,234.68 94.95,232.29 101.60,232.31 108.24,234.79 114.89,234.82 121.54,231.81 128.19,234.80 134.84,237.93 141.49,241.48 148.14,240.88 154.79,237.93 161.44,241.52 168.09,242.14 174.73,248.65 181.38,249.83 188.03,249.24 194.68,246.31 201.33,248.66 207.98,244.55 214.63,241.67 221.28,239.84 227.93,242.20 234.57,238.17 241.22,232.87 247.87,230.58 254.52,219.37 261.17,215.24 267.82,212.37 274.47,208.91 281.12,203.12 287.77,204.29 294.41,207.72 301.06,198.76 307.71,192.50 314.36,193.89 321.01,192.27 327.66,185.34 334.31,192.72 340.96,194.73 347.61,196.61 354.26,202.61 360.90,205.29 367.55,204.26 374.20,204.17 380.85,209.19 387.50,213.69 394.15,219.47 400.80,221.92 407.45,231.94 414.10,231.06 420.74,232.64 427.39,233.55 434.04,230.27 440.69,232.12 447.34,234.34 453.99,235.47 460.64,237.08 467.29,238.38 473.94,234.86 480.59,234.05 487.23,232.43 493.88,230.37 500.53,229.07 507.18,224.35 513.83,231.67 520.48,229.44 527.13,225.06 533.78,222.37 540.43,224.60 547.07,220.98 553.72,219.36 560.37,221.18 567.02,221.18 573.67,227.80 580.32,226.56 586.97,231.55 593.62,223.88 600.27,230.19 606.91,229.57 613.56,230.75 620.21,228.61 626.86,227.25 633.51,225.80 640.16,224.73 646.81,223.85 653.46,215.74 660.11,220.49 666.76,217.44 673.40,221.98 680.05,218.55 686.70,215.82 693.35,218.94 700.00,217.58" stroke="#364A91" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<circle cx="700.00" cy="217.58" r="3.3" fill="#364A91"/>
+<line x1="721.0" x2="741.0" y1="184.0" y2="184.0" stroke="#364A91" stroke-width="3"/>
+<text x="748.0" y="188.0" fill="#172b3a" font-size="13" font-weight="bold" text-anchor="start">Services (NSA)</text>
+<text x="748.0" y="203.0" fill="#364A91" font-size="12" font-weight="normal" text-anchor="start">2026-11: 4.8</text>
+<text x="26.0" y="380.0" fill="#172b3a" font-size="17" font-weight="bold" text-anchor="start">Import and export price changes</text>
+<text x="75.0" y="398.0" fill="#172b3a" font-size="12" font-weight="normal" text-anchor="start">12-month percent change</text>
+<line x1="75.0" x2="700.0" y1="611.0" y2="611.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="615.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">-20</text>
+<line x1="75.0" x2="700.0" y1="558.5" y2="558.5" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="562.5" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">-10</text>
+<line x1="75.0" x2="700.0" y1="506.0" y2="506.0" stroke="#8698a3" stroke-width="1"/>
+<text x="67.0" y="510.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">0</text>
+<line x1="75.0" x2="700.0" y1="453.5" y2="453.5" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="457.5" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">10</text>
+<line x1="75.0" x2="700.0" y1="401.0" y2="401.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="405.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">20</text>
+<line x1="75.0" x2="75.0" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="75.0" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2019</text>
+<line x1="154.8" x2="154.8" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="154.8" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2020</text>
+<line x1="234.6" x2="234.6" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="234.6" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2021</text>
+<line x1="314.4" x2="314.4" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="314.4" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2022</text>
+<line x1="394.1" x2="394.1" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="394.1" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2023</text>
+<line x1="473.9" x2="473.9" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="473.9" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2024</text>
+<line x1="553.7" x2="553.7" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="553.7" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2025</text>
+<line x1="633.5" x2="633.5" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="633.5" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2026</text>
+<polyline points="75.00,513.89 81.65,509.73 88.30,505.58 94.95,507.24 101.60,510.91 108.24,516.65 114.89,516.25 121.54,517.11 128.19,517.10 134.84,521.55 141.49,512.24 148.14,503.47 154.79,503.47 161.44,512.67 168.09,527.98 174.73,541.61 181.38,539.07 188.03,526.90 194.68,520.63 201.33,513.15 207.98,512.72 214.63,511.06 221.28,511.47 227.93,507.68 234.57,500.55 241.22,490.37 247.87,468.78 254.52,448.70 261.17,445.12 267.82,446.80 274.47,452.25 281.12,458.70 287.77,457.07 294.41,448.09 301.06,444.31 307.71,452.07 314.36,449.56 321.01,446.12 327.66,437.70 334.31,440.32 340.96,445.12 347.61,450.06 354.26,459.97 360.90,465.74 367.55,474.09 374.20,483.76 380.85,491.91 387.50,489.19 394.15,501.50 400.80,511.89 407.45,530.68 414.10,531.63 420.74,536.11 427.39,538.17 434.04,531.10 440.69,521.61 447.34,513.70 453.99,515.57 460.64,514.16 467.29,518.59 473.94,513.06 480.59,510.84 487.23,503.75 493.88,500.76 500.53,499.24 507.18,497.71 513.83,496.96 520.48,501.88 527.13,506.37 533.78,502.25 540.43,498.84 547.07,494.62 553.72,496.96 560.37,496.98 567.02,501.89 573.67,506.00 580.32,507.86 586.97,508.97 593.62,508.22 600.27,507.49 606.91,506.37" stroke="#C26727" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<polyline points="620.21,506.37 626.86,506.00 633.51,504.89 640.16,500.83 646.81,494.14 653.46,482.29 660.11,469.88 666.76,470.58 673.40,474.02 680.05,470.26 686.70,463.87" stroke="#C26727" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<circle cx="700.00" cy="455.06" r="3.0" fill="#C26727"/>
+<circle cx="700.00" cy="455.06" r="3.3" fill="#C26727"/>
+<line x1="721.0" x2="741.0" y1="412.0" y2="412.0" stroke="#C26727" stroke-width="3"/>
+<text x="748.0" y="416.0" fill="#172b3a" font-size="13" font-weight="bold" text-anchor="start">Import prices (NSA)</text>
+<text x="748.0" y="431.0" fill="#C26727" font-size="12" font-weight="normal" text-anchor="start">2026-11: 9.7</text>
+<polyline points="75.00,507.25 81.65,504.75 88.30,503.09 94.95,505.17 101.60,510.52 108.24,514.20 114.89,510.95 121.54,513.42 128.19,515.07 134.84,517.49 141.49,513.03 148.14,510.58 154.79,503.91 161.44,513.49 168.09,524.60 174.73,542.76 181.38,541.22 188.03,529.75 194.68,525.55 201.33,520.22 207.98,515.65 214.63,514.81 221.28,511.03 227.93,503.90 234.57,493.06 241.22,477.70 247.87,455.43 254.52,427.38 261.17,413.61 267.82,417.41 274.47,416.99 281.12,418.71 287.77,420.50 294.41,409.96 301.06,410.74 307.71,427.77 314.36,427.39 321.01,417.83 327.66,409.44 334.31,410.58 340.96,408.18 347.61,408.54 354.26,438.02 360.90,447.38 367.55,454.53 374.20,468.11 380.85,474.11 387.50,481.97 394.15,495.73 400.80,510.46 407.45,532.08 414.10,537.38 420.74,560.12 427.39,568.04 434.04,548.52 440.69,536.18 447.34,528.77 453.99,530.90 460.64,532.69 467.29,520.97 473.94,518.51 480.59,516.73 487.23,513.99 493.88,510.17 500.53,502.81 507.18,501.00 513.83,499.95 520.48,509.52 527.13,515.45 533.78,505.29 540.43,501.37 547.07,495.25 553.72,491.41 560.37,491.87 567.02,492.95 573.67,496.19 580.32,496.12 586.97,492.20 593.62,493.33 600.27,489.00 606.91,485.68" stroke="#364A91" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<polyline points="620.21,488.71 626.86,488.09 633.51,492.84 640.16,486.05 646.81,476.39 653.46,457.15 660.11,446.44 666.76,453.60 673.40,463.40 680.05,457.96 686.70,444.58" stroke="#364A91" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<circle cx="700.00" cy="443.49" r="3.0" fill="#364A91"/>
+<circle cx="700.00" cy="443.49" r="3.3" fill="#364A91"/>
+<line x1="721.0" x2="741.0" y1="443.0" y2="443.0" stroke="#364A91" stroke-width="3"/>
+<text x="748.0" y="447.0" fill="#172b3a" font-size="13" font-weight="bold" text-anchor="start">Export prices (NSA)</text>
+<text x="748.0" y="462.0" fill="#364A91" font-size="12" font-weight="normal" text-anchor="start">2026-11: 11.9</text>
+<line x1="26.0" x2="974.0" y1="673.0" y2="673.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="26.0" y="691.0" fill="#526674" font-size="12" font-weight="normal" text-anchor="start">Sources: BLS PPI (PPIFIS, PPIFDG, PPIFDS) and import/export prices (IR, IQ), FRED December vintage.</text>
+<text x="26.0" y="710.0" fill="#526674" font-size="12" font-weight="normal" text-anchor="start">Final-demand headline PPI SA; goods/services PPI and import/export indexes NSA. Recent data preliminary.</text>
+<text x="26.0" y="729.0" fill="#526674" font-size="12" font-weight="normal" text-anchor="start">Import prices exclude duties; PPI measures domestic producer prices. Neither equals household CPI.</text>
+<text x="26.0" y="748.0" fill="#526674" font-size="12" font-weight="normal" text-anchor="start">Vintage: December 2026, through November. Gaps not interpolated (including October 2025).</text>
+</g></svg>

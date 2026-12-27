@@ -1,0 +1,18 @@
+series_id,concept,selector,publisher,adjustment,value,status,release_date,source_url
+cpi_u_yoy_release,CPI-U all items 12-month change,Table A: All items unadjusted 12-month change,BLS,NSA,3.7,observed,2026-12-10,https://www.bls.gov/news.release/archives/cpi_12102026.htm
+cpi_core_yoy_release,CPI-U less food and energy 12-month change,Table A: All items less food and energy unadjusted 12-month change,BLS,NSA,2.9,observed,2026-12-10,https://www.bls.gov/news.release/archives/cpi_12102026.htm
+cpi_food_yoy_release,CPI-U food 12-month change,Table A: Food unadjusted 12-month change,BLS,NSA,3.4,observed,2026-12-10,https://www.bls.gov/news.release/archives/cpi_12102026.htm
+cpi_grocery_yoy_release,CPI-U food at home 12-month change,Table A: Food at home unadjusted 12-month change,BLS,NSA,3.1,observed,2026-12-10,https://www.bls.gov/news.release/archives/cpi_12102026.htm
+cpi_dining_yoy_release,CPI-U food away from home 12-month change,Table A: Food away from home unadjusted 12-month change,BLS,NSA,3.9,observed,2026-12-10,https://www.bls.gov/news.release/archives/cpi_12102026.htm
+cpi_energy_yoy_release,CPI-U energy 12-month change,Table A: Energy unadjusted 12-month change,BLS,NSA,13.9,observed,2026-12-10,https://www.bls.gov/news.release/archives/cpi_12102026.htm
+cpi_gasoline_yoy_release,CPI-U gasoline 12-month change,Table A: Gasoline unadjusted 12-month change,BLS,NSA,22.2,observed,2026-12-10,https://www.bls.gov/news.release/archives/cpi_12102026.htm
+cpi_electricity_yoy_release,CPI-U electricity 12-month change,Table A: Electricity unadjusted 12-month change,BLS,NSA,3.7,observed,2026-12-10,https://www.bls.gov/news.release/archives/cpi_12102026.htm
+cpi_utility_gas_yoy_release,CPI-U piped utility gas 12-month change,Table A: Utility gas service unadjusted 12-month change,BLS,NSA,3.5,observed,2026-12-10,https://www.bls.gov/news.release/archives/cpi_12102026.htm
+cpi_shelter_yoy_release,CPI-U shelter 12-month change,Table A: Shelter unadjusted 12-month change,BLS,NSA,3.7,observed,2026-12-10,https://www.bls.gov/news.release/archives/cpi_12102026.htm
+ppi_final_yoy_release,PPI final demand 12-month change,Summary: Final demand unadjusted 12-month change,BLS,NSA,5.7,preliminary,2026-12-15,https://www.bls.gov/news.release/archives/ppi_12152026.htm
+ppi_ex_food_energy_trade_yoy_release,PPI final demand less foods energy and trade services 12-month change,Summary: Final demand less foods energy and trade services 12-month change,BLS,NSA,4.9,preliminary,2026-12-15,https://www.bls.gov/news.release/archives/ppi_12152026.htm
+import_all_yoy_release,All import prices 12-month change,Summary: All imports 12-month change,BLS,NSA,9.7,preliminary,2026-12-17,https://www.bls.gov/news.release/archives/ximpim_12172026.htm
+import_fuel_yoy_release,Fuel import prices 12-month change,Summary: Fuel imports 12-month change,BLS,NSA,46.9,preliminary,2026-12-17,https://www.bls.gov/news.release/archives/ximpim_12172026.htm
+import_nonfuel_yoy_release,Nonfuel import prices 12-month change,Summary: All imports excluding fuel 12-month change,BLS,NSA,6.8,preliminary,2026-12-17,https://www.bls.gov/news.release/archives/ximpim_12172026.htm
+pce_head_yoy_release,PCE headline price index 12-month change,News release: PCE price index same month one year ago,BEA,SA,3.8,preliminary,2026-12-23,https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026
+pce_core_yoy_release,PCE excluding food and energy 12-month change,News release: PCE price index excluding food and energy same month one year ago,BEA,SA,3.4,preliminary,2026-12-23,https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026
