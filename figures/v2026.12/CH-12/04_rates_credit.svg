@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="767" viewBox="0 0 1000 767">
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="26.0" y="38.0" fill="#172b3a" font-size="25" font-weight="bold" text-anchor="start">Treasury curve steepened; credit risk appetite remained strong</text>
+<text x="26.0" y="62.0" fill="#172b3a" font-size="15" font-weight="normal" text-anchor="start">US interest rates and corporate credit indicators · Jan 2019–Nov 2026 (latest varies)</text>
+<text x="26.0" y="90.0" fill="#172b3a" font-size="17" font-weight="bold" text-anchor="start">Treasury nominal and inflation-indexed yields</text>
+<text x="75.0" y="108.0" fill="#172b3a" font-size="12" font-weight="normal" text-anchor="start">Percent, monthly average yield</text>
+<line x1="75.0" x2="700.0" y1="321.0" y2="321.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="325.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">-2</text>
+<line x1="75.0" x2="700.0" y1="268.5" y2="268.5" stroke="#8698a3" stroke-width="1"/>
+<text x="67.0" y="272.5" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">0</text>
+<line x1="75.0" x2="700.0" y1="216.0" y2="216.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="220.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">2</text>
+<line x1="75.0" x2="700.0" y1="163.5" y2="163.5" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="167.5" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">4</text>
+<line x1="75.0" x2="700.0" y1="111.0" y2="111.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="115.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">6</text>
+<line x1="75.0" x2="75.0" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="75.0" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2019</text>
+<line x1="154.8" x2="154.8" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="154.8" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2020</text>
+<line x1="234.6" x2="234.6" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="234.6" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2021</text>
+<line x1="314.4" x2="314.4" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="314.4" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2022</text>
+<line x1="394.1" x2="394.1" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="394.1" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2023</text>
+<line x1="473.9" x2="473.9" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="473.9" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2024</text>
+<line x1="553.7" x2="553.7" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="553.7" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2025</text>
+<line x1="633.5" x2="633.5" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="633.5" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2026</text>
+<polyline points="75.00,197.36 81.65,198.15 88.30,201.04 94.95,202.09 101.60,205.50 108.24,214.16 114.89,214.42 121.54,225.71 128.19,223.88 134.84,223.61 141.49,220.99 148.14,219.68 154.79,222.30 161.44,229.12 168.09,245.66 174.73,251.18 181.38,250.91 188.03,249.34 194.68,252.22 201.33,251.44 207.98,250.65 214.63,247.76 221.28,245.66 227.93,244.09 234.57,240.15 241.22,235.43 247.87,226.24 254.52,225.45 261.17,225.97 267.82,228.60 274.47,233.85 281.12,234.90 287.77,232.54 294.41,227.02 301.06,227.55 307.71,229.91 314.36,222.30 321.01,217.84 327.66,212.59 334.31,196.31 340.96,192.38 347.61,186.07 354.26,192.38 360.90,192.38 367.55,176.10 374.20,164.02 380.85,166.39 387.50,173.47 394.15,175.84 400.80,170.06 407.45,172.42 414.10,177.68 420.74,174.79 427.39,170.06 434.04,166.12 440.69,159.04 447.34,153.53 453.99,142.50 460.64,150.38 467.29,162.98 473.94,161.93 480.59,157.99 487.23,157.99 493.88,149.32 500.53,150.90 507.18,155.36 513.83,156.94 520.48,166.91 527.13,170.85 533.78,160.88 540.43,154.05 547.07,153.26 553.72,146.96 560.37,151.69 567.02,156.15 573.67,156.15 580.32,152.47 586.97,153.53 593.62,153.26 600.27,156.68 606.91,160.35 613.56,161.93 620.21,161.14 626.86,159.83 633.51,157.99 640.16,160.09 646.81,156.94 653.46,155.10 660.11,150.90 666.76,151.16 673.40,147.75 680.05,145.65 686.70,137.51 693.35,133.84 700.00,138.04" stroke="#364A91" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<circle cx="700.00" cy="138.04" r="3.3" fill="#364A91"/>
+<line x1="721.0" x2="741.0" y1="122.0" y2="122.0" stroke="#364A91" stroke-width="3"/>
+<text x="748.0" y="126.0" fill="#172b3a" font-size="13" font-weight="bold" text-anchor="start">10-year nominal</text>
+<text x="748.0" y="141.0" fill="#364A91" font-size="12" font-weight="normal" text-anchor="start">2026-11: 5.0%</text>
+<polyline points="75.00,201.82 81.65,202.88 88.30,205.24 94.95,207.07 101.60,210.49 108.24,220.99 114.89,220.20 121.54,227.29 128.19,225.19 134.84,227.81 141.49,226.24 148.14,226.24 154.79,228.60 161.44,233.59 168.09,256.69 174.73,262.73 181.38,264.04 188.03,263.51 194.68,264.56 201.33,264.82 207.98,265.09 214.63,264.56 221.28,264.04 227.93,264.82 234.57,265.09 241.22,265.35 247.87,264.56 254.52,264.30 261.17,264.30 267.82,263.25 274.47,262.73 281.12,262.73 287.77,262.20 294.41,258.26 301.06,255.11 307.71,250.65 314.36,242.78 321.01,230.70 327.66,218.36 334.31,201.82 340.96,199.72 347.61,189.75 354.26,188.70 360.90,183.19 367.55,167.18 374.20,153.53 380.85,150.38 387.50,155.89 394.15,157.99 400.80,149.59 407.45,155.62 414.10,162.98 420.74,160.09 427.39,146.70 434.04,141.71 440.69,139.88 447.34,136.73 453.99,135.41 460.64,140.40 467.29,151.43 473.94,155.10 480.59,149.32 487.23,148.01 493.88,140.66 500.53,140.92 507.18,144.07 513.83,150.38 520.48,164.29 527.13,173.47 533.78,164.29 540.43,156.68 547.07,157.46 553.72,156.41 560.37,157.99 567.02,164.29 573.67,169.28 580.32,165.60 586.97,166.39 593.62,166.65 600.27,171.38 606.91,174.79 613.56,176.10 620.21,175.31 626.86,176.62 633.51,175.57 640.16,177.41 646.81,171.11 653.46,168.75 660.11,163.50 666.76,160.61 673.40,157.72 680.05,157.72 686.70,146.44 693.35,144.07 700.00,145.65" stroke="#137C80" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<circle cx="700.00" cy="145.65" r="3.3" fill="#137C80"/>
+<line x1="721.0" x2="741.0" y1="153.0" y2="153.0" stroke="#137C80" stroke-width="3"/>
+<text x="748.0" y="157.0" fill="#172b3a" font-size="13" font-weight="bold" text-anchor="start">2-year nominal</text>
+<text x="748.0" y="172.0" fill="#137C80" font-size="12" font-weight="normal" text-anchor="start">2026-11: 4.7%</text>
+<polyline points="75.00,244.35 81.65,247.50 88.30,251.18 94.95,252.75 101.60,253.54 108.24,258.79 114.89,260.36 121.54,267.45 128.19,265.61 134.84,264.56 141.49,264.04 148.14,264.82 154.79,267.45 161.44,271.39 168.09,271.65 174.73,280.31 181.38,280.05 188.03,282.68 194.68,290.29 201.33,295.01 207.98,294.23 214.63,292.65 221.28,290.55 227.93,294.23 234.57,294.75 241.22,292.65 247.87,285.82 254.52,287.14 261.17,290.81 267.82,290.02 274.47,295.01 281.12,296.59 287.77,293.96 294.41,293.44 301.06,296.32 307.71,294.49 314.36,286.61 321.01,282.15 327.66,287.40 334.31,272.18 340.96,262.99 347.61,254.59 354.26,254.59 360.90,258.26 367.55,238.57 374.20,226.76 380.85,228.60 387.50,232.80 394.15,234.64 400.80,231.49 407.45,232.80 414.10,237.26 420.74,232.80 427.39,227.81 434.04,226.50 440.69,220.46 447.34,214.95 453.99,205.24 460.64,210.75 467.29,220.20 473.94,221.51 480.59,217.84 487.23,218.62 493.88,212.06 500.53,212.06 507.18,214.69 513.83,216.79 520.48,222.30 527.13,225.97 533.78,220.99 540.43,215.21 547.07,213.64 553.72,209.96 560.37,215.21 567.02,217.31 573.67,214.95 580.32,213.11 586.97,213.64 593.62,215.74 600.27,219.15 606.91,222.56 613.56,222.30 620.21,220.46 626.86,218.62 633.51,218.36 640.16,220.72 646.81,218.36 653.46,217.57 660.11,214.95 666.76,211.28 673.40,206.81 680.05,205.50 686.70,199.20 693.35,195.53 700.00,195.79" stroke="#C26727" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<circle cx="700.00" cy="195.79" r="3.3" fill="#C26727"/>
+<line x1="721.0" x2="741.0" y1="184.0" y2="184.0" stroke="#C26727" stroke-width="3"/>
+<text x="748.0" y="188.0" fill="#172b3a" font-size="13" font-weight="bold" text-anchor="start">10-year real</text>
+<text x="748.0" y="203.0" fill="#C26727" font-size="12" font-weight="normal" text-anchor="start">2026-11: 2.8%</text>
+<text x="26.0" y="380.0" fill="#172b3a" font-size="17" font-weight="bold" text-anchor="start">Curve slope and modeled corporate risk premium</text>
+<text x="75.0" y="398.0" fill="#172b3a" font-size="12" font-weight="normal" text-anchor="start">Percentage points, quarter-ending months</text>
+<line x1="75.0" x2="700.0" y1="611.0" y2="611.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="615.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">-1</text>
+<line x1="75.0" x2="700.0" y1="569.0" y2="569.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="573.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">-0.5</text>
+<line x1="75.0" x2="700.0" y1="527.0" y2="527.0" stroke="#8698a3" stroke-width="1"/>
+<text x="67.0" y="531.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">0</text>
+<line x1="75.0" x2="700.0" y1="485.0" y2="485.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="489.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">0.5</text>
+<line x1="75.0" x2="700.0" y1="443.0" y2="443.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="447.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">1</text>
+<line x1="75.0" x2="700.0" y1="401.0" y2="401.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="405.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">1.5</text>
+<polyline points="75.00,513.56 95.83,505.16 116.67,522.80 137.50,506.00 158.33,491.72 179.17,481.64 200.00,480.80 220.83,460.64 241.67,404.36 262.50,416.12 283.33,432.08 304.17,460.64 325.00,508.52 345.83,515.24 366.67,555.56 387.50,583.28 408.33,580.76 429.17,601.76 450.00,580.76 470.83,563.96 491.67,558.92 512.50,563.12 533.33,518.60 554.17,513.56 575.00,500.96 595.83,485.84 616.67,480.80 637.50,473.24 658.33,481.64 679.17,496.76 700.00,498.44" stroke="#364A91" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<circle cx="700.00" cy="498.44" r="3.3" fill="#364A91"/>
+<line x1="721.0" x2="741.0" y1="412.0" y2="412.0" stroke="#364A91" stroke-width="3"/>
+<text x="748.0" y="416.0" fill="#172b3a" font-size="13" font-weight="bold" text-anchor="start">10y – 2y</text>
+<text x="748.0" y="431.0" fill="#364A91" font-size="12" font-weight="normal" text-anchor="start">2026-09: +0.34 pp</text>
+<polyline points="116.67,545.66 137.50,549.60 158.33,427.22 179.17,522.36 200.00,526.40 220.83,568.14 241.67,588.98 262.50,575.60 283.33,581.04 304.17,563.95 325.00,599.09 345.83,520.51 366.67,524.29 387.50,526.61 408.33,541.47 429.17,509.49 450.00,525.50 470.83,544.14 491.67,532.06 512.50,526.55 533.33,532.37 554.17,563.39 575.00,527.14 595.83,542.51 616.67,551.04 637.50,544.39 658.33,549.04 679.17,550.92 700.00,559.92" stroke="#C26727" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<circle cx="700.00" cy="559.92" r="3.3" fill="#C26727"/>
+<line x1="721.0" x2="741.0" y1="443.0" y2="443.0" stroke="#C26727" stroke-width="3"/>
+<text x="748.0" y="447.0" fill="#172b3a" font-size="13" font-weight="bold" text-anchor="start">Excess bond premium</text>
+<text x="748.0" y="462.0" fill="#C26727" font-size="12" font-weight="normal" text-anchor="start">2026-09: -0.39 pp</text>
+<line x1="137.5" x2="137.5" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="137.5" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2019</text>
+<line x1="220.8" x2="220.8" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="220.8" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2020</text>
+<line x1="304.2" x2="304.2" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="304.2" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2021</text>
+<line x1="387.5" x2="387.5" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="387.5" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2022</text>
+<line x1="470.8" x2="470.8" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="470.8" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2023</text>
+<line x1="554.2" x2="554.2" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="554.2" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2024</text>
+<line x1="637.5" x2="637.5" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="637.5" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2025</text>
+<line x1="26.0" x2="974.0" y1="673.0" y2="673.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="26.0" y="691.0" fill="#526674" font-size="12" font-weight="normal" text-anchor="start">Source: Accepted CH-10 H.15 monthly means; Fed Financial Stability Report Nov 13, 2026 Fig. 1.9 (staff model).</text>
+<text x="26.0" y="710.0" fill="#526674" font-size="12" font-weight="normal" text-anchor="start">EBP shown at selected quarter-ending months, 2019 Q3–2026 Q3; zero historical mean, negative implies above-average risk appetite.</text>
+<text x="26.0" y="729.0" fill="#526674" font-size="12" font-weight="normal" text-anchor="start">Fed Oct 28 narrative: high-yield OAS ~3 pp, BBB ~1 pp; exact ICE series not redistributed. EBP is not option-adjusted spread.</text>
+</g></svg>

@@ -1,0 +1,34 @@
+v2026.12/CH-12 — cutoff 2026-12-26 Pacific
+
+python -m unittest discover -s tests
+19 behavioral tests PASS.
+
+Chapter build, FND-02 validate/freeze/verify PASS.
+71 definitions (65 new; 6 exact CH-01/08/10 shared series);
+1,671 observation/status rows (1,372 observed, 185 preliminary,
+106 scenario, 8 unavailable); 321 sources; 15 pending claims;
+8 claim transforms. 1,595 rolling trajectory rows; 399 derived rows.
+14 standalone SVGs rendered and visually inspected.
+
+Source and concept checks: SEC fiscal-year NAV change versus fund total
+return; identical issuer Jan–Nov YTD NAV return windows, distinct from
+price indices; actual selected statutory fund industry weights. Fed H.15
+shared rates, EBP model and approximate narrative OAS are distinct.
+BEA current-account components and matched GDP SAAR / 4; IIP end-quarter
+positions distinguished from SA financial-account transactions. Direct
+investment historical cost versus IIP market values; documented early-year
+position and first-year-expenditure vintages. TIC numerator/denominator
+same reporting window, Treasury Bulletin context not spliced; custody
+residence limitation. IMF/OECD forecasts remain scenario observations,
+India fiscal year separate, regional fiscal comparison distinct from
+CH-11 federal debt. Restricted or unverified exact histories not invented.
+
+python -m tools.replay_release v2026.12 --out build/replay-ch12 --export
+All 12 chapter manifests, committed tables and SVGs verified;
+chapter-qualified exports generated.
+Exact observation-key groups: 6,607; value and status disagreements: 0;
+vintage-label disagreements: 203 (unchanged from CH-10/11).
+All 11 accepted packs unchanged; no shared infrastructure/run config edits.
+
+Author reproducibility and source spot-checking, not independent empirical
+review, final integration or publication clearance.

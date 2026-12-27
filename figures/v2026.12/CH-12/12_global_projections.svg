@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="767" viewBox="0 0 1000 767">
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="26.0" y="38.0" fill="#172b3a" font-size="25" font-weight="bold" text-anchor="start">2027 growth expectations vary; they are not outcomes</text>
+<text x="26.0" y="62.0" fill="#172b3a" font-size="15" font-weight="normal" text-anchor="start">CONDITIONAL PROJECTIONS · IMF October 2026 and OECD December 2026 · calendar years</text>
+<text x="26.0" y="90.0" fill="#172b3a" font-size="17" font-weight="bold" text-anchor="start">2026 real GDP growth projection</text>
+<text x="304.0" y="108.0" fill="#172b3a" font-size="12" font-weight="normal" text-anchor="start">Percent change, conditional projection</text>
+<line x1="378.7" x2="378.7" y1="111.0" y2="321.0" stroke="#8495a1" stroke-width="1.3"/>
+<line x1="378.7" x2="378.7" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="378.7" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">0</text>
+<line x1="581.6" x2="581.6" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="581.6" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2</text>
+<line x1="784.5" x2="784.5" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="784.5" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">4</text>
+<text x="26.0" y="125.5" fill="#172b3a" font-size="13" font-weight="normal" text-anchor="start">US · IMF</text>
+<rect x="378.7" y="114.8" width="233.3" height="13.4" fill="#364A91"/>
+<text x="618.0" y="125.5" fill="#364A91" font-size="12" font-weight="bold" text-anchor="start">2.3%</text>
+<text x="26.0" y="146.5" fill="#172b3a" font-size="13" font-weight="normal" text-anchor="start">US · OECD</text>
+<rect x="378.7" y="135.8" width="253.6" height="13.4" fill="#137C80"/>
+<text x="638.3" y="146.5" fill="#137C80" font-size="12" font-weight="bold" text-anchor="start">2.5%</text>
+<text x="26.0" y="167.5" fill="#172b3a" font-size="13" font-weight="normal" text-anchor="start">Euro area · IMF</text>
+<rect x="378.7" y="156.8" width="111.6" height="13.4" fill="#364A91"/>
+<text x="496.3" y="167.5" fill="#364A91" font-size="12" font-weight="bold" text-anchor="start">1.1%</text>
+<text x="26.0" y="188.5" fill="#172b3a" font-size="13" font-weight="normal" text-anchor="start">Euro area · OECD</text>
+<rect x="378.7" y="177.8" width="101.4" height="13.4" fill="#137C80"/>
+<text x="486.1" y="188.5" fill="#137C80" font-size="12" font-weight="bold" text-anchor="start">1.0%</text>
+<text x="26.0" y="209.5" fill="#172b3a" font-size="13" font-weight="normal" text-anchor="start">China · IMF</text>
+<rect x="378.7" y="198.8" width="456.5" height="13.4" fill="#364A91"/>
+<text x="841.2" y="209.5" fill="#364A91" font-size="12" font-weight="bold" text-anchor="start">4.5%</text>
+<text x="26.0" y="230.5" fill="#172b3a" font-size="13" font-weight="normal" text-anchor="start">China · OECD</text>
+<rect x="378.7" y="219.8" width="466.7" height="13.4" fill="#137C80"/>
+<text x="851.3" y="230.5" fill="#137C80" font-size="12" font-weight="bold" text-anchor="start">4.6%</text>
+<text x="26.0" y="251.5" fill="#172b3a" font-size="13" font-weight="normal" text-anchor="start">Canada · IMF</text>
+<rect x="378.7" y="240.8" width="111.6" height="13.4" fill="#364A91"/>
+<text x="496.3" y="251.5" fill="#364A91" font-size="12" font-weight="bold" text-anchor="start">1.1%</text>
+<text x="26.0" y="272.5" fill="#172b3a" font-size="13" font-weight="normal" text-anchor="start">Canada · OECD</text>
+<rect x="378.7" y="261.8" width="91.3" height="13.4" fill="#137C80"/>
+<text x="476.0" y="272.5" fill="#137C80" font-size="12" font-weight="bold" text-anchor="start">0.9%</text>
+<text x="26.0" y="293.5" fill="#172b3a" font-size="13" font-weight="normal" text-anchor="start">Korea · IMF</text>
+<rect x="378.7" y="282.8" width="334.8" height="13.4" fill="#364A91"/>
+<text x="719.4" y="293.5" fill="#364A91" font-size="12" font-weight="bold" text-anchor="start">3.3%</text>
+<text x="26.0" y="314.5" fill="#172b3a" font-size="13" font-weight="normal" text-anchor="start">Korea · OECD</text>
+<rect x="378.7" y="303.8" width="385.5" height="13.4" fill="#137C80"/>
+<text x="770.2" y="314.5" fill="#137C80" font-size="12" font-weight="bold" text-anchor="start">3.8%</text>
+<text x="26.0" y="380.0" fill="#172b3a" font-size="17" font-weight="bold" text-anchor="start">2027 real GDP growth projection</text>
+<text x="304.0" y="398.0" fill="#172b3a" font-size="12" font-weight="normal" text-anchor="start">Percent change, conditional projection</text>
+<line x1="378.7" x2="378.7" y1="401.0" y2="611.0" stroke="#8495a1" stroke-width="1.3"/>
+<line x1="378.7" x2="378.7" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="378.7" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">0</text>
+<line x1="595.7" x2="595.7" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="595.7" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2</text>
+<line x1="812.8" x2="812.8" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="812.8" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">4</text>
+<text x="26.0" y="415.5" fill="#172b3a" font-size="13" font-weight="normal" text-anchor="start">US · IMF</text>
+<rect x="378.7" y="404.8" width="249.6" height="13.4" fill="#364A91"/>
+<text x="634.3" y="415.5" fill="#364A91" font-size="12" font-weight="bold" text-anchor="start">2.3%</text>
+<text x="26.0" y="436.5" fill="#172b3a" font-size="13" font-weight="normal" text-anchor="start">US · OECD</text>
+<rect x="378.7" y="425.8" width="260.5" height="13.4" fill="#137C80"/>
+<text x="645.1" y="436.5" fill="#137C80" font-size="12" font-weight="bold" text-anchor="start">2.4%</text>
+<text x="26.0" y="457.5" fill="#172b3a" font-size="13" font-weight="normal" text-anchor="start">Euro area · IMF</text>
+<rect x="378.7" y="446.8" width="130.2" height="13.4" fill="#364A91"/>
+<text x="514.9" y="457.5" fill="#364A91" font-size="12" font-weight="bold" text-anchor="start">1.2%</text>
+<text x="26.0" y="478.5" fill="#172b3a" font-size="13" font-weight="normal" text-anchor="start">Euro area · OECD</text>
+<rect x="378.7" y="467.8" width="119.4" height="13.4" fill="#137C80"/>
+<text x="504.0" y="478.5" fill="#137C80" font-size="12" font-weight="bold" text-anchor="start">1.1%</text>
+<text x="26.0" y="499.5" fill="#172b3a" font-size="13" font-weight="normal" text-anchor="start">China · IMF</text>
+<rect x="378.7" y="488.8" width="434.1" height="13.4" fill="#364A91"/>
+<text x="818.8" y="499.5" fill="#364A91" font-size="12" font-weight="bold" text-anchor="start">4.0%</text>
+<text x="26.0" y="520.5" fill="#172b3a" font-size="13" font-weight="normal" text-anchor="start">China · OECD</text>
+<rect x="378.7" y="509.8" width="466.7" height="13.4" fill="#137C80"/>
+<text x="851.3" y="520.5" fill="#137C80" font-size="12" font-weight="bold" text-anchor="start">4.3%</text>
+<text x="26.0" y="541.5" fill="#172b3a" font-size="13" font-weight="normal" text-anchor="start">Canada · IMF</text>
+<rect x="378.7" y="530.8" width="184.5" height="13.4" fill="#364A91"/>
+<text x="569.2" y="541.5" fill="#364A91" font-size="12" font-weight="bold" text-anchor="start">1.7%</text>
+<text x="26.0" y="562.5" fill="#172b3a" font-size="13" font-weight="normal" text-anchor="start">Canada · OECD</text>
+<rect x="378.7" y="551.8" width="162.8" height="13.4" fill="#137C80"/>
+<text x="547.5" y="562.5" fill="#137C80" font-size="12" font-weight="bold" text-anchor="start">1.5%</text>
+<text x="26.0" y="583.5" fill="#172b3a" font-size="13" font-weight="normal" text-anchor="start">Korea · IMF</text>
+<rect x="378.7" y="572.8" width="303.9" height="13.4" fill="#364A91"/>
+<text x="688.5" y="583.5" fill="#364A91" font-size="12" font-weight="bold" text-anchor="start">2.8%</text>
+<text x="26.0" y="604.5" fill="#172b3a" font-size="13" font-weight="normal" text-anchor="start">Korea · OECD</text>
+<rect x="378.7" y="593.8" width="336.4" height="13.4" fill="#137C80"/>
+<text x="721.1" y="604.5" fill="#137C80" font-size="12" font-weight="bold" text-anchor="start">3.1%</text>
+<line x1="26.0" x2="974.0" y1="673.0" y2="673.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="26.0" y="691.0" fill="#526674" font-size="12" font-weight="normal" text-anchor="start">Source: IMF WEO October 2026 Annex Tables; OECD Economic Outlook Vol. 2026 Issue 2 country narrative.</text>
+<text x="26.0" y="710.0" fill="#526674" font-size="12" font-weight="normal" text-anchor="start">Both panels are forecasts, including the 2026 full year; not actuals. Differing assumptions and publication dates.</text>
+<text x="26.0" y="729.0" fill="#526674" font-size="12" font-weight="normal" text-anchor="start">India FY projections are retained separately (April–March); excluded from calendar-year chart. No observatory forecast.</text>
+</g></svg>
