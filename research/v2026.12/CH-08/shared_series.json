@@ -1,0 +1,4 @@
+{
+  "CH-06": ["CUSR0000SEHF01", "CUSR0000SEHF02", "CUSR0000SETB01", "CPIENGSL"],
+  "CH-07": ["private_electric", "private_data_center"]
+}

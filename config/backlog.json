@@ -135,8 +135,9 @@
       ],
       "scope": "BEA real fixed investment, Fed capacity/production, Census construction/business dynamics; SEC filings for hyperscalers revenue, profits, headcount, cash/lease CapEx, depreciation, FCF.",
       "acceptance": "Reconcile accounting definitions and calendar periods; distinguish global company spending from domestic investment; no AI attribution without evidence.",
-      "status": "IN_REVIEW",
-      "issue": 12
+      "status": "ACCEPTED",
+      "issue": 12,
+      "accepted_pr": 31
     },
     {
       "id": "CH-08",
@@ -148,7 +149,7 @@
       ],
       "scope": "EIA energy prices/volumes, electricity sales/supply by sector, generation, grid, fuel, natural gas, LNG, water and data center demand; FERC/LBNL/USGS.",
       "acceptance": "Distinguish installed capacity/generation/consumption, quantify price-volume effects, report physical constraints and regional variation.",
-      "status": "HOLD",
+      "status": "IN_REVIEW",
       "issue": 11
     },
     {
