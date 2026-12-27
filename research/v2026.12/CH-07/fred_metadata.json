@@ -1,0 +1,269 @@
+{
+  "retrieved_at": "2026-12-27T03:16:01Z",
+  "fred": {
+    "PNFIC1": {
+      "Title": "Real Private Nonresidential Fixed Investment",
+      "Series ID": "PNFIC1",
+      "Source": "U.S. Bureau of Economic Analysis",
+      "Release": "Gross Domestic Product",
+      "Seasonal Adjustment": "Seasonally Adjusted Annual Rate",
+      "Frequency": "Quarterly",
+      "Units": "Billions of Chained 2017 Dollars",
+      "Date Range": "2007-01-01 to 2026-07-01",
+      "Last Updated": "2026-12-23 7:57 AM CST"
+    },
+    "PNFI": {
+      "Title": "Private Nonresidential Fixed Investment",
+      "Series ID": "PNFI",
+      "Source": "U.S. Bureau of Economic Analysis",
+      "Release": "Gross Domestic Product",
+      "Seasonal Adjustment": "Seasonally Adjusted Annual Rate",
+      "Frequency": "Quarterly",
+      "Units": "Billions of Dollars",
+      "Date Range": "1947-01-01 to 2026-07-01",
+      "Last Updated": "2026-12-23 7:57 AM CST"
+    },
+    "PRFIC1": {
+      "Title": "Real Private Residential Fixed Investment",
+      "Series ID": "PRFIC1",
+      "Source": "U.S. Bureau of Economic Analysis",
+      "Release": "Gross Domestic Product",
+      "Seasonal Adjustment": "Seasonally Adjusted Annual Rate",
+      "Frequency": "Quarterly",
+      "Units": "Billions of Chained 2017 Dollars",
+      "Date Range": "2007-01-01 to 2026-07-01",
+      "Last Updated": "2026-12-23 7:57 AM CST"
+    },
+    "B009RX1Q020SBEA": {
+      "Title": "Real gross private domestic investment: Fixed investment: Nonresidential: Structures",
+      "Series ID": "B009RX1Q020SBEA",
+      "Source": "U.S. Bureau of Economic Analysis",
+      "Release": "Gross Domestic Product",
+      "Seasonal Adjustment": "Seasonally Adjusted Annual Rate",
+      "Frequency": "Quarterly",
+      "Units": "Billions of Chained 2017 Dollars",
+      "Date Range": "2007-01-01 to 2026-07-01",
+      "Last Updated": "2026-12-23 7:56 AM CST"
+    },
+    "Y033RX1Q020SBEA": {
+      "Title": "Real Gross Private Domestic Investment: Fixed Investment: Nonresidential: Equipment",
+      "Series ID": "Y033RX1Q020SBEA",
+      "Source": "U.S. Bureau of Economic Analysis",
+      "Release": "Gross Domestic Product",
+      "Seasonal Adjustment": "Seasonally Adjusted Annual Rate",
+      "Frequency": "Quarterly",
+      "Units": "Billions of Chained 2017 Dollars",
+      "Date Range": "2007-01-01 to 2026-07-01",
+      "Last Updated": "2026-12-23 7:57 AM CST"
+    },
+    "Y001RX1Q020SBEA": {
+      "Title": "Real Gross Private Domestic Investment: Fixed Investment: Nonresidential: Intellectual Property Products",
+      "Series ID": "Y001RX1Q020SBEA",
+      "Source": "U.S. Bureau of Economic Analysis",
+      "Release": "Gross Domestic Product",
+      "Seasonal Adjustment": "Seasonally Adjusted Annual Rate",
+      "Frequency": "Quarterly",
+      "Units": "Billions of Chained 2017 Dollars",
+      "Date Range": "2007-01-01 to 2026-07-01",
+      "Last Updated": "2026-12-23 7:57 AM CST"
+    },
+    "A679RX1Q020SBEA": {
+      "Title": "Real gross private domestic investment: Fixed investment: Nonresidential: Information processing equipment and software",
+      "Series ID": "A679RX1Q020SBEA",
+      "Source": "U.S. Bureau of Economic Analysis",
+      "Release": "Gross Domestic Product",
+      "Seasonal Adjustment": "Seasonally Adjusted Annual Rate",
+      "Frequency": "Quarterly",
+      "Units": "Billions of Chained 2017 Dollars",
+      "Date Range": "2007-01-01 to 2026-07-01",
+      "Last Updated": "2026-12-23 7:55 AM CST"
+    },
+    "B985RX1Q020SBEA": {
+      "Title": "Real gross domestic product: Gross private domestic investment: Fixed investment: Nonresidential: Intellectual property products: Software",
+      "Series ID": "B985RX1Q020SBEA",
+      "Source": "U.S. Bureau of Economic Analysis",
+      "Release": "Gross Domestic Product",
+      "Seasonal Adjustment": "Seasonally Adjusted Annual Rate",
+      "Frequency": "Quarterly",
+      "Units": "Billions of Chained 2017 Dollars",
+      "Date Range": "2007-01-01 to 2026-07-01",
+      "Last Updated": "2026-12-23 7:56 AM CST"
+    },
+    "INDPRO": {
+      "Title": "Industrial Production: Total Index",
+      "Series ID": "INDPRO",
+      "Source": "Board of Governors of the Federal Reserve System (US)",
+      "Release": "G.17 Industrial Production and Capacity Utilization",
+      "Seasonal Adjustment": "Seasonally Adjusted",
+      "Frequency": "Monthly",
+      "Units": "Index 2022=100",
+      "Date Range": "1919-01-01 to 2026-11-01",
+      "Last Updated": "2026-12-16 8:21 AM CST"
+    },
+    "IPMAN": {
+      "Title": "Industrial Production: Manufacturing (NAICS)",
+      "Series ID": "IPMAN",
+      "Source": "Board of Governors of the Federal Reserve System (US)",
+      "Release": "G.17 Industrial Production and Capacity Utilization",
+      "Seasonal Adjustment": "Seasonally Adjusted",
+      "Frequency": "Monthly",
+      "Units": "Index 2022=100",
+      "Date Range": "1972-01-01 to 2026-11-01",
+      "Last Updated": "2026-12-16 8:20 AM CST"
+    },
+    "TCU": {
+      "Title": "Capacity Utilization: Total Index",
+      "Series ID": "TCU",
+      "Source": "Board of Governors of the Federal Reserve System (US)",
+      "Release": "G.17 Industrial Production and Capacity Utilization",
+      "Seasonal Adjustment": "Seasonally Adjusted",
+      "Frequency": "Monthly",
+      "Units": "Percent",
+      "Date Range": "1967-01-01 to 2026-11-01",
+      "Last Updated": "2026-12-16 8:20 AM CST"
+    },
+    "MCUMFN": {
+      "Title": "Capacity Utilization: Manufacturing (NAICS)",
+      "Series ID": "MCUMFN",
+      "Source": "Board of Governors of the Federal Reserve System (US)",
+      "Release": "G.17 Industrial Production and Capacity Utilization",
+      "Seasonal Adjustment": "Seasonally Adjusted",
+      "Frequency": "Monthly",
+      "Units": "Percent",
+      "Date Range": "1972-01-01 to 2026-11-01",
+      "Last Updated": "2026-12-16 8:20 AM CST"
+    },
+    "CAPGMFS": {
+      "Title": "Industrial Capacity: Manufacturing (NAICS)",
+      "Series ID": "CAPGMFS",
+      "Source": "Board of Governors of the Federal Reserve System (US)",
+      "Release": "G.17 Industrial Production and Capacity Utilization",
+      "Seasonal Adjustment": "Seasonally Adjusted",
+      "Frequency": "Monthly",
+      "Units": "Index 2022=100",
+      "Date Range": "1972-01-01 to 2026-11-01",
+      "Last Updated": "2026-12-16 8:19 AM CST"
+    },
+    "IPG334S": {
+      "Title": "Industrial Production: Manufacturing: Durable Goods: Computer and Electronic Product (NAICS = 334)",
+      "Series ID": "IPG334S",
+      "Source": "Board of Governors of the Federal Reserve System (US)",
+      "Release": "G.17 Industrial Production and Capacity Utilization",
+      "Seasonal Adjustment": "Seasonally Adjusted",
+      "Frequency": "Monthly",
+      "Units": "Index 2022=100",
+      "Date Range": "1972-01-01 to 2026-11-01",
+      "Last Updated": "2026-12-16 8:20 AM CST"
+    },
+    "PRMFGCONS": {
+      "Title": "Total Private Construction Spending: Manufacturing in the United States",
+      "Series ID": "PRMFGCONS",
+      "Source": "U.S. Census Bureau",
+      "Release": "Construction Spending",
+      "Seasonal Adjustment": "Seasonally Adjusted Annual Rate",
+      "Frequency": "Monthly",
+      "Units": "Millions of Dollars",
+      "Date Range": "1993-01-01 to 2026-10-01",
+      "Last Updated": "2026-12-01 9:27 AM CST"
+    },
+    "DGORDER": {
+      "Title": "Manufacturers' New Orders: Durable Goods",
+      "Series ID": "DGORDER",
+      "Source": "U.S. Census Bureau",
+      "Release": "Manufacturer's Shipments, Inventories, and Orders (M3) Survey",
+      "Seasonal Adjustment": "Seasonally Adjusted",
+      "Frequency": "Monthly",
+      "Units": "Millions of Dollars",
+      "Date Range": "1992-02-01 to 2026-11-01",
+      "Last Updated": "2026-12-23 7:34 AM CST"
+    },
+    "NEWORDER": {
+      "Title": "Manufacturers' New Orders: Nondefense Capital Goods Excluding Aircraft",
+      "Series ID": "NEWORDER",
+      "Source": "U.S. Census Bureau",
+      "Release": "Manufacturer's Shipments, Inventories, and Orders (M3) Survey",
+      "Seasonal Adjustment": "Seasonally Adjusted",
+      "Frequency": "Monthly",
+      "Units": "Millions of Dollars",
+      "Date Range": "1992-02-01 to 2026-11-01",
+      "Last Updated": "2026-12-23 7:34 AM CST"
+    },
+    "BABATOTALSAUS": {
+      "Title": "Business Applications: Total for All NAICS in the United States",
+      "Series ID": "BABATOTALSAUS",
+      "Source": "U.S. Census Bureau",
+      "Release": "Business Formation Statistics",
+      "Seasonal Adjustment": "Seasonally Adjusted",
+      "Frequency": "Monthly",
+      "Units": "Number",
+      "Date Range": "2004-07-01 to 2026-11-01",
+      "Last Updated": "2026-12-11 11:08 AM CST"
+    },
+    "BAHBATOTALSAUS": {
+      "Title": "High-Propensity Business Applications: Total for All NAICS in the United States",
+      "Series ID": "BAHBATOTALSAUS",
+      "Source": "U.S. Census Bureau",
+      "Release": "Business Formation Statistics",
+      "Seasonal Adjustment": "Seasonally Adjusted",
+      "Frequency": "Monthly",
+      "Units": "Number",
+      "Date Range": "2004-07-01 to 2026-11-01",
+      "Last Updated": "2026-12-11 11:07 AM CST"
+    },
+    "BAHBANAICS51SAUS": {
+      "Title": "High-Propensity Business Applications: Information in the United States",
+      "Series ID": "BAHBANAICS51SAUS",
+      "Source": "U.S. Census Bureau",
+      "Release": "Business Formation Statistics",
+      "Seasonal Adjustment": "Seasonally Adjusted",
+      "Frequency": "Monthly",
+      "Units": "Number",
+      "Date Range": "2004-07-01 to 2026-11-01",
+      "Last Updated": "2026-12-11 11:08 AM CST"
+    },
+    "TTLCONS": {
+      "Title": "Total Construction Spending: Total Construction in the United States",
+      "Series ID": "TTLCONS",
+      "Source": "U.S. Census Bureau",
+      "Release": "Construction Spending",
+      "Seasonal Adjustment": "Seasonally Adjusted Annual Rate",
+      "Frequency": "Monthly",
+      "Units": "Millions of Dollars",
+      "Date Range": "1993-01-01 to 2026-10-01",
+      "Last Updated": "2026-12-01 9:27 AM CST"
+    },
+    "PNRESCONS": {
+      "Title": "Total Private Construction Spending: Nonresidential in the United States",
+      "Series ID": "PNRESCONS",
+      "Source": "U.S. Census Bureau",
+      "Release": "Construction Spending",
+      "Seasonal Adjustment": "Seasonally Adjusted Annual Rate",
+      "Frequency": "Monthly",
+      "Units": "Millions of Dollars",
+      "Date Range": "1993-01-01 to 2026-10-01",
+      "Last Updated": "2026-12-01 9:27 AM CST"
+    },
+    "IPG3344S": {
+      "Title": "Industrial Production: Manufacturing: Durable Goods: Semiconductor and Other Electronic Component (NAICS = 3344)",
+      "Series ID": "IPG3344S",
+      "Source": "Board of Governors of the Federal Reserve System (US)",
+      "Release": "G.17 Industrial Production and Capacity Utilization",
+      "Seasonal Adjustment": "Seasonally Adjusted",
+      "Frequency": "Monthly",
+      "Units": "Index 2022=100",
+      "Date Range": "1972-01-01 to 2026-11-01",
+      "Last Updated": "2026-12-16 8:20 AM CST"
+    },
+    "IPG3341S": {
+      "Title": "Industrial Production: Manufacturing: Durable Goods: Computer and Peripheral Equipment (NAICS = 3341)",
+      "Series ID": "IPG3341S",
+      "Source": "Board of Governors of the Federal Reserve System (US)",
+      "Release": "G.17 Industrial Production and Capacity Utilization",
+      "Seasonal Adjustment": "Seasonally Adjusted",
+      "Frequency": "Monthly",
+      "Units": "Index 2022=100",
+      "Date Range": "1972-01-01 to 2026-11-01",
+      "Last Updated": "2026-12-16 8:19 AM CST"
+    }
+  }
+}

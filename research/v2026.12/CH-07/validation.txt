@@ -1,0 +1,22 @@
+v2026.12/CH-07 — 2026-12-26
+Command:
+  python -m unittest discover -s tests
+Result: 19 behavioral tests PASS.
+
+Chapter checks:
+  FND-02 validate/freeze/verify PASS; 9 SVG charts rendered and inspected.
+  92 definitions; 6,713 observations (6,574 observed, 133 preliminary, 6 unavailable);
+  318 exact source records; 12 claims; 11 transforms.
+  Parent CH-01/03/05 manifests verified before reusing 15 atomic series.
+  Matched issuer January–September cash-flow periods checked against filing disclosures;
+  Microsoft calendarization explicit; detailed construction and BED release windows preserved.
+
+Command:
+  python -m tools.replay_release v2026.12 --out build/replay-ch07 --export
+Result:
+  All 7 chapter manifests, normalized observations, committed replayed tables and SVGs verified.
+  Qualified export and structural inventory generated offline.
+  Exact observation-key overlap groups: 4,871; value disagreements 0; status disagreements 0;
+  vintage-label disagreements 203 (unchanged from midpoint).
+  All 6 accepted chapter packs and run config remain byte-for-byte unchanged.
+  This is an artifact/provenance check, not independent research or publication clearance.
