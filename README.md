@@ -2,7 +2,7 @@
 
 A recurring, vintage-locked assessment of the United States: output, population, labor, households, property, resources, trade, fiscal accounts, credit and markets. The inaugural snapshot studies the economy entering 2027; later snapshots support as-published comparisons, restatements and retrospective evaluation.
 
-**v2026.12 · cutoff December 26, 2026 (Pacific) · research in progress.** Foundation and CH-01–06 accepted; ADM-01 merged; CH-07 in review. See the chapter index and GitHub issues for subsequent work and current authorization. No integrated dataset, final dashboard or PDF is published yet. See [midpoint review](docs/MIDPOINT_REVIEW.md) and [work queue](config/backlog.json). [GitHub issues](https://github.com/crazysal/us-economic-observatory/issues) track current authorization and acceptance.
+**v2026.12 · cutoff December 26, 2026 (Pacific) · research in progress.** Foundation and CH-01–07 accepted; ADM-01 merged; CH-08 in review. See the chapter index and GitHub issues for subsequent work and current authorization. No integrated dataset, final dashboard or PDF is published yet. See [midpoint review](docs/MIDPOINT_REVIEW.md) and [work queue](config/backlog.json). [GitHub issues](https://github.com/crazysal/us-economic-observatory/issues) track current authorization and acceptance.
 
 ## Evidence completed
 
@@ -14,7 +14,8 @@ A recurring, vintage-locked assessment of the United States: output, population,
 | CH-04 | [Household purchasing power and balance sheets](research/v2026.12/CH-04/README.md) | [#26](https://github.com/crazysal/us-economic-observatory/pull/26) |
 | CH-05 | [Housing, rents and commercial real estate](research/v2026.12/CH-05/README.md) | [#27](https://github.com/crazysal/us-economic-observatory/pull/27) |
 | CH-06 | [Inflation, essential costs and upstream prices](research/v2026.12/CH-06/README.md) | [#30](https://github.com/crazysal/us-economic-observatory/pull/30) |
-| CH-07 | [Investment, technology CapEx and production](research/v2026.12/CH-07/README.md) | [Issue #12](https://github.com/crazysal/us-economic-observatory/issues/12) |
+| CH-07 | [Investment, technology CapEx and production](research/v2026.12/CH-07/README.md) | [#31](https://github.com/crazysal/us-economic-observatory/pull/31) |
+| CH-08 | [Energy, grid, household utilities and physical resources](research/v2026.12/CH-08/README.md) | [Issue #11](https://github.com/crazysal/us-economic-observatory/issues/11) |
 
 ## Replay accepted evidence
 

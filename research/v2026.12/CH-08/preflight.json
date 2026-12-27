@@ -1,0 +1,2537 @@
+{
+  "schema_version": 1,
+  "release_id": "v2026.12",
+  "chapter": "CH-08",
+  "mode": "real",
+  "approval_status": "approved",
+  "approval_ref": "https://github.com/crazysal/us-economic-observatory/issues/11",
+  "series": [
+    {
+      "series_id": "CUSR0000SEHF01",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Labor Statistics",
+      "selector": "CUSR0000SEHF01",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; Selected PMMS, ACS, NAR, FSR and Zillow factual observations as published; no bulk proprietary dataset.",
+      "coverage_note": "CPI-U price index, all urban consumers. Rent of primary residence measures occupied-unit rent; OER imputes owner housing services, not mortgage payments. October 2025 unavailable; never interpolate. Exact accepted CH-05 bundle reused; original observation/source IDs retained. Exact accepted CH-06 definition and observation IDs retained.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/CUSR0000SEHF01",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/CUSR0000SEHF01",
+      "rights_evidence_url": "https://www.bls.gov/bls/linksite.htm"
+    },
+    {
+      "series_id": "CUSR0000SEHF02",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Labor Statistics",
+      "selector": "CUSR0000SEHF02",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Displayed FRED last-update or specific publication date; Selected PMMS, ACS, NAR, FSR and Zillow factual observations as published; no bulk proprietary dataset.",
+      "coverage_note": "CPI-U price index, all urban consumers. Rent of primary residence measures occupied-unit rent; OER imputes owner housing services, not mortgage payments. October 2025 unavailable; never interpolate. Exact accepted CH-05 bundle reused; original observation/source IDs retained. Exact accepted CH-06 definition and observation IDs retained.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/CUSR0000SEHF02",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/CUSR0000SEHF02",
+      "rights_evidence_url": "https://www.bls.gov/bls/linksite.htm"
+    },
+    {
+      "series_id": "CUSR0000SETB01",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Labor Statistics",
+      "selector": "CUSR0000SETB01",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Exact December 2026 displayed source last-update or dated publisher news release",
+      "coverage_note": "Monthly BLS CPI-U price index, U.S. city average; SA series can be revised and are not identical to official NSA 12-month rates; October 2025 gaps retained. Exact accepted CH-06 definition and observation IDs retained.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/CUSR0000SETB01",
+      "vintage_evidence_url": "https://www.bls.gov/news.release/archives/cpi_12102026.htm",
+      "rights_evidence_url": "https://www.bls.gov/bls/linksite.htm"
+    },
+    {
+      "series_id": "CPIENGSL",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Labor Statistics",
+      "selector": "CPIENGSL",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Exact December 2026 displayed source last-update or dated publisher news release",
+      "coverage_note": "Monthly BLS CPI-U price index, U.S. city average; SA series can be revised and are not identical to official NSA 12-month rates; October 2025 gaps retained. Exact accepted CH-06 definition and observation IDs retained.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/CPIENGSL",
+      "vintage_evidence_url": "https://www.bls.gov/news.release/archives/cpi_12102026.htm",
+      "rights_evidence_url": "https://www.bls.gov/bls/linksite.htm"
+    },
+    {
+      "series_id": "private_data_center",
+      "definition_version": "1",
+      "source_key": "U.S. Census Bureau",
+      "selector": "VIP private SA table: Office: Data center",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher release/display or SEC filing index; reference only for issuer documents",
+      "coverage_note": "Census detailed private construction, December 1 October 2026 table (USD million SAAR). Only six displayed dates; intervening months not available in captured table. Data center and other office subtypes nested within private office. Buildings/infrastructure, not servers and equipment. Exact accepted CH-07 definition and observation IDs retained.",
+      "definition_evidence_url": "https://www.census.gov/construction/c30/pdf/privsa.pdf",
+      "vintage_evidence_url": "https://www.census.gov/construction/c30/current/",
+      "rights_evidence_url": "https://www.census.gov/about/policies/citation.html"
+    },
+    {
+      "series_id": "private_electric",
+      "definition_version": "1",
+      "source_key": "U.S. Census Bureau",
+      "selector": "VIP private SA table: Power: Electric",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher release/display or SEC filing index; reference only for issuer documents",
+      "coverage_note": "Census detailed private construction, December 1 October 2026 table (USD million SAAR). Only six displayed dates; intervening months not available in captured table. Data center and other office subtypes nested within private office. Buildings/infrastructure, not servers and equipment. Exact accepted CH-07 definition and observation IDs retained.",
+      "definition_evidence_url": "https://www.census.gov/construction/c30/pdf/privsa.pdf",
+      "vintage_evidence_url": "https://www.census.gov/construction/c30/current/",
+      "rights_evidence_url": "https://www.census.gov/about/policies/citation.html"
+    },
+    {
+      "series_id": "epm_sales_res_annual",
+      "definition_version": "1",
+      "source_key": "U.S. Energy Information Administration",
+      "selector": "EPM table 5.1: Residential, annual",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Retail sales to ultimate customers or corresponding revenues; not total generation or device-specific energy.",
+      "definition_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=table_5_01",
+      "vintage_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=table_5_01",
+      "rights_evidence_url": "https://www.eia.gov/about/copyrights_reuse.php"
+    },
+    {
+      "series_id": "epm_sales_com_annual",
+      "definition_version": "1",
+      "source_key": "U.S. Energy Information Administration",
+      "selector": "EPM table 5.1: Commercial, annual",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Retail sales to ultimate customers or corresponding revenues; not total generation or device-specific energy.",
+      "definition_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=table_5_01",
+      "vintage_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=table_5_01",
+      "rights_evidence_url": "https://www.eia.gov/about/copyrights_reuse.php"
+    },
+    {
+      "series_id": "epm_sales_ind_annual",
+      "definition_version": "1",
+      "source_key": "U.S. Energy Information Administration",
+      "selector": "EPM table 5.1: Industrial, annual",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Retail sales to ultimate customers or corresponding revenues; not total generation or device-specific energy.",
+      "definition_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=table_5_01",
+      "vintage_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=table_5_01",
+      "rights_evidence_url": "https://www.eia.gov/about/copyrights_reuse.php"
+    },
+    {
+      "series_id": "epm_sales_transport_annual",
+      "definition_version": "1",
+      "source_key": "U.S. Energy Information Administration",
+      "selector": "EPM table 5.1: Transportation, annual",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Retail sales to ultimate customers or corresponding revenues; not total generation or device-specific energy.",
+      "definition_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=table_5_01",
+      "vintage_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=table_5_01",
+      "rights_evidence_url": "https://www.eia.gov/about/copyrights_reuse.php"
+    },
+    {
+      "series_id": "epm_sales_all_annual",
+      "definition_version": "1",
+      "source_key": "U.S. Energy Information Administration",
+      "selector": "EPM table 5.1: All sectors, annual",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Retail sales to ultimate customers or corresponding revenues; not total generation or device-specific energy.",
+      "definition_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=table_5_01",
+      "vintage_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=table_5_01",
+      "rights_evidence_url": "https://www.eia.gov/about/copyrights_reuse.php"
+    },
+    {
+      "series_id": "epm_sales_res_monthly",
+      "definition_version": "1",
+      "source_key": "U.S. Energy Information Administration",
+      "selector": "EPM table 5.1: Residential, monthly",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Retail sales to ultimate customers or corresponding revenues; not total generation or device-specific energy.",
+      "definition_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=table_5_01",
+      "vintage_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=table_5_01",
+      "rights_evidence_url": "https://www.eia.gov/about/copyrights_reuse.php"
+    },
+    {
+      "series_id": "epm_sales_com_monthly",
+      "definition_version": "1",
+      "source_key": "U.S. Energy Information Administration",
+      "selector": "EPM table 5.1: Commercial, monthly",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Retail sales to ultimate customers or corresponding revenues; not total generation or device-specific energy.",
+      "definition_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=table_5_01",
+      "vintage_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=table_5_01",
+      "rights_evidence_url": "https://www.eia.gov/about/copyrights_reuse.php"
+    },
+    {
+      "series_id": "epm_sales_ind_monthly",
+      "definition_version": "1",
+      "source_key": "U.S. Energy Information Administration",
+      "selector": "EPM table 5.1: Industrial, monthly",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Retail sales to ultimate customers or corresponding revenues; not total generation or device-specific energy.",
+      "definition_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=table_5_01",
+      "vintage_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=table_5_01",
+      "rights_evidence_url": "https://www.eia.gov/about/copyrights_reuse.php"
+    },
+    {
+      "series_id": "epm_sales_transport_monthly",
+      "definition_version": "1",
+      "source_key": "U.S. Energy Information Administration",
+      "selector": "EPM table 5.1: Transportation, monthly",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Retail sales to ultimate customers or corresponding revenues; not total generation or device-specific energy.",
+      "definition_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=table_5_01",
+      "vintage_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=table_5_01",
+      "rights_evidence_url": "https://www.eia.gov/about/copyrights_reuse.php"
+    },
+    {
+      "series_id": "epm_sales_all_monthly",
+      "definition_version": "1",
+      "source_key": "U.S. Energy Information Administration",
+      "selector": "EPM table 5.1: All sectors, monthly",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Retail sales to ultimate customers or corresponding revenues; not total generation or device-specific energy.",
+      "definition_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=table_5_01",
+      "vintage_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=table_5_01",
+      "rights_evidence_url": "https://www.eia.gov/about/copyrights_reuse.php"
+    },
+    {
+      "series_id": "epm_sales_res_window",
+      "definition_version": "1",
+      "source_key": "U.S. Energy Information Administration",
+      "selector": "EPM table 5.1: Residential, window",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Retail sales to ultimate customers or corresponding revenues; not total generation or device-specific energy. Published January\u2013October and rolling 12 months ending October; compare identical windows.",
+      "definition_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=table_5_01",
+      "vintage_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=table_5_01",
+      "rights_evidence_url": "https://www.eia.gov/about/copyrights_reuse.php"
+    },
+    {
+      "series_id": "epm_sales_com_window",
+      "definition_version": "1",
+      "source_key": "U.S. Energy Information Administration",
+      "selector": "EPM table 5.1: Commercial, window",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Retail sales to ultimate customers or corresponding revenues; not total generation or device-specific energy. Published January\u2013October and rolling 12 months ending October; compare identical windows.",
+      "definition_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=table_5_01",
+      "vintage_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=table_5_01",
+      "rights_evidence_url": "https://www.eia.gov/about/copyrights_reuse.php"
+    },
+    {
+      "series_id": "epm_sales_ind_window",
+      "definition_version": "1",
+      "source_key": "U.S. Energy Information Administration",
+      "selector": "EPM table 5.1: Industrial, window",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Retail sales to ultimate customers or corresponding revenues; not total generation or device-specific energy. Published January\u2013October and rolling 12 months ending October; compare identical windows.",
+      "definition_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=table_5_01",
+      "vintage_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=table_5_01",
+      "rights_evidence_url": "https://www.eia.gov/about/copyrights_reuse.php"
+    },
+    {
+      "series_id": "epm_sales_transport_window",
+      "definition_version": "1",
+      "source_key": "U.S. Energy Information Administration",
+      "selector": "EPM table 5.1: Transportation, window",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Retail sales to ultimate customers or corresponding revenues; not total generation or device-specific energy. Published January\u2013October and rolling 12 months ending October; compare identical windows.",
+      "definition_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=table_5_01",
+      "vintage_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=table_5_01",
+      "rights_evidence_url": "https://www.eia.gov/about/copyrights_reuse.php"
+    },
+    {
+      "series_id": "epm_sales_all_window",
+      "definition_version": "1",
+      "source_key": "U.S. Energy Information Administration",
+      "selector": "EPM table 5.1: All sectors, window",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Retail sales to ultimate customers or corresponding revenues; not total generation or device-specific energy. Published January\u2013October and rolling 12 months ending October; compare identical windows.",
+      "definition_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=table_5_01",
+      "vintage_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=table_5_01",
+      "rights_evidence_url": "https://www.eia.gov/about/copyrights_reuse.php"
+    },
+    {
+      "series_id": "epm_revenue_res_annual",
+      "definition_version": "1",
+      "source_key": "U.S. Energy Information Administration",
+      "selector": "EPM table 5.2: Residential, annual",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Retail sales to ultimate customers or corresponding revenues; not total generation or device-specific energy.",
+      "definition_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_02",
+      "vintage_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_02",
+      "rights_evidence_url": "https://www.eia.gov/about/copyrights_reuse.php"
+    },
+    {
+      "series_id": "epm_revenue_com_annual",
+      "definition_version": "1",
+      "source_key": "U.S. Energy Information Administration",
+      "selector": "EPM table 5.2: Commercial, annual",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Retail sales to ultimate customers or corresponding revenues; not total generation or device-specific energy.",
+      "definition_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_02",
+      "vintage_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_02",
+      "rights_evidence_url": "https://www.eia.gov/about/copyrights_reuse.php"
+    },
+    {
+      "series_id": "epm_revenue_ind_annual",
+      "definition_version": "1",
+      "source_key": "U.S. Energy Information Administration",
+      "selector": "EPM table 5.2: Industrial, annual",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Retail sales to ultimate customers or corresponding revenues; not total generation or device-specific energy.",
+      "definition_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_02",
+      "vintage_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_02",
+      "rights_evidence_url": "https://www.eia.gov/about/copyrights_reuse.php"
+    },
+    {
+      "series_id": "epm_revenue_transport_annual",
+      "definition_version": "1",
+      "source_key": "U.S. Energy Information Administration",
+      "selector": "EPM table 5.2: Transportation, annual",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Retail sales to ultimate customers or corresponding revenues; not total generation or device-specific energy.",
+      "definition_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_02",
+      "vintage_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_02",
+      "rights_evidence_url": "https://www.eia.gov/about/copyrights_reuse.php"
+    },
+    {
+      "series_id": "epm_revenue_all_annual",
+      "definition_version": "1",
+      "source_key": "U.S. Energy Information Administration",
+      "selector": "EPM table 5.2: All sectors, annual",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Retail sales to ultimate customers or corresponding revenues; not total generation or device-specific energy.",
+      "definition_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_02",
+      "vintage_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_02",
+      "rights_evidence_url": "https://www.eia.gov/about/copyrights_reuse.php"
+    },
+    {
+      "series_id": "epm_revenue_res_monthly",
+      "definition_version": "1",
+      "source_key": "U.S. Energy Information Administration",
+      "selector": "EPM table 5.2: Residential, monthly",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Retail sales to ultimate customers or corresponding revenues; not total generation or device-specific energy.",
+      "definition_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_02",
+      "vintage_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_02",
+      "rights_evidence_url": "https://www.eia.gov/about/copyrights_reuse.php"
+    },
+    {
+      "series_id": "epm_revenue_com_monthly",
+      "definition_version": "1",
+      "source_key": "U.S. Energy Information Administration",
+      "selector": "EPM table 5.2: Commercial, monthly",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Retail sales to ultimate customers or corresponding revenues; not total generation or device-specific energy.",
+      "definition_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_02",
+      "vintage_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_02",
+      "rights_evidence_url": "https://www.eia.gov/about/copyrights_reuse.php"
+    },
+    {
+      "series_id": "epm_revenue_ind_monthly",
+      "definition_version": "1",
+      "source_key": "U.S. Energy Information Administration",
+      "selector": "EPM table 5.2: Industrial, monthly",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Retail sales to ultimate customers or corresponding revenues; not total generation or device-specific energy.",
+      "definition_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_02",
+      "vintage_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_02",
+      "rights_evidence_url": "https://www.eia.gov/about/copyrights_reuse.php"
+    },
+    {
+      "series_id": "epm_revenue_transport_monthly",
+      "definition_version": "1",
+      "source_key": "U.S. Energy Information Administration",
+      "selector": "EPM table 5.2: Transportation, monthly",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Retail sales to ultimate customers or corresponding revenues; not total generation or device-specific energy.",
+      "definition_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_02",
+      "vintage_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_02",
+      "rights_evidence_url": "https://www.eia.gov/about/copyrights_reuse.php"
+    },
+    {
+      "series_id": "epm_revenue_all_monthly",
+      "definition_version": "1",
+      "source_key": "U.S. Energy Information Administration",
+      "selector": "EPM table 5.2: All sectors, monthly",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Retail sales to ultimate customers or corresponding revenues; not total generation or device-specific energy.",
+      "definition_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_02",
+      "vintage_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_02",
+      "rights_evidence_url": "https://www.eia.gov/about/copyrights_reuse.php"
+    },
+    {
+      "series_id": "epm_revenue_res_window",
+      "definition_version": "1",
+      "source_key": "U.S. Energy Information Administration",
+      "selector": "EPM table 5.2: Residential, window",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Retail sales to ultimate customers or corresponding revenues; not total generation or device-specific energy. Published January\u2013October and rolling 12 months ending October; compare identical windows.",
+      "definition_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_02",
+      "vintage_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_02",
+      "rights_evidence_url": "https://www.eia.gov/about/copyrights_reuse.php"
+    },
+    {
+      "series_id": "epm_revenue_com_window",
+      "definition_version": "1",
+      "source_key": "U.S. Energy Information Administration",
+      "selector": "EPM table 5.2: Commercial, window",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Retail sales to ultimate customers or corresponding revenues; not total generation or device-specific energy. Published January\u2013October and rolling 12 months ending October; compare identical windows.",
+      "definition_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_02",
+      "vintage_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_02",
+      "rights_evidence_url": "https://www.eia.gov/about/copyrights_reuse.php"
+    },
+    {
+      "series_id": "epm_revenue_ind_window",
+      "definition_version": "1",
+      "source_key": "U.S. Energy Information Administration",
+      "selector": "EPM table 5.2: Industrial, window",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Retail sales to ultimate customers or corresponding revenues; not total generation or device-specific energy. Published January\u2013October and rolling 12 months ending October; compare identical windows.",
+      "definition_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_02",
+      "vintage_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_02",
+      "rights_evidence_url": "https://www.eia.gov/about/copyrights_reuse.php"
+    },
+    {
+      "series_id": "epm_revenue_transport_window",
+      "definition_version": "1",
+      "source_key": "U.S. Energy Information Administration",
+      "selector": "EPM table 5.2: Transportation, window",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Retail sales to ultimate customers or corresponding revenues; not total generation or device-specific energy. Published January\u2013October and rolling 12 months ending October; compare identical windows.",
+      "definition_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_02",
+      "vintage_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_02",
+      "rights_evidence_url": "https://www.eia.gov/about/copyrights_reuse.php"
+    },
+    {
+      "series_id": "epm_revenue_all_window",
+      "definition_version": "1",
+      "source_key": "U.S. Energy Information Administration",
+      "selector": "EPM table 5.2: All sectors, window",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Retail sales to ultimate customers or corresponding revenues; not total generation or device-specific energy. Published January\u2013October and rolling 12 months ending October; compare identical windows.",
+      "definition_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_02",
+      "vintage_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_02",
+      "rights_evidence_url": "https://www.eia.gov/about/copyrights_reuse.php"
+    },
+    {
+      "series_id": "epm_price_res_annual",
+      "definition_version": "1",
+      "source_key": "U.S. Energy Information Administration",
+      "selector": "EPM table 5.3: Residential, annual",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Revenue-weighted retail price; not household bill or CPI. Do not average prices without volumes.",
+      "definition_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_3",
+      "vintage_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_3",
+      "rights_evidence_url": "https://www.eia.gov/about/copyrights_reuse.php"
+    },
+    {
+      "series_id": "epm_price_com_annual",
+      "definition_version": "1",
+      "source_key": "U.S. Energy Information Administration",
+      "selector": "EPM table 5.3: Commercial, annual",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Revenue-weighted retail price; not household bill or CPI. Do not average prices without volumes.",
+      "definition_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_3",
+      "vintage_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_3",
+      "rights_evidence_url": "https://www.eia.gov/about/copyrights_reuse.php"
+    },
+    {
+      "series_id": "epm_price_ind_annual",
+      "definition_version": "1",
+      "source_key": "U.S. Energy Information Administration",
+      "selector": "EPM table 5.3: Industrial, annual",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Revenue-weighted retail price; not household bill or CPI. Do not average prices without volumes.",
+      "definition_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_3",
+      "vintage_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_3",
+      "rights_evidence_url": "https://www.eia.gov/about/copyrights_reuse.php"
+    },
+    {
+      "series_id": "epm_price_transport_annual",
+      "definition_version": "1",
+      "source_key": "U.S. Energy Information Administration",
+      "selector": "EPM table 5.3: Transportation, annual",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Revenue-weighted retail price; not household bill or CPI. Do not average prices without volumes.",
+      "definition_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_3",
+      "vintage_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_3",
+      "rights_evidence_url": "https://www.eia.gov/about/copyrights_reuse.php"
+    },
+    {
+      "series_id": "epm_price_all_annual",
+      "definition_version": "1",
+      "source_key": "U.S. Energy Information Administration",
+      "selector": "EPM table 5.3: All sectors, annual",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Revenue-weighted retail price; not household bill or CPI. Do not average prices without volumes.",
+      "definition_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_3",
+      "vintage_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_3",
+      "rights_evidence_url": "https://www.eia.gov/about/copyrights_reuse.php"
+    },
+    {
+      "series_id": "epm_price_res_monthly",
+      "definition_version": "1",
+      "source_key": "U.S. Energy Information Administration",
+      "selector": "EPM table 5.3: Residential, monthly",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Revenue-weighted retail price; not household bill or CPI. Do not average prices without volumes.",
+      "definition_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_3",
+      "vintage_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_3",
+      "rights_evidence_url": "https://www.eia.gov/about/copyrights_reuse.php"
+    },
+    {
+      "series_id": "epm_price_com_monthly",
+      "definition_version": "1",
+      "source_key": "U.S. Energy Information Administration",
+      "selector": "EPM table 5.3: Commercial, monthly",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Revenue-weighted retail price; not household bill or CPI. Do not average prices without volumes.",
+      "definition_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_3",
+      "vintage_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_3",
+      "rights_evidence_url": "https://www.eia.gov/about/copyrights_reuse.php"
+    },
+    {
+      "series_id": "epm_price_ind_monthly",
+      "definition_version": "1",
+      "source_key": "U.S. Energy Information Administration",
+      "selector": "EPM table 5.3: Industrial, monthly",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Revenue-weighted retail price; not household bill or CPI. Do not average prices without volumes.",
+      "definition_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_3",
+      "vintage_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_3",
+      "rights_evidence_url": "https://www.eia.gov/about/copyrights_reuse.php"
+    },
+    {
+      "series_id": "epm_price_transport_monthly",
+      "definition_version": "1",
+      "source_key": "U.S. Energy Information Administration",
+      "selector": "EPM table 5.3: Transportation, monthly",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Revenue-weighted retail price; not household bill or CPI. Do not average prices without volumes.",
+      "definition_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_3",
+      "vintage_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_3",
+      "rights_evidence_url": "https://www.eia.gov/about/copyrights_reuse.php"
+    },
+    {
+      "series_id": "epm_price_all_monthly",
+      "definition_version": "1",
+      "source_key": "U.S. Energy Information Administration",
+      "selector": "EPM table 5.3: All sectors, monthly",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Revenue-weighted retail price; not household bill or CPI. Do not average prices without volumes.",
+      "definition_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_3",
+      "vintage_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_3",
+      "rights_evidence_url": "https://www.eia.gov/about/copyrights_reuse.php"
+    },
+    {
+      "series_id": "epm_price_res_window",
+      "definition_version": "1",
+      "source_key": "U.S. Energy Information Administration",
+      "selector": "EPM table 5.3: Residential, window",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Revenue-weighted retail price; not household bill or CPI. Do not average prices without volumes. Published January\u2013October and rolling 12 months ending October; compare identical windows.",
+      "definition_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_3",
+      "vintage_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_3",
+      "rights_evidence_url": "https://www.eia.gov/about/copyrights_reuse.php"
+    },
+    {
+      "series_id": "epm_price_com_window",
+      "definition_version": "1",
+      "source_key": "U.S. Energy Information Administration",
+      "selector": "EPM table 5.3: Commercial, window",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Revenue-weighted retail price; not household bill or CPI. Do not average prices without volumes. Published January\u2013October and rolling 12 months ending October; compare identical windows.",
+      "definition_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_3",
+      "vintage_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_3",
+      "rights_evidence_url": "https://www.eia.gov/about/copyrights_reuse.php"
+    },
+    {
+      "series_id": "epm_price_ind_window",
+      "definition_version": "1",
+      "source_key": "U.S. Energy Information Administration",
+      "selector": "EPM table 5.3: Industrial, window",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Revenue-weighted retail price; not household bill or CPI. Do not average prices without volumes. Published January\u2013October and rolling 12 months ending October; compare identical windows.",
+      "definition_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_3",
+      "vintage_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_3",
+      "rights_evidence_url": "https://www.eia.gov/about/copyrights_reuse.php"
+    },
+    {
+      "series_id": "epm_price_transport_window",
+      "definition_version": "1",
+      "source_key": "U.S. Energy Information Administration",
+      "selector": "EPM table 5.3: Transportation, window",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Revenue-weighted retail price; not household bill or CPI. Do not average prices without volumes. Published January\u2013October and rolling 12 months ending October; compare identical windows.",
+      "definition_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_3",
+      "vintage_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_3",
+      "rights_evidence_url": "https://www.eia.gov/about/copyrights_reuse.php"
+    },
+    {
+      "series_id": "epm_price_all_window",
+      "definition_version": "1",
+      "source_key": "U.S. Energy Information Administration",
+      "selector": "EPM table 5.3: All sectors, window",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Revenue-weighted retail price; not household bill or CPI. Do not average prices without volumes. Published January\u2013October and rolling 12 months ending October; compare identical windows.",
+      "definition_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_3",
+      "vintage_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_3",
+      "rights_evidence_url": "https://www.eia.gov/about/copyrights_reuse.php"
+    },
+    {
+      "series_id": "epm_generation_coal_annual",
+      "definition_version": "1",
+      "source_key": "U.S. Energy Information Administration",
+      "selector": "EPM table 1.1: Coal, annual",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Net generation; other renewables includes wind but excludes hydro and solar. Total solar includes small-scale; utility total excludes it. Do not sum overlapping rows.",
+      "definition_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_1_01",
+      "vintage_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_1_01",
+      "rights_evidence_url": "https://www.eia.gov/about/copyrights_reuse.php"
+    },
+    {
+      "series_id": "epm_generation_petroleum_liquids_annual",
+      "definition_version": "1",
+      "source_key": "U.S. Energy Information Administration",
+      "selector": "EPM table 1.1: Petroleum liquids, annual",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Net generation; other renewables includes wind but excludes hydro and solar. Total solar includes small-scale; utility total excludes it. Do not sum overlapping rows.",
+      "definition_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_1_01",
+      "vintage_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_1_01",
+      "rights_evidence_url": "https://www.eia.gov/about/copyrights_reuse.php"
+    },
+    {
+      "series_id": "epm_generation_petroleum_coke_annual",
+      "definition_version": "1",
+      "source_key": "U.S. Energy Information Administration",
+      "selector": "EPM table 1.1: Petroleum coke, annual",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Net generation; other renewables includes wind but excludes hydro and solar. Total solar includes small-scale; utility total excludes it. Do not sum overlapping rows.",
+      "definition_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_1_01",
+      "vintage_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_1_01",
+      "rights_evidence_url": "https://www.eia.gov/about/copyrights_reuse.php"
+    },
+    {
+      "series_id": "epm_generation_gas_annual",
+      "definition_version": "1",
+      "source_key": "U.S. Energy Information Administration",
+      "selector": "EPM table 1.1: Natural gas, annual",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Net generation; other renewables includes wind but excludes hydro and solar. Total solar includes small-scale; utility total excludes it. Do not sum overlapping rows.",
+      "definition_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_1_01",
+      "vintage_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_1_01",
+      "rights_evidence_url": "https://www.eia.gov/about/copyrights_reuse.php"
+    },
+    {
+      "series_id": "epm_generation_other_fossil_gas_annual",
+      "definition_version": "1",
+      "source_key": "U.S. Energy Information Administration",
+      "selector": "EPM table 1.1: Other fossil gas, annual",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Net generation; other renewables includes wind but excludes hydro and solar. Total solar includes small-scale; utility total excludes it. Do not sum overlapping rows.",
+      "definition_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_1_01",
+      "vintage_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_1_01",
+      "rights_evidence_url": "https://www.eia.gov/about/copyrights_reuse.php"
+    },
+    {
+      "series_id": "epm_generation_nuclear_annual",
+      "definition_version": "1",
+      "source_key": "U.S. Energy Information Administration",
+      "selector": "EPM table 1.1: Nuclear, annual",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Net generation; other renewables includes wind but excludes hydro and solar. Total solar includes small-scale; utility total excludes it. Do not sum overlapping rows.",
+      "definition_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_1_01",
+      "vintage_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_1_01",
+      "rights_evidence_url": "https://www.eia.gov/about/copyrights_reuse.php"
+    },
+    {
+      "series_id": "epm_generation_hydro_annual",
+      "definition_version": "1",
+      "source_key": "U.S. Energy Information Administration",
+      "selector": "EPM table 1.1: Conventional hydro, annual",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Net generation; other renewables includes wind but excludes hydro and solar. Total solar includes small-scale; utility total excludes it. Do not sum overlapping rows.",
+      "definition_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_1_01",
+      "vintage_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_1_01",
+      "rights_evidence_url": "https://www.eia.gov/about/copyrights_reuse.php"
+    },
+    {
+      "series_id": "epm_generation_solar_utility_annual",
+      "definition_version": "1",
+      "source_key": "U.S. Energy Information Administration",
+      "selector": "EPM table 1.1: Utility-scale solar, annual",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Net generation; other renewables includes wind but excludes hydro and solar. Total solar includes small-scale; utility total excludes it. Do not sum overlapping rows.",
+      "definition_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_1_01",
+      "vintage_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_1_01",
+      "rights_evidence_url": "https://www.eia.gov/about/copyrights_reuse.php"
+    },
+    {
+      "series_id": "epm_generation_other_renewables_annual",
+      "definition_version": "1",
+      "source_key": "U.S. Energy Information Administration",
+      "selector": "EPM table 1.1: Other renewables excluding hydro and solar, annual",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Net generation; other renewables includes wind but excludes hydro and solar. Total solar includes small-scale; utility total excludes it. Do not sum overlapping rows.",
+      "definition_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_1_01",
+      "vintage_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_1_01",
+      "rights_evidence_url": "https://www.eia.gov/about/copyrights_reuse.php"
+    },
+    {
+      "series_id": "epm_generation_pumped_storage_annual",
+      "definition_version": "1",
+      "source_key": "U.S. Energy Information Administration",
+      "selector": "EPM table 1.1: Pumped storage (net), annual",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Net generation; other renewables includes wind but excludes hydro and solar. Total solar includes small-scale; utility total excludes it. Do not sum overlapping rows.",
+      "definition_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_1_01",
+      "vintage_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_1_01",
+      "rights_evidence_url": "https://www.eia.gov/about/copyrights_reuse.php"
+    },
+    {
+      "series_id": "epm_generation_other_annual",
+      "definition_version": "1",
+      "source_key": "U.S. Energy Information Administration",
+      "selector": "EPM table 1.1: Other, annual",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Net generation; other renewables includes wind but excludes hydro and solar. Total solar includes small-scale; utility total excludes it. Do not sum overlapping rows.",
+      "definition_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_1_01",
+      "vintage_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_1_01",
+      "rights_evidence_url": "https://www.eia.gov/about/copyrights_reuse.php"
+    },
+    {
+      "series_id": "epm_generation_utility_total_annual",
+      "definition_version": "1",
+      "source_key": "U.S. Energy Information Administration",
+      "selector": "EPM table 1.1: Utility-scale total, annual",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Net generation; other renewables includes wind but excludes hydro and solar. Total solar includes small-scale; utility total excludes it. Do not sum overlapping rows.",
+      "definition_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_1_01",
+      "vintage_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_1_01",
+      "rights_evidence_url": "https://www.eia.gov/about/copyrights_reuse.php"
+    },
+    {
+      "series_id": "epm_generation_small_pv_annual",
+      "definition_version": "1",
+      "source_key": "U.S. Energy Information Administration",
+      "selector": "EPM table 1.1: Estimated small-scale PV, annual",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Net generation; other renewables includes wind but excludes hydro and solar. Total solar includes small-scale; utility total excludes it. Do not sum overlapping rows.",
+      "definition_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_1_01",
+      "vintage_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_1_01",
+      "rights_evidence_url": "https://www.eia.gov/about/copyrights_reuse.php"
+    },
+    {
+      "series_id": "epm_generation_all_pv_annual",
+      "definition_version": "1",
+      "source_key": "U.S. Energy Information Administration",
+      "selector": "EPM table 1.1: Estimated total PV, annual",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Net generation; other renewables includes wind but excludes hydro and solar. Total solar includes small-scale; utility total excludes it. Do not sum overlapping rows.",
+      "definition_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_1_01",
+      "vintage_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_1_01",
+      "rights_evidence_url": "https://www.eia.gov/about/copyrights_reuse.php"
+    },
+    {
+      "series_id": "epm_generation_all_solar_annual",
+      "definition_version": "1",
+      "source_key": "U.S. Energy Information Administration",
+      "selector": "EPM table 1.1: Estimated total solar, annual",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Net generation; other renewables includes wind but excludes hydro and solar. Total solar includes small-scale; utility total excludes it. Do not sum overlapping rows.",
+      "definition_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_1_01",
+      "vintage_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_1_01",
+      "rights_evidence_url": "https://www.eia.gov/about/copyrights_reuse.php"
+    },
+    {
+      "series_id": "epm_generation_coal_monthly",
+      "definition_version": "1",
+      "source_key": "U.S. Energy Information Administration",
+      "selector": "EPM table 1.1: Coal, monthly",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Net generation; other renewables includes wind but excludes hydro and solar. Total solar includes small-scale; utility total excludes it. Do not sum overlapping rows.",
+      "definition_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_1_01",
+      "vintage_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_1_01",
+      "rights_evidence_url": "https://www.eia.gov/about/copyrights_reuse.php"
+    },
+    {
+      "series_id": "epm_generation_petroleum_liquids_monthly",
+      "definition_version": "1",
+      "source_key": "U.S. Energy Information Administration",
+      "selector": "EPM table 1.1: Petroleum liquids, monthly",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Net generation; other renewables includes wind but excludes hydro and solar. Total solar includes small-scale; utility total excludes it. Do not sum overlapping rows.",
+      "definition_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_1_01",
+      "vintage_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_1_01",
+      "rights_evidence_url": "https://www.eia.gov/about/copyrights_reuse.php"
+    },
+    {
+      "series_id": "epm_generation_petroleum_coke_monthly",
+      "definition_version": "1",
+      "source_key": "U.S. Energy Information Administration",
+      "selector": "EPM table 1.1: Petroleum coke, monthly",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Net generation; other renewables includes wind but excludes hydro and solar. Total solar includes small-scale; utility total excludes it. Do not sum overlapping rows.",
+      "definition_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_1_01",
+      "vintage_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_1_01",
+      "rights_evidence_url": "https://www.eia.gov/about/copyrights_reuse.php"
+    },
+    {
+      "series_id": "epm_generation_gas_monthly",
+      "definition_version": "1",
+      "source_key": "U.S. Energy Information Administration",
+      "selector": "EPM table 1.1: Natural gas, monthly",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Net generation; other renewables includes wind but excludes hydro and solar. Total solar includes small-scale; utility total excludes it. Do not sum overlapping rows.",
+      "definition_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_1_01",
+      "vintage_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_1_01",
+      "rights_evidence_url": "https://www.eia.gov/about/copyrights_reuse.php"
+    },
+    {
+      "series_id": "epm_generation_other_fossil_gas_monthly",
+      "definition_version": "1",
+      "source_key": "U.S. Energy Information Administration",
+      "selector": "EPM table 1.1: Other fossil gas, monthly",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Net generation; other renewables includes wind but excludes hydro and solar. Total solar includes small-scale; utility total excludes it. Do not sum overlapping rows.",
+      "definition_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_1_01",
+      "vintage_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_1_01",
+      "rights_evidence_url": "https://www.eia.gov/about/copyrights_reuse.php"
+    },
+    {
+      "series_id": "epm_generation_nuclear_monthly",
+      "definition_version": "1",
+      "source_key": "U.S. Energy Information Administration",
+      "selector": "EPM table 1.1: Nuclear, monthly",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Net generation; other renewables includes wind but excludes hydro and solar. Total solar includes small-scale; utility total excludes it. Do not sum overlapping rows.",
+      "definition_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_1_01",
+      "vintage_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_1_01",
+      "rights_evidence_url": "https://www.eia.gov/about/copyrights_reuse.php"
+    },
+    {
+      "series_id": "epm_generation_hydro_monthly",
+      "definition_version": "1",
+      "source_key": "U.S. Energy Information Administration",
+      "selector": "EPM table 1.1: Conventional hydro, monthly",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Net generation; other renewables includes wind but excludes hydro and solar. Total solar includes small-scale; utility total excludes it. Do not sum overlapping rows.",
+      "definition_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_1_01",
+      "vintage_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_1_01",
+      "rights_evidence_url": "https://www.eia.gov/about/copyrights_reuse.php"
+    },
+    {
+      "series_id": "epm_generation_solar_utility_monthly",
+      "definition_version": "1",
+      "source_key": "U.S. Energy Information Administration",
+      "selector": "EPM table 1.1: Utility-scale solar, monthly",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Net generation; other renewables includes wind but excludes hydro and solar. Total solar includes small-scale; utility total excludes it. Do not sum overlapping rows.",
+      "definition_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_1_01",
+      "vintage_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_1_01",
+      "rights_evidence_url": "https://www.eia.gov/about/copyrights_reuse.php"
+    },
+    {
+      "series_id": "epm_generation_other_renewables_monthly",
+      "definition_version": "1",
+      "source_key": "U.S. Energy Information Administration",
+      "selector": "EPM table 1.1: Other renewables excluding hydro and solar, monthly",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Net generation; other renewables includes wind but excludes hydro and solar. Total solar includes small-scale; utility total excludes it. Do not sum overlapping rows.",
+      "definition_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_1_01",
+      "vintage_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_1_01",
+      "rights_evidence_url": "https://www.eia.gov/about/copyrights_reuse.php"
+    },
+    {
+      "series_id": "epm_generation_pumped_storage_monthly",
+      "definition_version": "1",
+      "source_key": "U.S. Energy Information Administration",
+      "selector": "EPM table 1.1: Pumped storage (net), monthly",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Net generation; other renewables includes wind but excludes hydro and solar. Total solar includes small-scale; utility total excludes it. Do not sum overlapping rows.",
+      "definition_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_1_01",
+      "vintage_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_1_01",
+      "rights_evidence_url": "https://www.eia.gov/about/copyrights_reuse.php"
+    },
+    {
+      "series_id": "epm_generation_other_monthly",
+      "definition_version": "1",
+      "source_key": "U.S. Energy Information Administration",
+      "selector": "EPM table 1.1: Other, monthly",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Net generation; other renewables includes wind but excludes hydro and solar. Total solar includes small-scale; utility total excludes it. Do not sum overlapping rows.",
+      "definition_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_1_01",
+      "vintage_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_1_01",
+      "rights_evidence_url": "https://www.eia.gov/about/copyrights_reuse.php"
+    },
+    {
+      "series_id": "epm_generation_utility_total_monthly",
+      "definition_version": "1",
+      "source_key": "U.S. Energy Information Administration",
+      "selector": "EPM table 1.1: Utility-scale total, monthly",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Net generation; other renewables includes wind but excludes hydro and solar. Total solar includes small-scale; utility total excludes it. Do not sum overlapping rows.",
+      "definition_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_1_01",
+      "vintage_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_1_01",
+      "rights_evidence_url": "https://www.eia.gov/about/copyrights_reuse.php"
+    },
+    {
+      "series_id": "epm_generation_small_pv_monthly",
+      "definition_version": "1",
+      "source_key": "U.S. Energy Information Administration",
+      "selector": "EPM table 1.1: Estimated small-scale PV, monthly",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Net generation; other renewables includes wind but excludes hydro and solar. Total solar includes small-scale; utility total excludes it. Do not sum overlapping rows.",
+      "definition_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_1_01",
+      "vintage_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_1_01",
+      "rights_evidence_url": "https://www.eia.gov/about/copyrights_reuse.php"
+    },
+    {
+      "series_id": "epm_generation_all_pv_monthly",
+      "definition_version": "1",
+      "source_key": "U.S. Energy Information Administration",
+      "selector": "EPM table 1.1: Estimated total PV, monthly",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Net generation; other renewables includes wind but excludes hydro and solar. Total solar includes small-scale; utility total excludes it. Do not sum overlapping rows.",
+      "definition_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_1_01",
+      "vintage_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_1_01",
+      "rights_evidence_url": "https://www.eia.gov/about/copyrights_reuse.php"
+    },
+    {
+      "series_id": "epm_generation_all_solar_monthly",
+      "definition_version": "1",
+      "source_key": "U.S. Energy Information Administration",
+      "selector": "EPM table 1.1: Estimated total solar, monthly",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Net generation; other renewables includes wind but excludes hydro and solar. Total solar includes small-scale; utility total excludes it. Do not sum overlapping rows.",
+      "definition_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_1_01",
+      "vintage_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_1_01",
+      "rights_evidence_url": "https://www.eia.gov/about/copyrights_reuse.php"
+    },
+    {
+      "series_id": "epm_generation_coal_window",
+      "definition_version": "1",
+      "source_key": "U.S. Energy Information Administration",
+      "selector": "EPM table 1.1: Coal, window",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Net generation; other renewables includes wind but excludes hydro and solar. Total solar includes small-scale; utility total excludes it. Do not sum overlapping rows. Published January\u2013October and rolling 12 months ending October; compare identical windows.",
+      "definition_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_1_01",
+      "vintage_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_1_01",
+      "rights_evidence_url": "https://www.eia.gov/about/copyrights_reuse.php"
+    },
+    {
+      "series_id": "epm_generation_petroleum_liquids_window",
+      "definition_version": "1",
+      "source_key": "U.S. Energy Information Administration",
+      "selector": "EPM table 1.1: Petroleum liquids, window",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Net generation; other renewables includes wind but excludes hydro and solar. Total solar includes small-scale; utility total excludes it. Do not sum overlapping rows. Published January\u2013October and rolling 12 months ending October; compare identical windows.",
+      "definition_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_1_01",
+      "vintage_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_1_01",
+      "rights_evidence_url": "https://www.eia.gov/about/copyrights_reuse.php"
+    },
+    {
+      "series_id": "epm_generation_petroleum_coke_window",
+      "definition_version": "1",
+      "source_key": "U.S. Energy Information Administration",
+      "selector": "EPM table 1.1: Petroleum coke, window",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Net generation; other renewables includes wind but excludes hydro and solar. Total solar includes small-scale; utility total excludes it. Do not sum overlapping rows. Published January\u2013October and rolling 12 months ending October; compare identical windows.",
+      "definition_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_1_01",
+      "vintage_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_1_01",
+      "rights_evidence_url": "https://www.eia.gov/about/copyrights_reuse.php"
+    },
+    {
+      "series_id": "epm_generation_gas_window",
+      "definition_version": "1",
+      "source_key": "U.S. Energy Information Administration",
+      "selector": "EPM table 1.1: Natural gas, window",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Net generation; other renewables includes wind but excludes hydro and solar. Total solar includes small-scale; utility total excludes it. Do not sum overlapping rows. Published January\u2013October and rolling 12 months ending October; compare identical windows.",
+      "definition_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_1_01",
+      "vintage_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_1_01",
+      "rights_evidence_url": "https://www.eia.gov/about/copyrights_reuse.php"
+    },
+    {
+      "series_id": "epm_generation_other_fossil_gas_window",
+      "definition_version": "1",
+      "source_key": "U.S. Energy Information Administration",
+      "selector": "EPM table 1.1: Other fossil gas, window",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Net generation; other renewables includes wind but excludes hydro and solar. Total solar includes small-scale; utility total excludes it. Do not sum overlapping rows. Published January\u2013October and rolling 12 months ending October; compare identical windows.",
+      "definition_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_1_01",
+      "vintage_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_1_01",
+      "rights_evidence_url": "https://www.eia.gov/about/copyrights_reuse.php"
+    },
+    {
+      "series_id": "epm_generation_nuclear_window",
+      "definition_version": "1",
+      "source_key": "U.S. Energy Information Administration",
+      "selector": "EPM table 1.1: Nuclear, window",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Net generation; other renewables includes wind but excludes hydro and solar. Total solar includes small-scale; utility total excludes it. Do not sum overlapping rows. Published January\u2013October and rolling 12 months ending October; compare identical windows.",
+      "definition_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_1_01",
+      "vintage_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_1_01",
+      "rights_evidence_url": "https://www.eia.gov/about/copyrights_reuse.php"
+    },
+    {
+      "series_id": "epm_generation_hydro_window",
+      "definition_version": "1",
+      "source_key": "U.S. Energy Information Administration",
+      "selector": "EPM table 1.1: Conventional hydro, window",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Net generation; other renewables includes wind but excludes hydro and solar. Total solar includes small-scale; utility total excludes it. Do not sum overlapping rows. Published January\u2013October and rolling 12 months ending October; compare identical windows.",
+      "definition_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_1_01",
+      "vintage_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_1_01",
+      "rights_evidence_url": "https://www.eia.gov/about/copyrights_reuse.php"
+    },
+    {
+      "series_id": "epm_generation_solar_utility_window",
+      "definition_version": "1",
+      "source_key": "U.S. Energy Information Administration",
+      "selector": "EPM table 1.1: Utility-scale solar, window",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Net generation; other renewables includes wind but excludes hydro and solar. Total solar includes small-scale; utility total excludes it. Do not sum overlapping rows. Published January\u2013October and rolling 12 months ending October; compare identical windows.",
+      "definition_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_1_01",
+      "vintage_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_1_01",
+      "rights_evidence_url": "https://www.eia.gov/about/copyrights_reuse.php"
+    },
+    {
+      "series_id": "epm_generation_other_renewables_window",
+      "definition_version": "1",
+      "source_key": "U.S. Energy Information Administration",
+      "selector": "EPM table 1.1: Other renewables excluding hydro and solar, window",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Net generation; other renewables includes wind but excludes hydro and solar. Total solar includes small-scale; utility total excludes it. Do not sum overlapping rows. Published January\u2013October and rolling 12 months ending October; compare identical windows.",
+      "definition_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_1_01",
+      "vintage_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_1_01",
+      "rights_evidence_url": "https://www.eia.gov/about/copyrights_reuse.php"
+    },
+    {
+      "series_id": "epm_generation_pumped_storage_window",
+      "definition_version": "1",
+      "source_key": "U.S. Energy Information Administration",
+      "selector": "EPM table 1.1: Pumped storage (net), window",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Net generation; other renewables includes wind but excludes hydro and solar. Total solar includes small-scale; utility total excludes it. Do not sum overlapping rows. Published January\u2013October and rolling 12 months ending October; compare identical windows.",
+      "definition_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_1_01",
+      "vintage_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_1_01",
+      "rights_evidence_url": "https://www.eia.gov/about/copyrights_reuse.php"
+    },
+    {
+      "series_id": "epm_generation_other_window",
+      "definition_version": "1",
+      "source_key": "U.S. Energy Information Administration",
+      "selector": "EPM table 1.1: Other, window",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Net generation; other renewables includes wind but excludes hydro and solar. Total solar includes small-scale; utility total excludes it. Do not sum overlapping rows. Published January\u2013October and rolling 12 months ending October; compare identical windows.",
+      "definition_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_1_01",
+      "vintage_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_1_01",
+      "rights_evidence_url": "https://www.eia.gov/about/copyrights_reuse.php"
+    },
+    {
+      "series_id": "epm_generation_utility_total_window",
+      "definition_version": "1",
+      "source_key": "U.S. Energy Information Administration",
+      "selector": "EPM table 1.1: Utility-scale total, window",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Net generation; other renewables includes wind but excludes hydro and solar. Total solar includes small-scale; utility total excludes it. Do not sum overlapping rows. Published January\u2013October and rolling 12 months ending October; compare identical windows.",
+      "definition_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_1_01",
+      "vintage_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_1_01",
+      "rights_evidence_url": "https://www.eia.gov/about/copyrights_reuse.php"
+    },
+    {
+      "series_id": "epm_generation_small_pv_window",
+      "definition_version": "1",
+      "source_key": "U.S. Energy Information Administration",
+      "selector": "EPM table 1.1: Estimated small-scale PV, window",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Net generation; other renewables includes wind but excludes hydro and solar. Total solar includes small-scale; utility total excludes it. Do not sum overlapping rows. Published January\u2013October and rolling 12 months ending October; compare identical windows.",
+      "definition_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_1_01",
+      "vintage_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_1_01",
+      "rights_evidence_url": "https://www.eia.gov/about/copyrights_reuse.php"
+    },
+    {
+      "series_id": "epm_generation_all_pv_window",
+      "definition_version": "1",
+      "source_key": "U.S. Energy Information Administration",
+      "selector": "EPM table 1.1: Estimated total PV, window",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Net generation; other renewables includes wind but excludes hydro and solar. Total solar includes small-scale; utility total excludes it. Do not sum overlapping rows. Published January\u2013October and rolling 12 months ending October; compare identical windows.",
+      "definition_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_1_01",
+      "vintage_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_1_01",
+      "rights_evidence_url": "https://www.eia.gov/about/copyrights_reuse.php"
+    },
+    {
+      "series_id": "epm_generation_all_solar_window",
+      "definition_version": "1",
+      "source_key": "U.S. Energy Information Administration",
+      "selector": "EPM table 1.1: Estimated total solar, window",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Net generation; other renewables includes wind but excludes hydro and solar. Total solar includes small-scale; utility total excludes it. Do not sum overlapping rows. Published January\u2013October and rolling 12 months ending October; compare identical windows.",
+      "definition_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_1_01",
+      "vintage_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_1_01",
+      "rights_evidence_url": "https://www.eia.gov/about/copyrights_reuse.php"
+    },
+    {
+      "series_id": "epm_state_sales_res",
+      "definition_version": "1",
+      "source_key": "U.S. Energy Information Administration",
+      "selector": "EPM 5.4A: Residential, state",
+      "geographies": [
+        "US-AZ",
+        "US-CA",
+        "US-FL",
+        "US-GA",
+        "US-IL",
+        "US-MA",
+        "US-NC",
+        "US-NV",
+        "US-NY",
+        "US-OH",
+        "US-OR",
+        "US-PA",
+        "US-TX",
+        "US-VA",
+        "US-WA"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "October 2025 and 2026 only. Commercial includes but is not equivalent to data centers.",
+      "definition_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_04_a",
+      "vintage_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_04_a",
+      "rights_evidence_url": "https://www.eia.gov/about/copyrights_reuse.php"
+    },
+    {
+      "series_id": "epm_state_sales_com",
+      "definition_version": "1",
+      "source_key": "U.S. Energy Information Administration",
+      "selector": "EPM 5.4A: Commercial, state",
+      "geographies": [
+        "US-AZ",
+        "US-CA",
+        "US-FL",
+        "US-GA",
+        "US-IL",
+        "US-MA",
+        "US-NC",
+        "US-NV",
+        "US-NY",
+        "US-OH",
+        "US-OR",
+        "US-PA",
+        "US-TX",
+        "US-VA",
+        "US-WA"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "October 2025 and 2026 only. Commercial includes but is not equivalent to data centers.",
+      "definition_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_04_a",
+      "vintage_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_04_a",
+      "rights_evidence_url": "https://www.eia.gov/about/copyrights_reuse.php"
+    },
+    {
+      "series_id": "epm_state_sales_ind",
+      "definition_version": "1",
+      "source_key": "U.S. Energy Information Administration",
+      "selector": "EPM 5.4A: Industrial, state",
+      "geographies": [
+        "US-AZ",
+        "US-CA",
+        "US-FL",
+        "US-GA",
+        "US-IL",
+        "US-MA",
+        "US-NC",
+        "US-NV",
+        "US-NY",
+        "US-OH",
+        "US-OR",
+        "US-PA",
+        "US-TX",
+        "US-VA",
+        "US-WA"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "October 2025 and 2026 only. Commercial includes but is not equivalent to data centers.",
+      "definition_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_04_a",
+      "vintage_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_04_a",
+      "rights_evidence_url": "https://www.eia.gov/about/copyrights_reuse.php"
+    },
+    {
+      "series_id": "epm_state_sales_all",
+      "definition_version": "1",
+      "source_key": "U.S. Energy Information Administration",
+      "selector": "EPM 5.4A: All sectors, state",
+      "geographies": [
+        "US-AZ",
+        "US-CA",
+        "US-FL",
+        "US-GA",
+        "US-IL",
+        "US-MA",
+        "US-NC",
+        "US-NV",
+        "US-NY",
+        "US-OH",
+        "US-OR",
+        "US-PA",
+        "US-TX",
+        "US-VA",
+        "US-WA"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "October 2025 and 2026 only. Commercial includes but is not equivalent to data centers.",
+      "definition_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_04_a",
+      "vintage_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_04_a",
+      "rights_evidence_url": "https://www.eia.gov/about/copyrights_reuse.php"
+    },
+    {
+      "series_id": "epm_state_price_res",
+      "definition_version": "1",
+      "source_key": "U.S. Energy Information Administration",
+      "selector": "EPM 5.6A: Residential, state",
+      "geographies": [
+        "US-AZ",
+        "US-CA",
+        "US-FL",
+        "US-GA",
+        "US-IL",
+        "US-MA",
+        "US-NC",
+        "US-NV",
+        "US-NY",
+        "US-OH",
+        "US-OR",
+        "US-PA",
+        "US-TX",
+        "US-VA",
+        "US-WA"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "October 2025 and 2026 only. Commercial includes but is not equivalent to data centers.",
+      "definition_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_06_a",
+      "vintage_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_06_a",
+      "rights_evidence_url": "https://www.eia.gov/about/copyrights_reuse.php"
+    },
+    {
+      "series_id": "epm_state_price_com",
+      "definition_version": "1",
+      "source_key": "U.S. Energy Information Administration",
+      "selector": "EPM 5.6A: Commercial, state",
+      "geographies": [
+        "US-AZ",
+        "US-CA",
+        "US-FL",
+        "US-GA",
+        "US-IL",
+        "US-MA",
+        "US-NC",
+        "US-NV",
+        "US-NY",
+        "US-OH",
+        "US-OR",
+        "US-PA",
+        "US-TX",
+        "US-VA",
+        "US-WA"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "October 2025 and 2026 only. Commercial includes but is not equivalent to data centers.",
+      "definition_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_06_a",
+      "vintage_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_06_a",
+      "rights_evidence_url": "https://www.eia.gov/about/copyrights_reuse.php"
+    },
+    {
+      "series_id": "epm_state_price_ind",
+      "definition_version": "1",
+      "source_key": "U.S. Energy Information Administration",
+      "selector": "EPM 5.6A: Industrial, state",
+      "geographies": [
+        "US-AZ",
+        "US-CA",
+        "US-FL",
+        "US-GA",
+        "US-IL",
+        "US-MA",
+        "US-NC",
+        "US-NV",
+        "US-NY",
+        "US-OH",
+        "US-OR",
+        "US-PA",
+        "US-TX",
+        "US-VA",
+        "US-WA"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "October 2025 and 2026 only. Commercial includes but is not equivalent to data centers.",
+      "definition_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_06_a",
+      "vintage_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_06_a",
+      "rights_evidence_url": "https://www.eia.gov/about/copyrights_reuse.php"
+    },
+    {
+      "series_id": "epm_state_price_all",
+      "definition_version": "1",
+      "source_key": "U.S. Energy Information Administration",
+      "selector": "EPM 5.6A: All sectors, state",
+      "geographies": [
+        "US-AZ",
+        "US-CA",
+        "US-FL",
+        "US-GA",
+        "US-IL",
+        "US-MA",
+        "US-NC",
+        "US-NV",
+        "US-NY",
+        "US-OH",
+        "US-OR",
+        "US-PA",
+        "US-TX",
+        "US-VA",
+        "US-WA"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "October 2025 and 2026 only. Commercial includes but is not equivalent to data centers.",
+      "definition_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_06_a",
+      "vintage_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_06_a",
+      "rights_evidence_url": "https://www.eia.gov/about/copyrights_reuse.php"
+    },
+    {
+      "series_id": "epa_capacity_coal",
+      "definition_version": "1",
+      "source_key": "U.S. Energy Information Administration",
+      "selector": "EPA 4.2A, all sectors: Coal",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Net summer capacity, MW; not energy output, firm capacity, nameplate capacity or instantaneous demand. Small PV separately estimated; utility total includes storage.",
+      "definition_evidence_url": "https://www.eia.gov/electricity/annual/table.php?t=epa_04_02_a.html",
+      "vintage_evidence_url": "https://www.eia.gov/electricity/annual/table.php?t=epa_04_02_a.html",
+      "rights_evidence_url": "https://www.eia.gov/about/copyrights_reuse.php"
+    },
+    {
+      "series_id": "epa_capacity_gas",
+      "definition_version": "1",
+      "source_key": "U.S. Energy Information Administration",
+      "selector": "EPA 4.2A, all sectors: Natural gas",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Net summer capacity, MW; not energy output, firm capacity, nameplate capacity or instantaneous demand. Small PV separately estimated; utility total includes storage.",
+      "definition_evidence_url": "https://www.eia.gov/electricity/annual/table.php?t=epa_04_02_a.html",
+      "vintage_evidence_url": "https://www.eia.gov/electricity/annual/table.php?t=epa_04_02_a.html",
+      "rights_evidence_url": "https://www.eia.gov/about/copyrights_reuse.php"
+    },
+    {
+      "series_id": "epa_capacity_nuclear",
+      "definition_version": "1",
+      "source_key": "U.S. Energy Information Administration",
+      "selector": "EPA 4.2A, all sectors: Nuclear",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Net summer capacity, MW; not energy output, firm capacity, nameplate capacity or instantaneous demand. Small PV separately estimated; utility total includes storage.",
+      "definition_evidence_url": "https://www.eia.gov/electricity/annual/table.php?t=epa_04_02_a.html",
+      "vintage_evidence_url": "https://www.eia.gov/electricity/annual/table.php?t=epa_04_02_a.html",
+      "rights_evidence_url": "https://www.eia.gov/about/copyrights_reuse.php"
+    },
+    {
+      "series_id": "epa_capacity_hydro",
+      "definition_version": "1",
+      "source_key": "U.S. Energy Information Administration",
+      "selector": "EPA 4.2A, all sectors: Conventional hydro",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Net summer capacity, MW; not energy output, firm capacity, nameplate capacity or instantaneous demand. Small PV separately estimated; utility total includes storage.",
+      "definition_evidence_url": "https://www.eia.gov/electricity/annual/table.php?t=epa_04_02_a.html",
+      "vintage_evidence_url": "https://www.eia.gov/electricity/annual/table.php?t=epa_04_02_a.html",
+      "rights_evidence_url": "https://www.eia.gov/about/copyrights_reuse.php"
+    },
+    {
+      "series_id": "epa_capacity_total",
+      "definition_version": "1",
+      "source_key": "U.S. Energy Information Administration",
+      "selector": "EPA 4.2A, all sectors: Utility-scale total",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Net summer capacity, MW; not energy output, firm capacity, nameplate capacity or instantaneous demand. Small PV separately estimated; utility total includes storage.",
+      "definition_evidence_url": "https://www.eia.gov/electricity/annual/table.php?t=epa_04_02_a.html",
+      "vintage_evidence_url": "https://www.eia.gov/electricity/annual/table.php?t=epa_04_02_a.html",
+      "rights_evidence_url": "https://www.eia.gov/about/copyrights_reuse.php"
+    },
+    {
+      "series_id": "epa_capacity_small_pv",
+      "definition_version": "1",
+      "source_key": "U.S. Energy Information Administration",
+      "selector": "EPA 4.2A, all sectors: Estimated small-scale PV",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Net summer capacity, MW; not energy output, firm capacity, nameplate capacity or instantaneous demand. Small PV separately estimated; utility total includes storage.",
+      "definition_evidence_url": "https://www.eia.gov/electricity/annual/table.php?t=epa_04_02_a.html",
+      "vintage_evidence_url": "https://www.eia.gov/electricity/annual/table.php?t=epa_04_02_a.html",
+      "rights_evidence_url": "https://www.eia.gov/about/copyrights_reuse.php"
+    },
+    {
+      "series_id": "epa_capacity_wind",
+      "definition_version": "1",
+      "source_key": "U.S. Energy Information Administration",
+      "selector": "EPA 4.2B, all sectors: Wind",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Net summer capacity, MW; not energy output, firm capacity, nameplate capacity or instantaneous demand. Small PV separately estimated; utility total includes storage.",
+      "definition_evidence_url": "https://www.eia.gov/electricity/annual/table.php?t=epa_04_02_b.html",
+      "vintage_evidence_url": "https://www.eia.gov/electricity/annual/table.php?t=epa_04_02_b.html",
+      "rights_evidence_url": "https://www.eia.gov/about/copyrights_reuse.php"
+    },
+    {
+      "series_id": "epa_capacity_all_solar",
+      "definition_version": "1",
+      "source_key": "U.S. Energy Information Administration",
+      "selector": "EPA 4.2B, all sectors: Estimated total solar",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Net summer capacity, MW; not energy output, firm capacity, nameplate capacity or instantaneous demand. Small PV separately estimated; utility total includes storage.",
+      "definition_evidence_url": "https://www.eia.gov/electricity/annual/table.php?t=epa_04_02_b.html",
+      "vintage_evidence_url": "https://www.eia.gov/electricity/annual/table.php?t=epa_04_02_b.html",
+      "rights_evidence_url": "https://www.eia.gov/about/copyrights_reuse.php"
+    },
+    {
+      "series_id": "epm_capacity_wind",
+      "definition_version": "1",
+      "source_key": "U.S. Energy Information Administration",
+      "selector": "EPM 6.1: Wind, actual stock",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Net summer capacity, MW; not energy output, firm capacity, nameplate capacity or instantaneous demand. Small PV separately estimated; utility total includes storage.",
+      "definition_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_6_01",
+      "vintage_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_6_01",
+      "rights_evidence_url": "https://www.eia.gov/about/copyrights_reuse.php"
+    },
+    {
+      "series_id": "epm_capacity_wind_change",
+      "definition_version": "1",
+      "source_key": "U.S. Energy Information Administration",
+      "selector": "EPM 6.1: Wind, YTD/rolling-12 change",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Net summer capacity, MW; not energy output, firm capacity, nameplate capacity or instantaneous demand. Small PV separately estimated; utility total includes storage. Includes changes in reported capacity, not necessarily new installations.",
+      "definition_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_6_01",
+      "vintage_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_6_01",
+      "rights_evidence_url": "https://www.eia.gov/about/copyrights_reuse.php"
+    },
+    {
+      "series_id": "epm_capacity_solar_utility",
+      "definition_version": "1",
+      "source_key": "U.S. Energy Information Administration",
+      "selector": "EPM 6.1: Utility-scale solar, actual stock",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Net summer capacity, MW; not energy output, firm capacity, nameplate capacity or instantaneous demand. Small PV separately estimated; utility total includes storage.",
+      "definition_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_6_01",
+      "vintage_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_6_01",
+      "rights_evidence_url": "https://www.eia.gov/about/copyrights_reuse.php"
+    },
+    {
+      "series_id": "epm_capacity_solar_utility_change",
+      "definition_version": "1",
+      "source_key": "U.S. Energy Information Administration",
+      "selector": "EPM 6.1: Utility-scale solar, YTD/rolling-12 change",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Net summer capacity, MW; not energy output, firm capacity, nameplate capacity or instantaneous demand. Small PV separately estimated; utility total includes storage. Includes changes in reported capacity, not necessarily new installations.",
+      "definition_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_6_01",
+      "vintage_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_6_01",
+      "rights_evidence_url": "https://www.eia.gov/about/copyrights_reuse.php"
+    },
+    {
+      "series_id": "epm_capacity_gas",
+      "definition_version": "1",
+      "source_key": "U.S. Energy Information Administration",
+      "selector": "EPM 6.1: Natural gas, actual stock",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Net summer capacity, MW; not energy output, firm capacity, nameplate capacity or instantaneous demand. Small PV separately estimated; utility total includes storage.",
+      "definition_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_6_01",
+      "vintage_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_6_01",
+      "rights_evidence_url": "https://www.eia.gov/about/copyrights_reuse.php"
+    },
+    {
+      "series_id": "epm_capacity_gas_change",
+      "definition_version": "1",
+      "source_key": "U.S. Energy Information Administration",
+      "selector": "EPM 6.1: Natural gas, YTD/rolling-12 change",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Net summer capacity, MW; not energy output, firm capacity, nameplate capacity or instantaneous demand. Small PV separately estimated; utility total includes storage. Includes changes in reported capacity, not necessarily new installations.",
+      "definition_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_6_01",
+      "vintage_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_6_01",
+      "rights_evidence_url": "https://www.eia.gov/about/copyrights_reuse.php"
+    },
+    {
+      "series_id": "epm_capacity_coal",
+      "definition_version": "1",
+      "source_key": "U.S. Energy Information Administration",
+      "selector": "EPM 6.1: Coal, actual stock",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Net summer capacity, MW; not energy output, firm capacity, nameplate capacity or instantaneous demand. Small PV separately estimated; utility total includes storage.",
+      "definition_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_6_01",
+      "vintage_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_6_01",
+      "rights_evidence_url": "https://www.eia.gov/about/copyrights_reuse.php"
+    },
+    {
+      "series_id": "epm_capacity_coal_change",
+      "definition_version": "1",
+      "source_key": "U.S. Energy Information Administration",
+      "selector": "EPM 6.1: Coal, YTD/rolling-12 change",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Net summer capacity, MW; not energy output, firm capacity, nameplate capacity or instantaneous demand. Small PV separately estimated; utility total includes storage. Includes changes in reported capacity, not necessarily new installations.",
+      "definition_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_6_01",
+      "vintage_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_6_01",
+      "rights_evidence_url": "https://www.eia.gov/about/copyrights_reuse.php"
+    },
+    {
+      "series_id": "epm_capacity_batteries",
+      "definition_version": "1",
+      "source_key": "U.S. Energy Information Administration",
+      "selector": "EPM 6.1: Batteries, actual stock",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Net summer capacity, MW; not energy output, firm capacity, nameplate capacity or instantaneous demand. Small PV separately estimated; utility total includes storage.",
+      "definition_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_6_01",
+      "vintage_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_6_01",
+      "rights_evidence_url": "https://www.eia.gov/about/copyrights_reuse.php"
+    },
+    {
+      "series_id": "epm_capacity_batteries_change",
+      "definition_version": "1",
+      "source_key": "U.S. Energy Information Administration",
+      "selector": "EPM 6.1: Batteries, YTD/rolling-12 change",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Net summer capacity, MW; not energy output, firm capacity, nameplate capacity or instantaneous demand. Small PV separately estimated; utility total includes storage. Includes changes in reported capacity, not necessarily new installations.",
+      "definition_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_6_01",
+      "vintage_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_6_01",
+      "rights_evidence_url": "https://www.eia.gov/about/copyrights_reuse.php"
+    },
+    {
+      "series_id": "epm_capacity_nuclear",
+      "definition_version": "1",
+      "source_key": "U.S. Energy Information Administration",
+      "selector": "EPM 6.1: Nuclear, actual stock",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Net summer capacity, MW; not energy output, firm capacity, nameplate capacity or instantaneous demand. Small PV separately estimated; utility total includes storage.",
+      "definition_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_6_01",
+      "vintage_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_6_01",
+      "rights_evidence_url": "https://www.eia.gov/about/copyrights_reuse.php"
+    },
+    {
+      "series_id": "epm_capacity_nuclear_change",
+      "definition_version": "1",
+      "source_key": "U.S. Energy Information Administration",
+      "selector": "EPM 6.1: Nuclear, YTD/rolling-12 change",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Net summer capacity, MW; not energy output, firm capacity, nameplate capacity or instantaneous demand. Small PV separately estimated; utility total includes storage. Includes changes in reported capacity, not necessarily new installations.",
+      "definition_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_6_01",
+      "vintage_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_6_01",
+      "rights_evidence_url": "https://www.eia.gov/about/copyrights_reuse.php"
+    },
+    {
+      "series_id": "epm_capacity_total",
+      "definition_version": "1",
+      "source_key": "U.S. Energy Information Administration",
+      "selector": "EPM 6.1: Utility-scale total, actual stock",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Net summer capacity, MW; not energy output, firm capacity, nameplate capacity or instantaneous demand. Small PV separately estimated; utility total includes storage.",
+      "definition_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_6_01",
+      "vintage_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_6_01",
+      "rights_evidence_url": "https://www.eia.gov/about/copyrights_reuse.php"
+    },
+    {
+      "series_id": "epm_capacity_total_change",
+      "definition_version": "1",
+      "source_key": "U.S. Energy Information Administration",
+      "selector": "EPM 6.1: Utility-scale total, YTD/rolling-12 change",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Net summer capacity, MW; not energy output, firm capacity, nameplate capacity or instantaneous demand. Small PV separately estimated; utility total includes storage. Includes changes in reported capacity, not necessarily new installations.",
+      "definition_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_6_01",
+      "vintage_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_6_01",
+      "rights_evidence_url": "https://www.eia.gov/about/copyrights_reuse.php"
+    },
+    {
+      "series_id": "epm_capacity_small_pv",
+      "definition_version": "1",
+      "source_key": "U.S. Energy Information Administration",
+      "selector": "EPM 6.1: Estimated small-scale PV, actual stock",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Net summer capacity, MW; not energy output, firm capacity, nameplate capacity or instantaneous demand. Small PV separately estimated; utility total includes storage.",
+      "definition_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_6_01",
+      "vintage_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_6_01",
+      "rights_evidence_url": "https://www.eia.gov/about/copyrights_reuse.php"
+    },
+    {
+      "series_id": "epm_capacity_small_pv_change",
+      "definition_version": "1",
+      "source_key": "U.S. Energy Information Administration",
+      "selector": "EPM 6.1: Estimated small-scale PV, YTD/rolling-12 change",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Net summer capacity, MW; not energy output, firm capacity, nameplate capacity or instantaneous demand. Small PV separately estimated; utility total includes storage. Includes changes in reported capacity, not necessarily new installations.",
+      "definition_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_6_01",
+      "vintage_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_6_01",
+      "rights_evidence_url": "https://www.eia.gov/about/copyrights_reuse.php"
+    },
+    {
+      "series_id": "epm_capacity_all_solar",
+      "definition_version": "1",
+      "source_key": "U.S. Energy Information Administration",
+      "selector": "EPM 6.1: Estimated total solar, actual stock",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Net summer capacity, MW; not energy output, firm capacity, nameplate capacity or instantaneous demand. Small PV separately estimated; utility total includes storage.",
+      "definition_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_6_01",
+      "vintage_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_6_01",
+      "rights_evidence_url": "https://www.eia.gov/about/copyrights_reuse.php"
+    },
+    {
+      "series_id": "epm_capacity_all_solar_change",
+      "definition_version": "1",
+      "source_key": "U.S. Energy Information Administration",
+      "selector": "EPM 6.1: Estimated total solar, YTD/rolling-12 change",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Net summer capacity, MW; not energy output, firm capacity, nameplate capacity or instantaneous demand. Small PV separately estimated; utility total includes storage. Includes changes in reported capacity, not necessarily new installations.",
+      "definition_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_6_01",
+      "vintage_evidence_url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_6_01",
+      "rights_evidence_url": "https://www.eia.gov/about/copyrights_reuse.php"
+    },
+    {
+      "series_id": "crude_production",
+      "definition_version": "1",
+      "source_key": "U.S. Energy Information Administration",
+      "selector": "MCRFPUS1",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Monthly physical volume; sum complete matched calendars. Crude only, not all petroleum; dry gas and LNG exports distinct scopes.",
+      "definition_evidence_url": "https://www.eia.gov/dnav/peT/hist/LeafHandler.ashx?f=M&n=PET&s=MCRFPUS1",
+      "vintage_evidence_url": "https://www.eia.gov/dnav/peT/hist/LeafHandler.ashx?f=M&n=PET&s=MCRFPUS1",
+      "rights_evidence_url": "https://www.eia.gov/about/copyrights_reuse.php"
+    },
+    {
+      "series_id": "crude_imports",
+      "definition_version": "1",
+      "source_key": "U.S. Energy Information Administration",
+      "selector": "MCRIMUS1",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Monthly physical volume; sum complete matched calendars. Crude only, not all petroleum; dry gas and LNG exports distinct scopes.",
+      "definition_evidence_url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?f=M&n=PET&s=MCRIMUS1",
+      "vintage_evidence_url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?f=M&n=PET&s=MCRIMUS1",
+      "rights_evidence_url": "https://www.eia.gov/about/copyrights_reuse.php"
+    },
+    {
+      "series_id": "crude_exports",
+      "definition_version": "1",
+      "source_key": "U.S. Energy Information Administration",
+      "selector": "MCREXUS1",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Monthly physical volume; sum complete matched calendars. Crude only, not all petroleum; dry gas and LNG exports distinct scopes.",
+      "definition_evidence_url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?f=M&n=PET&s=MCREXUS1",
+      "vintage_evidence_url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?f=M&n=PET&s=MCREXUS1",
+      "rights_evidence_url": "https://www.eia.gov/about/copyrights_reuse.php"
+    },
+    {
+      "series_id": "dry_gas",
+      "definition_version": "1",
+      "source_key": "U.S. Energy Information Administration",
+      "selector": "N9070US2",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Monthly physical volume; sum complete matched calendars. Crude only, not all petroleum; dry gas and LNG exports distinct scopes.",
+      "definition_evidence_url": "https://www.eia.gov/dnav/ng/hist/n9070us2m.htm",
+      "vintage_evidence_url": "https://www.eia.gov/dnav/ng/hist/n9070us2m.htm",
+      "rights_evidence_url": "https://www.eia.gov/about/copyrights_reuse.php"
+    },
+    {
+      "series_id": "lng_exports",
+      "definition_version": "1",
+      "source_key": "U.S. Energy Information Administration",
+      "selector": "N9133US2",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Monthly physical volume; sum complete matched calendars. Crude only, not all petroleum; dry gas and LNG exports distinct scopes.",
+      "definition_evidence_url": "https://www.eia.gov/dnav/ng/hist/n9133us2m.htm",
+      "vintage_evidence_url": "https://www.eia.gov/dnav/ng/hist/n9133us2m.htm",
+      "rights_evidence_url": "https://www.eia.gov/about/copyrights_reuse.php"
+    },
+    {
+      "series_id": "res_gas",
+      "definition_version": "1",
+      "source_key": "U.S. Energy Information Administration",
+      "selector": "N3010US3",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Monthly nominal price; spot and delivered retail prices differ in unit, location, taxes and delivery.",
+      "definition_evidence_url": "https://www.eia.gov/dnav/ng/hist/n3010us3m.htm",
+      "vintage_evidence_url": "https://www.eia.gov/dnav/ng/hist/n3010us3m.htm",
+      "rights_evidence_url": "https://www.eia.gov/about/copyrights_reuse.php"
+    },
+    {
+      "series_id": "gasoline",
+      "definition_version": "1",
+      "source_key": "U.S. Energy Information Administration",
+      "selector": "EMM_EPMR_PTE_NUS_DPG",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Monthly nominal price; spot and delivered retail prices differ in unit, location, taxes and delivery.",
+      "definition_evidence_url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?f=M&n=PET&s=EMM_EPMR_PTE_NUS_DPG",
+      "vintage_evidence_url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?f=M&n=PET&s=EMM_EPMR_PTE_NUS_DPG",
+      "rights_evidence_url": "https://www.eia.gov/about/copyrights_reuse.php"
+    },
+    {
+      "series_id": "diesel",
+      "definition_version": "1",
+      "source_key": "U.S. Energy Information Administration",
+      "selector": "EMD_EPD2D_PTE_NUS_DPG",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Monthly nominal price; spot and delivered retail prices differ in unit, location, taxes and delivery.",
+      "definition_evidence_url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?f=m&n=PET&s=emd_epd2d_pte_nus_dpg",
+      "vintage_evidence_url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?f=m&n=PET&s=emd_epd2d_pte_nus_dpg",
+      "rights_evidence_url": "https://www.eia.gov/about/copyrights_reuse.php"
+    },
+    {
+      "series_id": "henry_hub",
+      "definition_version": "1",
+      "source_key": "U.S. Energy Information Administration",
+      "selector": "RNGWHHD",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Monthly nominal price; spot and delivered retail prices differ in unit, location, taxes and delivery.",
+      "definition_evidence_url": "https://www.eia.gov/dnav/ng/hist/rngwhhdM.htm",
+      "vintage_evidence_url": "https://www.eia.gov/dnav/ng/hist/rngwhhdM.htm",
+      "rights_evidence_url": "https://www.eia.gov/about/copyrights_reuse.php"
+    },
+    {
+      "series_id": "MCOILWTICO",
+      "definition_version": "1",
+      "source_key": "U.S. Energy Information Administration",
+      "selector": "MCOILWTICO",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "EIA via FRED, monthly nominal benchmark spot price, not retail or realized import price.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/MCOILWTICO.txt",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/MCOILWTICO.txt",
+      "rights_evidence_url": "https://www.eia.gov/about/copyrights_reuse.php"
+    },
+    {
+      "series_id": "MCOILBRENTEU",
+      "definition_version": "1",
+      "source_key": "U.S. Energy Information Administration",
+      "selector": "MCOILBRENTEU",
+      "geographies": [
+        "EUROPE"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "EIA via FRED, monthly nominal benchmark spot price, not retail or realized import price.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/MCOILBRENTEU.txt",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/MCOILBRENTEU.txt",
+      "rights_evidence_url": "https://www.eia.gov/about/copyrights_reuse.php"
+    },
+    {
+      "series_id": "dc_energy_historical",
+      "definition_version": "1",
+      "source_key": "Lawrence Berkeley National Laboratory",
+      "selector": "Figure 1 or table 2: Historical model estimate",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "reference_only",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "June 2026 model update. Historical model estimates through 2024, not meter readings; 2025 onward scenarios. Excludes crypto mining; no exact values digitized from chart. Month-end conservative publication bound; month known, day not asserted.",
+      "definition_evidence_url": "https://www.energy.gov/documents/united-states-data-center-energy-usage-report-2025-update",
+      "vintage_evidence_url": "https://www.energy.gov/documents/united-states-data-center-energy-usage-report-2025-update",
+      "rights_evidence_url": "https://www.energy.gov/documents/united-states-data-center-energy-usage-report-2025-update"
+    },
+    {
+      "series_id": "dc_energy_reference",
+      "definition_version": "1",
+      "source_key": "Lawrence Berkeley National Laboratory",
+      "selector": "Figure 1 or table 2: Reference scenario",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "reference_only",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "June 2026 model update. Historical model estimates through 2024, not meter readings; 2025 onward scenarios. Excludes crypto mining; no exact values digitized from chart. Month-end conservative publication bound; month known, day not asserted.",
+      "definition_evidence_url": "https://www.energy.gov/documents/united-states-data-center-energy-usage-report-2025-update",
+      "vintage_evidence_url": "https://www.energy.gov/documents/united-states-data-center-energy-usage-report-2025-update",
+      "rights_evidence_url": "https://www.energy.gov/documents/united-states-data-center-energy-usage-report-2025-update"
+    },
+    {
+      "series_id": "dc_energy_low",
+      "definition_version": "1",
+      "source_key": "Lawrence Berkeley National Laboratory",
+      "selector": "Figure 1 or table 2: Compounded uncertainty low",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "reference_only",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "June 2026 model update. Historical model estimates through 2024, not meter readings; 2025 onward scenarios. Excludes crypto mining; no exact values digitized from chart. Month-end conservative publication bound; month known, day not asserted.",
+      "definition_evidence_url": "https://www.energy.gov/documents/united-states-data-center-energy-usage-report-2025-update",
+      "vintage_evidence_url": "https://www.energy.gov/documents/united-states-data-center-energy-usage-report-2025-update",
+      "rights_evidence_url": "https://www.energy.gov/documents/united-states-data-center-energy-usage-report-2025-update"
+    },
+    {
+      "series_id": "dc_energy_high",
+      "definition_version": "1",
+      "source_key": "Lawrence Berkeley National Laboratory",
+      "selector": "Figure 1 or table 2: Compounded uncertainty high",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "reference_only",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "June 2026 model update. Historical model estimates through 2024, not meter readings; 2025 onward scenarios. Excludes crypto mining; no exact values digitized from chart. Month-end conservative publication bound; month known, day not asserted.",
+      "definition_evidence_url": "https://www.energy.gov/documents/united-states-data-center-energy-usage-report-2025-update",
+      "vintage_evidence_url": "https://www.energy.gov/documents/united-states-data-center-energy-usage-report-2025-update",
+      "rights_evidence_url": "https://www.energy.gov/documents/united-states-data-center-energy-usage-report-2025-update"
+    },
+    {
+      "series_id": "dc_share_historical",
+      "definition_version": "1",
+      "source_key": "Lawrence Berkeley National Laboratory",
+      "selector": "Figure 1 or table 2: Historical model share",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "reference_only",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "June 2026 model update. Historical model estimates through 2024, not meter readings; 2025 onward scenarios. Excludes crypto mining; no exact values digitized from chart. Month-end conservative publication bound; month known, day not asserted.",
+      "definition_evidence_url": "https://www.energy.gov/documents/united-states-data-center-energy-usage-report-2025-update",
+      "vintage_evidence_url": "https://www.energy.gov/documents/united-states-data-center-energy-usage-report-2025-update",
+      "rights_evidence_url": "https://www.energy.gov/documents/united-states-data-center-energy-usage-report-2025-update"
+    },
+    {
+      "series_id": "dc_share_reference",
+      "definition_version": "1",
+      "source_key": "Lawrence Berkeley National Laboratory",
+      "selector": "Figure 1 or table 2: Reference share",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "reference_only",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "June 2026 model update. Historical model estimates through 2024, not meter readings; 2025 onward scenarios. Excludes crypto mining; no exact values digitized from chart. Month-end conservative publication bound; month known, day not asserted.",
+      "definition_evidence_url": "https://www.energy.gov/documents/united-states-data-center-energy-usage-report-2025-update",
+      "vintage_evidence_url": "https://www.energy.gov/documents/united-states-data-center-energy-usage-report-2025-update",
+      "rights_evidence_url": "https://www.energy.gov/documents/united-states-data-center-energy-usage-report-2025-update"
+    },
+    {
+      "series_id": "dc_share_low",
+      "definition_version": "1",
+      "source_key": "Lawrence Berkeley National Laboratory",
+      "selector": "Figure 1 or table 2: Low share",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "reference_only",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "June 2026 model update. Historical model estimates through 2024, not meter readings; 2025 onward scenarios. Excludes crypto mining; no exact values digitized from chart. Month-end conservative publication bound; month known, day not asserted.",
+      "definition_evidence_url": "https://www.energy.gov/documents/united-states-data-center-energy-usage-report-2025-update",
+      "vintage_evidence_url": "https://www.energy.gov/documents/united-states-data-center-energy-usage-report-2025-update",
+      "rights_evidence_url": "https://www.energy.gov/documents/united-states-data-center-energy-usage-report-2025-update"
+    },
+    {
+      "series_id": "dc_share_high",
+      "definition_version": "1",
+      "source_key": "Lawrence Berkeley National Laboratory",
+      "selector": "Figure 1 or table 2: High share",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "reference_only",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "June 2026 model update. Historical model estimates through 2024, not meter readings; 2025 onward scenarios. Excludes crypto mining; no exact values digitized from chart. Month-end conservative publication bound; month known, day not asserted.",
+      "definition_evidence_url": "https://www.energy.gov/documents/united-states-data-center-energy-usage-report-2025-update",
+      "vintage_evidence_url": "https://www.energy.gov/documents/united-states-data-center-energy-usage-report-2025-update",
+      "rights_evidence_url": "https://www.energy.gov/documents/united-states-data-center-energy-usage-report-2025-update"
+    },
+    {
+      "series_id": "dc_energy_legacy",
+      "definition_version": "1",
+      "source_key": "Lawrence Berkeley National Laboratory",
+      "selector": "2024 report executive summary",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "reference_only",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Older vintage; do not combine with revised 2026 model. Month-end conservative publication bound; month known, day not asserted.",
+      "definition_evidence_url": "https://eta-publications.lbl.gov/sites/default/files/2024-12/lbnl-2024-united-states-data-center-energy-usage-report_1.pdf",
+      "vintage_evidence_url": "https://eta-publications.lbl.gov/sites/default/files/2024-12/lbnl-2024-united-states-data-center-energy-usage-report_1.pdf",
+      "rights_evidence_url": "https://eta-publications.lbl.gov/sites/default/files/2024-12/lbnl-2024-united-states-data-center-energy-usage-report_1.pdf"
+    },
+    {
+      "series_id": "queue_total",
+      "definition_version": "1",
+      "source_key": "Lawrence Berkeley National Laboratory",
+      "selector": "2026 Queued Up, year-end 2025: All generation and storage",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "reference_only",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Proposed capacity, not connected, commissioned, firm capacity or demand. Covers ~98% of installed generation.",
+      "definition_evidence_url": "https://emp.lbl.gov/news/backlog-power-plants-seeking-transmission-grid-connection-eased-somewhat-2025-amidst",
+      "vintage_evidence_url": "https://emp.lbl.gov/news/backlog-power-plants-seeking-transmission-grid-connection-eased-somewhat-2025-amidst",
+      "rights_evidence_url": "https://emp.lbl.gov/news/backlog-power-plants-seeking-transmission-grid-connection-eased-somewhat-2025-amidst"
+    },
+    {
+      "series_id": "queue_gas",
+      "definition_version": "1",
+      "source_key": "Lawrence Berkeley National Laboratory",
+      "selector": "2026 Queued Up, year-end 2025: Natural gas",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "reference_only",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Proposed capacity, not connected, commissioned, firm capacity or demand. Covers ~98% of installed generation.",
+      "definition_evidence_url": "https://emp.lbl.gov/news/backlog-power-plants-seeking-transmission-grid-connection-eased-somewhat-2025-amidst",
+      "vintage_evidence_url": "https://emp.lbl.gov/news/backlog-power-plants-seeking-transmission-grid-connection-eased-somewhat-2025-amidst",
+      "rights_evidence_url": "https://emp.lbl.gov/news/backlog-power-plants-seeking-transmission-grid-connection-eased-somewhat-2025-amidst"
+    },
+    {
+      "series_id": "queue_solar",
+      "definition_version": "1",
+      "source_key": "Lawrence Berkeley National Laboratory",
+      "selector": "2026 Queued Up, year-end 2025: Solar",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "reference_only",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Proposed capacity, not connected, commissioned, firm capacity or demand. Covers ~98% of installed generation.",
+      "definition_evidence_url": "https://emp.lbl.gov/news/backlog-power-plants-seeking-transmission-grid-connection-eased-somewhat-2025-amidst",
+      "vintage_evidence_url": "https://emp.lbl.gov/news/backlog-power-plants-seeking-transmission-grid-connection-eased-somewhat-2025-amidst",
+      "rights_evidence_url": "https://emp.lbl.gov/news/backlog-power-plants-seeking-transmission-grid-connection-eased-somewhat-2025-amidst"
+    },
+    {
+      "series_id": "queue_storage",
+      "definition_version": "1",
+      "source_key": "Lawrence Berkeley National Laboratory",
+      "selector": "2026 Queued Up, year-end 2025: Storage",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "reference_only",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Proposed capacity, not connected, commissioned, firm capacity or demand. Covers ~98% of installed generation.",
+      "definition_evidence_url": "https://emp.lbl.gov/news/backlog-power-plants-seeking-transmission-grid-connection-eased-somewhat-2025-amidst",
+      "vintage_evidence_url": "https://emp.lbl.gov/news/backlog-power-plants-seeking-transmission-grid-connection-eased-somewhat-2025-amidst",
+      "rights_evidence_url": "https://emp.lbl.gov/news/backlog-power-plants-seeking-transmission-grid-connection-eased-somewhat-2025-amidst"
+    },
+    {
+      "series_id": "queue_wind",
+      "definition_version": "1",
+      "source_key": "Lawrence Berkeley National Laboratory",
+      "selector": "2026 Queued Up, year-end 2025: Wind",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "reference_only",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Proposed capacity, not connected, commissioned, firm capacity or demand. Covers ~98% of installed generation.",
+      "definition_evidence_url": "https://emp.lbl.gov/news/backlog-power-plants-seeking-transmission-grid-connection-eased-somewhat-2025-amidst",
+      "vintage_evidence_url": "https://emp.lbl.gov/news/backlog-power-plants-seeking-transmission-grid-connection-eased-somewhat-2025-amidst",
+      "rights_evidence_url": "https://emp.lbl.gov/news/backlog-power-plants-seeking-transmission-grid-connection-eased-somewhat-2025-amidst"
+    },
+    {
+      "series_id": "queue_cohort_online",
+      "definition_version": "1",
+      "source_key": "Lawrence Berkeley National Laboratory",
+      "selector": "2026 Queued Up figure 4A: Online by end 2025",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "reference_only",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Historical request cohort by capacity, not predictive probability for current queue.",
+      "definition_evidence_url": "https://emp.lbl.gov/news/backlog-power-plants-seeking-transmission-grid-connection-eased-somewhat-2025-amidst",
+      "vintage_evidence_url": "https://emp.lbl.gov/news/backlog-power-plants-seeking-transmission-grid-connection-eased-somewhat-2025-amidst",
+      "rights_evidence_url": "https://emp.lbl.gov/news/backlog-power-plants-seeking-transmission-grid-connection-eased-somewhat-2025-amidst"
+    },
+    {
+      "series_id": "queue_cohort_withdrawn",
+      "definition_version": "1",
+      "source_key": "Lawrence Berkeley National Laboratory",
+      "selector": "2026 Queued Up figure 4A: Withdrawn by end 2025",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "reference_only",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Historical request cohort by capacity, not predictive probability for current queue.",
+      "definition_evidence_url": "https://emp.lbl.gov/news/backlog-power-plants-seeking-transmission-grid-connection-eased-somewhat-2025-amidst",
+      "vintage_evidence_url": "https://emp.lbl.gov/news/backlog-power-plants-seeking-transmission-grid-connection-eased-somewhat-2025-amidst",
+      "rights_evidence_url": "https://emp.lbl.gov/news/backlog-power-plants-seeking-transmission-grid-connection-eased-somewhat-2025-amidst"
+    },
+    {
+      "series_id": "water_total",
+      "definition_version": "1",
+      "source_key": "U.S. Geological Survey",
+      "selector": "2020 Water Use: All water withdrawals",
+      "geographies": [
+        "US lower 48"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "2020 estimates freshwater/saline; livestock 2022 and aquaculture 2023 proxies.",
+      "definition_evidence_url": "https://www.usgs.gov/mission-areas/water-resources/science/total-water-use",
+      "vintage_evidence_url": "https://www.usgs.gov/mission-areas/water-resources/science/total-water-use",
+      "rights_evidence_url": "https://www.usgs.gov/centers/eros/data-citation"
+    },
+    {
+      "series_id": "water_thermo_fresh",
+      "definition_version": "1",
+      "source_key": "U.S. Geological Survey",
+      "selector": "2020 Water Use: Thermoelectric freshwater withdrawal",
+      "geographies": [
+        "US lower 48"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "2020 model; withdrawal is not consumption.",
+      "definition_evidence_url": "https://www.usgs.gov/mission-areas/water-resources/science/thermoelectric-power-water-use",
+      "vintage_evidence_url": "https://www.usgs.gov/mission-areas/water-resources/science/thermoelectric-power-water-use",
+      "rights_evidence_url": "https://www.usgs.gov/centers/eros/data-citation"
+    },
+    {
+      "series_id": "water_thermo_consumed",
+      "definition_version": "1",
+      "source_key": "U.S. Geological Survey",
+      "selector": "2020 Water Use: Thermoelectric freshwater consumption",
+      "geographies": [
+        "US lower 48"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "2020 model; freshwater not returned locally.",
+      "definition_evidence_url": "https://www.usgs.gov/mission-areas/water-resources/science/thermoelectric-power-water-use",
+      "vintage_evidence_url": "https://www.usgs.gov/mission-areas/water-resources/science/thermoelectric-power-water-use",
+      "rights_evidence_url": "https://www.usgs.gov/centers/eros/data-citation"
+    },
+    {
+      "series_id": "water_thermo_all",
+      "definition_version": "1",
+      "source_key": "U.S. Geological Survey",
+      "selector": "2020 Water Use: Thermoelectric freshwater and saline withdrawal",
+      "geographies": [
+        "US lower 48"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "2020 model; includes saline. 2015 county compilation method differs.",
+      "definition_evidence_url": "https://www.usgs.gov/mission-areas/water-resources/science/thermoelectric-power-water-use",
+      "vintage_evidence_url": "https://www.usgs.gov/mission-areas/water-resources/science/thermoelectric-power-water-use",
+      "rights_evidence_url": "https://www.usgs.gov/centers/eros/data-citation"
+    }
+  ]
+}

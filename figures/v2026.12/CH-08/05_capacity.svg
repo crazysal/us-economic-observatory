@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="767" viewBox="0 0 1000 767">
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="26.0" y="38.0" fill="#172b3a" font-size="25" font-weight="bold" text-anchor="start">Installed electricity capacity is expanding</text>
+<text x="26.0" y="62.0" fill="#172b3a" font-size="15" font-weight="normal" text-anchor="start">U.S. net summer capacity · annual year-end 2015–25; actual October 2026 reported changes</text>
+<text x="26.0" y="90.0" fill="#172b3a" font-size="17" font-weight="bold" text-anchor="start">Year-end net summer capacity, selected energy sources</text>
+<text x="75.0" y="108.0" fill="#172b3a" font-size="12" font-weight="normal" text-anchor="start">GW</text>
+<line x1="75.0" x2="700.0" y1="321.0" y2="321.0" stroke="#8698a3" stroke-width="1"/>
+<text x="67.0" y="325.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">0</text>
+<line x1="75.0" x2="700.0" y1="251.0" y2="251.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="255.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">200</text>
+<line x1="75.0" x2="700.0" y1="181.0" y2="181.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="185.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">400</text>
+<line x1="75.0" x2="700.0" y1="111.0" y2="111.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="115.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">600</text>
+<line x1="75.0" x2="75.0" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="75.0" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2015</text>
+<line x1="137.5" x2="137.5" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="137.5" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2016</text>
+<line x1="200.0" x2="200.0" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="200.0" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2017</text>
+<line x1="262.5" x2="262.5" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="262.5" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2018</text>
+<line x1="325.0" x2="325.0" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="325.0" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2019</text>
+<line x1="387.5" x2="387.5" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="387.5" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2020</text>
+<line x1="450.0" x2="450.0" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="450.0" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2021</text>
+<line x1="512.5" x2="512.5" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="512.5" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2022</text>
+<line x1="575.0" x2="575.0" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="575.0" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2023</text>
+<line x1="637.5" x2="637.5" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="637.5" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2024</text>
+<line x1="700.0" x2="700.0" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="700.0" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2025</text>
+<polyline points="75.00,167.20 137.50,164.61 200.00,161.40 262.50,156.42 325.00,154.20 387.50,150.97 450.00,148.85 512.50,145.16 575.00,143.36 637.50,143.77 700.00,141.31" stroke="#137C80" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<circle cx="700.00" cy="141.31" r="3.3" fill="#137C80"/>
+<line x1="721.0" x2="741.0" y1="122.0" y2="122.0" stroke="#137C80" stroke-width="3"/>
+<text x="748.0" y="126.0" fill="#172b3a" font-size="13" font-weight="bold" text-anchor="start">Natural gas</text>
+<text x="748.0" y="141.0" fill="#137C80" font-size="12" font-weight="normal" text-anchor="start">2025: 513.4 GW</text>
+<polyline points="75.00,223.10 137.50,227.68 200.00,231.21 262.50,236.03 325.00,240.97 387.50,245.56 450.00,247.56 512.50,254.74 575.00,258.55 637.50,260.04 700.00,261.99" stroke="#C26727" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<circle cx="700.00" cy="261.99" r="3.3" fill="#C26727"/>
+<line x1="721.0" x2="741.0" y1="153.0" y2="153.0" stroke="#C26727" stroke-width="3"/>
+<text x="748.0" y="157.0" fill="#172b3a" font-size="13" font-weight="bold" text-anchor="start">Coal</text>
+<text x="748.0" y="172.0" fill="#C26727" font-size="12" font-weight="normal" text-anchor="start">2025: 168.6 GW</text>
+<polyline points="75.00,286.46 137.50,286.15 200.00,286.13 262.50,286.20 325.00,286.66 387.50,287.22 450.00,287.56 512.50,287.87 575.00,287.50 637.50,286.56 700.00,286.55" stroke="#364A91" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<circle cx="700.00" cy="286.55" r="3.3" fill="#364A91"/>
+<line x1="721.0" x2="741.0" y1="184.0" y2="184.0" stroke="#364A91" stroke-width="3"/>
+<text x="748.0" y="188.0" fill="#172b3a" font-size="13" font-weight="bold" text-anchor="start">Nuclear</text>
+<text x="748.0" y="203.0" fill="#364A91" font-size="12" font-weight="normal" text-anchor="start">2025: 98.4 GW</text>
+<polyline points="75.00,295.60 137.50,292.55 200.00,290.34 262.50,287.95 325.00,284.75 387.50,279.57 450.00,274.54 512.50,271.51 575.00,269.39 637.50,267.77 700.00,265.34" stroke="#99648A" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<circle cx="700.00" cy="265.34" r="3.3" fill="#99648A"/>
+<line x1="721.0" x2="741.0" y1="215.0" y2="215.0" stroke="#99648A" stroke-width="3"/>
+<text x="748.0" y="219.0" fill="#172b3a" font-size="13" font-weight="bold" text-anchor="start">Wind</text>
+<text x="748.0" y="234.0" fill="#99648A" font-size="12" font-weight="normal" text-anchor="start">2025: 159.0 GW</text>
+<polyline points="75.00,312.80 137.50,308.85 200.00,305.91 262.50,303.00 325.00,299.76 387.50,294.53 450.00,287.88 512.50,281.56 575.00,272.08 637.50,259.16 700.00,246.65" stroke="#2D875C" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<circle cx="700.00" cy="246.65" r="3.3" fill="#2D875C"/>
+<line x1="721.0" x2="741.0" y1="246.0" y2="246.0" stroke="#2D875C" stroke-width="3"/>
+<text x="748.0" y="250.0" fill="#172b3a" font-size="13" font-weight="bold" text-anchor="start">Total solar</text>
+<text x="748.0" y="265.0" fill="#2D875C" font-size="12" font-weight="normal" text-anchor="start">2025: 212.4 GW</text>
+<text x="26.0" y="380.0" fill="#172b3a" font-size="17" font-weight="bold" text-anchor="start">Reported net capacity change, January–October 2026</text>
+<text x="304.0" y="398.0" fill="#172b3a" font-size="12" font-weight="normal" text-anchor="start">GW net change</text>
+<line x1="386.7" x2="386.7" y1="401.0" y2="611.0" stroke="#8495a1" stroke-width="1.3"/>
+<line x1="386.7" x2="386.7" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="386.7" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">0</text>
+<line x1="584.3" x2="584.3" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="584.3" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">20</text>
+<line x1="781.9" x2="781.9" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="781.9" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">40</text>
+<text x="26.0" y="422.5" fill="#172b3a" font-size="13" font-weight="normal" text-anchor="start">Utility solar (174.3 GW Oct)</text>
+<rect x="386.7" y="409.5" width="206.9" height="18.0" fill="#2D875C"/>
+<text x="599.6" y="422.5" fill="#2D875C" font-size="12" font-weight="bold" text-anchor="start">+20.9 GW</text>
+<text x="26.0" y="457.5" fill="#172b3a" font-size="13" font-weight="normal" text-anchor="start">Batteries (57.2 GW Oct)</text>
+<rect x="386.7" y="444.5" width="137.1" height="18.0" fill="#364A91"/>
+<text x="529.7" y="457.5" fill="#364A91" font-size="12" font-weight="bold" text-anchor="start">+13.9 GW</text>
+<text x="26.0" y="492.5" fill="#172b3a" font-size="13" font-weight="normal" text-anchor="start">Wind (167.3 GW Oct)</text>
+<rect x="386.7" y="479.5" width="82.0" height="18.0" fill="#99648A"/>
+<text x="474.7" y="492.5" fill="#99648A" font-size="12" font-weight="bold" text-anchor="start">+8.3 GW</text>
+<text x="26.0" y="527.5" fill="#172b3a" font-size="13" font-weight="normal" text-anchor="start">Natural gas (517.4 GW Oct)</text>
+<rect x="386.7" y="514.5" width="39.1" height="18.0" fill="#137C80"/>
+<text x="431.8" y="527.5" fill="#137C80" font-size="12" font-weight="bold" text-anchor="start">+4.0 GW</text>
+<text x="26.0" y="562.5" fill="#172b3a" font-size="13" font-weight="normal" text-anchor="start">Coal (167.8 GW Oct)</text>
+<rect x="378.7" y="549.5" width="8.0" height="18.0" fill="#C26727"/>
+<text x="372.7" y="562.5" fill="#C26727" font-size="12" font-weight="bold" text-anchor="end">-0.8 GW</text>
+<text x="26.0" y="597.5" fill="#172b3a" font-size="13" font-weight="normal" text-anchor="start">All utility-scale (1,330.2 GW Oct)</text>
+<rect x="386.7" y="584.5" width="458.7" height="18.0" fill="#607284"/>
+<text x="851.3" y="597.5" fill="#607284" font-size="12" font-weight="bold" text-anchor="start">+46.4 GW</text>
+<line x1="26.0" x2="974.0" y1="673.0" y2="673.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="26.0" y="691.0" fill="#526674" font-size="12" font-weight="normal" text-anchor="start">Sources: EIA Electric Power Annual (EPA) 2025 tables 4.2A/B; EPM Dec 22, 2026 table 6.1.</text>
+<text x="26.0" y="710.0" fill="#526674" font-size="12" font-weight="normal" text-anchor="start">Capacity in GW is not energy in TWh, reliable peak capacity or instantaneous demand. Battery duration not shown.</text>
+<text x="26.0" y="729.0" fill="#526674" font-size="12" font-weight="normal" text-anchor="start">Change refers to reported net summer capacity (incl. uprates/derates); 2026 preliminary, no planned projects included.</text>
+</g></svg>

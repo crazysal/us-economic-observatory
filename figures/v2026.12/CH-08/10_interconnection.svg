@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="767" viewBox="0 0 1000 767">
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="26.0" y="38.0" fill="#172b3a" font-size="25" font-weight="bold" text-anchor="start">Grid interconnection requests are not installed capacity</text>
+<text x="26.0" y="62.0" fill="#172b3a" font-size="15" font-weight="normal" text-anchor="start">U.S. transmission-connected generation and storage · end-2025 queue and historical outcomes</text>
+<text x="26.0" y="90.0" fill="#172b3a" font-size="17" font-weight="bold" text-anchor="start">Active requests by technology, year-end 2025 (2,061 GW total)</text>
+<text x="304.0" y="108.0" fill="#172b3a" font-size="12" font-weight="normal" text-anchor="start">Requested GW</text>
+<line x1="378.7" x2="378.7" y1="111.0" y2="321.0" stroke="#8495a1" stroke-width="1.3"/>
+<line x1="378.7" x2="378.7" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="378.7" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">0</text>
+<line x1="529.6" x2="529.6" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="529.6" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">250</text>
+<line x1="680.5" x2="680.5" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="680.5" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">500</text>
+<line x1="831.4" x2="831.4" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="831.4" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">750</text>
+<text x="26.0" y="141.2" fill="#172b3a" font-size="13" font-weight="normal" text-anchor="start">Solar</text>
+<rect x="378.7" y="128.2" width="466.7" height="18.0" fill="#2D875C"/>
+<text x="851.3" y="141.2" fill="#2D875C" font-size="12" font-weight="bold" text-anchor="start">773 GW</text>
+<text x="26.0" y="193.8" fill="#172b3a" font-size="13" font-weight="normal" text-anchor="start">Storage</text>
+<rect x="378.7" y="180.8" width="452.2" height="18.0" fill="#364A91"/>
+<text x="836.8" y="193.8" fill="#364A91" font-size="12" font-weight="bold" text-anchor="start">749 GW</text>
+<text x="26.0" y="246.2" fill="#172b3a" font-size="13" font-weight="normal" text-anchor="start">Natural gas</text>
+<rect x="378.7" y="233.2" width="152.7" height="18.0" fill="#137C80"/>
+<text x="537.4" y="246.2" fill="#137C80" font-size="12" font-weight="bold" text-anchor="start">253 GW</text>
+<text x="26.0" y="298.8" fill="#172b3a" font-size="13" font-weight="normal" text-anchor="start">Wind</text>
+<rect x="378.7" y="285.8" width="132.8" height="18.0" fill="#99648A"/>
+<text x="517.5" y="298.8" fill="#99648A" font-size="12" font-weight="bold" text-anchor="start">220 GW</text>
+<text x="26.0" y="380.0" fill="#172b3a" font-size="17" font-weight="bold" text-anchor="start">Outcomes of capacity requested 2000–2020, as of end-2025</text>
+<text x="304.0" y="398.0" fill="#172b3a" font-size="12" font-weight="normal" text-anchor="start">Percent of requested capacity</text>
+<line x1="378.7" x2="378.7" y1="401.0" y2="611.0" stroke="#8495a1" stroke-width="1.3"/>
+<line x1="378.7" x2="378.7" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="378.7" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">0</text>
+<line x1="503.1" x2="503.1" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="503.1" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">20</text>
+<line x1="627.6" x2="627.6" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="627.6" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">40</text>
+<line x1="752.0" x2="752.0" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="752.0" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">60</text>
+<line x1="876.4" x2="876.4" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="876.4" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">80</text>
+<text x="26.0" y="457.5" fill="#172b3a" font-size="13" font-weight="normal" text-anchor="start">Online</text>
+<rect x="378.7" y="444.5" width="80.9" height="18.0" fill="#137C80"/>
+<text x="465.6" y="457.5" fill="#137C80" font-size="12" font-weight="bold" text-anchor="start">13%</text>
+<text x="26.0" y="562.5" fill="#172b3a" font-size="13" font-weight="normal" text-anchor="start">Withdrawn</text>
+<rect x="378.7" y="549.5" width="466.7" height="18.0" fill="#C26727"/>
+<text x="851.3" y="562.5" fill="#C26727" font-size="12" font-weight="bold" text-anchor="start">75%</text>
+<line x1="26.0" x2="974.0" y1="673.0" y2="673.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="26.0" y="691.0" fill="#526674" font-size="12" font-weight="normal" text-anchor="start">Source: Berkeley Lab / Interconnection.fyi, Queued Up release July 1, 2026; ~98% installed generation coverage.</text>
+<text x="26.0" y="710.0" fill="#526674" font-size="12" font-weight="normal" text-anchor="start">Active requests are proposals; not operational supply, peak demand or load queue. Capacity by technology not exhaustive.</text>
+<text x="26.0" y="729.0" fill="#526674" font-size="12" font-weight="normal" text-anchor="start">Historical request cohort outcomes by capacity, not a completion probability for the existing queue.</text>
+</g></svg>

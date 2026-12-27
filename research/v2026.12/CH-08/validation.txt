@@ -1,0 +1,22 @@
+v2026.12/CH-08 — cutoff 2026-12-26 Pacific
+
+python -m unittest discover -s tests
+Result: 19 behavioral tests PASS.
+
+Chapter build and FND-02 validate/freeze/verify PASS.
+11 standalone SVGs rendered and visually reviewed; final two title refinements rendered.
+161 definitions; 3,713 observations (3,064 observed, 639 preliminary,
+7 scenario, 3 unavailable); 469 source records; 12 pending claims, 7 transforms.
+6 exact CH-06/07 atomic series reused; parent manifests verified before reuse.
+Matched calendar windows, exact source selectors and price-volume formulas retained.
+Data center historical estimates and prospective scenarios separated; no planned
+capacity treated as installed stock. No source/raw third-party report redistribution.
+
+python -m tools.replay_release v2026.12 --out build/replay-ch08 --export
+Result: all 8 chapter manifests, committed tables and SVGs verified.
+Qualified exports and structural inventory generated offline.
+Exact observation-key overlap groups: 5,289; value disagreements 0;
+status disagreements 0; vintage-label disagreements 203 (unchanged).
+All seven accepted chapter packs and approved run config unchanged.
+This checks reproducibility and provenance, not independent empirical review or
+publication clearance.

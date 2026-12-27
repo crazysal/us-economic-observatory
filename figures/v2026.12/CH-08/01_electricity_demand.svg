@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="767" viewBox="0 0 1000 767">
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="26.0" y="38.0" fill="#172b3a" font-size="25" font-weight="bold" text-anchor="start">U.S. retail electricity sales are rising unevenly</text>
+<text x="26.0" y="62.0" fill="#172b3a" font-size="15" font-weight="normal" text-anchor="start">Retail electricity sales to ultimate customers · actual annual and matched partial-year flows · TWh</text>
+<text x="26.0" y="90.0" fill="#172b3a" font-size="17" font-weight="bold" text-anchor="start">Full calendar-year retail electricity sales</text>
+<text x="75.0" y="108.0" fill="#172b3a" font-size="12" font-weight="normal" text-anchor="start">TWh/year</text>
+<line x1="75.0" x2="700.0" y1="321.0" y2="321.0" stroke="#8698a3" stroke-width="1"/>
+<text x="67.0" y="325.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">0</text>
+<line x1="75.0" x2="700.0" y1="268.5" y2="268.5" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="272.5" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">500</text>
+<line x1="75.0" x2="700.0" y1="216.0" y2="216.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="220.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">1000</text>
+<line x1="75.0" x2="700.0" y1="163.5" y2="163.5" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="167.5" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">1500</text>
+<line x1="75.0" x2="700.0" y1="111.0" y2="111.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="115.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">2000</text>
+<line x1="75.0" x2="75.0" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="75.0" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2016</text>
+<line x1="144.4" x2="144.4" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="144.4" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2017</text>
+<line x1="213.9" x2="213.9" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="213.9" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2018</text>
+<line x1="283.3" x2="283.3" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="283.3" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2019</text>
+<line x1="352.8" x2="352.8" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="352.8" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2020</text>
+<line x1="422.2" x2="422.2" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="422.2" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2021</text>
+<line x1="491.7" x2="491.7" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="491.7" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2022</text>
+<line x1="561.1" x2="561.1" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="561.1" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2023</text>
+<line x1="630.6" x2="630.6" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="630.6" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2024</text>
+<line x1="700.0" x2="700.0" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="700.0" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2025</text>
+<polyline points="75.00,172.84 144.44,176.24 213.89,166.75 283.33,169.77 352.78,167.22 422.22,166.60 491.67,162.53 561.11,168.75 630.56,165.30 700.00,161.49" stroke="#137C80" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<circle cx="700.00" cy="161.49" r="3.3" fill="#137C80"/>
+<line x1="721.0" x2="741.0" y1="122.0" y2="122.0" stroke="#137C80" stroke-width="3"/>
+<text x="748.0" y="126.0" fill="#172b3a" font-size="13" font-weight="bold" text-anchor="start">Residential</text>
+<text x="748.0" y="141.0" fill="#137C80" font-size="12" font-weight="normal" text-anchor="start">2025: 1,519 TWh</text>
+<polyline points="75.00,177.44 144.44,178.95 213.89,175.92 283.33,178.11 352.78,185.82 422.22,181.51 491.67,174.96 561.11,173.15 630.56,168.65 700.00,163.15" stroke="#364A91" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<circle cx="700.00" cy="163.15" r="3.3" fill="#364A91"/>
+<line x1="721.0" x2="741.0" y1="153.0" y2="153.0" stroke="#364A91" stroke-width="3"/>
+<text x="748.0" y="157.0" fill="#172b3a" font-size="13" font-weight="bold" text-anchor="start">Commercial</text>
+<text x="748.0" y="172.0" fill="#364A91" font-size="12" font-weight="normal" text-anchor="start">2025: 1,503 TWh</text>
+<polyline points="75.00,218.44 144.44,217.65 213.89,215.93 283.33,215.75 352.78,220.30 422.22,215.94 491.67,213.85 561.11,215.03 630.56,212.37 700.00,210.74" stroke="#C26727" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<circle cx="700.00" cy="210.74" r="3.3" fill="#C26727"/>
+<line x1="721.0" x2="741.0" y1="184.0" y2="184.0" stroke="#C26727" stroke-width="3"/>
+<text x="748.0" y="188.0" fill="#172b3a" font-size="13" font-weight="bold" text-anchor="start">Industrial</text>
+<text x="748.0" y="203.0" fill="#C26727" font-size="12" font-weight="normal" text-anchor="start">2025: 1,050 TWh</text>
+<text x="26.0" y="380.0" fill="#172b3a" font-size="17" font-weight="bold" text-anchor="start">January–October 2026, relative to January–October 2025</text>
+<text x="304.0" y="398.0" fill="#172b3a" font-size="12" font-weight="normal" text-anchor="start">Year-over-year percent change</text>
+<line x1="378.7" x2="378.7" y1="401.0" y2="611.0" stroke="#8495a1" stroke-width="1.3"/>
+<line x1="378.7" x2="378.7" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="378.7" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">0</text>
+<line x1="602.4" x2="602.4" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="602.4" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2</text>
+<line x1="826.2" x2="826.2" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="826.2" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">4</text>
+<text x="26.0" y="431.2" fill="#172b3a" font-size="13" font-weight="normal" text-anchor="start">Residential (1,316 TWh)</text>
+<rect x="378.7" y="418.2" width="249.8" height="18.0" fill="#137C80"/>
+<text x="634.4" y="431.2" fill="#137C80" font-size="12" font-weight="bold" text-anchor="start">+2.23%</text>
+<text x="26.0" y="483.8" fill="#172b3a" font-size="13" font-weight="normal" text-anchor="start">Commercial (1,317 TWh)</text>
+<rect x="378.7" y="470.8" width="466.7" height="18.0" fill="#364A91"/>
+<text x="851.3" y="483.8" fill="#364A91" font-size="12" font-weight="bold" text-anchor="start">+4.17%</text>
+<text x="26.0" y="536.2" fill="#172b3a" font-size="13" font-weight="normal" text-anchor="start">Industrial (883 TWh)</text>
+<rect x="378.7" y="523.2" width="35.6" height="18.0" fill="#C26727"/>
+<text x="420.2" y="536.2" fill="#C26727" font-size="12" font-weight="bold" text-anchor="start">+0.32%</text>
+<text x="26.0" y="588.8" fill="#172b3a" font-size="13" font-weight="normal" text-anchor="start">All sectors (3,521 TWh)</text>
+<rect x="378.7" y="575.8" width="273.8" height="18.0" fill="#607284"/>
+<text x="658.5" y="588.8" fill="#607284" font-size="12" font-weight="bold" text-anchor="start">+2.45%</text>
+<line x1="26.0" x2="974.0" y1="673.0" y2="673.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="26.0" y="691.0" fill="#526674" font-size="12" font-weight="normal" text-anchor="start">Source: EIA Electric Power Monthly (EPM), Dec 22, 2026, table 5.1; 2026 preliminary.</text>
+<text x="26.0" y="710.0" fill="#526674" font-size="12" font-weight="normal" text-anchor="start">Commercial is the customer class, not a direct measure of electricity consumed by data centers.</text>
+<text x="26.0" y="729.0" fill="#526674" font-size="12" font-weight="normal" text-anchor="start">Annual 2016–25 and Jan–Oct 2024–26 are displayed separately; no full-year 2026 estimate.</text>
+</g></svg>
