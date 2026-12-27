@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="767" viewBox="0 0 1000 767">
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="26.0" y="38.0" fill="#172b3a" font-size="25" font-weight="bold" text-anchor="start">Computer equipment dominates import value growth</text>
+<text x="26.0" y="62.0" fill="#172b3a" font-size="15" font-weight="normal" text-anchor="start">U.S. selected Census end-use commodity imports · SA, nominal USD · January–October 2025/26</text>
+<text x="26.0" y="90.0" fill="#172b3a" font-size="17" font-weight="bold" text-anchor="start">Cumulative import value, Jan–Oct 2026</text>
+<text x="304.0" y="108.0" fill="#172b3a" font-size="12" font-weight="normal" text-anchor="start">Nominal USD billion</text>
+<line x1="378.7" x2="378.7" y1="111.0" y2="321.0" stroke="#8495a1" stroke-width="1.3"/>
+<line x1="378.7" x2="378.7" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="378.7" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">0</text>
+<line x1="516.0" x2="516.0" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="516.0" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">100</text>
+<line x1="653.4" x2="653.4" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="653.4" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">200</text>
+<line x1="790.8" x2="790.8" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="790.8" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">300</text>
+<text x="26.0" y="126.7" fill="#172b3a" font-size="13" font-weight="normal" text-anchor="start">Computers</text>
+<rect x="378.7" y="115.2" width="466.7" height="14.9" fill="#364A91"/>
+<text x="851.3" y="126.7" fill="#364A91" font-size="12" font-weight="bold" text-anchor="start">$339.7B</text>
+<text x="26.0" y="150.0" fill="#172b3a" font-size="13" font-weight="normal" text-anchor="start">Computer accessories</text>
+<rect x="378.7" y="138.5" width="312.0" height="14.9" fill="#364A91"/>
+<text x="696.7" y="150.0" fill="#364A91" font-size="12" font-weight="bold" text-anchor="start">$227.1B</text>
+<text x="26.0" y="173.3" fill="#172b3a" font-size="13" font-weight="normal" text-anchor="start">Semiconductors</text>
+<rect x="378.7" y="161.9" width="166.5" height="14.9" fill="#364A91"/>
+<text x="551.1" y="173.3" fill="#364A91" font-size="12" font-weight="bold" text-anchor="start">$121.2B</text>
+<text x="26.0" y="196.7" fill="#172b3a" font-size="13" font-weight="normal" text-anchor="start">Telecom equipment</text>
+<rect x="378.7" y="185.2" width="199.7" height="14.9" fill="#364A91"/>
+<text x="584.3" y="196.7" fill="#364A91" font-size="12" font-weight="bold" text-anchor="start">$145.4B</text>
+<text x="26.0" y="220.0" fill="#172b3a" font-size="13" font-weight="normal" text-anchor="start">Electric apparatus</text>
+<rect x="378.7" y="208.5" width="128.0" height="14.9" fill="#364A91"/>
+<text x="512.7" y="220.0" fill="#364A91" font-size="12" font-weight="bold" text-anchor="start">$93.2B</text>
+<text x="26.0" y="243.3" fill="#172b3a" font-size="13" font-weight="normal" text-anchor="start">Generators/accessories</text>
+<rect x="378.7" y="231.9" width="59.1" height="14.9" fill="#364A91"/>
+<text x="443.8" y="243.3" fill="#364A91" font-size="12" font-weight="bold" text-anchor="start">$43.0B</text>
+<text x="26.0" y="266.7" fill="#172b3a" font-size="13" font-weight="normal" text-anchor="start">Pharmaceuticals</text>
+<rect x="378.7" y="255.2" width="206.0" height="14.9" fill="#364A91"/>
+<text x="590.7" y="266.7" fill="#364A91" font-size="12" font-weight="bold" text-anchor="start">$150.0B</text>
+<text x="26.0" y="290.0" fill="#172b3a" font-size="13" font-weight="normal" text-anchor="start">Crude oil</text>
+<rect x="378.7" y="278.5" width="185.8" height="14.9" fill="#364A91"/>
+<text x="570.5" y="290.0" fill="#364A91" font-size="12" font-weight="bold" text-anchor="start">$135.3B</text>
+<text x="26.0" y="313.3" fill="#172b3a" font-size="13" font-weight="normal" text-anchor="start">Copper</text>
+<rect x="378.7" y="301.9" width="34.6" height="14.9" fill="#364A91"/>
+<text x="419.2" y="313.3" fill="#364A91" font-size="12" font-weight="bold" text-anchor="start">$25.2B</text>
+<text x="26.0" y="380.0" fill="#172b3a" font-size="17" font-weight="bold" text-anchor="start">Dollar increase/decrease from Jan–Oct 2025</text>
+<text x="304.0" y="398.0" fill="#172b3a" font-size="12" font-weight="normal" text-anchor="start">Nominal USD billion</text>
+<line x1="550.0" x2="550.0" y1="401.0" y2="611.0" stroke="#8495a1" stroke-width="1.3"/>
+<line x1="378.7" x2="378.7" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="378.7" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">-100</text>
+<line x1="550.0" x2="550.0" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="550.0" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">0</text>
+<line x1="721.2" x2="721.2" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="721.2" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">100</text>
+<line x1="892.4" x2="892.4" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="892.4" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">200</text>
+<text x="26.0" y="416.7" fill="#172b3a" font-size="13" font-weight="normal" text-anchor="start">Computers</text>
+<rect x="550.0" y="405.2" width="295.4" height="14.9" fill="#137C80"/>
+<text x="851.3" y="416.7" fill="#137C80" font-size="12" font-weight="bold" text-anchor="start">+172.5B</text>
+<text x="26.0" y="440.0" fill="#172b3a" font-size="13" font-weight="normal" text-anchor="start">Computer accessories</text>
+<rect x="550.0" y="428.5" width="191.0" height="14.9" fill="#137C80"/>
+<text x="746.9" y="440.0" fill="#137C80" font-size="12" font-weight="bold" text-anchor="start">+111.5B</text>
+<text x="26.0" y="463.3" fill="#172b3a" font-size="13" font-weight="normal" text-anchor="start">Semiconductors</text>
+<rect x="550.0" y="451.9" width="103.8" height="14.9" fill="#137C80"/>
+<text x="659.8" y="463.3" fill="#137C80" font-size="12" font-weight="bold" text-anchor="start">+60.7B</text>
+<text x="26.0" y="486.7" fill="#172b3a" font-size="13" font-weight="normal" text-anchor="start">Telecom equipment</text>
+<rect x="550.0" y="475.2" width="89.8" height="14.9" fill="#137C80"/>
+<text x="645.8" y="486.7" fill="#137C80" font-size="12" font-weight="bold" text-anchor="start">+52.5B</text>
+<text x="26.0" y="510.0" fill="#172b3a" font-size="13" font-weight="normal" text-anchor="start">Electric apparatus</text>
+<rect x="550.0" y="498.5" width="6.1" height="14.9" fill="#137C80"/>
+<text x="562.0" y="510.0" fill="#137C80" font-size="12" font-weight="bold" text-anchor="start">+3.6B</text>
+<text x="26.0" y="533.3" fill="#172b3a" font-size="13" font-weight="normal" text-anchor="start">Generators/accessories</text>
+<rect x="550.0" y="521.9" width="3.3" height="14.9" fill="#137C80"/>
+<text x="559.3" y="533.3" fill="#137C80" font-size="12" font-weight="bold" text-anchor="start">+1.9B</text>
+<text x="26.0" y="556.7" fill="#172b3a" font-size="13" font-weight="normal" text-anchor="start">Pharmaceuticals</text>
+<rect x="378.7" y="545.2" width="171.3" height="14.9" fill="#C26727"/>
+<text x="372.7" y="556.7" fill="#C26727" font-size="12" font-weight="bold" text-anchor="end">-100.0B</text>
+<text x="26.0" y="580.0" fill="#172b3a" font-size="13" font-weight="normal" text-anchor="start">Crude oil</text>
+<rect x="550.0" y="568.5" width="29.2" height="14.9" fill="#137C80"/>
+<text x="585.2" y="580.0" fill="#137C80" font-size="12" font-weight="bold" text-anchor="start">+17.1B</text>
+<text x="26.0" y="603.3" fill="#172b3a" font-size="13" font-weight="normal" text-anchor="start">Copper</text>
+<rect x="550.0" y="591.9" width="18.0" height="14.9" fill="#137C80"/>
+<text x="574.0" y="603.3" fill="#137C80" font-size="12" font-weight="bold" text-anchor="start">+10.5B</text>
+<line x1="26.0" x2="974.0" y1="673.0" y2="673.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="26.0" y="691.0" fill="#526674" font-size="12" font-weight="normal" text-anchor="start">Source: Census/BEA FT-900 Exhibit 8, Dec 8, 2026. Values represent imports, not spending by specific domestic firms.</text>
+<text x="26.0" y="710.0" fill="#526674" font-size="12" font-weight="normal" text-anchor="start">The first four categories are distinct but not exclusively AI equipment. Selected categories are not the whole economy.</text>
+<text x="26.0" y="729.0" fill="#526674" font-size="12" font-weight="normal" text-anchor="start">Copper and crude are dollar values, not mineral content or barrels; pharmaceutical composition may shift.</text>
+</g></svg>

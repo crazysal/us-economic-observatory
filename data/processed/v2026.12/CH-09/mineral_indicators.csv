@@ -1,0 +1,188 @@
+series_id,geography_id,period_start,period_end,unit,value,status,notes,observation_id
+mineral_antimony_reliance,US,2025-01-01,2025-12-31,percent,91,preliminary,,mineral_antimony_reliance.US.2025-01-01.2025-12-31
+mineral_cobalt_consumption,US,2021-01-01,2021-12-31,metric tons cobalt content,6650,preliminary,,mineral_cobalt_consumption.US.2021-01-01.2021-12-31
+mineral_cobalt_consumption,US,2022-01-01,2022-12-31,metric tons cobalt content,7150,preliminary,,mineral_cobalt_consumption.US.2022-01-01.2022-12-31
+mineral_cobalt_consumption,US,2023-01-01,2023-12-31,metric tons cobalt content,6440,preliminary,,mineral_cobalt_consumption.US.2023-01-01.2023-12-31
+mineral_cobalt_consumption,US,2024-01-01,2024-12-31,metric tons cobalt content,7960,preliminary,,mineral_cobalt_consumption.US.2024-01-01.2024-12-31
+mineral_cobalt_consumption,US,2025-01-01,2025-12-31,metric tons cobalt content,9600,preliminary,,mineral_cobalt_consumption.US.2025-01-01.2025-12-31
+mineral_cobalt_imports,US,2021-01-01,2021-12-31,metric tons cobalt content,9790,observed,,mineral_cobalt_imports.US.2021-01-01.2021-12-31
+mineral_cobalt_imports,US,2022-01-01,2022-12-31,metric tons cobalt content,10500,observed,,mineral_cobalt_imports.US.2022-01-01.2022-12-31
+mineral_cobalt_imports,US,2023-01-01,2023-12-31,metric tons cobalt content,9500,observed,,mineral_cobalt_imports.US.2023-01-01.2023-12-31
+mineral_cobalt_imports,US,2024-01-01,2024-12-31,metric tons cobalt content,10800,observed,,mineral_cobalt_imports.US.2024-01-01.2024-12-31
+mineral_cobalt_imports,US,2025-01-01,2025-12-31,metric tons cobalt content,14000,preliminary,,mineral_cobalt_imports.US.2025-01-01.2025-12-31
+mineral_cobalt_mine,US,2021-01-01,2021-12-31,metric tons cobalt content,650,preliminary,,mineral_cobalt_mine.US.2021-01-01.2021-12-31
+mineral_cobalt_mine,US,2022-01-01,2022-12-31,metric tons cobalt content,500,preliminary,,mineral_cobalt_mine.US.2022-01-01.2022-12-31
+mineral_cobalt_mine,US,2023-01-01,2023-12-31,metric tons cobalt content,500,preliminary,,mineral_cobalt_mine.US.2023-01-01.2023-12-31
+mineral_cobalt_mine,US,2024-01-01,2024-12-31,metric tons cobalt content,200,preliminary,,mineral_cobalt_mine.US.2024-01-01.2024-12-31
+mineral_cobalt_mine,US,2025-01-01,2025-12-31,metric tons cobalt content,300,preliminary,,mineral_cobalt_mine.US.2025-01-01.2025-12-31
+mineral_cobalt_origin,CA,2021-01-01,2024-12-31,percent,14,observed,,mineral_cobalt_origin.CA.2021-01-01.2024-12-31
+mineral_cobalt_origin,FI,2021-01-01,2024-12-31,percent,16,observed,,mineral_cobalt_origin.FI.2021-01-01.2024-12-31
+mineral_cobalt_origin,JP,2021-01-01,2024-12-31,percent,14,observed,,mineral_cobalt_origin.JP.2021-01-01.2024-12-31
+mineral_cobalt_origin,NO,2021-01-01,2024-12-31,percent,26,observed,,mineral_cobalt_origin.NO.2021-01-01.2024-12-31
+mineral_cobalt_origin,OTHER,2021-01-01,2024-12-31,percent,30,observed,,mineral_cobalt_origin.OTHER.2021-01-01.2024-12-31
+mineral_cobalt_reliance,US,2021-01-01,2021-12-31,percent,73,preliminary,,mineral_cobalt_reliance.US.2021-01-01.2021-12-31
+mineral_cobalt_reliance,US,2022-01-01,2022-12-31,percent,73,preliminary,,mineral_cobalt_reliance.US.2022-01-01.2022-12-31
+mineral_cobalt_reliance,US,2023-01-01,2023-12-31,percent,69,preliminary,,mineral_cobalt_reliance.US.2023-01-01.2023-12-31
+mineral_cobalt_reliance,US,2024-01-01,2024-12-31,percent,74,preliminary,,mineral_cobalt_reliance.US.2024-01-01.2024-12-31
+mineral_cobalt_reliance,US,2025-01-01,2025-12-31,percent,79,preliminary,,mineral_cobalt_reliance.US.2025-01-01.2025-12-31
+mineral_copper_consumption,US,2021-01-01,2021-12-31,thousand metric tons copper content,1970,observed,,mineral_copper_consumption.US.2021-01-01.2021-12-31
+mineral_copper_consumption,US,2022-01-01,2022-12-31,thousand metric tons copper content,1810,observed,,mineral_copper_consumption.US.2022-01-01.2022-12-31
+mineral_copper_consumption,US,2023-01-01,2023-12-31,thousand metric tons copper content,1680,observed,,mineral_copper_consumption.US.2023-01-01.2023-12-31
+mineral_copper_consumption,US,2024-01-01,2024-12-31,thousand metric tons copper content,1860,observed,,mineral_copper_consumption.US.2024-01-01.2024-12-31
+mineral_copper_consumption,US,2025-01-01,2025-12-31,thousand metric tons copper content,2200,preliminary,,mineral_copper_consumption.US.2025-01-01.2025-12-31
+mineral_copper_imports,US,2021-01-01,2021-12-31,thousand metric tons copper content,919,observed,,mineral_copper_imports.US.2021-01-01.2021-12-31
+mineral_copper_imports,US,2022-01-01,2022-12-31,thousand metric tons copper content,732,observed,,mineral_copper_imports.US.2022-01-01.2022-12-31
+mineral_copper_imports,US,2023-01-01,2023-12-31,thousand metric tons copper content,771,observed,,mineral_copper_imports.US.2023-01-01.2023-12-31
+mineral_copper_imports,US,2024-01-01,2024-12-31,thousand metric tons copper content,903,observed,,mineral_copper_imports.US.2024-01-01.2024-12-31
+mineral_copper_imports,US,2025-01-01,2025-12-31,thousand metric tons copper content,1700,preliminary,,mineral_copper_imports.US.2025-01-01.2025-12-31
+mineral_copper_mine,US,2021-01-01,2021-12-31,thousand metric tons copper content,1230,observed,,mineral_copper_mine.US.2021-01-01.2021-12-31
+mineral_copper_mine,US,2022-01-01,2022-12-31,thousand metric tons copper content,1230,observed,,mineral_copper_mine.US.2022-01-01.2022-12-31
+mineral_copper_mine,US,2023-01-01,2023-12-31,thousand metric tons copper content,1130,observed,,mineral_copper_mine.US.2023-01-01.2023-12-31
+mineral_copper_mine,US,2024-01-01,2024-12-31,thousand metric tons copper content,1050,observed,,mineral_copper_mine.US.2024-01-01.2024-12-31
+mineral_copper_mine,US,2025-01-01,2025-12-31,thousand metric tons copper content,1000,preliminary,,mineral_copper_mine.US.2025-01-01.2025-12-31
+mineral_copper_origin,CA,2021-01-01,2024-12-31,percent,16,observed,,mineral_copper_origin.CA.2021-01-01.2024-12-31
+mineral_copper_origin,CL,2021-01-01,2024-12-31,percent,68,observed,,mineral_copper_origin.CL.2021-01-01.2024-12-31
+mineral_copper_origin,MX,2021-01-01,2024-12-31,percent,6,observed,,mineral_copper_origin.MX.2021-01-01.2024-12-31
+mineral_copper_origin,OTHER,2021-01-01,2024-12-31,percent,3,observed,,mineral_copper_origin.OTHER.2021-01-01.2024-12-31
+mineral_copper_origin,PE,2021-01-01,2024-12-31,percent,7,observed,,mineral_copper_origin.PE.2021-01-01.2024-12-31
+mineral_copper_reliance,US,2021-01-01,2021-12-31,percent,44,observed,,mineral_copper_reliance.US.2021-01-01.2021-12-31
+mineral_copper_reliance,US,2022-01-01,2022-12-31,percent,41,observed,,mineral_copper_reliance.US.2022-01-01.2022-12-31
+mineral_copper_reliance,US,2023-01-01,2023-12-31,percent,42,observed,,mineral_copper_reliance.US.2023-01-01.2023-12-31
+mineral_copper_reliance,US,2024-01-01,2024-12-31,percent,45,observed,,mineral_copper_reliance.US.2024-01-01.2024-12-31
+mineral_copper_reliance,US,2025-01-01,2025-12-31,percent,57,preliminary,,mineral_copper_reliance.US.2025-01-01.2025-12-31
+mineral_gallium_consumption,US,2021-01-01,2021-12-31,kilograms gallium content,17100,observed,,mineral_gallium_consumption.US.2021-01-01.2021-12-31
+mineral_gallium_consumption,US,2022-01-01,2022-12-31,kilograms gallium content,19700,observed,,mineral_gallium_consumption.US.2022-01-01.2022-12-31
+mineral_gallium_consumption,US,2023-01-01,2023-12-31,kilograms gallium content,17800,observed,,mineral_gallium_consumption.US.2023-01-01.2023-12-31
+mineral_gallium_consumption,US,2024-01-01,2024-12-31,kilograms gallium content,18700,observed,,mineral_gallium_consumption.US.2024-01-01.2024-12-31
+mineral_gallium_consumption,US,2025-01-01,2025-12-31,kilograms gallium content,19000,preliminary,,mineral_gallium_consumption.US.2025-01-01.2025-12-31
+mineral_gallium_imports,US,2021-01-01,2021-12-31,kilograms gallium content,8890,observed,,mineral_gallium_imports.US.2021-01-01.2021-12-31
+mineral_gallium_imports,US,2022-01-01,2022-12-31,kilograms gallium content,11400,observed,,mineral_gallium_imports.US.2022-01-01.2022-12-31
+mineral_gallium_imports,US,2023-01-01,2023-12-31,kilograms gallium content,11400,observed,,mineral_gallium_imports.US.2023-01-01.2023-12-31
+mineral_gallium_imports,US,2024-01-01,2024-12-31,kilograms gallium content,11000,observed,,mineral_gallium_imports.US.2024-01-01.2024-12-31
+mineral_gallium_imports,US,2025-01-01,2025-12-31,kilograms gallium content,25000,preliminary,,mineral_gallium_imports.US.2025-01-01.2025-12-31
+mineral_gallium_mine,US,2021-01-01,2021-12-31,kilograms gallium content,0,observed,,mineral_gallium_mine.US.2021-01-01.2021-12-31
+mineral_gallium_mine,US,2022-01-01,2022-12-31,kilograms gallium content,0,observed,,mineral_gallium_mine.US.2022-01-01.2022-12-31
+mineral_gallium_mine,US,2023-01-01,2023-12-31,kilograms gallium content,0,observed,,mineral_gallium_mine.US.2023-01-01.2023-12-31
+mineral_gallium_mine,US,2024-01-01,2024-12-31,kilograms gallium content,0,observed,,mineral_gallium_mine.US.2024-01-01.2024-12-31
+mineral_gallium_mine,US,2025-01-01,2025-12-31,kilograms gallium content,0,preliminary,,mineral_gallium_mine.US.2025-01-01.2025-12-31
+mineral_gallium_origin,CA,2021-01-01,2024-12-31,percent,28,observed,,mineral_gallium_origin.CA.2021-01-01.2024-12-31
+mineral_gallium_origin,CN,2021-01-01,2024-12-31,percent,18,observed,,mineral_gallium_origin.CN.2021-01-01.2024-12-31
+mineral_gallium_origin,DE,2021-01-01,2024-12-31,percent,16,observed,,mineral_gallium_origin.DE.2021-01-01.2024-12-31
+mineral_gallium_origin,JP,2021-01-01,2024-12-31,percent,22,observed,,mineral_gallium_origin.JP.2021-01-01.2024-12-31
+mineral_gallium_origin,OTHER,2021-01-01,2024-12-31,percent,16,observed,,mineral_gallium_origin.OTHER.2021-01-01.2024-12-31
+mineral_gallium_reliance,US,2021-01-01,2021-12-31,percent,100,observed,,mineral_gallium_reliance.US.2021-01-01.2021-12-31
+mineral_gallium_reliance,US,2022-01-01,2022-12-31,percent,100,observed,,mineral_gallium_reliance.US.2022-01-01.2022-12-31
+mineral_gallium_reliance,US,2023-01-01,2023-12-31,percent,100,observed,,mineral_gallium_reliance.US.2023-01-01.2023-12-31
+mineral_gallium_reliance,US,2024-01-01,2024-12-31,percent,100,observed,,mineral_gallium_reliance.US.2024-01-01.2024-12-31
+mineral_gallium_reliance,US,2025-01-01,2025-12-31,percent,100,preliminary,,mineral_gallium_reliance.US.2025-01-01.2025-12-31
+mineral_graphite_consumption,US,2021-01-01,2021-12-31,metric tons,44300,observed,,mineral_graphite_consumption.US.2021-01-01.2021-12-31
+mineral_graphite_consumption,US,2022-01-01,2022-12-31,metric tons,79700,observed,,mineral_graphite_consumption.US.2022-01-01.2022-12-31
+mineral_graphite_consumption,US,2023-01-01,2023-12-31,metric tons,65700,observed,,mineral_graphite_consumption.US.2023-01-01.2023-12-31
+mineral_graphite_consumption,US,2024-01-01,2024-12-31,metric tons,65200,observed,,mineral_graphite_consumption.US.2024-01-01.2024-12-31
+mineral_graphite_consumption,US,2025-01-01,2025-12-31,metric tons,71000,preliminary,,mineral_graphite_consumption.US.2025-01-01.2025-12-31
+mineral_graphite_imports,US,2021-01-01,2021-12-31,metric tons,53000,observed,,mineral_graphite_imports.US.2021-01-01.2021-12-31
+mineral_graphite_imports,US,2022-01-01,2022-12-31,metric tons,89200,observed,,mineral_graphite_imports.US.2022-01-01.2022-12-31
+mineral_graphite_imports,US,2023-01-01,2023-12-31,metric tons,73500,observed,,mineral_graphite_imports.US.2023-01-01.2023-12-31
+mineral_graphite_imports,US,2024-01-01,2024-12-31,metric tons,73900,observed,,mineral_graphite_imports.US.2024-01-01.2024-12-31
+mineral_graphite_imports,US,2025-01-01,2025-12-31,metric tons,79000,preliminary,,mineral_graphite_imports.US.2025-01-01.2025-12-31
+mineral_graphite_mine,US,2021-01-01,2021-12-31,metric tons,0,observed,,mineral_graphite_mine.US.2021-01-01.2021-12-31
+mineral_graphite_mine,US,2022-01-01,2022-12-31,metric tons,0,observed,,mineral_graphite_mine.US.2022-01-01.2022-12-31
+mineral_graphite_mine,US,2023-01-01,2023-12-31,metric tons,0,observed,,mineral_graphite_mine.US.2023-01-01.2023-12-31
+mineral_graphite_mine,US,2024-01-01,2024-12-31,metric tons,0,observed,,mineral_graphite_mine.US.2024-01-01.2024-12-31
+mineral_graphite_mine,US,2025-01-01,2025-12-31,metric tons,0,preliminary,,mineral_graphite_mine.US.2025-01-01.2025-12-31
+mineral_graphite_origin,CA,2021-01-01,2024-12-31,percent,13,observed,,mineral_graphite_origin.CA.2021-01-01.2024-12-31
+mineral_graphite_origin,CN,2021-01-01,2024-12-31,percent,46,observed,,mineral_graphite_origin.CN.2021-01-01.2024-12-31
+mineral_graphite_origin,MX,2021-01-01,2024-12-31,percent,12,observed,,mineral_graphite_origin.MX.2021-01-01.2024-12-31
+mineral_graphite_origin,MZ,2021-01-01,2024-12-31,percent,13,observed,,mineral_graphite_origin.MZ.2021-01-01.2024-12-31
+mineral_graphite_origin,OTHER,2021-01-01,2024-12-31,percent,16,observed,,mineral_graphite_origin.OTHER.2021-01-01.2024-12-31
+mineral_graphite_reliance,US,2021-01-01,2021-12-31,percent,100,observed,,mineral_graphite_reliance.US.2021-01-01.2021-12-31
+mineral_graphite_reliance,US,2022-01-01,2022-12-31,percent,100,observed,,mineral_graphite_reliance.US.2022-01-01.2022-12-31
+mineral_graphite_reliance,US,2023-01-01,2023-12-31,percent,100,observed,,mineral_graphite_reliance.US.2023-01-01.2023-12-31
+mineral_graphite_reliance,US,2024-01-01,2024-12-31,percent,100,observed,,mineral_graphite_reliance.US.2024-01-01.2024-12-31
+mineral_graphite_reliance,US,2025-01-01,2025-12-31,percent,100,preliminary,,mineral_graphite_reliance.US.2025-01-01.2025-12-31
+mineral_lithium_consumption,US,2021-01-01,2021-12-31,metric tons lithium content,,unavailable,Publisher withheld,mineral_lithium_consumption.US.2021-01-01.2021-12-31
+mineral_lithium_consumption,US,2022-01-01,2022-12-31,metric tons lithium content,,unavailable,Publisher withheld,mineral_lithium_consumption.US.2022-01-01.2022-12-31
+mineral_lithium_consumption,US,2023-01-01,2023-12-31,metric tons lithium content,,unavailable,Publisher withheld,mineral_lithium_consumption.US.2023-01-01.2023-12-31
+mineral_lithium_consumption,US,2024-01-01,2024-12-31,metric tons lithium content,,unavailable,Publisher withheld,mineral_lithium_consumption.US.2024-01-01.2024-12-31
+mineral_lithium_consumption,US,2025-01-01,2025-12-31,metric tons lithium content,,unavailable,Publisher withheld,mineral_lithium_consumption.US.2025-01-01.2025-12-31
+mineral_lithium_imports,US,2021-01-01,2021-12-31,metric tons lithium content,2640,observed,,mineral_lithium_imports.US.2021-01-01.2021-12-31
+mineral_lithium_imports,US,2022-01-01,2022-12-31,metric tons lithium content,3260,observed,,mineral_lithium_imports.US.2022-01-01.2022-12-31
+mineral_lithium_imports,US,2023-01-01,2023-12-31,metric tons lithium content,3390,observed,,mineral_lithium_imports.US.2023-01-01.2023-12-31
+mineral_lithium_imports,US,2024-01-01,2024-12-31,metric tons lithium content,3020,observed,,mineral_lithium_imports.US.2024-01-01.2024-12-31
+mineral_lithium_imports,US,2025-01-01,2025-12-31,metric tons lithium content,3800,preliminary,,mineral_lithium_imports.US.2025-01-01.2025-12-31
+mineral_lithium_mine,US,2021-01-01,2021-12-31,metric tons lithium content,,unavailable,Publisher withheld,mineral_lithium_mine.US.2021-01-01.2021-12-31
+mineral_lithium_mine,US,2022-01-01,2022-12-31,metric tons lithium content,,unavailable,Publisher withheld,mineral_lithium_mine.US.2022-01-01.2022-12-31
+mineral_lithium_mine,US,2023-01-01,2023-12-31,metric tons lithium content,,unavailable,Publisher withheld,mineral_lithium_mine.US.2023-01-01.2023-12-31
+mineral_lithium_mine,US,2024-01-01,2024-12-31,metric tons lithium content,,unavailable,Publisher withheld,mineral_lithium_mine.US.2024-01-01.2024-12-31
+mineral_lithium_mine,US,2025-01-01,2025-12-31,metric tons lithium content,,unavailable,Publisher withheld,mineral_lithium_mine.US.2025-01-01.2025-12-31
+mineral_lithium_origin,AR,2021-01-01,2024-12-31,percent,43,observed,,mineral_lithium_origin.AR.2021-01-01.2024-12-31
+mineral_lithium_origin,CL,2021-01-01,2024-12-31,percent,54,observed,,mineral_lithium_origin.CL.2021-01-01.2024-12-31
+mineral_lithium_origin,OTHER,2021-01-01,2024-12-31,percent,3,observed,,mineral_lithium_origin.OTHER.2021-01-01.2024-12-31
+mineral_lithium_reliance_bound,US,2021-01-01,2021-12-31,percent,25,preliminary,"Strict lower bound, not exact",mineral_lithium_reliance_bound.US.2021-01-01.2021-12-31
+mineral_lithium_reliance_bound,US,2022-01-01,2022-12-31,percent,25,preliminary,"Strict lower bound, not exact",mineral_lithium_reliance_bound.US.2022-01-01.2022-12-31
+mineral_lithium_reliance_bound,US,2023-01-01,2023-12-31,percent,50,preliminary,"Strict lower bound, not exact",mineral_lithium_reliance_bound.US.2023-01-01.2023-12-31
+mineral_lithium_reliance_bound,US,2024-01-01,2024-12-31,percent,50,preliminary,"Strict lower bound, not exact",mineral_lithium_reliance_bound.US.2024-01-01.2024-12-31
+mineral_lithium_reliance_bound,US,2025-01-01,2025-12-31,percent,50,preliminary,"Strict lower bound, not exact",mineral_lithium_reliance_bound.US.2025-01-01.2025-12-31
+mineral_manganese_reliance,US,2025-01-01,2025-12-31,percent,100,preliminary,,mineral_manganese_reliance.US.2025-01-01.2025-12-31
+mineral_nickel_consumption,US,2021-01-01,2021-12-31,metric tons nickel content,254000,preliminary,,mineral_nickel_consumption.US.2021-01-01.2021-12-31
+mineral_nickel_consumption,US,2022-01-01,2022-12-31,metric tons nickel content,270000,preliminary,,mineral_nickel_consumption.US.2022-01-01.2022-12-31
+mineral_nickel_consumption,US,2023-01-01,2023-12-31,metric tons nickel content,238000,preliminary,,mineral_nickel_consumption.US.2023-01-01.2023-12-31
+mineral_nickel_consumption,US,2024-01-01,2024-12-31,metric tons nickel content,211000,preliminary,,mineral_nickel_consumption.US.2024-01-01.2024-12-31
+mineral_nickel_consumption,US,2025-01-01,2025-12-31,metric tons nickel content,220000,preliminary,,mineral_nickel_consumption.US.2025-01-01.2025-12-31
+mineral_nickel_imports,US,2021-01-01,2021-12-31,metric tons nickel content,108000,observed,,mineral_nickel_imports.US.2021-01-01.2021-12-31
+mineral_nickel_imports,US,2022-01-01,2022-12-31,metric tons nickel content,127000,observed,,mineral_nickel_imports.US.2022-01-01.2022-12-31
+mineral_nickel_imports,US,2023-01-01,2023-12-31,metric tons nickel content,112000,observed,,mineral_nickel_imports.US.2023-01-01.2023-12-31
+mineral_nickel_imports,US,2024-01-01,2024-12-31,metric tons nickel content,105000,observed,,mineral_nickel_imports.US.2024-01-01.2024-12-31
+mineral_nickel_imports,US,2025-01-01,2025-12-31,metric tons nickel content,100000,preliminary,,mineral_nickel_imports.US.2025-01-01.2025-12-31
+mineral_nickel_mine,US,2021-01-01,2021-12-31,metric tons nickel content,18400,observed,,mineral_nickel_mine.US.2021-01-01.2021-12-31
+mineral_nickel_mine,US,2022-01-01,2022-12-31,metric tons nickel content,17500,observed,,mineral_nickel_mine.US.2022-01-01.2022-12-31
+mineral_nickel_mine,US,2023-01-01,2023-12-31,metric tons nickel content,16400,observed,,mineral_nickel_mine.US.2023-01-01.2023-12-31
+mineral_nickel_mine,US,2024-01-01,2024-12-31,metric tons nickel content,7490,observed,,mineral_nickel_mine.US.2024-01-01.2024-12-31
+mineral_nickel_mine,US,2025-01-01,2025-12-31,metric tons nickel content,10000,preliminary,,mineral_nickel_mine.US.2025-01-01.2025-12-31
+mineral_nickel_origin,AU,2021-01-01,2024-12-31,percent,8,observed,,mineral_nickel_origin.AU.2021-01-01.2024-12-31
+mineral_nickel_origin,BR,2021-01-01,2024-12-31,percent,7,observed,,mineral_nickel_origin.BR.2021-01-01.2024-12-31
+mineral_nickel_origin,CA,2021-01-01,2024-12-31,percent,44,observed,,mineral_nickel_origin.CA.2021-01-01.2024-12-31
+mineral_nickel_origin,NO,2021-01-01,2024-12-31,percent,11,observed,,mineral_nickel_origin.NO.2021-01-01.2024-12-31
+mineral_nickel_origin,OTHER,2021-01-01,2024-12-31,percent,30,observed,,mineral_nickel_origin.OTHER.2021-01-01.2024-12-31
+mineral_nickel_reliance,US,2021-01-01,2021-12-31,percent,38,preliminary,,mineral_nickel_reliance.US.2021-01-01.2021-12-31
+mineral_nickel_reliance,US,2022-01-01,2022-12-31,percent,43,preliminary,,mineral_nickel_reliance.US.2022-01-01.2022-12-31
+mineral_nickel_reliance,US,2023-01-01,2023-12-31,percent,41,preliminary,,mineral_nickel_reliance.US.2023-01-01.2023-12-31
+mineral_nickel_reliance,US,2024-01-01,2024-12-31,percent,43,preliminary,,mineral_nickel_reliance.US.2024-01-01.2024-12-31
+mineral_nickel_reliance,US,2025-01-01,2025-12-31,percent,41,preliminary,,mineral_nickel_reliance.US.2025-01-01.2025-12-31
+mineral_potash_reliance,US,2025-01-01,2025-12-31,percent,92,preliminary,,mineral_potash_reliance.US.2025-01-01.2025-12-31
+mineral_rare_earth_consumption,US,2021-01-01,2021-12-31,metric tons REO equivalent,7900,preliminary,,mineral_rare_earth_consumption.US.2021-01-01.2021-12-31
+mineral_rare_earth_consumption,US,2022-01-01,2022-12-31,metric tons REO equivalent,10200,preliminary,,mineral_rare_earth_consumption.US.2022-01-01.2022-12-31
+mineral_rare_earth_consumption,US,2023-01-01,2023-12-31,metric tons REO equivalent,8600,preliminary,,mineral_rare_earth_consumption.US.2023-01-01.2023-12-31
+mineral_rare_earth_consumption,US,2024-01-01,2024-12-31,metric tons REO equivalent,9010,preliminary,,mineral_rare_earth_consumption.US.2024-01-01.2024-12-31
+mineral_rare_earth_consumption,US,2025-01-01,2025-12-31,metric tons REO equivalent,27000,preliminary,,mineral_rare_earth_consumption.US.2025-01-01.2025-12-31
+mineral_rare_earth_imports,US,2021-01-01,2021-12-31,metric tons REO equivalent,7730,preliminary,,mineral_rare_earth_imports.US.2021-01-01.2021-12-31
+mineral_rare_earth_imports,US,2022-01-01,2022-12-31,metric tons REO equivalent,10800,preliminary,,mineral_rare_earth_imports.US.2022-01-01.2022-12-31
+mineral_rare_earth_imports,US,2023-01-01,2023-12-31,metric tons REO equivalent,8970,preliminary,,mineral_rare_earth_imports.US.2023-01-01.2023-12-31
+mineral_rare_earth_imports,US,2024-01-01,2024-12-31,metric tons REO equivalent,8120,preliminary,,mineral_rare_earth_imports.US.2024-01-01.2024-12-31
+mineral_rare_earth_imports,US,2025-01-01,2025-12-31,metric tons REO equivalent,21000,preliminary,,mineral_rare_earth_imports.US.2025-01-01.2025-12-31
+mineral_rare_earth_mine,US,2021-01-01,2021-12-31,metric tons REO equivalent,42400,preliminary,,mineral_rare_earth_mine.US.2021-01-01.2021-12-31
+mineral_rare_earth_mine,US,2022-01-01,2022-12-31,metric tons REO equivalent,42500,preliminary,,mineral_rare_earth_mine.US.2022-01-01.2022-12-31
+mineral_rare_earth_mine,US,2023-01-01,2023-12-31,metric tons REO equivalent,41600,preliminary,,mineral_rare_earth_mine.US.2023-01-01.2023-12-31
+mineral_rare_earth_mine,US,2024-01-01,2024-12-31,metric tons REO equivalent,45500,preliminary,,mineral_rare_earth_mine.US.2024-01-01.2024-12-31
+mineral_rare_earth_mine,US,2025-01-01,2025-12-31,metric tons REO equivalent,51000,preliminary,,mineral_rare_earth_mine.US.2025-01-01.2025-12-31
+mineral_rare_earth_origin,CN,2021-01-01,2024-12-31,percent,71,observed,,mineral_rare_earth_origin.CN.2021-01-01.2024-12-31
+mineral_rare_earth_origin,EE,2021-01-01,2024-12-31,percent,5,observed,,mineral_rare_earth_origin.EE.2021-01-01.2024-12-31
+mineral_rare_earth_origin,JP,2021-01-01,2024-12-31,percent,5,observed,,mineral_rare_earth_origin.JP.2021-01-01.2024-12-31
+mineral_rare_earth_origin,MY,2021-01-01,2024-12-31,percent,13,observed,,mineral_rare_earth_origin.MY.2021-01-01.2024-12-31
+mineral_rare_earth_origin,OTHER,2021-01-01,2024-12-31,percent,6,observed,,mineral_rare_earth_origin.OTHER.2021-01-01.2024-12-31
+mineral_rare_earth_processed,US,2021-01-01,2021-12-31,metric tons REO equivalent,120,preliminary,,mineral_rare_earth_processed.US.2021-01-01.2021-12-31
+mineral_rare_earth_processed,US,2022-01-01,2022-12-31,metric tons REO equivalent,95,preliminary,,mineral_rare_earth_processed.US.2022-01-01.2022-12-31
+mineral_rare_earth_processed,US,2023-01-01,2023-12-31,metric tons REO equivalent,800,preliminary,,mineral_rare_earth_processed.US.2023-01-01.2023-12-31
+mineral_rare_earth_processed,US,2024-01-01,2024-12-31,metric tons REO equivalent,4300,preliminary,,mineral_rare_earth_processed.US.2024-01-01.2024-12-31
+mineral_rare_earth_processed,US,2025-01-01,2025-12-31,metric tons REO equivalent,8900,preliminary,,mineral_rare_earth_processed.US.2025-01-01.2025-12-31
+mineral_rare_earth_reliance,US,2021-01-01,2021-12-31,percent,,unavailable,Exact value unavailable; published strict bound >95,mineral_rare_earth_reliance.US.2021-01-01.2021-12-31
+mineral_rare_earth_reliance,US,2022-01-01,2022-12-31,percent,,unavailable,Exact value unavailable; published strict bound >95,mineral_rare_earth_reliance.US.2022-01-01.2022-12-31
+mineral_rare_earth_reliance,US,2023-01-01,2023-12-31,percent,,unavailable,Exact value unavailable; published strict bound >90,mineral_rare_earth_reliance.US.2023-01-01.2023-12-31
+mineral_rare_earth_reliance,US,2024-01-01,2024-12-31,percent,53,preliminary,,mineral_rare_earth_reliance.US.2024-01-01.2024-12-31
+mineral_rare_earth_reliance,US,2025-01-01,2025-12-31,percent,67,preliminary,,mineral_rare_earth_reliance.US.2025-01-01.2025-12-31
+mineral_rare_earth_reliance_bound,US,2021-01-01,2021-12-31,percent,95,preliminary,"Strict lower bound, not exact",mineral_rare_earth_reliance_bound.US.2021-01-01.2021-12-31
+mineral_rare_earth_reliance_bound,US,2022-01-01,2022-12-31,percent,95,preliminary,"Strict lower bound, not exact",mineral_rare_earth_reliance_bound.US.2022-01-01.2022-12-31
+mineral_rare_earth_reliance_bound,US,2023-01-01,2023-12-31,percent,90,preliminary,"Strict lower bound, not exact",mineral_rare_earth_reliance_bound.US.2023-01-01.2023-12-31
+mineral_tantalum_reliance,US,2025-01-01,2025-12-31,percent,100,preliminary,,mineral_tantalum_reliance.US.2025-01-01.2025-12-31
+mineral_tin_reliance,US,2025-01-01,2025-12-31,percent,77,preliminary,,mineral_tin_reliance.US.2025-01-01.2025-12-31
+mineral_titanium_reliance,US,2025-01-01,2025-12-31,percent,100,preliminary,,mineral_titanium_reliance.US.2025-01-01.2025-12-31

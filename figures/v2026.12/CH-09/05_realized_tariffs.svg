@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="767" viewBox="0 0 1000 767">
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="26.0" y="38.0" fill="#172b3a" font-size="25" font-weight="bold" text-anchor="start">Realized customs rates vary with products and mix</text>
+<text x="26.0" y="62.0" fill="#172b3a" font-size="15" font-weight="normal" text-anchor="start">Secondary customs-based estimates · October 2026 · distinct from Treasury cash receipts</text>
+<text x="26.0" y="90.0" fill="#172b3a" font-size="17" font-weight="bold" text-anchor="start">Effective customs rates: ETRX first prints; PWBM October 2026</text>
+<text x="304.0" y="108.0" fill="#172b3a" font-size="12" font-weight="normal" text-anchor="start">Percent calculated duty / customs value</text>
+<line x1="378.7" x2="378.7" y1="111.0" y2="321.0" stroke="#8495a1" stroke-width="1.3"/>
+<line x1="378.7" x2="378.7" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="378.7" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">0</text>
+<line x1="606.3" x2="606.3" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="606.3" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">20</text>
+<line x1="834.0" x2="834.0" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="834.0" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">40</text>
+<text x="26.0" y="128.1" fill="#172b3a" font-size="13" font-weight="normal" text-anchor="start">ETRX Oct 2025</text>
+<rect x="378.7" y="115.7" width="129.6" height="16.8" fill="#364A91"/>
+<text x="514.3" y="128.1" fill="#364A91" font-size="12" font-weight="bold" text-anchor="start">11.39%</text>
+<text x="26.0" y="154.4" fill="#172b3a" font-size="13" font-weight="normal" text-anchor="start">ETRX Oct 2026</text>
+<rect x="378.7" y="142.0" width="74.7" height="16.8" fill="#137C80"/>
+<text x="459.3" y="154.4" fill="#137C80" font-size="12" font-weight="bold" text-anchor="start">6.56%</text>
+<text x="26.0" y="180.6" fill="#172b3a" font-size="13" font-weight="normal" text-anchor="start">PWBM overall</text>
+<rect x="378.7" y="168.2" width="74.0" height="16.8" fill="#607284"/>
+<text x="458.7" y="180.6" fill="#607284" font-size="12" font-weight="bold" text-anchor="start">6.50%</text>
+<text x="26.0" y="206.9" fill="#172b3a" font-size="13" font-weight="normal" text-anchor="start">PWBM excluding AI hardware</text>
+<rect x="378.7" y="194.5" width="104.7" height="16.8" fill="#607284"/>
+<text x="489.4" y="206.9" fill="#607284" font-size="12" font-weight="bold" text-anchor="start">9.20%</text>
+<text x="26.0" y="233.1" fill="#172b3a" font-size="13" font-weight="normal" text-anchor="start">PWBM China</text>
+<rect x="378.7" y="220.7" width="247.0" height="16.8" fill="#C26727"/>
+<text x="631.7" y="233.1" fill="#C26727" font-size="12" font-weight="bold" text-anchor="start">21.70%</text>
+<text x="26.0" y="259.4" fill="#172b3a" font-size="13" font-weight="normal" text-anchor="start">PWBM steel/aluminum</text>
+<rect x="378.7" y="247.0" width="466.7" height="16.8" fill="#C26727"/>
+<text x="851.3" y="259.4" fill="#C26727" font-size="12" font-weight="bold" text-anchor="start">41.00%</text>
+<text x="26.0" y="285.6" fill="#172b3a" font-size="13" font-weight="normal" text-anchor="start">PWBM automotive</text>
+<rect x="378.7" y="273.2" width="157.1" height="16.8" fill="#C26727"/>
+<text x="541.7" y="285.6" fill="#C26727" font-size="12" font-weight="bold" text-anchor="start">13.80%</text>
+<text x="26.0" y="311.9" fill="#172b3a" font-size="13" font-weight="normal" text-anchor="start">PWBM computers/chips</text>
+<rect x="378.7" y="299.5" width="2.3" height="16.8" fill="#137C80"/>
+<text x="386.9" y="311.9" fill="#137C80" font-size="12" font-weight="bold" text-anchor="start">0.20%</text>
+<text x="26.0" y="380.0" fill="#172b3a" font-size="17" font-weight="bold" text-anchor="start">PWBM AI-related computing hardware share of scoped imports</text>
+<text x="304.0" y="398.0" fill="#172b3a" font-size="12" font-weight="normal" text-anchor="start">Percent of PWBM customs import value</text>
+<line x1="378.7" x2="378.7" y1="401.0" y2="611.0" stroke="#8495a1" stroke-width="1.3"/>
+<line x1="378.7" x2="378.7" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="378.7" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">0</text>
+<line x1="536.9" x2="536.9" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="536.9" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">10</text>
+<line x1="695.1" x2="695.1" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="695.1" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">20</text>
+<line x1="853.2" x2="853.2" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="853.2" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">30</text>
+<text x="26.0" y="440.0" fill="#172b3a" font-size="13" font-weight="normal" text-anchor="start">October 2024</text>
+<rect x="378.7" y="427.0" width="126.6" height="18.0" fill="#137C80"/>
+<text x="511.2" y="440.0" fill="#137C80" font-size="12" font-weight="bold" text-anchor="start">8.0%</text>
+<text x="26.0" y="510.0" fill="#172b3a" font-size="13" font-weight="normal" text-anchor="start">October 2025</text>
+<rect x="378.7" y="497.0" width="267.3" height="18.0" fill="#137C80"/>
+<text x="652.0" y="510.0" fill="#137C80" font-size="12" font-weight="bold" text-anchor="start">16.9%</text>
+<text x="26.0" y="580.0" fill="#172b3a" font-size="13" font-weight="normal" text-anchor="start">October 2026</text>
+<rect x="378.7" y="567.0" width="466.7" height="18.0" fill="#137C80"/>
+<text x="851.3" y="580.0" fill="#137C80" font-size="12" font-weight="bold" text-anchor="start">29.5%</text>
+<line x1="26.0" x2="974.0" y1="673.0" y2="673.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="26.0" y="691.0" fill="#526674" font-size="12" font-weight="normal" text-anchor="start">Sources: ETRX-US Oct 2026 print (Dec 9, CC BY 4.0); PWBM Dec 17, 2026 analysis of USITC DataWeb.</text>
+<text x="26.0" y="710.0" fill="#526674" font-size="12" font-weight="normal" text-anchor="start">ETRX excludes HS98/99; 6.56% = $23.70B calculated duty / $361.29B consumption-import customs value (rounded).</text>
+<text x="26.0" y="729.0" fill="#526674" font-size="12" font-weight="normal" text-anchor="start">PWBM groups/scope differ, including December recoding. Rates are not statutory schedules, cash receipts or incidence.</text>
+</g></svg>
