@@ -1,0 +1,30 @@
+v2026.12/CH-09 — cutoff 2026-12-26 Pacific
+
+python -m unittest discover -s tests
+19 behavioral tests PASS.
+
+Chapter build, FND-02 validate/freeze/verify PASS.
+231 definitions; 5,074 observations (4,351 observed, 709 preliminary,
+14 unavailable); 396 source records; 14 pending claims; 10 claim transforms.
+4 exact CH-06 series reused after replaying and comparing parent manifest.
+9 standalone SVGs rendered and visually inspected, final FY chart rerendered.
+663 matched-window rows generated (full rolling table generated-only);
+partner, mineral, end-use and fiscal cash review tables committed.
+Source checks: FT-900 Dec 8 overlaps historical BOP/end-use tables; selected
+bilateral totals compared with Exhibit 14; real values are chained 2017 dollars.
+Tariff rate calculated with matched displayed ETRX numerator and denominator;
+secondary USITC-based PWBM cross-check, no direct official microdata extracted.
+Treasury FY and monthly cash receipts separate from customs-value ratios.
+USGS inequalities and withheld observations retained, not imputed.
+
+python -m tools.replay_release v2026.12 --out build/replay-ch09 --export
+All 9 chapter manifests, committed tables, SVGs verified; qualified exports.
+Exact observation-key groups: 5,495; value and status disagreements: 0;
+vintage-label disagreements: 203 (unchanged). After this replay, refined
+Census rights-evidence URL to directly verified Public-Use Statement.
+Localized CH-09 replay verified revised preflight/manifest; all series, sources,
+claims, transforms, processed tables, and SVGs byte-identical.
+All eight accepted packs unchanged; no shared infrastructure or run config edits.
+
+This is author reproducibility and source spot-checking, not independent
+empirical review, final integration or publication clearance.
