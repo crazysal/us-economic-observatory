@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="767" viewBox="0 0 1000 767">
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="26.0" y="38.0" fill="#172b3a" font-size="25" font-weight="bold" text-anchor="start">The current-account deficit widened sharply in Q3 2026</text>
+<text x="26.0" y="62.0" fill="#172b3a" font-size="15" font-weight="normal" text-anchor="start">BEA international transactions · quarterly seasonally adjusted flows, Q1 2019–Q3 2026</text>
+<text x="26.0" y="90.0" fill="#172b3a" font-size="17" font-weight="bold" text-anchor="start">Current account and its four components</text>
+<text x="75.0" y="108.0" fill="#172b3a" font-size="12" font-weight="normal" text-anchor="start">Nominal USD billion per quarter, SA</text>
+<line x1="75.0" x2="700.0" y1="321.0" y2="321.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="325.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">-600</text>
+<line x1="75.0" x2="700.0" y1="268.5" y2="268.5" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="272.5" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">-400</text>
+<line x1="75.0" x2="700.0" y1="216.0" y2="216.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="220.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">-200</text>
+<line x1="75.0" x2="700.0" y1="163.5" y2="163.5" stroke="#8698a3" stroke-width="1"/>
+<text x="67.0" y="167.5" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">0</text>
+<line x1="75.0" x2="700.0" y1="111.0" y2="111.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="115.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">200</text>
+<line x1="75.0" x2="75.0" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="75.0" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2019</text>
+<line x1="158.3" x2="158.3" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="158.3" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2020</text>
+<line x1="241.7" x2="241.7" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="241.7" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2021</text>
+<line x1="325.0" x2="325.0" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="325.0" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2022</text>
+<line x1="408.3" x2="408.3" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="408.3" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2023</text>
+<line x1="491.7" x2="491.7" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="491.7" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2024</text>
+<line x1="575.0" x2="575.0" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="575.0" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2025</text>
+<line x1="658.3" x2="658.3" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="658.3" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2026</text>
+<polyline points="75.00,190.75 95.83,192.07 116.67,189.83 137.50,187.48 158.33,188.05 179.17,202.56 200.00,207.54 220.83,210.62 241.67,212.42 262.50,217.95 283.33,224.29 304.17,223.83 325.00,235.98 345.83,228.89 366.67,220.75 387.50,223.63 408.33,222.02 429.17,224.42 450.00,222.11 470.83,229.94 491.67,231.44 512.50,237.77 533.33,250.29 554.17,249.14 575.00,278.54 595.83,230.41 616.67,232.50 637.50,221.53 658.33,219.31 679.17,231.74 700.00,258.37" stroke="#C26727" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<circle cx="700.00" cy="258.37" r="3.3" fill="#C26727"/>
+<line x1="721.0" x2="741.0" y1="122.0" y2="122.0" stroke="#C26727" stroke-width="3"/>
+<text x="748.0" y="126.0" fill="#172b3a" font-size="13" font-weight="bold" text-anchor="start">Current account</text>
+<text x="748.0" y="141.0" fill="#C26727" font-size="12" font-weight="normal" text-anchor="start">2026 Q3: USD -361.4B</text>
+<polyline points="75.00,219.96 95.83,222.64 116.67,220.37 137.50,216.05 158.33,214.77 179.17,222.12 200.00,227.06 220.83,229.68 241.67,231.24 262.50,233.01 283.33,234.88 304.17,239.20 325.00,249.03 345.83,243.18 366.67,233.64 387.50,236.48 408.33,231.95 429.17,234.58 450.00,231.37 470.83,233.70 491.67,234.57 512.50,241.06 533.33,245.60 554.17,251.14 575.00,283.33 595.83,233.06 616.67,236.67 637.50,231.59 658.33,229.37 679.17,240.89 700.00,266.46" stroke="#364A91" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<circle cx="700.00" cy="266.46" r="3.3" fill="#364A91"/>
+<line x1="721.0" x2="741.0" y1="153.0" y2="153.0" stroke="#364A91" stroke-width="3"/>
+<text x="748.0" y="157.0" fill="#172b3a" font-size="13" font-weight="bold" text-anchor="start">Goods</text>
+<text x="748.0" y="172.0" fill="#364A91" font-size="12" font-weight="normal" text-anchor="start">2026 Q3: USD -392.2B</text>
+<polyline points="75.00,143.30 95.83,142.15 116.67,142.15 137.50,141.92 158.33,143.82 179.17,145.40 200.00,146.30 220.83,146.07 241.67,145.57 262.50,146.14 283.33,148.37 304.17,146.70 325.00,146.20 345.83,146.23 366.67,145.67 387.50,144.59 408.33,143.95 429.17,143.45 450.00,142.68 470.83,143.09 491.67,142.07 512.50,141.73 533.33,142.16 554.17,142.12 575.00,142.04 595.83,142.71 616.67,141.28 637.50,141.96 658.33,139.32 679.17,139.64 700.00,138.95" stroke="#137C80" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<circle cx="700.00" cy="138.95" r="3.3" fill="#137C80"/>
+<line x1="721.0" x2="741.0" y1="184.0" y2="184.0" stroke="#137C80" stroke-width="3"/>
+<text x="748.0" y="188.0" fill="#172b3a" font-size="13" font-weight="bold" text-anchor="start">Services</text>
+<text x="748.0" y="203.0" fill="#137C80" font-size="12" font-weight="normal" text-anchor="start">2026 Q3: USD 93.5B</text>
+<polyline points="75.00,146.60 95.83,146.55 116.67,147.40 137.50,148.51 158.33,148.01 179.17,154.05 200.00,152.07 220.83,153.21 241.67,153.93 262.50,157.36 283.33,157.00 304.17,154.93 325.00,157.77 345.83,154.98 366.67,152.99 387.50,156.37 408.33,159.09 429.17,159.79 450.00,160.01 470.83,166.32 491.67,167.17 512.50,167.14 533.33,171.01 554.17,166.71 575.00,166.79 595.83,169.15 616.67,167.95 637.50,162.60 658.33,167.64 679.17,168.29 700.00,170.43" stroke="#99648A" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<circle cx="700.00" cy="170.43" r="3.3" fill="#99648A"/>
+<line x1="721.0" x2="741.0" y1="215.0" y2="215.0" stroke="#99648A" stroke-width="3"/>
+<text x="748.0" y="219.0" fill="#172b3a" font-size="13" font-weight="bold" text-anchor="start">Primary income</text>
+<text x="748.0" y="234.0" fill="#99648A" font-size="12" font-weight="normal" text-anchor="start">2026 Q3: USD -26.4B</text>
+<polyline points="75.00,171.39 95.83,171.23 116.67,170.41 137.50,171.49 158.33,171.95 179.17,171.48 200.00,172.62 220.83,172.15 241.67,172.17 262.50,171.94 283.33,174.54 304.17,173.50 325.00,173.48 345.83,175.00 366.67,178.95 387.50,176.69 408.33,177.53 429.17,177.09 450.00,178.55 470.83,177.33 491.67,178.13 512.50,178.35 533.33,182.02 554.17,179.68 575.00,176.88 595.83,175.99 616.67,177.10 637.50,175.88 658.33,173.47 679.17,173.41 700.00,173.03" stroke="#607284" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<circle cx="700.00" cy="173.03" r="3.3" fill="#607284"/>
+<line x1="721.0" x2="741.0" y1="246.0" y2="246.0" stroke="#607284" stroke-width="3"/>
+<text x="748.0" y="250.0" fill="#172b3a" font-size="13" font-weight="bold" text-anchor="start">Secondary income</text>
+<text x="748.0" y="265.0" fill="#607284" font-size="12" font-weight="normal" text-anchor="start">2026 Q3: USD -36.3B</text>
+<text x="26.0" y="380.0" fill="#172b3a" font-size="17" font-weight="bold" text-anchor="start">Current account relative to matched GDP</text>
+<text x="75.0" y="398.0" fill="#172b3a" font-size="12" font-weight="normal" text-anchor="start">Percent of nominal GDP; negative = deficit</text>
+<line x1="75.0" x2="700.0" y1="611.0" y2="611.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="615.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">-6</text>
+<line x1="75.0" x2="700.0" y1="541.0" y2="541.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="545.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">-4</text>
+<line x1="75.0" x2="700.0" y1="471.0" y2="471.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="475.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">-2</text>
+<line x1="75.0" x2="700.0" y1="401.0" y2="401.0" stroke="#8698a3" stroke-width="1"/>
+<text x="67.0" y="405.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">0</text>
+<line x1="75.0" x2="75.0" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="75.0" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2019</text>
+<line x1="158.3" x2="158.3" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="158.3" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2020</text>
+<line x1="241.7" x2="241.7" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="241.7" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2021</text>
+<line x1="325.0" x2="325.0" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="325.0" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2022</text>
+<line x1="408.3" x2="408.3" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="408.3" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2023</text>
+<line x1="491.7" x2="491.7" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="491.7" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2024</text>
+<line x1="575.0" x2="575.0" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="575.0" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2025</text>
+<line x1="658.3" x2="658.3" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="658.3" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2026</text>
+<polyline points="75.00,469.83 95.83,472.22 116.67,465.67 137.50,459.30 158.33,461.19 179.17,505.39 200.00,509.22 220.83,514.78 241.67,515.92 262.50,524.81 283.33,536.09 304.17,530.62 325.00,554.04 345.83,535.81 366.67,516.93 387.50,520.77 408.33,515.57 429.17,518.99 450.00,512.38 470.83,525.49 491.67,526.85 512.50,536.49 533.33,557.55 554.17,553.60 575.00,604.35 595.83,517.50 616.67,519.03 637.50,499.37 658.33,494.28 679.17,512.77 700.00,554.01" stroke="#C26727" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<circle cx="700.00" cy="554.01" r="3.3" fill="#C26727"/>
+<line x1="721.0" x2="741.0" y1="412.0" y2="412.0" stroke="#C26727" stroke-width="3"/>
+<text x="748.0" y="416.0" fill="#172b3a" font-size="13" font-weight="bold" text-anchor="start">Quarter / GDP</text>
+<text x="748.0" y="431.0" fill="#C26727" font-size="12" font-weight="normal" text-anchor="start">2026 Q3: -4.4%</text>
+<polyline points="137.50,466.69 158.33,464.55 179.17,472.18 200.00,483.26 220.83,497.54 241.67,511.52 262.50,516.34 283.33,523.15 304.17,527.05 325.00,536.63 345.83,539.19 366.67,534.19 387.50,531.59 408.33,522.15 429.17,518.07 450.00,516.89 470.83,518.15 491.67,520.99 512.50,525.43 533.33,536.77 554.17,543.79 575.00,563.25 595.83,558.11 616.67,548.25 637.50,534.49 658.33,507.41 679.17,506.35 700.00,515.50" stroke="#364A91" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<circle cx="700.00" cy="515.50" r="3.3" fill="#364A91"/>
+<line x1="721.0" x2="741.0" y1="443.0" y2="443.0" stroke="#364A91" stroke-width="3"/>
+<text x="748.0" y="447.0" fill="#172b3a" font-size="13" font-weight="bold" text-anchor="start">Trailing 4 quarters</text>
+<text x="748.0" y="462.0" fill="#364A91" font-size="12" font-weight="normal" text-anchor="start">2026 Q3: -3.3%</text>
+<line x1="26.0" x2="974.0" y1="673.0" y2="673.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="26.0" y="691.0" fill="#526674" font-size="12" font-weight="normal" text-anchor="start">Source: BEA ITA Table 1.2 via FRED, Dec 18 vintage; GDP denominator accepted CH-01 (Dec 23). Q3 preliminary.</text>
+<text x="26.0" y="710.0" fill="#526674" font-size="12" font-weight="normal" text-anchor="start">Goods + services + primary income + secondary income = current account, subject to rounding; ITA differs from CH-09 monthly trade.</text>
+<text x="26.0" y="729.0" fill="#526674" font-size="12" font-weight="normal" text-anchor="start">Quarterly deficit divided by quarterly GDP (SAAR / 4); trailing four-quarter ratio uses sum of four flows and matched GDP.</text>
+</g></svg>

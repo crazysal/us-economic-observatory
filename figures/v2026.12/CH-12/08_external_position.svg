@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="767" viewBox="0 0 1000 767">
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="26.0" y="38.0" fill="#172b3a" font-size="25" font-weight="bold" text-anchor="start">External liabilities grew faster than external assets</text>
+<text x="26.0" y="62.0" fill="#172b3a" font-size="15" font-weight="normal" text-anchor="start">US international investment position · Q1 2019–Q3 2026, quarter-end market values</text>
+<text x="26.0" y="90.0" fill="#172b3a" font-size="17" font-weight="bold" text-anchor="start">Gross financial assets, liabilities and net position</text>
+<text x="75.0" y="108.0" fill="#172b3a" font-size="12" font-weight="normal" text-anchor="start">Nominal USD trillion, end quarter</text>
+<line x1="75.0" x2="700.0" y1="321.0" y2="321.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="325.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">-40</text>
+<line x1="75.0" x2="700.0" y1="286.0" y2="286.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="290.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">-20</text>
+<line x1="75.0" x2="700.0" y1="251.0" y2="251.0" stroke="#8698a3" stroke-width="1"/>
+<text x="67.0" y="255.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">0</text>
+<line x1="75.0" x2="700.0" y1="216.0" y2="216.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="220.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">20</text>
+<line x1="75.0" x2="700.0" y1="181.0" y2="181.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="185.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">40</text>
+<line x1="75.0" x2="700.0" y1="146.0" y2="146.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="150.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">60</text>
+<line x1="75.0" x2="700.0" y1="111.0" y2="111.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="115.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">80</text>
+<line x1="75.0" x2="75.0" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="75.0" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2019</text>
+<line x1="158.3" x2="158.3" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="158.3" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2020</text>
+<line x1="241.7" x2="241.7" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="241.7" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2021</text>
+<line x1="325.0" x2="325.0" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="325.0" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2022</text>
+<line x1="408.3" x2="408.3" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="408.3" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2023</text>
+<line x1="491.7" x2="491.7" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="491.7" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2024</text>
+<line x1="575.0" x2="575.0" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="575.0" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2025</text>
+<line x1="658.3" x2="658.3" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="658.3" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2026</text>
+<polyline points="75.00,204.32 95.83,202.77 116.67,202.36 137.50,200.52 158.33,204.26 179.17,201.04 200.00,199.75 220.83,194.96 241.67,193.82 262.50,191.27 283.33,191.11 304.17,189.85 325.00,191.62 345.83,196.93 366.67,199.23 387.50,196.29 408.33,194.14 429.17,192.80 450.00,193.99 470.83,191.34 491.67,188.94 512.50,188.47 533.33,185.23 554.17,188.50 575.00,186.30 595.83,181.76 616.67,178.68 637.50,175.91 658.33,175.31 679.17,168.65 700.00,168.27" stroke="#137C80" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<circle cx="700.00" cy="168.27" r="3.3" fill="#137C80"/>
+<line x1="721.0" x2="741.0" y1="122.0" y2="122.0" stroke="#137C80" stroke-width="3"/>
+<text x="748.0" y="126.0" fill="#172b3a" font-size="13" font-weight="bold" text-anchor="start">US assets abroad</text>
+<text x="748.0" y="141.0" fill="#137C80" font-size="12" font-weight="normal" text-anchor="start">2026 Q3: USD 47.27T</text>
+<polyline points="75.00,186.20 95.83,183.98 116.67,182.20 137.50,180.10 158.33,185.36 179.17,181.35 200.00,179.13 220.83,174.14 241.67,172.23 262.50,168.38 283.33,167.67 304.17,162.97 325.00,164.66 345.83,171.71 366.67,173.35 387.50,171.39 408.33,169.04 429.17,165.89 450.00,166.88 470.83,161.37 491.67,156.77 512.50,155.25 533.33,149.62 554.17,149.78 575.00,149.64 595.83,144.28 616.67,140.11 637.50,137.63 658.33,138.09 679.17,129.40 700.00,127.70" stroke="#364A91" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<circle cx="700.00" cy="127.70" r="3.3" fill="#364A91"/>
+<line x1="721.0" x2="741.0" y1="153.0" y2="153.0" stroke="#364A91" stroke-width="3"/>
+<text x="748.0" y="157.0" fill="#172b3a" font-size="13" font-weight="bold" text-anchor="start">US liabilities</text>
+<text x="748.0" y="172.0" fill="#364A91" font-size="12" font-weight="normal" text-anchor="start">2026 Q3: USD 70.45T</text>
+<polyline points="75.00,269.11 95.83,269.79 116.67,271.16 137.50,271.42 158.33,269.90 179.17,270.70 200.00,271.62 220.83,271.82 241.67,272.58 262.50,273.89 283.33,274.44 304.17,277.88 325.00,277.96 345.83,276.22 366.67,276.87 387.50,275.90 408.33,276.10 429.17,277.91 450.00,278.11 470.83,280.97 491.67,283.17 512.50,284.21 533.33,286.61 554.17,289.72 575.00,287.66 595.83,288.48 616.67,289.57 637.50,289.28 658.33,288.22 679.17,290.25 700.00,291.57" stroke="#C26727" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<circle cx="700.00" cy="291.57" r="3.3" fill="#C26727"/>
+<line x1="721.0" x2="741.0" y1="184.0" y2="184.0" stroke="#C26727" stroke-width="3"/>
+<text x="748.0" y="188.0" fill="#172b3a" font-size="13" font-weight="bold" text-anchor="start">Net position</text>
+<text x="748.0" y="203.0" fill="#C26727" font-size="12" font-weight="normal" text-anchor="start">2026 Q3: USD -23.18T</text>
+<text x="26.0" y="380.0" fill="#172b3a" font-size="17" font-weight="bold" text-anchor="start">Net international investment position relative to GDP</text>
+<text x="75.0" y="398.0" fill="#172b3a" font-size="12" font-weight="normal" text-anchor="start">Percent of annualized nominal GDP</text>
+<line x1="75.0" x2="700.0" y1="611.0" y2="611.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="615.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">-80</text>
+<line x1="75.0" x2="700.0" y1="558.5" y2="558.5" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="562.5" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">-60</text>
+<line x1="75.0" x2="700.0" y1="506.0" y2="506.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="510.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">-40</text>
+<line x1="75.0" x2="700.0" y1="453.5" y2="453.5" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="457.5" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">-20</text>
+<line x1="75.0" x2="700.0" y1="401.0" y2="401.0" stroke="#8698a3" stroke-width="1"/>
+<text x="67.0" y="405.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">0</text>
+<line x1="75.0" x2="75.0" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="75.0" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2019</text>
+<line x1="158.3" x2="158.3" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="158.3" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2020</text>
+<line x1="241.7" x2="241.7" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="241.7" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2021</text>
+<line x1="325.0" x2="325.0" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="325.0" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2022</text>
+<line x1="408.3" x2="408.3" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="408.3" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2023</text>
+<line x1="491.7" x2="491.7" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="491.7" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2024</text>
+<line x1="575.0" x2="575.0" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="575.0" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2025</text>
+<line x1="658.3" x2="658.3" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="658.3" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2026</text>
+<polyline points="75.00,529.69 95.83,532.74 116.67,540.25 137.50,540.63 158.33,531.37 179.17,549.02 200.00,543.51 220.83,542.36 241.67,543.59 262.50,547.39 283.33,547.51 304.17,563.41 325.00,561.12 345.83,547.24 366.67,548.36 387.50,540.48 408.33,539.24 429.17,547.58 450.00,545.89 470.83,558.92 491.67,568.62 512.50,571.42 533.33,581.65 554.17,595.07 575.00,583.28 595.83,584.54 616.67,586.56 637.50,583.50 658.33,575.99 679.17,581.78 700.00,585.03" stroke="#C26727" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<circle cx="700.00" cy="585.03" r="3.3" fill="#C26727"/>
+<line x1="721.0" x2="741.0" y1="412.0" y2="412.0" stroke="#C26727" stroke-width="3"/>
+<text x="748.0" y="416.0" fill="#172b3a" font-size="13" font-weight="bold" text-anchor="start">NIIP / GDP</text>
+<text x="748.0" y="431.0" fill="#C26727" font-size="12" font-weight="normal" text-anchor="start">2026 Q3: -70.1%</text>
+<line x1="26.0" x2="974.0" y1="673.0" y2="673.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="26.0" y="691.0" fill="#526674" font-size="12" font-weight="normal" text-anchor="start">Source: BEA IIP Table 1.1, Dec 18 via FRED; US external financial assets, liabilities, net position; Q3 preliminary.</text>
+<text x="26.0" y="710.0" fill="#526674" font-size="12" font-weight="normal" text-anchor="start">Net position = assets less liabilities. Stock reflects transactions, price changes, FX changes and other adjustments.</text>
+<text x="26.0" y="729.0" fill="#526674" font-size="12" font-weight="normal" text-anchor="start">Stock / annualized current-quarter GDP (CH-01), not debt-service ratio. Negative position does not imply imminent loss of funding.</text>
+</g></svg>

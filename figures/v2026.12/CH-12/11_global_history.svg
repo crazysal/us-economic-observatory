@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="767" viewBox="0 0 1000 767">
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="26.0" y="38.0" fill="#172b3a" font-size="25" font-weight="bold" text-anchor="start">Growth and price dynamics diverged across major economies</text>
+<text x="26.0" y="62.0" fill="#172b3a" font-size="15" font-weight="normal" text-anchor="start">IMF WEO prior-year staff estimates, as published in Oct 2023–26 · calendar years 2022–25</text>
+<text x="26.0" y="90.0" fill="#172b3a" font-size="17" font-weight="bold" text-anchor="start">Real GDP growth</text>
+<text x="75.0" y="108.0" fill="#172b3a" font-size="12" font-weight="normal" text-anchor="start">Annual percent change</text>
+<line x1="75.0" x2="700.0" y1="321.0" y2="321.0" stroke="#8698a3" stroke-width="1"/>
+<text x="67.0" y="325.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">0</text>
+<line x1="75.0" x2="700.0" y1="251.0" y2="251.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="255.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">2</text>
+<line x1="75.0" x2="700.0" y1="181.0" y2="181.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="185.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">4</text>
+<line x1="75.0" x2="700.0" y1="111.0" y2="111.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="115.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">6</text>
+<line x1="75.0" x2="75.0" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="75.0" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2022</text>
+<line x1="283.3" x2="283.3" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="283.3" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2023</text>
+<line x1="491.7" x2="491.7" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="491.7" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2024</text>
+<line x1="700.0" x2="700.0" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="700.0" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2025</text>
+<polyline points="75.00,247.50 283.33,219.50 491.67,223.00 700.00,240.50" stroke="#364A91" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<circle cx="700.00" cy="240.50" r="3.3" fill="#364A91"/>
+<line x1="721.0" x2="741.0" y1="122.0" y2="122.0" stroke="#364A91" stroke-width="3"/>
+<text x="748.0" y="126.0" fill="#172b3a" font-size="13" font-weight="bold" text-anchor="start">United States</text>
+<text x="748.0" y="141.0" fill="#364A91" font-size="12" font-weight="normal" text-anchor="start">2025: 2.3%</text>
+<polyline points="75.00,205.50 283.33,307.00 491.67,289.50 700.00,279.00" stroke="#137C80" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<circle cx="700.00" cy="279.00" r="3.3" fill="#137C80"/>
+<line x1="721.0" x2="741.0" y1="153.0" y2="153.0" stroke="#137C80" stroke-width="3"/>
+<text x="748.0" y="157.0" fill="#172b3a" font-size="13" font-weight="bold" text-anchor="start">Euro area</text>
+<text x="748.0" y="172.0" fill="#137C80" font-size="12" font-weight="normal" text-anchor="start">2025: 1.2%</text>
+<polyline points="75.00,216.00 283.33,139.00 491.67,146.00 700.00,146.00" stroke="#C26727" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<circle cx="700.00" cy="146.00" r="3.3" fill="#C26727"/>
+<line x1="721.0" x2="741.0" y1="184.0" y2="184.0" stroke="#C26727" stroke-width="3"/>
+<text x="748.0" y="188.0" fill="#172b3a" font-size="13" font-weight="bold" text-anchor="start">China</text>
+<text x="748.0" y="203.0" fill="#C26727" font-size="12" font-weight="normal" text-anchor="start">2025: 5.0%</text>
+<polyline points="75.00,286.00 283.33,261.50 491.67,317.50 700.00,279.00" stroke="#99648A" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<circle cx="700.00" cy="279.00" r="3.3" fill="#99648A"/>
+<line x1="721.0" x2="741.0" y1="215.0" y2="215.0" stroke="#99648A" stroke-width="3"/>
+<text x="748.0" y="219.0" fill="#172b3a" font-size="13" font-weight="bold" text-anchor="start">Japan</text>
+<text x="748.0" y="234.0" fill="#99648A" font-size="12" font-weight="normal" text-anchor="start">2025: 1.2%</text>
+<polyline points="75.00,230.00 283.33,272.00 491.67,251.00 700.00,282.50" stroke="#607284" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<circle cx="700.00" cy="282.50" r="3.3" fill="#607284"/>
+<line x1="721.0" x2="741.0" y1="246.0" y2="246.0" stroke="#607284" stroke-width="3"/>
+<text x="748.0" y="250.0" fill="#172b3a" font-size="13" font-weight="bold" text-anchor="start">South Korea</text>
+<text x="748.0" y="265.0" fill="#607284" font-size="12" font-weight="normal" text-anchor="start">2025: 1.1%</text>
+<polyline points="75.00,202.00 283.33,279.00 491.67,265.00 700.00,254.50" stroke="#2D875C" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<circle cx="700.00" cy="254.50" r="3.3" fill="#2D875C"/>
+<line x1="721.0" x2="741.0" y1="277.0" y2="277.0" stroke="#2D875C" stroke-width="3"/>
+<text x="748.0" y="281.0" fill="#172b3a" font-size="13" font-weight="bold" text-anchor="start">Canada</text>
+<text x="748.0" y="296.0" fill="#2D875C" font-size="12" font-weight="normal" text-anchor="start">2025: 1.9%</text>
+<text x="26.0" y="380.0" fill="#172b3a" font-size="17" font-weight="bold" text-anchor="start">Consumer price inflation</text>
+<text x="75.0" y="398.0" fill="#172b3a" font-size="12" font-weight="normal" text-anchor="start">Annual percent change</text>
+<line x1="75.0" x2="700.0" y1="611.0" y2="611.0" stroke="#8698a3" stroke-width="1"/>
+<text x="67.0" y="615.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">0</text>
+<line x1="75.0" x2="700.0" y1="569.0" y2="569.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="573.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">2</text>
+<line x1="75.0" x2="700.0" y1="527.0" y2="527.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="531.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">4</text>
+<line x1="75.0" x2="700.0" y1="485.0" y2="485.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="489.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">6</text>
+<line x1="75.0" x2="700.0" y1="443.0" y2="443.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="447.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">8</text>
+<line x1="75.0" x2="700.0" y1="401.0" y2="401.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="405.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">10</text>
+<line x1="75.0" x2="75.0" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="75.0" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2022</text>
+<line x1="283.3" x2="283.3" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="283.3" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2023</text>
+<line x1="491.7" x2="491.7" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="491.7" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2024</text>
+<line x1="700.0" x2="700.0" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="700.0" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2025</text>
+<polyline points="75.00,443.00 283.33,524.90 491.67,548.00 700.00,554.30" stroke="#364A91" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<circle cx="700.00" cy="554.30" r="3.3" fill="#364A91"/>
+<line x1="721.0" x2="741.0" y1="412.0" y2="412.0" stroke="#364A91" stroke-width="3"/>
+<text x="748.0" y="416.0" fill="#172b3a" font-size="13" font-weight="bold" text-anchor="start">United States</text>
+<text x="748.0" y="431.0" fill="#364A91" font-size="12" font-weight="normal" text-anchor="start">2025: 2.7%</text>
+<polyline points="75.00,434.60 283.33,497.60 491.67,560.60 700.00,566.90" stroke="#137C80" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<circle cx="700.00" cy="566.90" r="3.3" fill="#137C80"/>
+<line x1="721.0" x2="741.0" y1="443.0" y2="443.0" stroke="#137C80" stroke-width="3"/>
+<text x="748.0" y="447.0" fill="#172b3a" font-size="13" font-weight="bold" text-anchor="start">Euro area</text>
+<text x="748.0" y="462.0" fill="#137C80" font-size="12" font-weight="normal" text-anchor="start">2025: 2.1%</text>
+<polyline points="75.00,571.10 283.33,606.80 491.67,606.80 700.00,611.00" stroke="#C26727" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<circle cx="700.00" cy="611.00" r="3.3" fill="#C26727"/>
+<line x1="721.0" x2="741.0" y1="474.0" y2="474.0" stroke="#C26727" stroke-width="3"/>
+<text x="748.0" y="478.0" fill="#172b3a" font-size="13" font-weight="bold" text-anchor="start">China</text>
+<text x="748.0" y="493.0" fill="#C26727" font-size="12" font-weight="normal" text-anchor="start">2025: 0.0%</text>
+<polyline points="75.00,558.50 283.33,541.70 491.67,554.30 700.00,543.80" stroke="#99648A" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<circle cx="700.00" cy="543.80" r="3.3" fill="#99648A"/>
+<line x1="721.0" x2="741.0" y1="505.0" y2="505.0" stroke="#99648A" stroke-width="3"/>
+<text x="748.0" y="509.0" fill="#172b3a" font-size="13" font-weight="bold" text-anchor="start">Japan</text>
+<text x="748.0" y="524.0" fill="#99648A" font-size="12" font-weight="normal" text-anchor="start">2025: 3.2%</text>
+<polyline points="75.00,503.90 283.33,535.40 491.67,562.70 700.00,566.90" stroke="#607284" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<circle cx="700.00" cy="566.90" r="3.3" fill="#607284"/>
+<line x1="721.0" x2="741.0" y1="536.0" y2="536.0" stroke="#607284" stroke-width="3"/>
+<text x="748.0" y="540.0" fill="#172b3a" font-size="13" font-weight="bold" text-anchor="start">South Korea</text>
+<text x="748.0" y="555.0" fill="#607284" font-size="12" font-weight="normal" text-anchor="start">2025: 2.1%</text>
+<polyline points="75.00,468.20 283.33,529.10 491.67,560.60 700.00,566.90" stroke="#2D875C" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<circle cx="700.00" cy="566.90" r="3.3" fill="#2D875C"/>
+<line x1="721.0" x2="741.0" y1="567.0" y2="567.0" stroke="#2D875C" stroke-width="3"/>
+<text x="748.0" y="571.0" fill="#172b3a" font-size="13" font-weight="bold" text-anchor="start">Canada</text>
+<text x="748.0" y="586.0" fill="#2D875C" font-size="12" font-weight="normal" text-anchor="start">2025: 2.1%</text>
+<line x1="26.0" x2="974.0" y1="673.0" y2="673.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="26.0" y="691.0" fill="#526674" font-size="12" font-weight="normal" text-anchor="start">Source: IMF WEO October 2023, 2024, 2025 and 2026 Annex Tables 1.1.1–1.1.3; prior completed year only.</text>
+<text x="26.0" y="710.0" fill="#526674" font-size="12" font-weight="normal" text-anchor="start">Annually changing vintage, not restated common-vintage history. India fiscal-year estimates separately in data; not mixed here.</text>
+<text x="26.0" y="729.0" fill="#526674" font-size="12" font-weight="normal" text-anchor="start">Real GDP growth in national volume terms; annual average consumer price inflation, not December-over-December.</text>
+</g></svg>

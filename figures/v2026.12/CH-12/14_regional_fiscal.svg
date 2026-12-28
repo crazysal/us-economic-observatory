@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="767" viewBox="0 0 1000 767">
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="26.0" y="38.0" fill="#172b3a" font-size="25" font-weight="bold" text-anchor="start">US and Canada had higher gross debt than Mexico</text>
+<text x="26.0" y="62.0" fill="#172b3a" font-size="15" font-weight="normal" text-anchor="start">IMF Western Hemisphere REO · 2025 general-government fiscal estimates, October 2026 vintage</text>
+<text x="26.0" y="90.0" fill="#172b3a" font-size="17" font-weight="bold" text-anchor="start">Gross general-government debt</text>
+<text x="304.0" y="108.0" fill="#172b3a" font-size="12" font-weight="normal" text-anchor="start">Percent of GDP, 2025 estimate</text>
+<line x1="378.7" x2="378.7" y1="111.0" y2="321.0" stroke="#8495a1" stroke-width="1.3"/>
+<line x1="378.7" x2="378.7" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="378.7" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">0</text>
+<line x1="566.2" x2="566.2" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="566.2" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">50</text>
+<line x1="753.8" x2="753.8" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="753.8" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">100</text>
+<text x="26.0" y="150.0" fill="#172b3a" font-size="13" font-weight="normal" text-anchor="start">United States</text>
+<rect x="378.7" y="137.0" width="466.7" height="18.0" fill="#364A91"/>
+<text x="851.3" y="150.0" fill="#364A91" font-size="12" font-weight="bold" text-anchor="start">124.4%</text>
+<text x="26.0" y="220.0" fill="#172b3a" font-size="13" font-weight="normal" text-anchor="start">Canada</text>
+<rect x="378.7" y="207.0" width="426.2" height="18.0" fill="#137C80"/>
+<text x="810.8" y="220.0" fill="#137C80" font-size="12" font-weight="bold" text-anchor="start">113.6%</text>
+<text x="26.0" y="290.0" fill="#172b3a" font-size="13" font-weight="normal" text-anchor="start">Mexico</text>
+<rect x="378.7" y="277.0" width="231.5" height="18.0" fill="#C26727"/>
+<text x="616.1" y="290.0" fill="#C26727" font-size="12" font-weight="bold" text-anchor="start">61.7%</text>
+<text x="26.0" y="380.0" fill="#172b3a" font-size="17" font-weight="bold" text-anchor="start">General-government primary balance</text>
+<text x="304.0" y="398.0" fill="#172b3a" font-size="12" font-weight="normal" text-anchor="start">Percent of GDP, 2025 estimate</text>
+<line x1="735.5" x2="735.5" y1="401.0" y2="611.0" stroke="#8495a1" stroke-width="1.3"/>
+<line x1="369.5" x2="369.5" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="369.5" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">-4</text>
+<line x1="552.5" x2="552.5" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="552.5" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">-2</text>
+<line x1="735.5" x2="735.5" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="735.5" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">0</text>
+<line x1="918.5" x2="918.5" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="918.5" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2</text>
+<text x="26.0" y="440.0" fill="#172b3a" font-size="13" font-weight="normal" text-anchor="start">United States</text>
+<rect x="378.7" y="427.0" width="356.9" height="18.0" fill="#364A91"/>
+<text x="372.7" y="440.0" fill="#364A91" font-size="12" font-weight="bold" text-anchor="end">-3.9%</text>
+<text x="26.0" y="510.0" fill="#172b3a" font-size="13" font-weight="normal" text-anchor="start">Canada</text>
+<rect x="561.7" y="497.0" width="173.9" height="18.0" fill="#137C80"/>
+<text x="555.7" y="510.0" fill="#137C80" font-size="12" font-weight="bold" text-anchor="end">-1.9%</text>
+<text x="26.0" y="580.0" fill="#172b3a" font-size="13" font-weight="normal" text-anchor="start">Mexico</text>
+<rect x="735.5" y="567.0" width="109.8" height="18.0" fill="#C26727"/>
+<text x="851.3" y="580.0" fill="#C26727" font-size="12" font-weight="bold" text-anchor="start">1.2%</text>
+<line x1="26.0" x2="974.0" y1="673.0" y2="673.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="26.0" y="691.0" fill="#526674" font-size="12" font-weight="normal" text-anchor="start">Source: IMF October 2026 Regional Economic Outlook, Western Hemisphere, Appendix Table 1.2.</text>
+<text x="26.0" y="710.0" fill="#526674" font-size="12" font-weight="normal" text-anchor="start">General government, not US Treasury federal-only debt. National institutional coverage and conventions differ.</text>
+<text x="26.0" y="729.0" fill="#526674" font-size="12" font-weight="normal" text-anchor="start">Primary balance excludes interest; negative = deficit. Conditional 2026–28 projections retained separately in the evidence.</text>
+</g></svg>

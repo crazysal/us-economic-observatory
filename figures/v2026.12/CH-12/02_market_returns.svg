@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="767" viewBox="0 0 1000 767">
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="26.0" y="38.0" fill="#172b3a" font-size="25" font-weight="bold" text-anchor="start">Equal-weight fund outperformed cap-weight fund in 2026</text>
+<text x="26.0" y="62.0" fill="#172b3a" font-size="15" font-weight="normal" text-anchor="start">Issuer-reported fund performance · September fiscal years 2019–26; Jan–Nov 2026 YTD</text>
+<text x="26.0" y="90.0" fill="#172b3a" font-size="17" font-weight="bold" text-anchor="start">SPY fiscal-year return versus undistributed NAV change</text>
+<text x="75.0" y="108.0" fill="#172b3a" font-size="12" font-weight="normal" text-anchor="start">Percent; FY ending September 30</text>
+<line x1="75.0" x2="700.0" y1="321.0" y2="321.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="325.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">-20</text>
+<line x1="75.0" x2="700.0" y1="251.0" y2="251.0" stroke="#8698a3" stroke-width="1"/>
+<text x="67.0" y="255.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">0</text>
+<line x1="75.0" x2="700.0" y1="181.0" y2="181.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="185.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">20</text>
+<line x1="75.0" x2="700.0" y1="111.0" y2="111.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="115.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">40</text>
+<line x1="75.0" x2="75.0" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="75.0" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2019</text>
+<line x1="164.3" x2="164.3" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="164.3" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2020</text>
+<line x1="253.6" x2="253.6" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="253.6" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2021</text>
+<line x1="342.9" x2="342.9" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="342.9" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2022</text>
+<line x1="432.1" x2="432.1" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="432.1" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2023</text>
+<line x1="521.4" x2="521.4" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="521.4" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2024</text>
+<line x1="610.7" x2="610.7" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="610.7" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2025</text>
+<line x1="700.0" x2="700.0" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="700.0" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2026</text>
+<polyline points="75.00,236.62 164.29,198.57 253.57,146.74 342.86,305.36 432.14,175.93 521.43,124.47 610.71,189.89 700.00,196.40" stroke="#364A91" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<circle cx="700.00" cy="196.40" r="3.3" fill="#364A91"/>
+<line x1="721.0" x2="741.0" y1="122.0" y2="122.0" stroke="#364A91" stroke-width="3"/>
+<text x="748.0" y="126.0" fill="#172b3a" font-size="13" font-weight="bold" text-anchor="start">Total return</text>
+<text x="748.0" y="141.0" fill="#364A91" font-size="12" font-weight="normal" text-anchor="start">2026: 15.6%</text>
+<polyline points="75.00,243.51 164.29,205.73 253.57,152.84 342.86,309.65 432.14,182.41 521.43,130.81 610.71,194.75 700.00,200.59" stroke="#137C80" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<circle cx="700.00" cy="200.59" r="3.3" fill="#137C80"/>
+<line x1="721.0" x2="741.0" y1="153.0" y2="153.0" stroke="#137C80" stroke-width="3"/>
+<text x="748.0" y="157.0" fill="#172b3a" font-size="13" font-weight="bold" text-anchor="start">NAV change</text>
+<text x="748.0" y="172.0" fill="#137C80" font-size="12" font-weight="normal" text-anchor="start">2026: 14.4%</text>
+<text x="26.0" y="380.0" fill="#172b3a" font-size="17" font-weight="bold" text-anchor="start">Same-window YTD total returns through November 30, 2026</text>
+<text x="304.0" y="398.0" fill="#172b3a" font-size="12" font-weight="normal" text-anchor="start">Percent, NAV total return</text>
+<line x1="378.7" x2="378.7" y1="401.0" y2="611.0" stroke="#8495a1" stroke-width="1.3"/>
+<line x1="378.7" x2="378.7" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="378.7" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">0</text>
+<line x1="533.7" x2="533.7" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="533.7" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">5</text>
+<line x1="688.7" x2="688.7" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="688.7" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">10</text>
+<line x1="843.8" x2="843.8" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="843.8" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">15</text>
+<text x="26.0" y="457.5" fill="#172b3a" font-size="13" font-weight="normal" text-anchor="start">SPY · cap-weight proxy</text>
+<rect x="378.7" y="444.5" width="257.4" height="18.0" fill="#364A91"/>
+<text x="642.0" y="457.5" fill="#364A91" font-size="12" font-weight="bold" text-anchor="start">8.3%</text>
+<text x="26.0" y="562.5" fill="#172b3a" font-size="13" font-weight="normal" text-anchor="start">RSP · equal-weight proxy</text>
+<rect x="378.7" y="549.5" width="466.7" height="18.0" fill="#137C80"/>
+<text x="851.3" y="562.5" fill="#137C80" font-size="12" font-weight="bold" text-anchor="start">15.1%</text>
+<line x1="26.0" x2="974.0" y1="673.0" y2="673.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="26.0" y="691.0" fill="#526674" font-size="12" font-weight="normal" text-anchor="start">Source: SPY 2022 and 2026 SEC N-30D Financial Highlights; State Street and Invesco Nov 30 issuer performance displays.</text>
+<text x="26.0" y="710.0" fill="#526674" font-size="12" font-weight="normal" text-anchor="start">Panel A: NAV appreciation excludes distributions; total returns reinvest distributions, net of fund expenses. NAV is not exchange price.</text>
+<text x="26.0" y="729.0" fill="#526674" font-size="12" font-weight="normal" text-anchor="start">Panel B: equal-weight relative return is a breadth proxy (not fraction of stocks rising); 6.75 pp difference. Not licensed index data.</text>
+</g></svg>

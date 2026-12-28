@@ -1,0 +1,1131 @@
+{
+  "schema_version": 1,
+  "release_id": "v2026.12",
+  "chapter": "CH-12",
+  "mode": "real",
+  "approval_status": "approved",
+  "approval_ref": "https://github.com/crazysal/us-economic-observatory/issues/14",
+  "series": [
+    {
+      "series_id": "gdp_nominal",
+      "definition_version": "1",
+      "source_key": "BEA_NIPA",
+      "selector": "GDP",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Published 2026-12-23 vintage verified from displayed update and dated publisher release; freeze values and metadata locally.",
+      "coverage_note": "2000-01-01 to 2026Q3; 107 observations. Current-dollar annualized level. Exact accepted CH-01 definition and observation IDs retained.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/GDP",
+      "vintage_evidence_url": "https://bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd",
+      "rights_evidence_url": "https://www.bea.gov/about/policies-and-information/linking"
+    },
+    {
+      "series_id": "MCOILWTICO",
+      "definition_version": "1",
+      "source_key": "U.S. Energy Information Administration",
+      "selector": "MCOILWTICO",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "EIA via FRED, monthly nominal benchmark spot price, not retail or realized import price. Exact accepted CH-08 definition and observation IDs retained.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/MCOILWTICO.txt",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/MCOILWTICO.txt",
+      "rights_evidence_url": "https://www.eia.gov/about/copyrights_reuse.php"
+    },
+    {
+      "series_id": "FEDFUNDS",
+      "definition_version": "1",
+      "source_key": "Board of Governors of the Federal Reserve System (US)",
+      "selector": "FEDFUNDS",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Monthly averages of daily rates; Treasury constant maturities are quoted yields, not bond returns. FII10 is inflation-indexed TIPS real market yield, not ex-post policy rate. Exact accepted CH-10 definition and observation IDs retained.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/FEDFUNDS",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/FEDFUNDS",
+      "rights_evidence_url": "https://fred.stlouisfed.org/legal/"
+    },
+    {
+      "series_id": "GS2",
+      "definition_version": "1",
+      "source_key": "Board of Governors of the Federal Reserve System (US)",
+      "selector": "GS2",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Monthly averages of daily rates; Treasury constant maturities are quoted yields, not bond returns. FII10 is inflation-indexed TIPS real market yield, not ex-post policy rate. Exact accepted CH-10 definition and observation IDs retained.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/GS2",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/GS2",
+      "rights_evidence_url": "https://fred.stlouisfed.org/legal/"
+    },
+    {
+      "series_id": "GS10",
+      "definition_version": "1",
+      "source_key": "Board of Governors of the Federal Reserve System (US)",
+      "selector": "GS10",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Monthly averages of daily rates; Treasury constant maturities are quoted yields, not bond returns. FII10 is inflation-indexed TIPS real market yield, not ex-post policy rate. Exact accepted CH-10 definition and observation IDs retained.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/GS10",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/GS10",
+      "rights_evidence_url": "https://fred.stlouisfed.org/legal/"
+    },
+    {
+      "series_id": "FII10",
+      "definition_version": "1",
+      "source_key": "Board of Governors of the Federal Reserve System (US)",
+      "selector": "FII10",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Monthly averages of daily rates; Treasury constant maturities are quoted yields, not bond returns. FII10 is inflation-indexed TIPS real market yield, not ex-post policy rate. Exact accepted CH-10 definition and observation IDs retained.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/FII10",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/FII10",
+      "rights_evidence_url": "https://fred.stlouisfed.org/legal/"
+    },
+    {
+      "series_id": "IEABC",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Economic Analysis",
+      "selector": "IEABC",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "ITA Table 1.2 SA quarterly flow, not SAAR; December 18 displayed vintage. Q3 is initial estimate. Financial-account balance sign is net lending positive / net borrowing negative; separate from current account and capital account. Goods and services ITA differs from monthly Census/BEA CH-09 trade vintage.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/IEABC",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/IEABC",
+      "rights_evidence_url": "https://fred.stlouisfed.org/legal/"
+    },
+    {
+      "series_id": "IEABCG",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Economic Analysis",
+      "selector": "IEABCG",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "ITA Table 1.2 SA quarterly flow, not SAAR; December 18 displayed vintage. Q3 is initial estimate. Financial-account balance sign is net lending positive / net borrowing negative; separate from current account and capital account. Goods and services ITA differs from monthly Census/BEA CH-09 trade vintage.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/IEABCG",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/IEABCG",
+      "rights_evidence_url": "https://fred.stlouisfed.org/legal/"
+    },
+    {
+      "series_id": "IEABCS",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Economic Analysis",
+      "selector": "IEABCS",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "ITA Table 1.2 SA quarterly flow, not SAAR; December 18 displayed vintage. Q3 is initial estimate. Financial-account balance sign is net lending positive / net borrowing negative; separate from current account and capital account. Goods and services ITA differs from monthly Census/BEA CH-09 trade vintage.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/IEABCS",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/IEABCS",
+      "rights_evidence_url": "https://fred.stlouisfed.org/legal/"
+    },
+    {
+      "series_id": "IEABCPI",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Economic Analysis",
+      "selector": "IEABCPI",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "ITA Table 1.2 SA quarterly flow, not SAAR; December 18 displayed vintage. Q3 is initial estimate. Financial-account balance sign is net lending positive / net borrowing negative; separate from current account and capital account. Goods and services ITA differs from monthly Census/BEA CH-09 trade vintage.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/IEABCPI",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/IEABCPI",
+      "rights_evidence_url": "https://fred.stlouisfed.org/legal/"
+    },
+    {
+      "series_id": "IEABCSI",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Economic Analysis",
+      "selector": "IEABCSI",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "ITA Table 1.2 SA quarterly flow, not SAAR; December 18 displayed vintage. Q3 is initial estimate. Financial-account balance sign is net lending positive / net borrowing negative; separate from current account and capital account. Goods and services ITA differs from monthly Census/BEA CH-09 trade vintage.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/IEABCSI",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/IEABCSI",
+      "rights_evidence_url": "https://fred.stlouisfed.org/legal/"
+    },
+    {
+      "series_id": "IEANLF",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Economic Analysis",
+      "selector": "IEANLF",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "ITA Table 1.2 SA quarterly flow, not SAAR; December 18 displayed vintage. Q3 is initial estimate. Financial-account balance sign is net lending positive / net borrowing negative; separate from current account and capital account. Goods and services ITA differs from monthly Census/BEA CH-09 trade vintage.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/IEANLF",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/IEANLF",
+      "rights_evidence_url": "https://fred.stlouisfed.org/legal/"
+    },
+    {
+      "series_id": "IIPUSNETIQ",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Economic Analysis",
+      "selector": "IIPUSNETIQ",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "IIP Table 1.1 end-quarter levels; financial derivatives included; changes include transactions, valuation and other changes. Q3 initial estimate. Positions not debt, income or annual flow.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/IIPUSNETIQ",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/IIPUSNETIQ",
+      "rights_evidence_url": "https://fred.stlouisfed.org/legal/"
+    },
+    {
+      "series_id": "IIPUSASSQ",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Economic Analysis",
+      "selector": "IIPUSASSQ",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "IIP Table 1.1 end-quarter levels; financial derivatives included; changes include transactions, valuation and other changes. Q3 initial estimate. Positions not debt, income or annual flow.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/IIPUSASSQ",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/IIPUSASSQ",
+      "rights_evidence_url": "https://fred.stlouisfed.org/legal/"
+    },
+    {
+      "series_id": "IIPUSLIAQ",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Economic Analysis",
+      "selector": "IIPUSLIAQ",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "IIP Table 1.1 end-quarter levels; financial derivatives included; changes include transactions, valuation and other changes. Q3 initial estimate. Positions not debt, income or annual flow.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/IIPUSLIAQ",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/IIPUSLIAQ",
+      "rights_evidence_url": "https://fred.stlouisfed.org/legal/"
+    },
+    {
+      "series_id": "BOGZ1LM883164105Q",
+      "definition_version": "1",
+      "source_key": "Board of Governors of the Federal Reserve System (US)",
+      "selector": "BOGZ1LM883164105Q",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Z.1 Financial Accounts all domestic sectors corporate equity liabilities; estimated market value includes equity types beyond listed large caps. Not index return or issuance.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/BOGZ1LM883164105Q",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/BOGZ1LM883164105Q",
+      "rights_evidence_url": "https://fred.stlouisfed.org/legal/"
+    },
+    {
+      "series_id": "FDHBFIN",
+      "definition_version": "1",
+      "source_key": "U.S. Department of the Treasury. Fiscal Service",
+      "selector": "FDHBFIN",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Treasury Bulletin reported quarter-end measure; independent historical context, not spliced to TIC monthly holdings; different reports and valuation treatment.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/FDHBFIN",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/FDHBFIN",
+      "rights_evidence_url": "https://fred.stlouisfed.org/legal/"
+    },
+    {
+      "series_id": "TWEXBGSMTH",
+      "definition_version": "1",
+      "source_key": "Board of Governors of the Federal Reserve System (US)",
+      "selector": "TWEXBGSMTH",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Federal Reserve broad trade-weighted dollar index; real index adjusts for relative consumer prices. Increase indicates appreciation; not DXY or bilateral exchange rate.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/TWEXBGSMTH",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/TWEXBGSMTH",
+      "rights_evidence_url": "https://fred.stlouisfed.org/legal/"
+    },
+    {
+      "series_id": "RTWEXBGS",
+      "definition_version": "1",
+      "source_key": "Board of Governors of the Federal Reserve System (US)",
+      "selector": "RTWEXBGS",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Federal Reserve broad trade-weighted dollar index; real index adjusts for relative consumer prices. Increase indicates appreciation; not DXY or bilateral exchange rate.",
+      "definition_evidence_url": "https://fred.stlouisfed.org/data/RTWEXBGS",
+      "vintage_evidence_url": "https://fred.stlouisfed.org/data/RTWEXBGS",
+      "rights_evidence_url": "https://fred.stlouisfed.org/legal/"
+    },
+    {
+      "series_id": "ebp",
+      "definition_version": "1",
+      "source_key": "Board of Governors of the Federal Reserve System (US)",
+      "selector": "Financial Stability Report November 2026 Figure 1.9",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "reference_only",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Fed staff model residual after expected default losses; historical mean zero; underlying private data not reproduced. Selected quarter-ending months, latest Sep 2026; no October interpolation.",
+      "definition_evidence_url": "https://www.federalreserve.gov/publications/2026-november-financial-stability-report-accessibility-tables.htm",
+      "vintage_evidence_url": "https://www.federalreserve.gov/publications/2026-november-financial-stability-report-accessibility-tables.htm",
+      "rights_evidence_url": "https://www.federalreserve.gov/linkingpolicy.htm"
+    },
+    {
+      "series_id": "bbb_oas_approx",
+      "definition_version": "1",
+      "source_key": "Board of Governors of the Federal Reserve System (US)",
+      "selector": "FSR November 2026 accessibility narrative Figure 1.8",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "reference_only",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Approximate value explicitly stated in Fed accessible narrative, as of Oct 28 data close; underlying ICE series restricted, no exact history or raw data. Not a model residual.",
+      "definition_evidence_url": "https://www.federalreserve.gov/publications/2026-november-financial-stability-report-accessibility-tables.htm",
+      "vintage_evidence_url": "https://www.federalreserve.gov/publications/2026-november-financial-stability-report-accessibility-tables.htm",
+      "rights_evidence_url": "https://www.federalreserve.gov/linkingpolicy.htm"
+    },
+    {
+      "series_id": "hy_oas_approx",
+      "definition_version": "1",
+      "source_key": "Board of Governors of the Federal Reserve System (US)",
+      "selector": "FSR November 2026 accessibility narrative Figure 1.8",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "reference_only",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Approximate value explicitly stated in Fed accessible narrative, as of Oct 28 data close; underlying ICE series restricted, no exact history or raw data. Not a model residual.",
+      "definition_evidence_url": "https://www.federalreserve.gov/publications/2026-november-financial-stability-report-accessibility-tables.htm",
+      "vintage_evidence_url": "https://www.federalreserve.gov/publications/2026-november-financial-stability-report-accessibility-tables.htm",
+      "rights_evidence_url": "https://www.federalreserve.gov/linkingpolicy.htm"
+    },
+    {
+      "series_id": "fdi_out",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Economic Analysis",
+      "selector": "Direct Investment by Country and Industry, headline position (historical cost)",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "End-year historical-cost directional positions, not market-value IIP. Original releases except 2020 position revised in July 2022; selected as-published vintages, not a restated historical series.",
+      "definition_evidence_url": "https://www.bea.gov/news/2026/direct-investment-country-and-industry-2025",
+      "vintage_evidence_url": "https://www.bea.gov/news/2026/direct-investment-country-and-industry-2025",
+      "rights_evidence_url": "https://www.bea.gov/about/policies-and-information"
+    },
+    {
+      "series_id": "fdi_in",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Economic Analysis",
+      "selector": "Direct Investment by Country and Industry, headline position (historical cost)",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "End-year historical-cost directional positions, not market-value IIP. Original releases except 2020 position revised in July 2022; selected as-published vintages, not a restated historical series.",
+      "definition_evidence_url": "https://www.bea.gov/news/2026/direct-investment-country-and-industry-2025",
+      "vintage_evidence_url": "https://www.bea.gov/news/2026/direct-investment-country-and-industry-2025",
+      "rights_evidence_url": "https://www.bea.gov/about/policies-and-information"
+    },
+    {
+      "series_id": "fdi_new_total",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Economic Analysis",
+      "selector": "New Foreign Direct Investment in the United States, first-year expenditures by type",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "First-year spending on acquired/established/expanded businesses; total not net financial-account FDI flow. Selected revised 2020\u201324 values from subsequent dated releases; 2019 first release, 2025 initial; rounding differences. 2026 data not yet released.",
+      "definition_evidence_url": "https://www.bea.gov/news/2026/new-foreign-direct-investment-united-states-2025",
+      "vintage_evidence_url": "https://www.bea.gov/news/2026/new-foreign-direct-investment-united-states-2025",
+      "rights_evidence_url": "https://www.bea.gov/about/policies-and-information"
+    },
+    {
+      "series_id": "fdi_new_acq",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Economic Analysis",
+      "selector": "New Foreign Direct Investment in the United States, first-year expenditures by type",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "First-year spending on acquired/established/expanded businesses; total not net financial-account FDI flow. Selected revised 2020\u201324 values from subsequent dated releases; 2019 first release, 2025 initial; rounding differences. 2026 data not yet released.",
+      "definition_evidence_url": "https://www.bea.gov/news/2026/new-foreign-direct-investment-united-states-2025",
+      "vintage_evidence_url": "https://www.bea.gov/news/2026/new-foreign-direct-investment-united-states-2025",
+      "rights_evidence_url": "https://www.bea.gov/about/policies-and-information"
+    },
+    {
+      "series_id": "fdi_new_est",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Economic Analysis",
+      "selector": "New Foreign Direct Investment in the United States, first-year expenditures by type",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "First-year spending on acquired/established/expanded businesses; total not net financial-account FDI flow. Selected revised 2020\u201324 values from subsequent dated releases; 2019 first release, 2025 initial; rounding differences. 2026 data not yet released.",
+      "definition_evidence_url": "https://www.bea.gov/news/2026/new-foreign-direct-investment-united-states-2025",
+      "vintage_evidence_url": "https://www.bea.gov/news/2026/new-foreign-direct-investment-united-states-2025",
+      "rights_evidence_url": "https://www.bea.gov/about/policies-and-information"
+    },
+    {
+      "series_id": "fdi_new_exp",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Economic Analysis",
+      "selector": "New Foreign Direct Investment in the United States, first-year expenditures by type",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "First-year spending on acquired/established/expanded businesses; total not net financial-account FDI flow. Selected revised 2020\u201324 values from subsequent dated releases; 2019 first release, 2025 initial; rounding differences. 2026 data not yet released.",
+      "definition_evidence_url": "https://www.bea.gov/news/2026/new-foreign-direct-investment-united-states-2025",
+      "vintage_evidence_url": "https://www.bea.gov/news/2026/new-foreign-direct-investment-united-states-2025",
+      "rights_evidence_url": "https://www.bea.gov/about/policies-and-information"
+    },
+    {
+      "series_id": "fdi_new_employees",
+      "definition_version": "1",
+      "source_key": "U.S. Bureau of Economic Analysis",
+      "selector": "New FDI press release current employment",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Employees at affected firms; not incremental jobs created; primarily acquisitions.",
+      "definition_evidence_url": "https://www.bea.gov/news/2026/new-foreign-direct-investment-united-states-2025",
+      "vintage_evidence_url": "https://www.bea.gov/news/2026/new-foreign-direct-investment-united-states-2025",
+      "rights_evidence_url": "https://www.bea.gov/about/policies-and-information"
+    },
+    {
+      "series_id": "tic_holdings",
+      "definition_version": "1",
+      "source_key": "U.S. Department of the Treasury",
+      "selector": "TIC Table 5 Major Foreign Holders, end-month",
+      "geographies": [
+        "BE",
+        "CA",
+        "CN",
+        "GB",
+        "IN",
+        "JP",
+        "KY",
+        "LU",
+        "TOTAL"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "TIC SLT/BL2 estimates, country of custody may differ from ultimate owner. Marketable and nonmarketable; no denominator share of Treasury debt without valuation reconciliation. Dec 15 release; monthly Oct 2025\u2013Oct 2026.",
+      "definition_evidence_url": "https://ticdata.treasury.gov/resource-center/data-chart-center/tic/Documents/slt_table5.html",
+      "vintage_evidence_url": "https://ticdata.treasury.gov/resource-center/data-chart-center/tic/Documents/slt_table5.html",
+      "rights_evidence_url": "https://home.treasury.gov/footer/privacy-policy"
+    },
+    {
+      "series_id": "tic_official",
+      "definition_version": "1",
+      "source_key": "U.S. Department of the Treasury",
+      "selector": "TIC Table 5 Major Foreign Holders, end-month",
+      "geographies": [
+        "OFFICIAL"
+      ],
+      "redistribution_status": "permitted",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "TIC SLT/BL2 estimates, country of custody may differ from ultimate owner. Marketable and nonmarketable; no denominator share of Treasury debt without valuation reconciliation. Dec 15 release; monthly Oct 2025\u2013Oct 2026.",
+      "definition_evidence_url": "https://ticdata.treasury.gov/resource-center/data-chart-center/tic/Documents/slt_table5.html",
+      "vintage_evidence_url": "https://ticdata.treasury.gov/resource-center/data-chart-center/tic/Documents/slt_table5.html",
+      "rights_evidence_url": "https://home.treasury.gov/footer/privacy-policy"
+    },
+    {
+      "series_id": "wb_gold_annual",
+      "definition_version": "1",
+      "source_key": "World Bank",
+      "selector": "Pink Sheet Dec 2026 Gold, annual average",
+      "geographies": [
+        "WORLD"
+      ],
+      "redistribution_status": "reference_only",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "World Bank published averages, not end-date spot or investment return. Annual, quarterly and monthly kept separate; USD nominal, global benchmark. No republished raw spreadsheet.",
+      "definition_evidence_url": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Pink-Sheet-December-2026.pdf",
+      "vintage_evidence_url": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Pink-Sheet-December-2026.pdf",
+      "rights_evidence_url": "https://www.worldbank.org/en/about/legal/terms-of-use-for-datasets"
+    },
+    {
+      "series_id": "wb_gold_quarterly",
+      "definition_version": "1",
+      "source_key": "World Bank",
+      "selector": "Pink Sheet Dec 2026 Gold, quarterly average",
+      "geographies": [
+        "WORLD"
+      ],
+      "redistribution_status": "reference_only",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "World Bank published averages, not end-date spot or investment return. Annual, quarterly and monthly kept separate; USD nominal, global benchmark. No republished raw spreadsheet.",
+      "definition_evidence_url": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Pink-Sheet-December-2026.pdf",
+      "vintage_evidence_url": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Pink-Sheet-December-2026.pdf",
+      "rights_evidence_url": "https://www.worldbank.org/en/about/legal/terms-of-use-for-datasets"
+    },
+    {
+      "series_id": "wb_gold_monthly",
+      "definition_version": "1",
+      "source_key": "World Bank",
+      "selector": "Pink Sheet Dec 2026 Gold, monthly average",
+      "geographies": [
+        "WORLD"
+      ],
+      "redistribution_status": "reference_only",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "World Bank published averages, not end-date spot or investment return. Annual, quarterly and monthly kept separate; USD nominal, global benchmark. No republished raw spreadsheet.",
+      "definition_evidence_url": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Pink-Sheet-December-2026.pdf",
+      "vintage_evidence_url": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Pink-Sheet-December-2026.pdf",
+      "rights_evidence_url": "https://www.worldbank.org/en/about/legal/terms-of-use-for-datasets"
+    },
+    {
+      "series_id": "wb_copper_annual",
+      "definition_version": "1",
+      "source_key": "World Bank",
+      "selector": "Pink Sheet Dec 2026 Copper, annual average",
+      "geographies": [
+        "WORLD"
+      ],
+      "redistribution_status": "reference_only",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "World Bank published averages, not end-date spot or investment return. Annual, quarterly and monthly kept separate; USD nominal, global benchmark. No republished raw spreadsheet.",
+      "definition_evidence_url": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Pink-Sheet-December-2026.pdf",
+      "vintage_evidence_url": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Pink-Sheet-December-2026.pdf",
+      "rights_evidence_url": "https://www.worldbank.org/en/about/legal/terms-of-use-for-datasets"
+    },
+    {
+      "series_id": "wb_copper_quarterly",
+      "definition_version": "1",
+      "source_key": "World Bank",
+      "selector": "Pink Sheet Dec 2026 Copper, quarterly average",
+      "geographies": [
+        "WORLD"
+      ],
+      "redistribution_status": "reference_only",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "World Bank published averages, not end-date spot or investment return. Annual, quarterly and monthly kept separate; USD nominal, global benchmark. No republished raw spreadsheet.",
+      "definition_evidence_url": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Pink-Sheet-December-2026.pdf",
+      "vintage_evidence_url": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Pink-Sheet-December-2026.pdf",
+      "rights_evidence_url": "https://www.worldbank.org/en/about/legal/terms-of-use-for-datasets"
+    },
+    {
+      "series_id": "wb_copper_monthly",
+      "definition_version": "1",
+      "source_key": "World Bank",
+      "selector": "Pink Sheet Dec 2026 Copper, monthly average",
+      "geographies": [
+        "WORLD"
+      ],
+      "redistribution_status": "reference_only",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "World Bank published averages, not end-date spot or investment return. Annual, quarterly and monthly kept separate; USD nominal, global benchmark. No republished raw spreadsheet.",
+      "definition_evidence_url": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Pink-Sheet-December-2026.pdf",
+      "vintage_evidence_url": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Pink-Sheet-December-2026.pdf",
+      "rights_evidence_url": "https://www.worldbank.org/en/about/legal/terms-of-use-for-datasets"
+    },
+    {
+      "series_id": "wb_energy_annual",
+      "definition_version": "1",
+      "source_key": "World Bank",
+      "selector": "Pink Sheet Dec 2026 Energy price index, annual average",
+      "geographies": [
+        "WORLD"
+      ],
+      "redistribution_status": "reference_only",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "World Bank published averages, not end-date spot or investment return. Annual, quarterly and monthly kept separate; USD nominal, global benchmark. No republished raw spreadsheet.",
+      "definition_evidence_url": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Pink-Sheet-December-2026.pdf",
+      "vintage_evidence_url": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Pink-Sheet-December-2026.pdf",
+      "rights_evidence_url": "https://www.worldbank.org/en/about/legal/terms-of-use-for-datasets"
+    },
+    {
+      "series_id": "wb_energy_quarterly",
+      "definition_version": "1",
+      "source_key": "World Bank",
+      "selector": "Pink Sheet Dec 2026 Energy price index, quarterly average",
+      "geographies": [
+        "WORLD"
+      ],
+      "redistribution_status": "reference_only",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "World Bank published averages, not end-date spot or investment return. Annual, quarterly and monthly kept separate; USD nominal, global benchmark. No republished raw spreadsheet.",
+      "definition_evidence_url": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Pink-Sheet-December-2026.pdf",
+      "vintage_evidence_url": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Pink-Sheet-December-2026.pdf",
+      "rights_evidence_url": "https://www.worldbank.org/en/about/legal/terms-of-use-for-datasets"
+    },
+    {
+      "series_id": "wb_energy_monthly",
+      "definition_version": "1",
+      "source_key": "World Bank",
+      "selector": "Pink Sheet Dec 2026 Energy price index, monthly average",
+      "geographies": [
+        "WORLD"
+      ],
+      "redistribution_status": "reference_only",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "World Bank published averages, not end-date spot or investment return. Annual, quarterly and monthly kept separate; USD nominal, global benchmark. No republished raw spreadsheet.",
+      "definition_evidence_url": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Pink-Sheet-December-2026.pdf",
+      "vintage_evidence_url": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Pink-Sheet-December-2026.pdf",
+      "rights_evidence_url": "https://www.worldbank.org/en/about/legal/terms-of-use-for-datasets"
+    },
+    {
+      "series_id": "wb_metals_annual",
+      "definition_version": "1",
+      "source_key": "World Bank",
+      "selector": "Pink Sheet Dec 2026 Metals and minerals price index, annual average",
+      "geographies": [
+        "WORLD"
+      ],
+      "redistribution_status": "reference_only",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "World Bank published averages, not end-date spot or investment return. Annual, quarterly and monthly kept separate; USD nominal, global benchmark. No republished raw spreadsheet.",
+      "definition_evidence_url": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Pink-Sheet-December-2026.pdf",
+      "vintage_evidence_url": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Pink-Sheet-December-2026.pdf",
+      "rights_evidence_url": "https://www.worldbank.org/en/about/legal/terms-of-use-for-datasets"
+    },
+    {
+      "series_id": "wb_metals_quarterly",
+      "definition_version": "1",
+      "source_key": "World Bank",
+      "selector": "Pink Sheet Dec 2026 Metals and minerals price index, quarterly average",
+      "geographies": [
+        "WORLD"
+      ],
+      "redistribution_status": "reference_only",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "World Bank published averages, not end-date spot or investment return. Annual, quarterly and monthly kept separate; USD nominal, global benchmark. No republished raw spreadsheet.",
+      "definition_evidence_url": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Pink-Sheet-December-2026.pdf",
+      "vintage_evidence_url": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Pink-Sheet-December-2026.pdf",
+      "rights_evidence_url": "https://www.worldbank.org/en/about/legal/terms-of-use-for-datasets"
+    },
+    {
+      "series_id": "wb_metals_monthly",
+      "definition_version": "1",
+      "source_key": "World Bank",
+      "selector": "Pink Sheet Dec 2026 Metals and minerals price index, monthly average",
+      "geographies": [
+        "WORLD"
+      ],
+      "redistribution_status": "reference_only",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "World Bank published averages, not end-date spot or investment return. Annual, quarterly and monthly kept separate; USD nominal, global benchmark. No republished raw spreadsheet.",
+      "definition_evidence_url": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Pink-Sheet-December-2026.pdf",
+      "vintage_evidence_url": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Pink-Sheet-December-2026.pdf",
+      "rights_evidence_url": "https://www.worldbank.org/en/about/legal/terms-of-use-for-datasets"
+    },
+    {
+      "series_id": "wb_food_annual",
+      "definition_version": "1",
+      "source_key": "World Bank",
+      "selector": "Pink Sheet Dec 2026 Food price index, annual average",
+      "geographies": [
+        "WORLD"
+      ],
+      "redistribution_status": "reference_only",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "World Bank published averages, not end-date spot or investment return. Annual, quarterly and monthly kept separate; USD nominal, global benchmark. No republished raw spreadsheet.",
+      "definition_evidence_url": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Pink-Sheet-December-2026.pdf",
+      "vintage_evidence_url": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Pink-Sheet-December-2026.pdf",
+      "rights_evidence_url": "https://www.worldbank.org/en/about/legal/terms-of-use-for-datasets"
+    },
+    {
+      "series_id": "wb_food_quarterly",
+      "definition_version": "1",
+      "source_key": "World Bank",
+      "selector": "Pink Sheet Dec 2026 Food price index, quarterly average",
+      "geographies": [
+        "WORLD"
+      ],
+      "redistribution_status": "reference_only",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "World Bank published averages, not end-date spot or investment return. Annual, quarterly and monthly kept separate; USD nominal, global benchmark. No republished raw spreadsheet.",
+      "definition_evidence_url": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Pink-Sheet-December-2026.pdf",
+      "vintage_evidence_url": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Pink-Sheet-December-2026.pdf",
+      "rights_evidence_url": "https://www.worldbank.org/en/about/legal/terms-of-use-for-datasets"
+    },
+    {
+      "series_id": "wb_food_monthly",
+      "definition_version": "1",
+      "source_key": "World Bank",
+      "selector": "Pink Sheet Dec 2026 Food price index, monthly average",
+      "geographies": [
+        "WORLD"
+      ],
+      "redistribution_status": "reference_only",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "World Bank published averages, not end-date spot or investment return. Annual, quarterly and monthly kept separate; USD nominal, global benchmark. No republished raw spreadsheet.",
+      "definition_evidence_url": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Pink-Sheet-December-2026.pdf",
+      "vintage_evidence_url": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Pink-Sheet-December-2026.pdf",
+      "rights_evidence_url": "https://www.worldbank.org/en/about/legal/terms-of-use-for-datasets"
+    },
+    {
+      "series_id": "spy_fy_total_return",
+      "definition_version": "1",
+      "source_key": "State Street SPDR S&P 500 ETF Trust via SEC",
+      "selector": "2022 and 2026 Form N-30D Financial Highlights, fiscal year ending Sep 30",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "reference_only",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Selected audited issuer fund figures; filing surfaced in Nov 2026, Nov 30 conservative availability bound. NAV is not traded price; total return includes reinvestment and expenses. Not licensed index history.",
+      "definition_evidence_url": "https://www.sec.gov/Archives/edgar/data/884394/000119312526480231/d149828dn30d.htm",
+      "vintage_evidence_url": "https://www.sec.gov/Archives/edgar/data/884394/000119312526480231/d149828dn30d.htm",
+      "rights_evidence_url": "https://www.sec.gov/about/privacy-information"
+    },
+    {
+      "series_id": "spy_fy_nav_start",
+      "definition_version": "1",
+      "source_key": "State Street SPDR S&P 500 ETF Trust via SEC",
+      "selector": "2022 and 2026 Form N-30D Financial Highlights, fiscal year ending Sep 30",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "reference_only",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Selected audited issuer fund figures; filing surfaced in Nov 2026, Nov 30 conservative availability bound. NAV is not traded price; total return includes reinvestment and expenses. Not licensed index history.",
+      "definition_evidence_url": "https://www.sec.gov/Archives/edgar/data/884394/000119312526480231/d149828dn30d.htm",
+      "vintage_evidence_url": "https://www.sec.gov/Archives/edgar/data/884394/000119312526480231/d149828dn30d.htm",
+      "rights_evidence_url": "https://www.sec.gov/about/privacy-information"
+    },
+    {
+      "series_id": "spy_fy_nav_end",
+      "definition_version": "1",
+      "source_key": "State Street SPDR S&P 500 ETF Trust via SEC",
+      "selector": "2022 and 2026 Form N-30D Financial Highlights, fiscal year ending Sep 30",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "reference_only",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Selected audited issuer fund figures; filing surfaced in Nov 2026, Nov 30 conservative availability bound. NAV is not traded price; total return includes reinvestment and expenses. Not licensed index history.",
+      "definition_evidence_url": "https://www.sec.gov/Archives/edgar/data/884394/000119312526480231/d149828dn30d.htm",
+      "vintage_evidence_url": "https://www.sec.gov/Archives/edgar/data/884394/000119312526480231/d149828dn30d.htm",
+      "rights_evidence_url": "https://www.sec.gov/about/privacy-information"
+    },
+    {
+      "series_id": "spy_ytd",
+      "definition_version": "1",
+      "source_key": "State Street SPDR S&P 500 ETF Trust",
+      "selector": "Issuer fund performance; YTD NAV return through Nov 30 2026",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "reference_only",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Selected issuer-reported fund facts; release date is conservative dated page availability bound, performance window Jan\u2013Nov. Reinvested distributions, expenses reflected. Not the underlying index, not annualized.",
+      "definition_evidence_url": "https://www.ssga.com/us/en/individual/etfs/state-street-spdr-sp-500-etf-trust-spy",
+      "vintage_evidence_url": "https://www.ssga.com/us/en/individual/etfs/state-street-spdr-sp-500-etf-trust-spy",
+      "rights_evidence_url": "https://www.ssga.com/us/en/individual/etfs/state-street-spdr-sp-500-etf-trust-spy"
+    },
+    {
+      "series_id": "rsp_ytd",
+      "definition_version": "1",
+      "source_key": "Invesco S&P 500 Equal Weight ETF",
+      "selector": "Issuer fund performance; YTD NAV return through Nov 30 2026",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "reference_only",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Selected issuer-reported fund facts; release date is conservative dated page availability bound, performance window Jan\u2013Nov. Reinvested distributions, expenses reflected. Not the underlying index, not annualized.",
+      "definition_evidence_url": "https://www.invesco.com/us/en/financial-products/etfs/invesco-sp-500-equal-weight-etf.html",
+      "vintage_evidence_url": "https://www.invesco.com/us/en/financial-products/etfs/invesco-sp-500-equal-weight-etf.html",
+      "rights_evidence_url": "https://www.invesco.com/us/en/financial-products/etfs/invesco-sp-500-equal-weight-etf.html"
+    },
+    {
+      "series_id": "spy_semi_weight",
+      "definition_version": "1",
+      "source_key": "State Street SPDR S&P 500 ETF Trust via SEC",
+      "selector": "2026 Form N-30D industry breakdown, % net assets",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "reference_only",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Issuer statutory disclosure of actual portfolio industry weight at Sep 30. Not S&P licensed index concentration or market-wide share.",
+      "definition_evidence_url": "https://www.sec.gov/Archives/edgar/data/884394/000119312526480231/d149828dn30d.htm",
+      "vintage_evidence_url": "https://www.sec.gov/Archives/edgar/data/884394/000119312526480231/d149828dn30d.htm",
+      "rights_evidence_url": "https://www.sec.gov/about/privacy-information"
+    },
+    {
+      "series_id": "spy_software_weight",
+      "definition_version": "1",
+      "source_key": "State Street SPDR S&P 500 ETF Trust via SEC",
+      "selector": "2026 Form N-30D industry breakdown, % net assets",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "reference_only",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Issuer statutory disclosure of actual portfolio industry weight at Sep 30. Not S&P licensed index concentration or market-wide share.",
+      "definition_evidence_url": "https://www.sec.gov/Archives/edgar/data/884394/000119312526480231/d149828dn30d.htm",
+      "vintage_evidence_url": "https://www.sec.gov/Archives/edgar/data/884394/000119312526480231/d149828dn30d.htm",
+      "rights_evidence_url": "https://www.sec.gov/about/privacy-information"
+    },
+    {
+      "series_id": "spy_hardware_weight",
+      "definition_version": "1",
+      "source_key": "State Street SPDR S&P 500 ETF Trust via SEC",
+      "selector": "2026 Form N-30D industry breakdown, % net assets",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "reference_only",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Issuer statutory disclosure of actual portfolio industry weight at Sep 30. Not S&P licensed index concentration or market-wide share.",
+      "definition_evidence_url": "https://www.sec.gov/Archives/edgar/data/884394/000119312526480231/d149828dn30d.htm",
+      "vintage_evidence_url": "https://www.sec.gov/Archives/edgar/data/884394/000119312526480231/d149828dn30d.htm",
+      "rights_evidence_url": "https://www.sec.gov/about/privacy-information"
+    },
+    {
+      "series_id": "spy_interactive_weight",
+      "definition_version": "1",
+      "source_key": "State Street SPDR S&P 500 ETF Trust via SEC",
+      "selector": "2026 Form N-30D industry breakdown, % net assets",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "reference_only",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Issuer statutory disclosure of actual portfolio industry weight at Sep 30. Not S&P licensed index concentration or market-wide share.",
+      "definition_evidence_url": "https://www.sec.gov/Archives/edgar/data/884394/000119312526480231/d149828dn30d.htm",
+      "vintage_evidence_url": "https://www.sec.gov/Archives/edgar/data/884394/000119312526480231/d149828dn30d.htm",
+      "rights_evidence_url": "https://www.sec.gov/about/privacy-information"
+    },
+    {
+      "series_id": "sp500_price",
+      "definition_version": "1",
+      "source_key": "S&P Dow Jones Indices",
+      "selector": "S&P 500 price index",
+      "geographies": [
+        "US"
+      ],
+      "redistribution_status": "reference_only",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "No licensed index history for public redistribution. SEC fund NAV change used instead of price-index return.",
+      "definition_evidence_url": "https://www.spglobal.com/spdji/en/documents/performance-reports/dashboard-us-equal-weight-sector-2026-11.pdf",
+      "vintage_evidence_url": "https://www.spglobal.com/spdji/en/documents/performance-reports/dashboard-us-equal-weight-sector-2026-11.pdf",
+      "rights_evidence_url": "https://www.spglobal.com/spdji/en/documents/performance-reports/dashboard-us-equal-weight-sector-2026-11.pdf"
+    },
+    {
+      "series_id": "weo_growth",
+      "definition_version": "1",
+      "source_key": "International Monetary Fund",
+      "selector": "WEO October editions Annex Tables 1.1.1\u20131.1.3, Real GDP growth",
+      "geographies": [
+        "CA",
+        "CN",
+        "DE",
+        "EA",
+        "JP",
+        "KR",
+        "US"
+      ],
+      "redistribution_status": "reference_only",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "IMF October WEO 2023/24/25 prior-year estimates, 2026 WEO 2025 estimate and 2026/27 conditional projections. Historical estimates are as published, not one restated series. Calendar years. Euro area membership/reporting can change; national unemployment definitions differ.",
+      "definition_evidence_url": "https://www.imf.org/-/media/files/publications/weo/2026/october/english/text.pdf",
+      "vintage_evidence_url": "https://www.imf.org/-/media/files/publications/weo/2026/october/english/text.pdf",
+      "rights_evidence_url": "https://www.imf.org/external/terms.htm"
+    },
+    {
+      "series_id": "weo_growth_india_fy",
+      "definition_version": "1",
+      "source_key": "International Monetary Fund",
+      "selector": "WEO October editions Annex Tables 1.1.1\u20131.1.3, Real GDP growth",
+      "geographies": [
+        "IN"
+      ],
+      "redistribution_status": "reference_only",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "IMF October WEO 2023/24/25 prior-year estimates, 2026 WEO 2025 estimate and 2026/27 conditional projections. Historical estimates are as published, not one restated series. India year begins April, ends March next year.",
+      "definition_evidence_url": "https://www.imf.org/-/media/files/publications/weo/2026/october/english/text.pdf",
+      "vintage_evidence_url": "https://www.imf.org/-/media/files/publications/weo/2026/october/english/text.pdf",
+      "rights_evidence_url": "https://www.imf.org/external/terms.htm"
+    },
+    {
+      "series_id": "weo_inflation",
+      "definition_version": "1",
+      "source_key": "International Monetary Fund",
+      "selector": "WEO October editions Annex Tables 1.1.1\u20131.1.3, Annual average consumer price inflation",
+      "geographies": [
+        "CA",
+        "CN",
+        "DE",
+        "EA",
+        "JP",
+        "KR",
+        "US"
+      ],
+      "redistribution_status": "reference_only",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "IMF October WEO 2023/24/25 prior-year estimates, 2026 WEO 2025 estimate and 2026/27 conditional projections. Historical estimates are as published, not one restated series. Calendar years. Euro area membership/reporting can change; national unemployment definitions differ.",
+      "definition_evidence_url": "https://www.imf.org/-/media/files/publications/weo/2026/october/english/text.pdf",
+      "vintage_evidence_url": "https://www.imf.org/-/media/files/publications/weo/2026/october/english/text.pdf",
+      "rights_evidence_url": "https://www.imf.org/external/terms.htm"
+    },
+    {
+      "series_id": "weo_inflation_india_fy",
+      "definition_version": "1",
+      "source_key": "International Monetary Fund",
+      "selector": "WEO October editions Annex Tables 1.1.1\u20131.1.3, Annual average consumer price inflation",
+      "geographies": [
+        "IN"
+      ],
+      "redistribution_status": "reference_only",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "IMF October WEO 2023/24/25 prior-year estimates, 2026 WEO 2025 estimate and 2026/27 conditional projections. Historical estimates are as published, not one restated series. India year begins April, ends March next year.",
+      "definition_evidence_url": "https://www.imf.org/-/media/files/publications/weo/2026/october/english/text.pdf",
+      "vintage_evidence_url": "https://www.imf.org/-/media/files/publications/weo/2026/october/english/text.pdf",
+      "rights_evidence_url": "https://www.imf.org/external/terms.htm"
+    },
+    {
+      "series_id": "weo_ca",
+      "definition_version": "1",
+      "source_key": "International Monetary Fund",
+      "selector": "WEO October editions Annex Tables 1.1.1\u20131.1.3, Current account balance",
+      "geographies": [
+        "CA",
+        "CN",
+        "DE",
+        "EA",
+        "JP",
+        "KR",
+        "US"
+      ],
+      "redistribution_status": "reference_only",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "IMF October WEO 2023/24/25 prior-year estimates, 2026 WEO 2025 estimate and 2026/27 conditional projections. Historical estimates are as published, not one restated series. Calendar years. Euro area membership/reporting can change; national unemployment definitions differ.",
+      "definition_evidence_url": "https://www.imf.org/-/media/files/publications/weo/2026/october/english/text.pdf",
+      "vintage_evidence_url": "https://www.imf.org/-/media/files/publications/weo/2026/october/english/text.pdf",
+      "rights_evidence_url": "https://www.imf.org/external/terms.htm"
+    },
+    {
+      "series_id": "weo_ca_india_fy",
+      "definition_version": "1",
+      "source_key": "International Monetary Fund",
+      "selector": "WEO October editions Annex Tables 1.1.1\u20131.1.3, Current account balance",
+      "geographies": [
+        "IN"
+      ],
+      "redistribution_status": "reference_only",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "IMF October WEO 2023/24/25 prior-year estimates, 2026 WEO 2025 estimate and 2026/27 conditional projections. Historical estimates are as published, not one restated series. India year begins April, ends March next year.",
+      "definition_evidence_url": "https://www.imf.org/-/media/files/publications/weo/2026/october/english/text.pdf",
+      "vintage_evidence_url": "https://www.imf.org/-/media/files/publications/weo/2026/october/english/text.pdf",
+      "rights_evidence_url": "https://www.imf.org/external/terms.htm"
+    },
+    {
+      "series_id": "weo_unemp",
+      "definition_version": "1",
+      "source_key": "International Monetary Fund",
+      "selector": "WEO October editions Annex Tables 1.1.1\u20131.1.3, Unemployment rate",
+      "geographies": [
+        "CA",
+        "CN",
+        "DE",
+        "EA",
+        "JP",
+        "KR",
+        "US"
+      ],
+      "redistribution_status": "reference_only",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "IMF October WEO 2023/24/25 prior-year estimates, 2026 WEO 2025 estimate and 2026/27 conditional projections. Historical estimates are as published, not one restated series. Calendar years. Euro area membership/reporting can change; national unemployment definitions differ.",
+      "definition_evidence_url": "https://www.imf.org/-/media/files/publications/weo/2026/october/english/text.pdf",
+      "vintage_evidence_url": "https://www.imf.org/-/media/files/publications/weo/2026/october/english/text.pdf",
+      "rights_evidence_url": "https://www.imf.org/external/terms.htm"
+    },
+    {
+      "series_id": "weo_unemp_india_fy",
+      "definition_version": "1",
+      "source_key": "International Monetary Fund",
+      "selector": "WEO October editions Annex Tables 1.1.1\u20131.1.3, Unemployment rate",
+      "geographies": [
+        "IN"
+      ],
+      "redistribution_status": "reference_only",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "IMF October WEO 2023/24/25 prior-year estimates, 2026 WEO 2025 estimate and 2026/27 conditional projections. Historical estimates are as published, not one restated series. India year begins April, ends March next year.",
+      "definition_evidence_url": "https://www.imf.org/-/media/files/publications/weo/2026/october/english/text.pdf",
+      "vintage_evidence_url": "https://www.imf.org/-/media/files/publications/weo/2026/october/english/text.pdf",
+      "rights_evidence_url": "https://www.imf.org/external/terms.htm"
+    },
+    {
+      "series_id": "oecd_growth",
+      "definition_version": "1",
+      "source_key": "OECD",
+      "selector": "Economic Outlook Volume 2026 Issue 2 country narrative",
+      "geographies": [
+        "CA",
+        "CN",
+        "EA",
+        "KR",
+        "US"
+      ],
+      "redistribution_status": "reference_only",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Dec 2026 OECD scenario, release by Dec 15 conservative bound; no realized full-year 2026 or future dates coded observed.",
+      "definition_evidence_url": "https://www.oecd.org/en/publications/2026/12/oecd-economic-outlook-volume-2026-issue-2_a0662bef/full-report/general-assessment-of-the-macroeconomic-situation_295642a8.html",
+      "vintage_evidence_url": "https://www.oecd.org/en/publications/2026/12/oecd-economic-outlook-volume-2026-issue-2_a0662bef/full-report/general-assessment-of-the-macroeconomic-situation_295642a8.html",
+      "rights_evidence_url": "https://www.oecd.org/en/about/terms-conditions.html"
+    },
+    {
+      "series_id": "oecd_productivity_level",
+      "definition_version": "1",
+      "source_key": "OECD",
+      "selector": "Compendium of Productivity Indicators 2026, Figure 2.1 and section 2 text",
+      "geographies": [
+        "CO",
+        "DK",
+        "IE",
+        "NO",
+        "US"
+      ],
+      "redistribution_status": "reference_only",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "2024 GDP per hour, constant 2020 PPP; GDP not GNI or wage; multinational earnings distort some levels. Selected values expressly reported in text; June 30 conservative availability date.",
+      "definition_evidence_url": "https://www.oecd.org/en/publications/oecd-compendium-of-productivity-indicators-2026_734a5e68-en/full-report/labour-productivity-in-oecd-economies-recent-trends-and-shifting-drivers-of-growth_cd896487.html",
+      "vintage_evidence_url": "https://www.oecd.org/en/publications/oecd-compendium-of-productivity-indicators-2026_734a5e68-en/full-report/labour-productivity-in-oecd-economies-recent-trends-and-shifting-drivers-of-growth_cd896487.html",
+      "rights_evidence_url": "https://www.oecd.org/en/about/terms-conditions.html"
+    },
+    {
+      "series_id": "oecd_productivity_growth",
+      "definition_version": "1",
+      "source_key": "OECD",
+      "selector": "Compendium 2026 summary chart, GDP/hour annual growth",
+      "geographies": [
+        "DE",
+        "DK",
+        "GB",
+        "JP",
+        "KR",
+        "PL",
+        "US"
+      ],
+      "redistribution_status": "reference_only",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "2024 real labor productivity growth, total economy; not BLS nonfarm business productivity. Selected chart values; no OECD aggregate due inconsistent summary rounding elsewhere.",
+      "definition_evidence_url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2026/06/oecd-compendium-of-productivity-indicators-2026_04e21c23/734a5e68-en.pdf#page=16",
+      "vintage_evidence_url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2026/06/oecd-compendium-of-productivity-indicators-2026_04e21c23/734a5e68-en.pdf#page=16",
+      "rights_evidence_url": "https://www.oecd.org/en/about/terms-conditions.html"
+    },
+    {
+      "series_id": "reo_gov_debt",
+      "definition_version": "1",
+      "source_key": "International Monetary Fund",
+      "selector": "Western Hemisphere Regional Economic Outlook Oct 2026 Appendix Table 1.2",
+      "geographies": [
+        "CA",
+        "MX",
+        "US"
+      ],
+      "redistribution_status": "reference_only",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "IMF regional fiscal table, country-specific government coverage and calendar conventions; not US federal debt alone. 2024\u201325 estimates; 2026\u201328 conditional projections. October 31 conservative availability bound.",
+      "definition_evidence_url": "https://www.imf.org/-/media/files/publications/reo/whd/2026/october/english/ch1.pdf#page=28",
+      "vintage_evidence_url": "https://www.imf.org/-/media/files/publications/reo/whd/2026/october/english/ch1.pdf#page=28",
+      "rights_evidence_url": "https://www.imf.org/external/terms.htm"
+    },
+    {
+      "series_id": "reo_primary_balance",
+      "definition_version": "1",
+      "source_key": "International Monetary Fund",
+      "selector": "Western Hemisphere Regional Economic Outlook Oct 2026 Appendix Table 1.2",
+      "geographies": [
+        "CA",
+        "MX",
+        "US"
+      ],
+      "redistribution_status": "reference_only",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "IMF regional fiscal table, country-specific government coverage and calendar conventions; not US federal debt alone. 2024\u201325 estimates; 2026\u201328 conditional projections. October 31 conservative availability bound.",
+      "definition_evidence_url": "https://www.imf.org/-/media/files/publications/reo/whd/2026/october/english/ch1.pdf#page=28",
+      "vintage_evidence_url": "https://www.imf.org/-/media/files/publications/reo/whd/2026/october/english/ch1.pdf#page=28",
+      "rights_evidence_url": "https://www.imf.org/external/terms.htm"
+    },
+    {
+      "series_id": "reo_expenditure",
+      "definition_version": "1",
+      "source_key": "International Monetary Fund",
+      "selector": "Western Hemisphere Regional Economic Outlook Oct 2026 Appendix Table 1.2",
+      "geographies": [
+        "CA",
+        "MX",
+        "US"
+      ],
+      "redistribution_status": "reference_only",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "IMF regional fiscal table, country-specific government coverage and calendar conventions; not US federal debt alone. 2024\u201325 estimates; 2026\u201328 conditional projections. October 31 conservative availability bound.",
+      "definition_evidence_url": "https://www.imf.org/-/media/files/publications/reo/whd/2026/october/english/ch1.pdf#page=28",
+      "vintage_evidence_url": "https://www.imf.org/-/media/files/publications/reo/whd/2026/october/english/ch1.pdf#page=28",
+      "rights_evidence_url": "https://www.imf.org/external/terms.htm"
+    },
+    {
+      "series_id": "weo_gov_debt",
+      "definition_version": "1",
+      "source_key": "IMF",
+      "selector": "WEO GGXWDG_NGDP",
+      "geographies": [
+        "CA",
+        "CN",
+        "DE",
+        "JP",
+        "US"
+      ],
+      "redistribution_status": "reference_only",
+      "vintage_strategy": "Dated publisher display; frozen numeric facts, no external raw PDF or page",
+      "coverage_note": "Comparable dated cross-country fiscal export not verified. Do not substitute CH-11 federal debt.",
+      "definition_evidence_url": "https://data.imf.org/Datasets/WEO",
+      "vintage_evidence_url": "https://data.imf.org/Datasets/WEO",
+      "rights_evidence_url": "https://www.imf.org/external/terms.htm"
+    }
+  ]
+}

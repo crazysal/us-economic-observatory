@@ -1,0 +1,14 @@
+{
+  "CH-01": [
+    "gdp_nominal"
+  ],
+  "CH-08": [
+    "MCOILWTICO"
+  ],
+  "CH-10": [
+    "GS2",
+    "GS10",
+    "FII10",
+    "FEDFUNDS"
+  ]
+}

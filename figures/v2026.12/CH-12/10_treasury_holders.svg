@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="767" viewBox="0 0 1000 767">
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="26.0" y="38.0" fill="#172b3a" font-size="25" font-weight="bold" text-anchor="start">Foreign Treasury holdings remained high; composition shifted</text>
+<text x="26.0" y="62.0" fill="#172b3a" font-size="15" font-weight="normal" text-anchor="start">US Treasury Bulletin quarterly context and TIC monthly selected holders · 2019–26</text>
+<text x="26.0" y="90.0" fill="#172b3a" font-size="17" font-weight="bold" text-anchor="start">Federal debt held by foreign and international investors</text>
+<text x="75.0" y="108.0" fill="#172b3a" font-size="12" font-weight="normal" text-anchor="start">Nominal USD trillion, quarter-end</text>
+<line x1="75.0" x2="700.0" y1="321.0" y2="321.0" stroke="#8698a3" stroke-width="1"/>
+<text x="67.0" y="325.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">0</text>
+<line x1="75.0" x2="700.0" y1="279.0" y2="279.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="283.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">2</text>
+<line x1="75.0" x2="700.0" y1="237.0" y2="237.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="241.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">4</text>
+<line x1="75.0" x2="700.0" y1="195.0" y2="195.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="199.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">6</text>
+<line x1="75.0" x2="700.0" y1="153.0" y2="153.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="157.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">8</text>
+<line x1="75.0" x2="700.0" y1="111.0" y2="111.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="115.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">10</text>
+<line x1="75.0" x2="75.0" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="75.0" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2019</text>
+<line x1="158.3" x2="158.3" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="158.3" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2020</text>
+<line x1="241.7" x2="241.7" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="241.7" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2021</text>
+<line x1="325.0" x2="325.0" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="325.0" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2022</text>
+<line x1="408.3" x2="408.3" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="408.3" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2023</text>
+<line x1="491.7" x2="491.7" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="491.7" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2024</text>
+<line x1="575.0" x2="575.0" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="575.0" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2025</text>
+<line x1="658.3" x2="658.3" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="658.3" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2026</text>
+<polyline points="75.00,185.05 95.83,181.86 116.67,175.61 137.50,177.27 158.33,175.06 179.17,172.91 200.00,172.55 220.83,172.52 241.67,173.20 262.50,163.10 283.33,162.01 304.17,158.45 325.00,161.31 345.83,165.25 366.67,168.72 387.50,169.91 408.33,164.16 429.17,162.17 450.00,163.31 470.83,154.26 491.67,150.73 512.50,146.71 533.33,136.91 554.17,139.96 575.00,130.91 595.83,130.03 616.67,127.01 637.50,126.34 658.33,124.60 679.17,125.73" stroke="#364A91" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<circle cx="679.17" cy="125.73" r="3.3" fill="#364A91"/>
+<line x1="721.0" x2="741.0" y1="122.0" y2="122.0" stroke="#364A91" stroke-width="3"/>
+<text x="748.0" y="126.0" fill="#172b3a" font-size="13" font-weight="bold" text-anchor="start">Treasury Bulletin</text>
+<text x="748.0" y="141.0" fill="#364A91" font-size="12" font-weight="normal" text-anchor="start">2026 Q2: USD 9.30T</text>
+<text x="26.0" y="380.0" fill="#172b3a" font-size="17" font-weight="bold" text-anchor="start">Selected foreign holdings of Treasury securities</text>
+<text x="75.0" y="398.0" fill="#172b3a" font-size="12" font-weight="normal" text-anchor="start">USD trillion, end-month (TIC)</text>
+<line x1="75.0" x2="700.0" y1="611.0" y2="611.0" stroke="#8698a3" stroke-width="1"/>
+<text x="67.0" y="615.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">0</text>
+<line x1="75.0" x2="700.0" y1="569.0" y2="569.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="573.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">0.25</text>
+<line x1="75.0" x2="700.0" y1="527.0" y2="527.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="531.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">0.5</text>
+<line x1="75.0" x2="700.0" y1="485.0" y2="485.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="489.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">0.75</text>
+<line x1="75.0" x2="700.0" y1="443.0" y2="443.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="447.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">1</text>
+<line x1="75.0" x2="700.0" y1="401.0" y2="401.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="405.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">1.25</text>
+<line x1="231.2" x2="231.2" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="231.2" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2026</text>
+<polyline points="75.00,409.40 127.08,408.95 179.17,411.84 231.25,405.15 283.33,402.80 335.42,410.81 387.50,407.74 439.58,418.96 491.67,423.75 543.75,425.54 595.83,431.53 647.92,432.40 700.00,427.21" stroke="#364A91" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<circle cx="700.00" cy="427.21" r="3.3" fill="#364A91"/>
+<line x1="721.0" x2="741.0" y1="412.0" y2="412.0" stroke="#364A91" stroke-width="3"/>
+<text x="748.0" y="416.0" fill="#172b3a" font-size="13" font-weight="bold" text-anchor="start">Japan</text>
+<text x="748.0" y="431.0" fill="#364A91" font-size="12" font-weight="normal" text-anchor="start">2026-10: USD 1.09T</text>
+<polyline points="75.00,463.92 127.08,463.18 179.17,465.98 231.25,463.16 283.33,460.20 335.42,455.18 387.50,453.45 439.58,451.57 491.67,453.05 543.75,443.29 595.83,443.92 647.92,445.39 700.00,452.26" stroke="#137C80" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<circle cx="700.00" cy="452.26" r="3.3" fill="#137C80"/>
+<line x1="721.0" x2="741.0" y1="443.0" y2="443.0" stroke="#137C80" stroke-width="3"/>
+<text x="748.0" y="447.0" fill="#172b3a" font-size="13" font-weight="bold" text-anchor="start">United Kingdom</text>
+<text x="748.0" y="462.0" fill="#137C80" font-size="12" font-weight="normal" text-anchor="start">2026-10: USD 0.94T</text>
+<polyline points="75.00,495.47 127.08,496.10 179.17,496.02 231.25,494.19 283.33,494.37 335.42,501.25 387.50,501.62 439.58,500.24 491.67,504.59 543.75,507.18 595.83,511.76 647.92,516.26 700.00,517.14" stroke="#C26727" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<circle cx="700.00" cy="517.14" r="3.3" fill="#C26727"/>
+<line x1="721.0" x2="741.0" y1="474.0" y2="474.0" stroke="#C26727" stroke-width="3"/>
+<text x="748.0" y="478.0" fill="#172b3a" font-size="13" font-weight="bold" text-anchor="start">Mainland China</text>
+<text x="748.0" y="493.0" fill="#C26727" font-size="12" font-weight="normal" text-anchor="start">2026-10: USD 0.56T</text>
+<polyline points="75.00,532.80 127.08,530.19 179.17,530.81 231.25,535.23 283.33,534.61 335.42,534.73 387.50,533.74 439.58,531.70 491.67,529.94 543.75,531.92 595.83,528.60 647.92,525.67 700.00,526.43" stroke="#99648A" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<circle cx="700.00" cy="526.43" r="3.3" fill="#99648A"/>
+<line x1="721.0" x2="741.0" y1="505.0" y2="505.0" stroke="#99648A" stroke-width="3"/>
+<text x="748.0" y="509.0" fill="#172b3a" font-size="13" font-weight="bold" text-anchor="start">Belgium</text>
+<text x="748.0" y="524.0" fill="#99648A" font-size="12" font-weight="normal" text-anchor="start">2026-10: USD 0.50T</text>
+<polyline points="75.00,540.69 127.08,539.16 179.17,540.17 231.25,533.25 283.33,531.64 335.42,528.16 387.50,525.77 439.58,525.49 491.67,528.16 543.75,533.70 595.83,533.22 647.92,529.22 700.00,528.61" stroke="#607284" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<circle cx="700.00" cy="528.61" r="3.3" fill="#607284"/>
+<line x1="721.0" x2="741.0" y1="536.0" y2="536.0" stroke="#607284" stroke-width="3"/>
+<text x="748.0" y="540.0" fill="#172b3a" font-size="13" font-weight="bold" text-anchor="start">Cayman Islands</text>
+<text x="748.0" y="555.0" fill="#607284" font-size="12" font-weight="normal" text-anchor="start">2026-10: USD 0.49T</text>
+<line x1="75.0" x2="75.0" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="75.0" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">Oct 2025</text>
+<line x1="387.5" x2="387.5" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="387.5" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">Apr 2026</text>
+<line x1="543.8" x2="543.8" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="543.8" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">Jul 2026</text>
+<line x1="700.0" x2="700.0" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="700.0" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">Oct 2026</text>
+<line x1="26.0" x2="974.0" y1="673.0" y2="673.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="26.0" y="691.0" fill="#526674" font-size="12" font-weight="normal" text-anchor="start">Source: Treasury Bulletin FDHBFIN, Dec 17 (through Q2 2026); TIC Table 5, Dec 15 (through Oct 2026).</text>
+<text x="26.0" y="710.0" fill="#526674" font-size="12" font-weight="normal" text-anchor="start">Separate reports and valuation treatment; do not splice. TIC country designations may reflect custody rather than ultimate owner.</text>
+<text x="26.0" y="729.0" fill="#526674" font-size="12" font-weight="normal" text-anchor="start">TIC Oct 2026 total USD 9.326T, official USD 3.701T (39.7%); selected holder economies below, not exhaustive.</text>
+</g></svg>

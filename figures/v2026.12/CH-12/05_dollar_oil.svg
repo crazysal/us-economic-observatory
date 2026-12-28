@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="767" viewBox="0 0 1000 767">
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="26.0" y="38.0" fill="#172b3a" font-size="25" font-weight="bold" text-anchor="start">The broad dollar strengthened again in late 2026</text>
+<text x="26.0" y="62.0" fill="#172b3a" font-size="15" font-weight="normal" text-anchor="start">Federal Reserve broad dollar indices and EIA WTI crude · monthly, Jan 2019–Nov 2026</text>
+<text x="26.0" y="90.0" fill="#172b3a" font-size="17" font-weight="bold" text-anchor="start">Broad trade-weighted US dollar</text>
+<text x="75.0" y="108.0" fill="#172b3a" font-size="12" font-weight="normal" text-anchor="start">Index Jan 2006 = 100</text>
+<line x1="75.0" x2="700.0" y1="321.0" y2="321.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="325.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">100</text>
+<line x1="75.0" x2="700.0" y1="251.0" y2="251.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="255.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">110</text>
+<line x1="75.0" x2="700.0" y1="181.0" y2="181.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="185.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">120</text>
+<line x1="75.0" x2="700.0" y1="111.0" y2="111.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="115.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">130</text>
+<line x1="75.0" x2="75.0" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="75.0" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2019</text>
+<line x1="154.8" x2="154.8" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="154.8" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2020</text>
+<line x1="234.6" x2="234.6" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="234.6" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2021</text>
+<line x1="314.4" x2="314.4" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="314.4" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2022</text>
+<line x1="394.1" x2="394.1" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="394.1" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2023</text>
+<line x1="473.9" x2="473.9" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="473.9" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2024</text>
+<line x1="553.7" x2="553.7" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="553.7" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2025</text>
+<line x1="633.5" x2="633.5" y1="321.0" y2="326.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="633.5" y="340.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2026</text>
+<polyline points="75.00,219.90 81.65,220.11 88.30,217.52 94.95,216.67 101.60,209.30 108.24,213.01 114.89,215.46 121.54,201.30 128.19,199.73 134.84,203.78 141.49,205.08 148.14,209.63 154.79,214.04 161.44,204.03 168.09,173.84 174.73,158.04 181.38,162.70 188.03,183.26 194.68,190.17 201.33,202.38 207.98,206.60 214.63,210.54 221.28,222.31 227.93,237.71 234.57,240.59 241.22,236.88 247.87,227.64 254.52,232.57 261.17,242.51 267.82,239.96 274.47,229.56 281.12,227.18 287.77,226.89 294.41,222.56 301.06,216.07 307.71,210.37 314.36,215.74 321.01,216.02 327.66,206.96 334.31,200.82 340.96,183.13 347.61,180.82 354.26,161.74 360.90,164.78 367.55,141.84 374.20,128.64 380.85,147.03 387.50,165.36 394.15,182.33 400.80,178.84 407.45,175.78 414.10,186.28 420.74,183.59 427.39,185.92 434.04,194.66 440.69,182.01 447.34,169.48 453.99,156.52 460.64,172.45 467.29,182.17 473.94,179.41 480.59,173.54 487.23,176.39 493.88,166.00 500.53,167.99 507.18,155.03 513.83,157.32 520.48,162.70 527.13,167.81 533.78,155.83 540.43,136.82 547.07,127.97 553.72,119.14 560.37,125.87 567.02,137.30 573.67,152.02 580.32,164.60 586.97,176.84 593.62,180.21 600.27,176.97 606.91,180.80 613.56,175.67 620.21,171.08 626.86,179.68 633.51,186.39 640.16,195.66 646.81,181.56 653.46,187.75 660.11,189.55 666.76,180.42 673.40,176.82 680.05,189.04 686.70,186.49 693.35,170.65 700.00,161.43" stroke="#364A91" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<circle cx="700.00" cy="161.43" r="3.3" fill="#364A91"/>
+<line x1="721.0" x2="741.0" y1="122.0" y2="122.0" stroke="#364A91" stroke-width="3"/>
+<text x="748.0" y="126.0" fill="#172b3a" font-size="13" font-weight="bold" text-anchor="start">Nominal</text>
+<text x="748.0" y="141.0" fill="#364A91" font-size="12" font-weight="normal" text-anchor="start">2026-11: 122.80</text>
+<polyline points="75.00,277.77 81.65,277.04 88.30,274.14 94.95,273.34 101.60,268.00 108.24,272.35 114.89,274.05 121.54,261.36 128.19,260.11 134.84,263.81 141.49,265.03 148.14,269.64 154.79,273.25 161.44,264.94 168.09,237.61 174.73,226.30 181.38,231.07 188.03,249.22 194.68,253.71 201.33,262.80 207.98,265.39 214.63,269.20 221.28,278.67 227.93,292.32 234.57,297.15 241.22,292.68 247.87,282.26 254.52,283.96 261.17,290.68 267.82,284.07 274.47,273.60 281.12,271.46 287.77,270.14 294.41,263.64 301.06,255.78 307.71,247.53 314.36,252.06 321.01,251.61 327.66,242.41 334.31,238.87 340.96,220.14 347.61,213.41 354.26,199.17 360.90,203.21 367.55,183.12 374.20,171.97 380.85,189.84 387.50,207.29 394.15,222.09 400.80,218.48 407.45,216.72 414.10,226.45 420.74,223.90 427.39,226.12 434.04,235.45 440.69,224.34 447.34,212.25 453.99,200.42 460.64,214.42 467.29,225.62 473.94,223.79 480.59,217.31 487.23,217.81 493.88,208.69 500.53,211.95 507.18,201.72 513.83,205.25 520.48,209.85 527.13,213.13 533.78,201.85 540.43,183.26 547.07,174.13 553.72,164.22 560.37,169.93 567.02,181.54 573.67,195.91 580.32,208.13 586.97,219.46 593.62,222.23 600.27,217.34 606.91,220.40 613.56,216.44 620.21,212.52 626.86,219.81 633.51,225.34 640.16,233.78 646.81,218.40 653.46,222.22 660.11,222.30 666.76,217.01 673.40,214.29 680.05,224.94 686.70,221.31 693.35,206.37 700.00,199.13" stroke="#137C80" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<circle cx="700.00" cy="199.13" r="3.3" fill="#137C80"/>
+<line x1="721.0" x2="741.0" y1="153.0" y2="153.0" stroke="#137C80" stroke-width="3"/>
+<text x="748.0" y="157.0" fill="#172b3a" font-size="13" font-weight="bold" text-anchor="start">Real</text>
+<text x="748.0" y="172.0" fill="#137C80" font-size="12" font-weight="normal" text-anchor="start">2026-11: 117.41</text>
+<text x="26.0" y="380.0" fill="#172b3a" font-size="17" font-weight="bold" text-anchor="start">US WTI crude oil spot price</text>
+<text x="75.0" y="398.0" fill="#172b3a" font-size="12" font-weight="normal" text-anchor="start">Nominal USD per barrel</text>
+<line x1="75.0" x2="700.0" y1="611.0" y2="611.0" stroke="#8698a3" stroke-width="1"/>
+<text x="67.0" y="615.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">0</text>
+<line x1="75.0" x2="700.0" y1="569.0" y2="569.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="573.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">25</text>
+<line x1="75.0" x2="700.0" y1="527.0" y2="527.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="531.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">50</text>
+<line x1="75.0" x2="700.0" y1="485.0" y2="485.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="489.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">75</text>
+<line x1="75.0" x2="700.0" y1="443.0" y2="443.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="447.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">100</text>
+<line x1="75.0" x2="700.0" y1="401.0" y2="401.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="67.0" y="405.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="end">125</text>
+<line x1="75.0" x2="75.0" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="75.0" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2019</text>
+<line x1="154.8" x2="154.8" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="154.8" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2020</text>
+<line x1="234.6" x2="234.6" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="234.6" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2021</text>
+<line x1="314.4" x2="314.4" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="314.4" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2022</text>
+<line x1="394.1" x2="394.1" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="394.1" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2023</text>
+<line x1="473.9" x2="473.9" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="473.9" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2024</text>
+<line x1="553.7" x2="553.7" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="553.7" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2025</text>
+<line x1="633.5" x2="633.5" y1="611.0" y2="616.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="633.5" y="630.0" fill="#172b3a" font-size="11" font-weight="normal" text-anchor="middle">2026</text>
+<polyline points="75.00,524.68 81.65,518.68 88.30,513.31 94.95,503.72 101.60,508.81 108.24,519.17 114.89,514.65 121.54,518.92 128.19,515.32 134.84,520.35 141.49,515.19 148.14,510.40 154.79,514.37 161.44,526.09 168.09,561.93 174.73,583.20 181.38,563.02 188.03,546.64 194.68,542.61 201.33,539.87 207.98,544.42 214.63,544.81 221.28,542.22 227.93,532.01 234.57,523.64 241.22,511.81 247.87,506.29 254.52,507.31 261.17,501.51 267.82,491.08 274.47,489.22 281.12,497.21 287.77,490.63 294.41,474.11 301.06,478.03 307.71,490.53 314.36,471.19 321.01,457.04 327.66,428.72 334.31,440.01 340.96,426.96 347.61,418.07 354.26,440.28 360.90,453.63 367.55,469.44 374.20,463.92 380.85,469.26 387.50,482.58 394.15,479.76 400.80,481.93 407.45,487.89 414.10,477.52 420.74,490.75 427.39,492.98 434.04,483.20 440.69,474.26 447.34,460.76 453.99,467.12 460.64,480.48 467.29,490.21 473.94,486.43 480.59,481.22 487.23,474.45 493.88,467.61 500.53,476.57 507.18,476.99 513.83,473.58 520.48,482.18 527.13,493.00 533.78,490.06 540.43,493.48 547.07,493.20 553.72,483.76 560.37,490.83 567.02,496.36 573.67,504.25 580.32,506.55 586.97,496.47 593.62,496.10 600.27,502.04 606.91,503.55 613.56,508.70 620.21,510.10 626.86,513.61 633.51,510.13 640.16,502.62 646.81,457.48 653.46,442.46 660.11,439.42 666.76,468.52 673.40,475.83 680.05,470.05 686.70,447.52 693.35,439.52 700.00,460.84" stroke="#C26727" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<circle cx="700.00" cy="460.84" r="3.3" fill="#C26727"/>
+<line x1="721.0" x2="741.0" y1="412.0" y2="412.0" stroke="#C26727" stroke-width="3"/>
+<text x="748.0" y="416.0" fill="#172b3a" font-size="13" font-weight="bold" text-anchor="start">WTI</text>
+<text x="748.0" y="431.0" fill="#C26727" font-size="12" font-weight="normal" text-anchor="start">2026-11: USD 89.38</text>
+<line x1="26.0" x2="974.0" y1="673.0" y2="673.0" stroke="#dce4e8" stroke-width="1"/>
+<text x="26.0" y="691.0" fill="#526674" font-size="12" font-weight="normal" text-anchor="start">Source: Federal Reserve G.5 TWEXBGSMTH and RTWEXBGS Dec 1; WTI accepted CH-08 EIA MCOILWTICO.</text>
+<text x="26.0" y="710.0" fill="#526674" font-size="12" font-weight="normal" text-anchor="start">Both broad dollar indices have Jan 2006=100. Real index adjusts for relative prices; increase = appreciation.</text>
+<text x="26.0" y="729.0" fill="#526674" font-size="12" font-weight="normal" text-anchor="start">WTI is nominal spot price monthly mean, not futures investment return; no causal inference from co-movement.</text>
+</g></svg>

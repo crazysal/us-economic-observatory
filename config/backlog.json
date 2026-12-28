@@ -191,8 +191,9 @@
       ],
       "scope": "Treasury receipts/outlays/deficit/debt/interest/maturity, CBO baseline, state/local finances; USAspending and foreign assistance obligations/disbursements.",
       "acceptance": "Match fiscal years; distinguish debt held by public/gross, primary/total deficit, cash/accrual, foreign aid/operations from private flows.",
-      "status": "IN_REVIEW",
-      "issue": 13
+      "status": "ACCEPTED",
+      "issue": 13,
+      "accepted_pr": 35
     },
     {
       "id": "CH-12",
@@ -204,7 +205,7 @@
       ],
       "scope": "Equities, breadth and concentration, bond yields/spreads, commodities/USD, BEA current account/NIIP/FDI, TIC holdings, IMF/OECD global benchmarks.",
       "acceptance": "Price vs total returns, nominal vs real, non-equivalent international methods; no investment advice or projections framed as actuals.",
-      "status": "HOLD",
+      "status": "IN_REVIEW",
       "issue": 14
     },
     {
@@ -283,5 +284,5 @@
   ],
   "run_config": "config/runs/v2026.12.json",
   "recurrence": "Repeat chapter/integration/release tasks per explicitly approved vintage; foundation tasks refresh catalog and update infrastructure as needed. Stable ID plus release ID is issue identity.",
-  "status_note": "Checkpoint at CH-11 review; issues record live authorization and acceptance. The run gate lives only in config/runs/v2026.12.json."
+  "status_note": "Checkpoint at CH-12 review; issues record live authorization and acceptance. The run gate lives only in config/runs/v2026.12.json."
 }
