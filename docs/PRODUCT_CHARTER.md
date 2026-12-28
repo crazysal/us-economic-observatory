@@ -4,7 +4,7 @@
 
 An ad hoc question about American economic health entering 2027 became a twelve-domain, longitudinal research base. Phase II makes that evidence useful beyond the research author. The core promise: **understand why different people experience the same economy differently**. The goal is not to tell readers whether the economy is good or bad, but to make the apparently contradictory experiences intelligible, grounded in evidence.
 
-The distinction from [FRED](https://fred.stlouisfed.org/), [BEA](https://www.bea.gov/), [Census](https://data.census.gov/), [USAspending](https://www.usaspending.gov/) and [Our World in Data](https://ourworldindata.org/) is the particular cross-domain synthesis and frozen longitudinal context, not scale, news speed or institutional authority. Prefer direct publisher sources; link back to them.
+The differentiation hypothesis is a recurring, explorable account of apparently divergent economic experiences: cross-domain relationships, meaningful subgroup and geographic differences, transparent comparison choices, competing evidence, frozen longitudinal context and source traceability. Catalogs, question-led explainers, interactive charts, distributional trackers and historical vintages already exist; we do not claim any of these individually as novel. [EXP-01 ecosystem reconciliation](ECOSYSTEM_RECONCILIATION.md) records comparative strengths, evidence gaps and reuse decisions. Prefer direct publisher sources; link back to proven tools rather than recreate them.
 
 Phase I assets: [12 chapters](../README.md#evidence-completed), integrated synthesis and reproducible master layer ([INT-01](../research/v2026.12/INT-01/README.md)). At the accepted cutoff: 57,249 origin links, 49,251 canonical records, 152 selected recurring indicators, 14 cross-domain comparisons, 13 selected balance-sheet positions, 12 hypothesis checks and 121 accepted chart artifacts (113 chapter, 8 integration). Those are inventory measures, not proof of accuracy or product value. Evidence acceptance is distinct from public redistribution clearance.
 
@@ -23,17 +23,17 @@ Phase I assets: [12 chapters](../README.md#evidence-completed), integrated synth
 ## Product principles
 
 - Answer before explaining; offer progressive depth without hiding essential qualifications.
-- Navigate by questions and perspectives, connect them to domains, never duplicate facts in independent content systems.
-- Use meaningful interactions: matched-period/baseline comparisons, geography where comparable, real/nominal and aggregate/per-person context, as-published vs restated release comparisons. No decorative dashboard density or fake precision.
+- Navigate independently by questions, aggregate perspectives and domains/indicators. All three paths connect to shared evidence, not only author-selected stories. Let readers discover relevant measures, relationships, coverage, counterpoints and approved alternatives; show why evidence cannot answer a more granular question.
+- Use meaningful interactions: explain 2019/2022 and other editorial baselines, support appropriate rolling/custom windows only when exact comparable endpoints and reviewed transforms exist, geography where comparable, real/nominal and aggregate/per-person context, as-published vs restated release comparisons. A change in period can change the interpretation. No decorative dashboard density or fake precision.
 - Display uncertainty, contrary evidence, data coverage, definitions, status and citations alongside conclusions. Correlation is not causation; selected corporate/sector metrics are not an economy-wide result. No political rhetoric, personal immigration/financial predictions or investment recommendations.
 - Mobile-first, readable, accessible, shareable, deep-linkable; charts self-contained.
-- One evidence backbone, versioned content and reusable components. No hardcoded competing numerical series or independent frontend economics.
+- One evidence backbone, explicit semantic exploration layer, versioned content and reusable components. Catalog metadata is not a numeric data store; research accepted is not all publication-cleared. No hardcoded competing numerical series or independent frontend economics.
 - Public access does not mean all underlying inputs are publishable. Clear rights and audit before public exposure.
 - Favor value per reader and durable maintainer workflow over number of pages, charts or stars.
 
 ## Value and validation
 
-MVP success is practical, not vanity metrics: a reader finds a relevant question, can explain one relationship, can switch to deeper evidence and verify a claim; a writer can share a self-contained chart; a developer can reuse an export with units and lineage; maintainers can build a subsequent vintage without rewriting all pages. Test a small group of different reader backgrounds with explicit tasks and observe confusion, completion and unprompted discoveries. No assumption of broad adoption; use feedback to decide whether to expand. No intrusive analytics by default.
+MVP success is practical, not vanity metrics: a reader finds a relevant question, can explain one relationship, can independently find a concept outside the curated story, can choose a supported baseline and understand whether the comparison or conclusion changes, can verify a claim; a writer can share a self-contained chart; a developer can reuse an export with units and lineage; maintainers can build a subsequent vintage without rewriting all pages. Test a small group of different reader backgrounds with explicit tasks and observe confusion, completion and unprompted discoveries. No assumption of broad adoption; use feedback to decide whether to expand. No intrusive analytics by default.
 
 ## Publishing priorities
 

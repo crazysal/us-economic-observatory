@@ -8,7 +8,7 @@ This is the approved-direction brief for UX discovery, not a wireframe, visual i
 - **Perspectives:** worker/job seeker, student/early-career talent, household/renter/owner, business/capital owner, government/taxpayer, region and international economy. These are aggregate analytical lenses, not personalized predictions.
 - **Domains:** twelve accepted research chapters, indicators, methods and original sources; browse directly by domain or indicator without reading all chapters.
 
-All roads lead to the same evidence and stable identifiers. No duplicate editorial or numeric source of truth.
+All roads lead to the same evidence and stable identifiers. No duplicate editorial or numeric source of truth. The three paths must be independently navigable, with stable deep links: the open explorer is not merely an export tab for the current story. The [EXP-01 reconciliation](ECOSYSTEM_RECONCILIATION.md) records why the first prototype needs this additional capability.
 
 ## Progressive depth
 
@@ -36,7 +36,9 @@ Each L1/L2 story answers one question in plain language, shows roughly 3–6 sel
 
 ## Meaningful interactions
 
-- Choose fixed 2019/2022 anchors and latest comparable windows; keep actual levels, units, endpoints and denominators visible.
+- Retain fixed 2019 (pre-pandemic) and 2022 (inflation/tightening transition) anchors, explaining why they were selected; they are editorial context, not universally preferred dates. Offer latest comparable year, rolling 3/5 years, full comparable history or event/custom dates only when reviewed endpoints and operations support them. Keep actual levels, units, endpoints and denominators visible; distinguish date range, observation window, data release date and research vintage.
+- Let readers examine baseline sensitivity without stale conclusions; label each claim's applicable period, and offer approved alternatives or show that no approved interpretation for the selection exists. Never silently change or invent an interpretation. For HPI vs hourly pay, the relative cumulative growth differs from 2019 vs 2022; September vs November windows and incomplete affordability scope matter.
+- Independent discovery starts from a concept or domain, then available measures, definitions and scope, compatible timeframe/geography/population options, related and contrary evidence, table/chart and source paths. Distinguish publishable, not reviewed, withheld/reference-only, absent and noncomparable states. Some chapter detail goes beyond the 152 integrated indicators; metadata coverage review is not numeric authorization. Offer a useful original-source link or explanation when no value can be shown.
 - Compare only compatible series/regions; explicitly label nationally vs statewide vs metro/sector and different stock/flow/FY/AY windows. Do not splice coverage.
 - Switch real/nominal, aggregate/per capita, or data context only where reviewed corresponding definitions exist; no guessed deflators or per-capita values.
 - For later vintages, select as-published or restated. Keep current and historical versions distinct; show unavailable or incompatible comparisons instead of fabricated data.
@@ -46,4 +48,4 @@ Mobile-readable headings, axes, legends, direct links; keyboard access, contrast
 
 ## Vertical slice first
 
-Choose ONE high-value question after PUB-01 identifies evidence clearance. Specify the whole journey from L0/L1 through L2, L3 and L4 with real evidence, a small number of meaningful interactions and mobile/desktop review tasks. Review a working prototype with representative readers before broadening. Evaluate comprehension, discoverability, depth, trust, maintainability, accessible usability and reasonable performance. Defer general chart libraries or sophisticated exploration until demonstrated need. UX-01 decides the question and testable specifics; no interface has been implemented by PROD-00.
+UX-01/WEB-01 selected one high-value question using PUB-01 evidence (see [prototype PR #44](https://github.com/crazysal/us-economic-observatory/pull/44)). It demonstrated publication and selected exploration, not breadth/discoverability or completed usability testing. EXP-01 retains the prototype and informs the semantic contract and open exploration. WEB-02 then tests reader-driven investigation; WEB-03 tests the same architecture on a distinct cross-domain question. Evaluate actual desktop/mobile and keyboard behavior, comprehension, unprompted discovery, understanding of period sensitivity, depth, trust, rights safety, maintainability and reasonable performance. Test with representative readers before broadening. Defer chart/library adoption until the two story types justify it. No new data or UI implementation is authorized by the spec alone.

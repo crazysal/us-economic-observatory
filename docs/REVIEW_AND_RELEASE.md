@@ -6,7 +6,7 @@ Backlog/HOLD → explicit maintainer approval and dependencies accepted → one 
 
 ## Git flow (transition checkpoint)
 
-PROD-00 is the last administrative PR directly targeting main; dev was created from the accepted Phase I main commit [150822e](https://github.com/crazysal/us-economic-observatory/commit/150822e383e9f5ad37d8a1da478ac59824dc7d7f). When the maintainer merges PROD-00, fast-forward dev to the accepted main checkpoint (verify dev has no new work first). No new feature work until synchronized and explicitly approved.
+PROD-00 was the last administrative PR directly targeting main; dev was created from the accepted Phase I main commit [150822e](https://github.com/crazysal/us-economic-observatory/commit/150822e383e9f5ad37d8a1da478ac59824dc7d7f) and synchronized for Phase II. Work packages start from current accepted dev, with separate review and milestone promotion. Capture and verify remote base before starting.
 
 | Branch | Purpose |
 |---|---|
@@ -14,7 +14,7 @@ PROD-00 is the last administrative PR directly targeting main; dev was created f
 | `dev` | Shared accepted development integration line; features reviewed here. |
 | `feature/<task-id>-<slug>` | Scoped product change from current dev (e.g. feature/ux-01-discovery). |
 | `task/<release-id>/<task-id>-<slug>` | Future approved research from current dev; distinct issue per vintage. |
-| `infra/<task-id>-<slug>`, `fix/<task-id>-<slug>` | Scoped infrastructure/correction work, normally from dev. |
+| `admin/<task-id>-<slug>`, `infra/<task-id>-<slug>`, `fix/<task-id>-<slug>` | Scoped documentation/reconciliation, infrastructure or correction work from dev. |
 
 - Read/fetch current remote head and issue before work. Work from exact current base; no direct commits to shared branches. PRs target dev; squash merge a bounded feature PR only after maintainer authorizes exact reviewed head. Do not start dependent work before its gate. Do not reuse a merged feature branch.
 - At M0/M1/M2/M3 checkpoint, open a reviewed **dev → main** promotion PR, summarize constituent work and run applicable full checks. Use a normal merge commit (or a true fast-forward where supported), not a squash/rebase of the shared dev history: dev and main keep common ancestry, avoiding replay of past milestones. After promotion, fast-forward dev to main if possible; if dev or main advanced, integrate main into dev via a reviewed sync PR and resolve conflicts. No reset/force of either shared branch.
@@ -27,7 +27,7 @@ PROD-00 is the last administrative PR directly targeting main; dev was created f
 
 Research: original source and data rights, cutoff, definition/unit/period/status, traceable observation/claim/source, reproducible transformations, figure/table and narrative consistency, uncertainty/counterevidence, material limitations. Shared contracts need explicit review; no unrelated changes. Full offline replay before integration, release or shared infrastructure/evidence changes. Distinguish reproducibility from independent claim verification.
 
-Product: satisfy issue-level reader outcomes with real evidence; review rendered desktop/mobile journeys, source deep links, labels/periods/units and missingness, accessibility and meaningful behavioral/functional/build checks. Publication adapter and rights gate apply to all exposed data. Keep code modular as earned, no duplicate calculations or source-of-truth content. Attach working previews/screenshots where relevant. Admin: verify accurate status, links, scope, preserved artifacts and targeted checks. All: exact commands/results, omissions and blockers; author cannot self-approve; maintainer explicitly accepts after review.
+Product: satisfy issue-level reader outcomes with real evidence; review rendered desktop/mobile journeys, source deep links, labels/periods/units and missingness, accessibility and meaningful behavioral/functional/build checks. Publication adapter and rights gate apply to all exposed data. Keep code modular as earned, no duplicate calculations or source-of-truth content. Attach working previews/screenshots where relevant. Admin: verify accurate status, links, scope, preserved artifacts and targeted checks. Record substantive design rationale, decisions, source/coverage limits and next steps in relevant canonical docs so fresh-session agents can continue without chat context; do not add duplicate status systems. All: exact commands/results, omissions and blockers; author cannot self-approve; maintainer explicitly accepts after review.
 
 ## Release discipline
 
