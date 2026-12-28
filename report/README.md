@@ -1,3 +1,3 @@
-# Report
+# Portable briefings
 
-Reserved for REL-01/02 assembly: PDF source, cited chapter synthesis, source register, rights-reviewed dataset/dashboard and build manifest. No final report yet. Until integration, read the [accepted chapter evidence packs](../README.md#evidence-completed) directly. Do not treat individual charts or local replay exports as a completed release.
+No final PDF has been approved. Phase II prioritizes the question-led public experience and reusable evidence; a concise printable briefing is secondary, generated from the same approved content and data. A full technical PDF is optional, not a release prerequisite. Existing synthesis and rolling scorecard: [INT-01](../research/v2026.12/INT-01/README.md). See [publication contract](../docs/PUBLICATION_CONTRACT.md) and [roadmap](../docs/PRODUCT_ROADMAP.md). Store versioned report sources and approved references here when useful, not duplicated research data or generated binaries by default.

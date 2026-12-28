@@ -1,10 +1,17 @@
 # AGENTS.md — US Economic Observatory
 
 ## Authority and scope
-- Read this file, PLAN.md, docs/RESEARCH_PROTOCOL.md, docs/DATA_CONTRACT.md, docs/REVIEW_AND_RELEASE.md, and the assigned GitHub issue before changing anything.
+- Start with this file, [PLAN.md](PLAN.md), [review and release](docs/REVIEW_AND_RELEASE.md) and the assigned GitHub issue on the correct current base branch. Do not rely on chat history. Phase I v2026.12 evidence is accepted; Phase II is product discovery/development. Historical research ledgers and notes are not current scope.
+- For product work read [product charter](docs/PRODUCT_CHARTER.md), [roadmap](docs/PRODUCT_ROADMAP.md), [experience requirements](docs/EXPERIENCE_SPEC.md) and [publication contract](docs/PUBLICATION_CONTRACT.md). For evidence work read [research protocol](docs/RESEARCH_PROTOCOL.md), [data contract](docs/DATA_CONTRACT.md), [chapter preflight](docs/CHAPTER_PREFLIGHT.md) and [runbook](docs/OBSERVATORY_RUNBOOK.md) and the appropriate approved run config.
 - Follow the maintainer's current instruction. The approved run config authorizes the vintage, not every task. Start only the explicitly authorized work package; an administrative review is not approval to collect data or start a new chapter. GitHub issues track task status. Preserve historical run configs and accepted evidence packs.
-- One work package per branch and PR. Identify the release/run ID as well as the task ID; on later cycles use the run-specific issue rather than reopening a historical issue. Never push research directly to main; do not auto-merge, force-push or approve your own work. Do not close issues until accepted changes merge.
+- One work package per branch/PR. Research identifies release/run + task IDs; product has stable work-item ID and milestone, plus evidence vintage where applicable. After PROD-00, branch from dev; feature/research PRs target dev; reviewed milestone promotion PRs target main. No direct commits, auto-merges, force-pushes or self-approval on shared branches. Only close accepted issues after their work merges; superseded work may be closed explicitly as not planned with successor/rationale. Open the next issue when scoped, not every roadmap item.
 - Do not expand scope silently, implement unrelated features, or start dependent work before its gate passes. Raise blockers and proposed decisions in the issue. No claims of execution or verification without artifacts.
+
+## Product and engineering
+- Deliver user outcomes, not feature count. First validate a real-data vertical slice from direct answer through guided story, exploration and precise source; scale only after review. No UI or stack choices in PROD-00, no generic dashboard or speculative surface without a need.
+- Use one evidence backbone and publication adapter. UI must not maintain competing hardcoded data or quietly recalculate economics; preserve semantic IDs, units, vintage/period/status, rights, links and unavailable/noncomparable states. Product simplification cannot bury caveats; charts self-contained and accessible.
+- Keep scope small, mobile/keyboard/readable, component reuse as earned. Record why a design choice matters; review actual rendered experience and navigation, not code alone. Use preview/local builds; deploying or tagging needs separate explicit approval. No backend, accounts, AI/chat, live data, automated refresh or design system unless justified and authorized.
+- Use GitHub issues/PRs via available tools as live tracking; Markdown charter/roadmap/contracts provide durable context, not duplicated statuses. Do not create a Project board or unsupported tracking system. No unrequested parallel work or new research.
 
 ## Evidence and analytical integrity
 - Politics-free framing: quantify outcomes; include relevant enacted/proposed policy only as factual, dated explanatory context. Do not presume a preferred conclusion, imply causation from correlations, or select evidence to support a thesis.
@@ -26,5 +33,5 @@
 
 ## PR definition of done
 - Link the issue and exact task key, list scope and dependencies, test/validation commands and results, source/claim changes, missing data, decisions, and outstanding caveats.
-- Attach a reproducible evidence pack; numeric tables reconcile and charts match data; no unsupported precision or unlabeled forecasting.
+- For evidence changes attach a reproducible evidence pack; numeric tables reconcile and charts match data; no unsupported precision or unlabeled forecasting. For product changes attach outcome-oriented acceptance criteria, data lineage where relevant, actual screenshots/preview and meaningful checks for functionality, comparability, accessibility, links and builds. For docs/admin, record scope and verifiable structural checks, not invented tests.
 - No self-approval or automatic merges. Maintainer reviews and accepts or requests changes. Unresolved material issues block publication.

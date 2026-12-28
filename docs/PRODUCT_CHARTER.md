@@ -1,0 +1,42 @@
+# Product charter
+
+## Why this observatory exists
+
+An ad hoc question about American economic health entering 2027 became a twelve-domain, longitudinal research base. Phase II makes that evidence useful beyond the research author. The core promise: **understand why different people experience the same economy differently**. The goal is not to tell readers whether the economy is good or bad, but to make the apparently contradictory experiences intelligible, grounded in evidence.
+
+The distinction from [FRED](https://fred.stlouisfed.org/), [BEA](https://www.bea.gov/), [Census](https://data.census.gov/), [USAspending](https://www.usaspending.gov/) and [Our World in Data](https://ourworldindata.org/) is the particular cross-domain synthesis and frozen longitudinal context, not scale, news speed or institutional authority. Prefer direct publisher sources; link back to them.
+
+Phase I assets: [12 chapters](../README.md#evidence-completed), integrated synthesis and reproducible master layer ([INT-01](../research/v2026.12/INT-01/README.md)). At the accepted cutoff: 57,249 origin links, 49,251 canonical records, 152 selected recurring indicators, 14 cross-domain comparisons, 13 selected balance-sheet positions, 12 hypothesis checks and 121 accepted chart artifacts (113 chapter, 8 integration). Those are inventory measures, not proof of accuracy or product value. Evidence acceptance is distinct from public redistribution clearance.
+
+## Audience and jobs to be done
+
+| Audience | Value |
+|---|---|
+| Curious general reader | Understand how growth, wages, prices and affordability can move differently; get a direct answer without an economics course. |
+| Students, job seekers, workers | Understand changing hiring, skill and education pipelines rather than individualized career/visa forecasts. |
+| Households, renters, homeowners | Compare income, purchasing power, housing payments and household exposure without claiming a representative personal budget. |
+| Business/professional readers | Understand capital, productivity, labor, regional and physical constraints. |
+| Journalists / independent writers | Reusable, source-backed individual charts and stable citations. |
+| Researchers / developers | Definitions, methods, downloadable rights-reviewed data and reproducible release histories. |
+| Future readers / maintainers | Compare what was known in 2026 with later measurements and revisions. |
+
+## Product principles
+
+- Answer before explaining; offer progressive depth without hiding essential qualifications.
+- Navigate by questions and perspectives, connect them to domains, never duplicate facts in independent content systems.
+- Use meaningful interactions: matched-period/baseline comparisons, geography where comparable, real/nominal and aggregate/per-person context, as-published vs restated release comparisons. No decorative dashboard density or fake precision.
+- Display uncertainty, contrary evidence, data coverage, definitions, status and citations alongside conclusions. Correlation is not causation; selected corporate/sector metrics are not an economy-wide result. No political rhetoric, personal immigration/financial predictions or investment recommendations.
+- Mobile-first, readable, accessible, shareable, deep-linkable; charts self-contained.
+- One evidence backbone, versioned content and reusable components. No hardcoded competing numerical series or independent frontend economics.
+- Public access does not mean all underlying inputs are publishable. Clear rights and audit before public exposure.
+- Favor value per reader and durable maintainer workflow over number of pages, charts or stars.
+
+## Value and validation
+
+MVP success is practical, not vanity metrics: a reader finds a relevant question, can explain one relationship, can switch to deeper evidence and verify a claim; a writer can share a self-contained chart; a developer can reuse an export with units and lineage; maintainers can build a subsequent vintage without rewriting all pages. Test a small group of different reader backgrounds with explicit tasks and observe confusion, completion and unprompted discoveries. No assumption of broad adoption; use feedback to decide whether to expand. No intrusive analytics by default.
+
+## Publishing priorities
+
+The public website is the approachable primary experience; the repo is the evidence and reproducibility backbone; frozen releases are the long-term value. Prioritize concise snapshots, shareable stories/charts, data explorer and reusable CSV/JSON with rights metadata. A short (roughly 5–8 page) printable briefing is useful for offline sharing if generated from the same content; a full technical PDF is optional archival packaging, not the core product. Permanent story, indicator and release links; a public-facing README for people arriving at GitHub.
+
+Defer speculative forecasts, full dashboard of all 121 charts, live news/feed, automated daily refresh, monetization, accounts, AI chat, microservices and unnecessary databases. No separate data collection phase merely to increase inventory. Later research cycles are separately authorized. Product logic must remain usable without a new data vintage.

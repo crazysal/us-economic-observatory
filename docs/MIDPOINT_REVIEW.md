@@ -1,5 +1,7 @@
 # ADM-01 — midpoint repository review (v2026.12)
 
+Historical checkpoint, retained as of ADM-01. The tasks and pending status below reflect that time; the accepted integration and superseding Phase II plan are in [PLAN.md](../PLAN.md).
+
 Baseline: [CH-05 PR #27](https://github.com/crazysal/us-economic-observatory/pull/27), merged at [873c21d](https://github.com/crazysal/us-economic-observatory/commit/873c21d34e6a0b702cc2edcf02d52b3da3faa3c4). Scope: [issue #28](https://github.com/crazysal/us-economic-observatory/issues/28). No new research, data updates, economic estimates or CH-06 execution.
 
 ## Where we stand

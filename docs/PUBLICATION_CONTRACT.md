@@ -1,0 +1,34 @@
+# Publication contract — Phase II boundary
+
+This document defines requirements for the next evidence audit and vertical slice, not a finalized JSON schema or deployment implementation. PUB-01 resolves actual eligible fields and source rights; the prototype tests the simplest workable boundary. The [data contract](DATA_CONTRACT.md) remains authoritative for research records.
+
+## Layering
+
+1. Frozen per-vintage research inputs, chapter builders, qualified observations, sources, transforms, claims and figures (existing).
+2. Integrated semantic measurement: [INT-01](../research/v2026.12/INT-01/README.md) metric history, series map, cross relationships, balance-sheet records, hypotheses and locally regenerated master with provenance (existing).
+3. Publication adapter + editorial metadata: approved subset with stable IDs, data/claim/figure references, evidence-bound story text, comparison/error/status rules, units, context and release index (to design). Rights reviewed before any file is shipped. Build artifacts reproducible, not manually copied data.
+4. Presentation: public site, question/perspective/domain navigation, selected narratives, explorer, charts, optionally print briefing and exports. Same data and content, no duplicated frontend research calculations.
+
+Potential static site in `web/` once the vertical slice justifies the stack; defer framework and dependencies until discovery. Prefer a small build with no accounts/backend, client-only permitted visual interactions and no user private data. [GitHub Pages](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site) via GitHub Actions is a candidate; no deployment configured or authorized by this transition. Builds from PRs must not publish publicly. On public launch, approved checkpoint and explicitly authorized deployment only.
+
+## Evidence interface
+
+Stable publication metric/story IDs and versioned definitions (not human text or unqualified geography codes as keys). For every displayed value, comparison or chart, resolve release ID, cutoff, actual observation period(s), source/publisher and chapter-qualified source/series/observation/claim refs, unit/scale/geography/scope, price & seasonal basis, status (observed, derived, preliminary, unavailable or scenario), transform and comparison anchor, and rights disposition. Preserve available reviewed numeric precision in eligible exports; round consistently for presentation. Latest label means latest accepted observation in the selected vintage, not today's data. Distinguish annualized rates vs flows, stock vs flow, nominal vs real, fiscal/academic/calendar year, YTD, subgroup vs universe. No frontend invented bridges, zero-fill, or causal estimates. For comparison controls, use allowed reviewed transforms and show matched/differing periods; blank or disabled for unavailable/incompatible choices.
+
+Stories reference evidence and claim IDs rather than separate manually maintained numbers. Editorial conclusions may be short but keep important source qualifications and uncertainty adjacent. Clearly distinguish observations vs interpretation/scenario. Opposing evidence must remain accessible. Link from website to the exact versioned evidence and direct original source; link story, metric and chart URLs stably across releases. A shareable chart includes question/title, period, units, scope, sources, comparison baseline, status/limitations and labels. Accessible alternatives and machine-readable tables are required for meaningful data visualizations.
+
+## Audit and rights gate (PUB-01 and launch)
+
+Reproduction proves consistency with frozen inputs, not source truth, rights or correctness. Independently check material candidate public claims against publisher releases/filings as available at cutoff, selector and definitions, units/periods, transform and displayed argument, chart/table agreement, contraries and source URLs. Keep a claim/source/rights disposition (approved for exposure, reference-only/linked, blocked or unknown with reason) and resolve or quarantine material errors before public use. Do not pretend all 49,251 facts independently verified simply because the builder replays. The exposed subset expands only with review. No silently fixing a historical pack: bring discrepancies to an authorized source correction/restatement with recorded rationale.
+
+The complete local master includes 1,044 canonical groups with reference-only inputs; do not ship that master, raw publisher data or reference-only catalogs indiscriminately. Review rights for each material/chart/extract including derivative terms and repository/code/documentation license; public visibility is not a blanket license. Obtain maintainer approval for license policy, not inferred permissions. Exclude or link restricted/unknown material; preserve original facts/source attribution where rights permit. No credentials, private context, personal data or proprietary employer assets. Document coverage and omitted material in public exports.
+
+Before release: check every exposed material claim and citation, all displayed units/dates/statuses, correct plots/data/lineage, accessibility/mobile journey, navigation and broken links, build/replay and frozen artifact hashes; separate reviewer and maintainer approval. A material unresolved defect blocks the affected public content or release. No full-scale independent audit declared in PROD-00.
+
+## Version and publication model
+
+Evidence vintage v2026.12 and later vYYYY.MM (corrections .N with same cutoff) is separate from software SemVer, e.g. 0.1.0 / 1.0.0. A UI fix changes software, not economic history. A new evidence vintage uses a new run config and artifacts rather than overwriting old. Restatements are clearly identified; preserve as-published truth, definitions and prior links. An illustrative comparison of future vintages is not a present result.
+
+Public release manifest in [releases/](../releases/README.md): research ID/cutoff, prior release, commit/tag, product version/build reference and toolchain, source/series/claim/transform versions and checksums, artifact checksums/locations, rights and coverage/limitations, approvals, method and comparison modes. Immutable evidence manifest even if website improvements follow. Stable snapshot/story/indicator paths include vintage or resolve unambiguously to one; a current/latest landing may redirect to approved vintage. Never expose unreleased vintages as final.
+
+Use a single build pipeline from approved evidence to website, portable self-contained charts, CSV/JSON extracts with metadata, and brief printable format if justified. GitHub Releases may archive approved artifacts; only after explicit authorization and audit. See [runbook](OBSERVATORY_RUNBOOK.md). No public launch, tags, new data or app design is done by this admin PR.
