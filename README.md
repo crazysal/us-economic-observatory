@@ -19,7 +19,9 @@ The integrated narrative and chapter artifacts are preserved as accepted, includ
 
 The first M1 slice tests why rising pay may not feel like rising purchasing power. [Build and review the standalone interactive preview](web/worker-household/README.md) using the [reviewed evidence boundary](publication/v2026.12/README.md). This is a local prototype, not an authorized public release.
 
-A question-led public experience with progressive depth: snapshot, direct answers, guided visual stories, independent evidence exploration and original research. The repo stays the single source of truth. The first real-data vertical slice ([UX-01/WEB-01](https://github.com/crazysal/us-economic-observatory/pull/44)) tests publishing. The next M1 work is an evidence-discovery/semantic contract, independent exploration and a second cross-domain slice; actual reader tests precede broad expansion. See the [product charter](docs/PRODUCT_CHARTER.md), [experience requirements](docs/EXPERIENCE_SPEC.md), [roadmap](docs/PRODUCT_ROADMAP.md) and [canonical plan](PLAN.md). Track live work in [GitHub issues](https://github.com/crazysal/us-economic-observatory/issues).
+A question-led public experience with progressive depth: snapshot, direct answers, guided visual stories, independent evidence exploration and original research. The repo stays the single source of truth. The first real-data vertical slice ([UX-01/WEB-01](https://github.com/crazysal/us-economic-observatory/pull/44)) tests publishing. [ARCH-01](docs/SEMANTIC_EXPLORATION_CONTRACT.md) specifies the shared investigation recipe, temporal and publication semantics; independent exploration and a second cross-domain slice follow review. Actual reader tests precede broad expansion. See the [product charter](docs/PRODUCT_CHARTER.md), [experience requirements](docs/EXPERIENCE_SPEC.md), [roadmap](docs/PRODUCT_ROADMAP.md) and [canonical plan](PLAN.md). Track live work in [GitHub issues](https://github.com/crazysal/us-economic-observatory/issues).
+
+Validate the semantic contract against the first publication bundle locally: `python -m tools.check_architecture`. This is not an explorer implementation, new data publication or rights audit.
 
 ## Evidence completed
 
@@ -71,7 +73,7 @@ Use a new output directory. The builder verifies the twelve chapter bundles and 
 | [figures/](figures/) | Reviewed, standalone chapter and integrated SVG figures |
 | [tools/](tools/) · [tests/](tests/) | Shared validation, replay, prospective chart primitives and fixtures |
 | [report/](report/) · [releases/](releases/) | Optional portable briefs and immutable approved publication manifests |
-| [docs/](docs/) | Product, methodology, workflow and maintenance decisions ([EXP-01](docs/ECOSYSTEM_RECONCILIATION.md) and data coverage crosswalk) |
+| [docs/](docs/) | Product, methodology, workflow and maintenance decisions ([EXP-01](docs/ECOSYSTEM_RECONCILIATION.md), [ARCH-01](docs/SEMANTIC_EXPLORATION_CONTRACT.md) and data coverage crosswalk) |
 | [publication/](publication/) | Versioned evidence review and field-level exposure decisions; not a new fact store |
 
 ## Contribute or continue the project

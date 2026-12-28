@@ -10,6 +10,10 @@ This is the approved-direction brief for the experience. [UX-01](../web/worker-h
 
 All roads lead to the same evidence and stable identifiers. No duplicate editorial or numeric source of truth. The three paths must be independently navigable, with stable deep links: the open explorer is not merely an export tab for the current story. The [EXP-01 reconciliation](ECOSYSTEM_RECONCILIATION.md) records why the first prototype needs this additional capability.
 
+## Discovery as the primary reader interaction
+
+A small, self-contained economic investigation should answer one accessible question, show one clear comparison with its actual scope/time/qualification, and offer meaningful next routes (another perspective, time window, related measure, counterpoint or source). Quick next/previous or swipe-like navigation is an optional pattern with accessible keyboard/button alternatives and a clear stopping point; no infinite outrage/engagement feed. Avoid asking a reader to configure a research query before learning anything. Curated views and customized views share the [investigation recipe contract](SEMANTIC_EXPLORATION_CONTRACT.md); a changed selection is exploratory unless a reviewed claim applies to its exact scope. No personal or political profiling. The eventual ability to compose and share a public investigation is a product hypothesis, not an accounts/UGC requirement.
+
 ## Progressive depth
 
 | Level | Reader intent | Expected experience |
@@ -48,4 +52,4 @@ Mobile-readable headings, axes, legends, direct links; keyboard access, contrast
 
 ## Vertical slice first
 
-UX-01/WEB-01 selected one high-value question using PUB-01 evidence (see [prototype PR #44](https://github.com/crazysal/us-economic-observatory/pull/44)). It demonstrated publication and selected exploration, not breadth/discoverability or completed usability testing. EXP-01 retains the prototype and informs the semantic contract and open exploration. WEB-02 then tests reader-driven investigation; WEB-03 tests the same architecture on a distinct cross-domain question. Evaluate actual desktop/mobile and keyboard behavior, comprehension, unprompted discovery, understanding of period sensitivity, depth, trust, rights safety, maintainability and reasonable performance. Test with representative readers before broadening. Defer chart/library adoption until the two story types justify it. No new data or UI implementation is authorized by the spec alone.
+UX-01/WEB-01 selected one high-value question using PUB-01 evidence (see [prototype PR #44](https://github.com/crazysal/us-economic-observatory/pull/44)). It demonstrated publication and selected exploration, not breadth/discoverability or completed usability testing. EXP-01 retains the prototype; ARCH-01 defines the semantic and temporal contract, with a bounded offline reference check. WEB-02 then tests reader-driven investigation; WEB-03 tests the same architecture on a distinct cross-domain question. Evaluate actual desktop/mobile and keyboard behavior, comprehension, unprompted discovery, understanding of period sensitivity, depth, trust, rights safety, maintainability and reasonable performance. Test with representative readers before broadening. Defer chart/library adoption until the two story types justify it. No new data or UI implementation is authorized by the spec alone.
