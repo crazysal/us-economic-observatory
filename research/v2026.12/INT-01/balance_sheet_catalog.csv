@@ -1,0 +1,14 @@
+sector,metric_id,classification,nonadditivity
+Households and nonprofit institutions,wealth,net worth,Fed sector net worth includes assets and liabilities; not median household.
+Households and nonprofit institutions,hh_equity_assets,financial asset,Directly held corporate equities are counterpart claims on issuers; part of sector wealth.
+Households and nonprofit institutions,hh_real_estate,nonfinancial asset,Real estate already included in sector net worth.
+Household credit records,hh_debt,liability,NY Fed credit report universe differs from Financial Accounts sector; do not subtract from net worth again.
+Commercial banks,bank_loans,financial asset,H.8 loan stock includes borrower liabilities; monthly average not quarter-end sector total.
+Commercial banks,bank_deposits,liability,H.8 deposits are others' financial assets; monthly average.
+Treasury,gross_debt,liability,Gross Treasury debt includes intragovernmental holdings and publicly held debt.
+Treasury,public_debt,liability subset,Subset of gross; public includes Federal Reserve and foreign holders; not all general government.
+Domestic corporate issuers,equity_value,equity liability,Market value of corporate equity; counterpart asset of other holders and not corporate debt.
+US external accounts,external_assets,financial asset,Claims on nonresidents including direct and portfolio investments.
+US external accounts,external_liabilities,financial liability,Nonresidents' claims on US; includes equity as well as debt.
+US external accounts,niip,net position,External assets less liabilities; not debt or cumulative capital flow.
+Foreign holders,foreign_treasuries,financial asset subset,TIC holdings are subset of US external liabilities with separate valuation and custody reporting; no mechanical bridge to Treasury debt.

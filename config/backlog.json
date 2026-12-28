@@ -205,8 +205,9 @@
       ],
       "scope": "Equities, breadth and concentration, bond yields/spreads, commodities/USD, BEA current account/NIIP/FDI, TIC holdings, IMF/OECD global benchmarks.",
       "acceptance": "Price vs total returns, nominal vs real, non-equivalent international methods; no investment advice or projections framed as actuals.",
-      "status": "IN_REVIEW",
-      "issue": 14
+      "status": "ACCEPTED",
+      "issue": 14,
+      "accepted_pr": 36
     },
     {
       "id": "INT-01",
@@ -228,7 +229,7 @@
       ],
       "scope": "Join audited chapter datasets, normalize, cross-check cross-sector relationships and conceptual national balance sheet. On subsequent releases, compare as-published and restated views, revisions, definition breaks and fixed anchors.",
       "acceptance": "All chapter gates passed; align periods, source lineage and comparable units; document causation limitations and contradictory findings. Record noncomparable and unavailable historical observations rather than inventing a bridge.",
-      "status": "HOLD",
+      "status": "IN_REVIEW",
       "issue": 17
     },
     {
@@ -284,5 +285,5 @@
   ],
   "run_config": "config/runs/v2026.12.json",
   "recurrence": "Repeat chapter/integration/release tasks per explicitly approved vintage; foundation tasks refresh catalog and update infrastructure as needed. Stable ID plus release ID is issue identity.",
-  "status_note": "Checkpoint at CH-12 review; issues record live authorization and acceptance. The run gate lives only in config/runs/v2026.12.json."
+  "status_note": "Checkpoint at INT-01 review; all twelve research chapters accepted. Issues record live authorization and acceptance. The run gate lives only in config/runs/v2026.12.json."
 }

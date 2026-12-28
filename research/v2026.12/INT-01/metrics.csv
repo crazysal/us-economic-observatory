@@ -1,0 +1,153 @@
+metric_id,domain,label,basis,operation,inputs,divisor,unit,change_mode
+real_gdp,Output,Real GDP,Q3,level,CH-01:gdp_real:US,1000,2017 USD T SAAR,pct
+real_gdp_pc,Output,Real GDP per resident,Q3,level,CH-01:gdp_real_pc:US,1,2017 USD/person SAAR,pct
+real_gdi,Output,Real GDI,Q3,level,CH-01:gdi_real:US,1000,2017 USD T SAAR,pct
+private_final_sales,Output,Real private domestic final sales,Q3,level,CH-01:private_final_sales_real:US,1000,2017 USD T SAAR,pct
+productivity,Output,Nonfarm business output per hour,Q3,level,CH-01:productivity:US,1,index 2017=100,pct
+hours,Output,Nonfarm business hours worked,Q3,level,CH-01:hours_worked:US,1,index 2017=100,pct
+real_comp,Output,Nonfarm business real hourly compensation,Q3,level,CH-01:real_hourly_compensation:US,1,index 2017=100,pct
+labor_share_index,Output,Nonfarm business labor share index,Q3,level,CH-01:labor_share:US,1,index 2017=100,pct
+profits,Output,Corporate profits with IVA and CCAdj,Q3,level,CH-01:corporate_profits:US,1000,USD T SAAR,pct
+population_growth,Population,Annual population growth,JUN-YEAR,level,CH-02:population_growth:US,1,percent,pp
+net_migration,Population,Net international migration,JUN-YEAR,level,CH-02:net_migration_m:US,1,million persons,delta
+natural_increase,Population,Natural increase,JUN-YEAR,level,CH-02:natural_change_m:US,1,million persons,delta
+births,Population,Registered births,CY,level,CH-02:births:US,1000000,million births,pct
+fertility,Population,General fertility rate,CY,level,CH-02:fertility:US,1,births per 1000 women ages 15-44,delta
+od_total,Talent,International students including OPT,AY,level,CH-02:od_total:US,1000,thousand persons,pct
+od_active,Talent,International students excluding OPT,AY,difference,CH-02:od_total:US;CH-02:od_opt:US,1000,thousand persons,pct
+od_new,Talent,New international enrollment,AY,level,CH-02:od_new:US,1000,thousand persons,pct
+od_grad,Talent,International graduate enrollment,AY,level,CH-02:od_grad:US,1000,thousand persons,pct
+od_opt,Talent,International students on OPT,AY,level,CH-02:od_opt:US,1000,thousand persons,pct
+od_opt_share,Talent,OPT share of international total,AY,ratio,CH-02:od_opt:US;CH-02:od_total:US,1,percent,pp
+hcap_eligible,Talent,H-1B eligible registrations,FY,level,CH-02:hcap_eligible:US,1000,thousand registrations,pct
+hcap_beneficiaries,Talent,H-1B eligible unique beneficiaries (approx),FY,level,CH-02:hcap_beneficiaries:US,1000,thousand persons,pct
+perm_receipts,Talent,PERM applications received,FY,level,CH-02:perm_received:US,1000,thousand applications,pct
+perm_certifications,Talent,PERM applications certified,FY,level,CH-02:perm_certified:US,1000,thousand applications,pct
+payroll,Labor,Total nonfarm payrolls,NOV,level,CH-03:PAYEMS:US,1000,million jobs,pct
+information,Labor,Information payrolls,NOV,level,CH-03:USINFO:US,1000,million jobs,pct
+systems_design,Labor,Computer systems design payrolls,NOV,level,CH-03:CES6054150001:US,1000,million jobs,pct
+education_health,Labor,Private education and health payrolls,NOV,level,CH-03:USEHS:US,1000,million jobs,pct
+unemployment,Labor,Unemployment rate,NOV,level,CH-03:UNRATE:US,1,percent,pp
+participation,Labor,Labor force participation,NOV,level,CH-03:CIVPART:US,1,percent,pp
+labor_force,Labor,Civilian labor force,NOV,level,CH-03:CLF16OV:US,1000,million persons,pct
+job_openings,Labor,JOLTS job openings,OCT,level,CH-03:JTSJOL:US,1000,million positions,pct
+hire_rate,Labor,JOLTS hires rate,OCT,level,CH-03:JTSHIR:US,1,percent,pp
+tech_cuts,Labor,Technology announced cuts (Challenger),JAN-NOV,level,CH-03:challenger_tech:US_based_employers,1000,thousand announced cuts,pct
+all_cuts,Labor,All-industry announced cuts (Challenger),JAN-NOV,level,CH-03:challenger_total:US_based_employers,1000,thousand announced cuts,pct
+ahe,Households,Private average hourly earnings,NOV,level,CH-03:CES0500000003:US,1,USD/hour,pct
+real_ahe,Households,CPI-adjusted private hourly earnings,NOV,raw_ratio,CH-03:CES0500000003:US;CH-03:CPIAUCSL:US,0.01,1982-84 USD/hour proxy,pct
+real_dpi_pc,Households,Real disposable income per person,NOV,level,CH-04:A229RX0:US,1,2017 USD/person SAAR,pct
+real_pce,Households,Real personal consumption,NOV,level,CH-04:PCEC96:US,1000,2017 USD T SAAR,pct
+saving_rate,Households,Personal saving rate,NOV,level,CH-04:PSAVERT:US,1,percent,pp
+median_income,Households,Real median household money income,CY,level,CH-04:MEHOINUSA672N:US,1,2025 USD,pct
+wealth,Households,Household and nonprofit net worth,Q3,level,CH-04:TNWBSHNO:US,1000000,USD T,pct
+wealth_top10,Households,Top 10 percent modeled wealth share,Q3,sum,CH-04:WFRBSN09161:US;CH-04:WFRBST01134:US,1,percent,pp
+wealth_bottom50,Households,Bottom half modeled wealth share,Q3,level,CH-04:WFRBSB50215:US,1,percent,pp
+hh_debt,Households,NY Fed household credit-report debt,Q3,level,CH-04:ny_total_balance:US,1,USD T,pct
+hh_service,Households,Aggregate required debt payments / DPI,Q3,level,CH-04:TDSP:US,1,percent,pp
+card_serious,Households,Card flow into serious delinquency (annualized),Q3,level,CH-04:ny_card_serious_flow:US,1,percent,pp
+house_hpi,Housing,FHFA purchase-only house-price index,SEP,level,CH-05:HPIPONM226S:US,1,index,pct
+rent_cpi,Housing,Occupied-unit rent CPI,NOV,level,CH-05:CUSR0000SEHA:US,1,index,pct
+mortgage,Housing,30-year PMMS last selected November week,NOV-WEEK,level,CH-05:pmms_30yr:US,1,percent,pp
+mortgage_payment,Housing,Fixed USD 400k home monthly P&I (20% down),NOV-WEEK,mortgage,CH-05:pmms_30yr:US,1,USD/month,pct
+housing_stock,Housing,Housing units estimated stock,Q3,level,CH-05:ETOTALUSQ176N:US,1000,million units,pct
+housing_per_resident,Housing,Housing units per 1000 BEA residents,Q3-END-MONTH,stock_pop,CH-05:ETOTALUSQ176N:US;CH-04:POPTHM:US,1,units per 1000 persons,pct
+rental_vacancy,Housing,Rental vacancy,Q3,level,CH-05:RRVRUSQ156N:US,1,percent,pp
+permits,Housing,Housing permits,NOV,level,CH-05:PERMIT:US,1000,million units SAAR,pct
+new_sales,Housing,New single-family home sales,NOV,level,CH-05:HSN1F:US,1000,million units SAAR,pct
+cpi,Prices,All-items CPI-U SA,NOV,level,CH-03:CPIAUCSL:US,1,index 1982-84=100,pct
+food_cpi,Prices,Food-at-home CPI,NOV,level,CH-06:CUSR0000SAF11:US,1,index,pct
+shelter_cpi,Prices,Shelter CPI,NOV,level,CH-06:CUSR0000SAH1:US,1,index,pct
+electricity_cpi,Prices,Electricity CPI,NOV,level,CH-06:CUSR0000SEHF01:US,1,index,pct
+gas_cpi,Prices,Piped utility gas CPI,NOV,level,CH-06:CUSR0000SEHF02:US,1,index,pct
+import_prices,Prices,All-import price index,NOV,level,CH-06:IR:US,1,index,pct
+nonres_investment,Capital,Real private nonresidential fixed investment,Q3,level,CH-07:PNFIC1:US,1000,2017 USD T SAAR,pct
+res_investment,Capital,Real private residential fixed investment,Q3,level,CH-07:PRFIC1:US,1000,2017 USD T SAAR,pct
+info_equipment,Capital,Real information processing equipment and software,Q3,level,CH-07:A679RX1Q020SBEA:US,1000,2017 USD T SAAR,pct
+dc_construction,Capital,Private data-center construction,OCT,level,CH-07:private_data_center:US,1000,USD B SAAR,pct
+industrial_production,Capital,Industrial production,NOV,level,CH-07:INDPRO:US,1,index 2022=100,pct
+capacity_util,Capital,Total capacity utilization,NOV,level,CH-07:TCU:US,1,percent,pp
+four_capex,Capital,Four hyperscalers global gross cash PP&E,JAN-SEP,issuer_table,capex,1000,USD B,pct
+four_ocf,Capital,Four hyperscalers global operating cash flow,JAN-SEP,issuer_table,ocf,1000,USD B,pct
+four_capex_ocf,Capital,Four hyperscalers cash PP&E / OCF,JAN-SEP,issuer_table,capex_ocf_pct,1,percent,pp
+four_fcf,Capital,Four hyperscalers OCF less cash PP&E,JAN-SEP,issuer_table,fcf_proxy,1000,USD B,delta
+electricity_total,Resources,All-sector electricity sales Jan-Oct,JAN-OCT,level,CH-08:epm_sales_all_window:US,1000,TWh,pct
+electricity_com,Resources,Commercial electricity sales Jan-Oct,JAN-OCT,level,CH-08:epm_sales_com_window:US,1000,TWh,pct
+electricity_res,Resources,Residential electricity sales Jan-Oct,JAN-OCT,level,CH-08:epm_sales_res_window:US,1000,TWh,pct
+electricity_ind,Resources,Industrial electricity sales Jan-Oct,JAN-OCT,level,CH-08:epm_sales_ind_window:US,1000,TWh,pct
+electricity_res_price,Resources,Residential average electricity price Jan-Oct,JAN-OCT,level,CH-08:epm_price_res_window:US,1,cents/kWh,pct
+electricity_ca,Resources,California residential electricity price,OCT,level,CH-08:epm_state_price_res:US-CA,1,cents/kWh,pct
+electricity_tx,Resources,Texas residential electricity price,OCT,level,CH-08:epm_state_price_res:US-TX,1,cents/kWh,pct
+wti,Resources,WTI crude spot monthly mean,NOV,level,CH-08:MCOILWTICO:US,1,USD/barrel,pct
+crude_output,Resources,US crude oil production Jan-Sep,JAN-SEP,monthly_sum,CH-08:crude_production:US,1000,million barrels,pct
+goods_imports,Trade,Census nominal goods imports Jan-Oct,JAN-OCT,monthly_sum,CH-09:import_all_monthly:US,1000000,USD T,pct
+cap_imports,Trade,Census nominal capital goods imports Jan-Oct,JAN-OCT,monthly_sum,CH-09:import_capital_monthly:US,1000,USD B,pct
+consumer_imports,Trade,Census nominal consumer goods imports Jan-Oct,JAN-OCT,monthly_sum,CH-09:import_consumer_monthly:US,1000,USD B,pct
+industrial_imports,Trade,Census nominal industrial supplies imports Jan-Oct,JAN-OCT,monthly_sum,CH-09:import_industrial_monthly:US,1000,USD B,pct
+capital_import_share,Trade,Capital goods share of nominal imports Jan-Oct,JAN-OCT,monthly_ratio,CH-09:import_capital_monthly:US;CH-09:import_all_monthly:US,1,percent,pp
+trade_balance,Trade,Goods and services BOP balance Jan-Oct,JAN-OCT,monthly_sum,CH-09:bop_balance_total_monthly:US,1000,USD B,delta
+real_cap_imports,Trade,Real capital goods imports Jan-Oct,JAN-OCT,level,CH-09:real_import_capital_ytd:US,1000,2017 USD B,pct
+etrx_duty,Trade,ETRX realized calculated duty / customs value,OCT,level,CH-09:etrx_duty_rate:US,1,percent,pp
+customs,Trade,Net US Treasury customs receipts,FY,level,CH-09:customs_cash_fy:US,1000,USD B,pct
+graphite_reliance,Trade,Natural graphite import reliance,CY,level,CH-09:mineral_graphite_reliance:US,1,percent,pp
+copper_reliance,Trade,Copper import reliance,CY,level,CH-09:mineral_copper_reliance:US,1,percent,pp
+fedfunds,Credit,Effective federal funds rate,NOV,level,CH-10:FEDFUNDS:US,1,percent,pp
+yield10,Credit,10-year nominal Treasury yield,NOV,level,CH-10:GS10:US,1,percent,pp
+yield_real,Credit,10-year inflation-indexed Treasury yield,NOV,level,CH-10:FII10:US,1,percent,pp
+yield_slope,Credit,10-year less 2-year Treasury yield,NOV,difference,CH-10:GS10:US;CH-10:GS2:US,1,percentage points,delta
+bank_loans,Credit,Commercial bank loans and leases,NOV,level,CH-10:LOANS:US,1000,USD T,pct
+bank_deposits,Credit,Commercial bank deposits,NOV,level,CH-10:DPSACBM027SBOG:US,1000,USD T,pct
+bank_profit,Credit,FDIC insured industry net income,Q3,level,CH-10:fdic_net_income:US,1,USD B,pct
+bank_nim,Credit,FDIC industry net interest margin,Q3,level,CH-10:fdic_nim_industry:US,1,percent,pp
+bank_pdna,Credit,FDIC industry past due or nonaccrual,Q3,level,CH-10:fdic_pdna:US,1,percent,pp
+bank_losses,Credit,FDIC unrealized securities losses,Q3,level,CH-10:fdic_unrealized_losses:US,1,USD B,delta
+federal_receipts,Fiscal,Treasury net receipts (FY first print),FY,level,CH-11:mts_fy_receipts:US,1000000,USD T,pct
+federal_outlays,Fiscal,Treasury net outlays (FY first print),FY,level,CH-11:mts_fy_outlays:US,1000000,USD T,pct
+federal_deficit,Fiscal,Treasury deficit (FY first print),FY,difference,CH-11:mts_fy_outlays:US;CH-11:mts_fy_receipts:US,1000000,USD T,delta
+deficit_gdp,Fiscal,Federal deficit / matched FY nominal GDP,FY,fiscal_deficit_ratio,CH-11:mts_fy_outlays:US;CH-11:mts_fy_receipts:US;CH-01:gdp_nominal:US,1,percent,pp
+federal_interest,Fiscal,Federal net interest outlays,FY,level,CH-11:mts_fy_interest:US,1000,USD B,pct
+interest_receipts,Fiscal,Federal net interest / receipts,FY,ratio,CH-11:mts_fy_interest:US;CH-11:mts_fy_receipts:US,1,percent,pp
+public_debt,Fiscal,Public-held federal debt September end,FY-END,level,CH-11:mts_debt_public:US,1000000,USD T,pct
+public_debt_gdp,Fiscal,Public-held debt / matched FY nominal GDP,FY-END,fiscal_debt_ratio,CH-11:mts_debt_public:US;CH-01:gdp_nominal:US,1,percent,pp
+foreign_aid,Fiscal,Nominal foreign aid disbursements,FY,level,CH-11:aid_disbursement_nominal:US,1000000000,USD B,pct
+state_local_saving,Fiscal,State/local government net saving,Q3,level,CH-11:sl_net_saving:US,1,USD B SAAR,delta
+equity_value,Markets,Domestic corporate equity liabilities,Q3,level,CH-12:BOGZ1LM883164105Q:US,1000000,USD T,pct
+equity_gdp,Markets,Domestic corporate equity liabilities / annualized GDP,Q3,stock_gdp,CH-12:BOGZ1LM883164105Q:US;CH-01:gdp_nominal:US,1,percent,pp
+spy_fy,Markets,SPY fund NAV total return fiscal year,FY,level,CH-12:spy_fy_total_return:US,1,percent,pp
+dollar_real,Markets,Real broad trade-weighted dollar,NOV,level,CH-12:RTWEXBGS:US,1,index Jan 2006=100,pct
+gold,Markets,Global gold monthly mean,NOV,level,CH-12:wb_gold_monthly:WORLD,1,USD/troy oz,pct
+copper,Markets,Global copper monthly mean,NOV,level,CH-12:wb_copper_monthly:WORLD,1,USD/metric ton,pct
+current_account,External,Current account balance,Q3,level,CH-12:IEABC:US,1000,USD B quarterly SA,delta
+ca_gdp,External,Current account / matched quarterly GDP,Q3,flow_gdp,CH-12:IEABC:US;CH-01:gdp_nominal:US,1,percent,pp
+niip,External,Net international investment position,Q3,level,CH-12:IIPUSNETIQ:US,1000000,USD T,delta
+niip_gdp,External,NIIP / annualized nominal GDP,Q3,stock_gdp,CH-12:IIPUSNETIQ:US;CH-01:gdp_nominal:US,1,percent,pp
+foreign_treasuries,External,Foreign Treasury holdings TIC end October,OCT,level,CH-12:tic_holdings:TOTAL,1000,USD T,pct
+foreign_official_share,External,Official share of TIC foreign holdings,OCT,ratio,CH-12:tic_official:OFFICIAL;CH-12:tic_holdings:TOTAL,1,percent,pp
+new_fdi,External,New foreign direct investment first-year expenditures,CY,level,CH-12:fdi_new_total:US,1,USD B,pct
+new_fdi_greenfield,External,Establishment plus expansion share of new FDI,CY,greenfield,CH-12:fdi_new_est:US;CH-12:fdi_new_exp:US;CH-12:fdi_new_total:US,1,percent,pp
+gdp_ca,Regions,California real gross state product,Q3,level,CH-01:gdp_state_real_ca:CA,1000000,2017 USD T SAAR,pct
+gdp_tx,Regions,Texas real gross state product,Q3,level,CH-01:gdp_state_real_tx:TX,1000000,2017 USD T SAAR,pct
+gdp_fl,Regions,Florida real gross state product,Q3,level,CH-01:gdp_state_real_fl:FL,1000000,2017 USD T SAAR,pct
+jobs_ca,Regions,California payrolls,NOV,level,CH-03:CANA:06,1000,million jobs,pct
+jobs_tx,Regions,Texas payrolls,NOV,level,CH-03:TXNA:48,1000,million jobs,pct
+jobs_austin,Regions,Austin metropolitan payrolls,NOV,level,CH-03:AUST448NA:MSA_12420,1000,million jobs,pct
+jobs_sf,Regions,San Francisco metropolitan payrolls,NOV,level,CH-03:SANF806NA:MSA_41860,1000,million jobs,pct
+global_us,Global,IMF estimate US real GDP growth,CY,level,CH-12:weo_growth:US,1,percent,pp
+global_ea,Global,IMF estimate euro area real GDP growth,CY,level,CH-12:weo_growth:EA,1,percent,pp
+global_cn,Global,IMF estimate China real GDP growth,CY,level,CH-12:weo_growth:CN,1,percent,pp
+global_jp,Global,IMF estimate Japan real GDP growth,CY,level,CH-12:weo_growth:JP,1,percent,pp
+od_master,Talent,Master's international enrollment (reported secondary count),AY,level,CH-02:od_masters:US,1000,thousand persons,pct
+od_doctoral,Talent,Doctoral international enrollment (reported secondary count),AY,level,CH-02:od_doctoral:US,1000,thousand persons,pct
+fall_new,Talent,Fall responding institutions new enrollment YoY,2026-FALL,level,CH-02:fall_new:US,1,percent,pp
+fall_grad,Talent,Fall responding institutions graduate enrollment YoY,2026-FALL,level,CH-02:fall_grad:US,1,percent,pp
+fall_opt,Talent,Fall responding institutions OPT YoY,2026-FALL,level,CH-02:fall_opt:US,1,percent,pp
+visa_f1,Talent,F-1 visas issued,FY,level,CH-02:visa_f1:US,1000,thousand visas,pct
+perm_pending,Talent,PERM pending at end of fiscal year,FY-END,level,CH-02:perm_pending:US,1000,thousand applications,pct
+perm_days,Talent,PERM analyst review last 30-day average,NOV-END,level,CH-02:perm_days_30:US,1,calendar days,delta
+recent_grad_unrate,Labor,Recent college graduate unemployment,Q3,level,CH-03:recent_grad_unrate:US,1,percent,pp
+recent_grad_under,Labor,Recent graduate underemployment,Q3,level,CH-03:recent_grad_under:US,1,percent,pp
+gross_debt,Fiscal,Gross federal Treasury securities September end,FY-END,level,CH-11:mts_debt_gross:US,1000000,USD T,pct
+external_assets,External,US external financial assets,Q3,level,CH-12:IIPUSASSQ:US,1000000,USD T,pct
+external_liabilities,External,US external financial liabilities,Q3,level,CH-12:IIPUSLIAQ:US,1000000,USD T,pct
+hh_equity_assets,Households,Household and nonprofit directly held corporate equity,Q3,level,CH-04:HNOCEA:US,1000000,USD T,pct
+hh_real_estate,Households,Household and nonprofit real estate,Q3,level,CH-04:HNOREMQ027S:US,1000000,USD T,pct

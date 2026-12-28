@@ -2,7 +2,7 @@
 
 A recurring, vintage-locked assessment of the United States: output, population, labor, households, property, resources, trade, fiscal accounts, credit and markets. The inaugural snapshot studies the economy entering 2027; later snapshots support as-published comparisons, restatements and retrospective evaluation.
 
-**v2026.12 · cutoff December 26, 2026 (Pacific) · research in progress.** Foundation and CH-01–11 accepted; ADM-01 merged; CH-12 in review. See the chapter index and GitHub issues for subsequent work and current authorization. No integrated dataset, final dashboard or PDF is published yet. See [midpoint review](docs/MIDPOINT_REVIEW.md) and [work queue](config/backlog.json). [GitHub issues](https://github.com/crazysal/us-economic-observatory/issues) track current authorization and acceptance.
+**v2026.12 · cutoff December 26, 2026 (Pacific) · research in progress.** Foundation and all twelve research chapters accepted; ADM-01 merged; INT-01 composite integration in review. See the chapter index and GitHub issues for subsequent work and current authorization. The integrated evidence layer and synthesis are in review; no final dashboard or PDF is published yet. See [midpoint review](docs/MIDPOINT_REVIEW.md) and [work queue](config/backlog.json). [GitHub issues](https://github.com/crazysal/us-economic-observatory/issues) track current authorization and acceptance.
 
 ## Evidence completed
 
@@ -19,7 +19,8 @@ A recurring, vintage-locked assessment of the United States: output, population,
 | CH-09 | [Raw materials, trade and realized tariffs](research/v2026.12/CH-09/README.md) | [#33](https://github.com/crazysal/us-economic-observatory/pull/33) |
 | CH-10 | [Interest rates, banking and credit](research/v2026.12/CH-10/README.md) | [#34](https://github.com/crazysal/us-economic-observatory/pull/34) |
 | CH-11 | [Federal fiscal standing and external spending](research/v2026.12/CH-11/README.md) | [#35](https://github.com/crazysal/us-economic-observatory/pull/35) |
-| CH-12 | [Markets, international accounts and competitiveness](research/v2026.12/CH-12/README.md) | [Issue #14](https://github.com/crazysal/us-economic-observatory/issues/14) |
+| CH-12 | [Markets, international accounts and competitiveness](research/v2026.12/CH-12/README.md) | [#36](https://github.com/crazysal/us-economic-observatory/pull/36) |
+| INT-01 | [Integrated economy-wide assessment](research/v2026.12/INT-01/README.md) · [rolling scorecard](research/v2026.12/INT-01/scorecard.md) | [Issue #17](https://github.com/crazysal/us-economic-observatory/issues/17) |
 
 ## Replay accepted evidence
 
@@ -31,6 +32,16 @@ python -m tools.replay_release v2026.12 --out build/replay-v2026.12 --export
 ```
 
 This rebuilds the chapter bundles and charts offline, checks the frozen manifests and committed outputs, and optionally writes chapter-qualified CSVs for local review. Choose a new output directory for each replay. It does not fetch new observations, certify their accuracy, or publish an integrated release. See [tools](tools/README.md) for the export key contract and rights limits.
+
+## Integrated evidence (draft)
+
+The [integration pack](research/v2026.12/INT-01/README.md) combines all chapter evidence, preserves qualified lineage, resolves exact semantic overlaps, and produces a selected report/dashboard metric history, conceptual balance sheet and hypothesis tests. Generate the complete local master (not a public data redistribution clearance) with:
+
+```sh
+python research/v2026.12/INT-01/build.py --out build/int01-new
+```
+
+Use a new output directory. The builder verifies the twelve chapter bundles and uses only frozen inputs.
 
 ## Repository map
 

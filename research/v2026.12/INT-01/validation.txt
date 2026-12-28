@@ -1,0 +1,27 @@
+INT-01 validation — v2026.12, December 26 Pacific evidence cutoff
+
+Accepted input: twelve frozen chapter packs (CH-12 accepted in PR #36).
+Full offline chapter replay: 12/12 completed, chapter manifests and outputs verified.
+Unit tests: 19 repository tests and 6 integration behavior tests passed.
+Fresh replay integration versus existing verified replay: identical bytes for all
+21 generated artifacts and the integration manifest.
+Eight SVGs rendered with Inkscape; checked final labels, axes, periods, source
+notes, legend visibility and missing-series gaps.
+
+57,249 chapter observation rows -> 49,251 canonical records + 57,249 lineage rows.
+1,210 chapter series definitions -> 1,134 canonical definitions.
+6,607 groups with repeated semantic/period keys; zero value/status conflicts.
+203 equal-value groups carry differing vintage labels (retained in lineage).
+Canonical statuses: 47,086 observed; 1,845 preliminary; 245 scenario; 75 unavailable.
+1,044 canonical groups include a reference-only source; complete master and
+qualified catalogs regenerated locally, not added to the public repository.
+152 selected metrics x 8 ending-year anchors = 1,216 rows (725 observed,
+195 derived, 80 preliminary, 216 unavailable). No scenario observations in
+the measured scorecard. Explicit missing years are not interpolated.
+14 calculated cross-domain comparisons, 13 selected sector positions,
+12 qualitative competing-hypothesis checks, 8 new composite charts.
+2,910 chapter-qualified sources, 152 original claims, 99 transforms and
+113 existing chart artifacts preserved in the inputs.
+
+This is integration validation, not independent factual or publication-rights
+certification. INT-02 and REL-01/02 remain separate review gates.
