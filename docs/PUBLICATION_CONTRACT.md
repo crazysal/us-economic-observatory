@@ -1,6 +1,6 @@
 # Publication contract — Phase II boundary
 
-This document defines requirements for the next evidence audit and vertical slice, not a finalized JSON schema or deployment implementation. PUB-01 resolves actual eligible fields and source rights; the prototype tests the simplest workable boundary. The [data contract](DATA_CONTRACT.md) remains authoritative for research records.
+This document defines the evidence boundary for the vertical slice; it is not a deployment implementation. [PUB-01](../publication/v2026.12/README.md) records the first-vintage eligible subset and blocked fields. The prototype tests the simplest workable boundary. The [data contract](DATA_CONTRACT.md) remains authoritative for research records.
 
 ## Layering
 
@@ -17,13 +17,30 @@ Stable publication metric/story IDs and versioned definitions (not human text or
 
 Stories reference evidence and claim IDs rather than separate manually maintained numbers. Editorial conclusions may be short but keep important source qualifications and uncertainty adjacent. Clearly distinguish observations vs interpretation/scenario. Opposing evidence must remain accessible. Link from website to the exact versioned evidence and direct original source; link story, metric and chart URLs stably across releases. A shareable chart includes question/title, period, units, scope, sources, comparison baseline, status/limitations and labels. Accessible alternatives and machine-readable tables are required for meaningful data visualizations.
 
+## First-slice adapter contract (v1)
+
+The review ledgers are versioned under `publication/<release_id>/` and join to the integrated metric history by `(metric_id, year)`; every included metric must have an explicit reviewed disposition. The adapter produces one small canonical bundle (proposed `build/publication/<release_id>/worker-household.json`, ignored build output). CSV extracts and charts consume that same bundle; no duplicated figures or numbers. This defines the contract, not the implementation or a framework choice.
+
+| Record | Required fields and semantics |
+|---|---|
+| Bundle | `schema_version: 1`, `release_id`, cutoff from approved run config, comparison anchors [2019, 2022], coverage/omission notes, `metrics`, `observations`, `sources`, `claims`. |
+| Metric | `metric_id` (INT-01 ID), `definition_version` (initial 1), label, geography/scope, frequency/selection, unit/scale, seasonal and price basis, operation/transform, approved source IDs; definitions resolve from accepted research and PUB-01 publisher context. Change definition version rather than silently reusing ID across incompatible definitions. |
+| Observation | `id = metric_id:year`, year, actual period_start/end, value (number or null), status, parent_status, disposition, reason when unavailable/withheld, source and observation refs on allowed data, qualified canonical refs, transform/operation. No numeric data for any disposition other than allow. |
+| Comparison | Nested by `yoy`, `from_2019`, `from_2022`: value (number or null), anchor observation ID (for allowed comparison), unit (percent for current eligible measures), status/disposition and reason for unavailable/withheld. Use frozen metric_history comparison only when both reviewed endpoints allow; no inferred anchors or frontend economics. |
+| Source | Qualified ID, original publisher, direct series/table/release URL and date, reviewed rights disposition, historical research provenance and exact allowed source locator. Only references needed for allowed values; omit raw captures and restricted source catalogs. |
+| Claim | Stable claim ID and definition/version, approved editorial interpretation, required field IDs and supporting resolved sources/observations, guardrail. Allow iff claim and every referenced field are allowed. Blocked claim wording and values are not rendered as factual conclusions. |
+
+The adapter is default-deny: missing review row, unknown field, incompatible definition or missing lineage is an error for an attempted exposure. For allowed records preserve frozen precision; for absent/withheld observations return explicit null and reason or omit the metric with coverage note; never expose blocked numeric values via exports, client state, hidden chart series, tooltips, alternative tables, preloaded source data or derived comparisons. Reference-only publisher links may appear without numbers; keep research audit ledgers distinct from the product bundle. Only numeric fields with `allow` are eligible; preserve `preliminary` independently of disposition. Do not ship the integrated master or reproduce FRED service content. Public release is a separate gate.
+
+M1 can start with matched November wage/price/effective purchasing power comparisons, September home price changes and the 2024–25 median household income counterpoint. The latter has no approved 2019/2022 baseline; no 2026 median observation. Baseline controls disable missing/withheld endpoints; charts label months/quarters/years, units, definitions and source/qualifications directly. Household, individual worker and national population metrics are distinct scopes; comparisons across different periods must be labeled, never merged into an invented affordability score. Exact GDP/productivity/rent/DPI levels, historical income and mortgage-derived figures remain outside the allowed subset until appropriately reviewed.
+
 ## Audit and rights gate (PUB-01 and launch)
 
 Reproduction proves consistency with frozen inputs, not source truth, rights or correctness. Independently check material candidate public claims against publisher releases/filings as available at cutoff, selector and definitions, units/periods, transform and displayed argument, chart/table agreement, contraries and source URLs. Keep a claim/source/rights disposition (approved for exposure, reference-only/linked, blocked or unknown with reason) and resolve or quarantine material errors before public use. Do not pretend all 49,251 facts independently verified simply because the builder replays. The exposed subset expands only with review. No silently fixing a historical pack: bring discrepancies to an authorized source correction/restatement with recorded rationale.
 
 The complete local master includes 1,044 canonical groups with reference-only inputs; do not ship that master, raw publisher data or reference-only catalogs indiscriminately. Review rights for each material/chart/extract including derivative terms and repository/code/documentation license; public visibility is not a blanket license. Obtain maintainer approval for license policy, not inferred permissions. Exclude or link restricted/unknown material; preserve original facts/source attribution where rights permit. No credentials, private context, personal data or proprietary employer assets. Document coverage and omitted material in public exports.
 
-Before release: check every exposed material claim and citation, all displayed units/dates/statuses, correct plots/data/lineage, accessibility/mobile journey, navigation and broken links, build/replay and frozen artifact hashes; separate reviewer and maintainer approval. A material unresolved defect blocks the affected public content or release. No full-scale independent audit declared in PROD-00.
+Before release: check every exposed material claim and citation, all displayed units/dates/statuses, correct plots/data/lineage, accessibility/mobile journey, navigation and broken links, build/replay and frozen artifact hashes; separate reviewer and maintainer approval. A material unresolved defect blocks the affected public content or release. No full-scale independent audit declared in PROD-00 or PUB-01.
 
 ## Version and publication model
 
