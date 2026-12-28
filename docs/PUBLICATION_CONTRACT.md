@@ -6,10 +6,10 @@ This document defines the evidence boundary for the vertical slice; it is not a 
 
 1. Frozen per-vintage research inputs, chapter builders, qualified observations, sources, transforms, claims and figures (existing).
 2. Integrated semantic measurement: [INT-01](../research/v2026.12/INT-01/README.md) metric history, series map, cross relationships, balance-sheet records, hypotheses and locally regenerated master with provenance (existing).
-3. Publication adapter + editorial metadata: approved subset with stable IDs, data/claim/figure references, evidence-bound story text, comparison/error/status rules, units, context and release index (to design). Rights reviewed before any file is shipped. Build artifacts reproducible, not manually copied data.
+3. Publication adapter + editorial metadata: approved subset with stable IDs, data/claim/figure references, evidence-bound story text, comparison/error/status rules, units, context and release index (first-slice implementation in UX-01). Rights reviewed before any file is shipped. Build artifacts reproducible, not manually copied data.
 4. Presentation: public site, question/perspective/domain navigation, selected narratives, explorer, charts, optionally print briefing and exports. Same data and content, no duplicated frontend research calculations.
 
-Potential static site in `web/` once the vertical slice justifies the stack; defer framework and dependencies until discovery. Prefer a small build with no accounts/backend, client-only permitted visual interactions and no user private data. [GitHub Pages](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site) via GitHub Actions is a candidate; no deployment configured or authorized by this transition. Builds from PRs must not publish publicly. On public launch, approved checkpoint and explicitly authorized deployment only.
+The [first vertical slice](../web/worker-household/README.md) is dependency-free static HTML/CSS/JS with a deterministic Python builder; defer framework and additional dependencies until justified. Prefer a small build with no accounts/backend, client-only permitted visual interactions and no user private data. [GitHub Pages](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site) via GitHub Actions is a candidate; no deployment configured or authorized by this transition. Builds from PRs must not publish publicly. On public launch, approved checkpoint and explicitly authorized deployment only.
 
 ## Evidence interface
 
@@ -19,7 +19,7 @@ Stories reference evidence and claim IDs rather than separate manually maintaine
 
 ## First-slice adapter contract (v1)
 
-The review ledgers are versioned under `publication/<release_id>/` and join to the integrated metric history by `(metric_id, year)`; every included metric must have an explicit reviewed disposition. The adapter produces one small canonical bundle (proposed `build/publication/<release_id>/worker-household.json`, ignored build output). CSV extracts and charts consume that same bundle; no duplicated figures or numbers. This defines the contract, not the implementation or a framework choice.
+The review ledgers are versioned under `publication/<release_id>/` and join to the integrated metric history by `(metric_id, year)`; every included metric must have an explicit reviewed disposition. The adapter produces one small canonical bundle (`build/publication/<release_id>/worker-household.json`, ignored build output) via `python -m tools.build_publication <release_id> --out build/publication/<release_id>`. CSV extracts and charts consume that same bundle; no duplicated figures or numbers. The prototype embeds the same bundle into a standalone HTML file; see [preview instructions](../web/worker-household/README.md).
 
 | Record | Required fields and semantics |
 |---|---|
@@ -48,4 +48,4 @@ Evidence vintage v2026.12 and later vYYYY.MM (corrections .N with same cutoff) i
 
 Public release manifest in [releases/](../releases/README.md): research ID/cutoff, prior release, commit/tag, product version/build reference and toolchain, source/series/claim/transform versions and checksums, artifact checksums/locations, rights and coverage/limitations, approvals, method and comparison modes. Immutable evidence manifest even if website improvements follow. Stable snapshot/story/indicator paths include vintage or resolve unambiguously to one; a current/latest landing may redirect to approved vintage. Never expose unreleased vintages as final.
 
-Use a single build pipeline from approved evidence to website, portable self-contained charts, CSV/JSON extracts with metadata, and brief printable format if justified. GitHub Releases may archive approved artifacts; only after explicit authorization and audit. See [runbook](OBSERVATORY_RUNBOOK.md). No public launch, tags, new data or app design is done by this admin PR.
+Use a single build pipeline from approved evidence to website, portable self-contained charts, CSV/JSON extracts with metadata, and brief printable format if justified. GitHub Releases may archive approved artifacts; only after explicit authorization and audit. See [runbook](OBSERVATORY_RUNBOOK.md). No public launch, tags or new data are authorized by this contract.
