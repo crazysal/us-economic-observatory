@@ -1,6 +1,6 @@
 # Experience requirements — discovery baseline
 
-This is the approved-direction brief for UX discovery, not a wireframe, visual identity, route schema, technology choice or implementation authorization. UX-01 will test and refine it with the first vertical slice.
+This is the approved-direction brief for the experience. [UX-01](../web/worker-household/README.md) implements the first local vertical slice after maintainer approval; its specific scope and review tasks are recorded with the prototype. This brief governs later expansion, not a commitment to build every route.
 
 ## Organize by three complementary entry paths
 
