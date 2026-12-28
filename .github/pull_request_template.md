@@ -1,26 +1,22 @@
 ## Task
-- Release/run ID:
-- Task ID:
+- Task ID / milestone or evidence vintage:
 - Issue link:
-- Gate and dependencies:
+- Base branch / dependencies:
 
-## Scope and changes
+## Outcome and scope
 - In scope:
 - Out of scope:
+- Decisions and blockers:
 
-## Evidence and reproducibility
-- Source IDs / direct links:
-- Observation windows, units, vintage:
-- Transform IDs / claim IDs:
-- Commands and checks run (with results):
-- Files intentionally omitted or unavailable:
+## Verification
+- Commands/checks and results:
+- For evidence/product claims: precise source, indicator, vintage, unit/period, transformation, limitations or N/A:
+- For UX: preview/screenshots of actual task journey, mobile/accessibility; or N/A:
+- Files omitted / rights limits / unresolved caveats:
 
 ## Review checklist
-- [ ] Scope matches authorized issue and gate.
-- [ ] No unsupported estimates or assumptions presented as facts.
-- [ ] Sources, observations, calculations and figures reconcile (or mark N/A for admin-only work).
-- [ ] Missingness, definitions, uncertainty and alternative explanations disclosed.
+- [ ] Authorized scope and dependencies satisfied; correct PR base/head.
+- [ ] Values, citations, periods, status, units and figures reconcile where relevant; no unsupported claims.
+- [ ] Meaningful functional/build/accessibility checks where relevant; preserve accepted evidence.
 - [ ] No private data, secrets, prohibited raw data or unrelated changes.
-- [ ] Reviewer is separate from author; maintainer approval required before merge.
-
-## Decisions requested / blockers
+- [ ] Separate reviewer / maintainer approval before merge; public deployment/tag requires separate authorization.

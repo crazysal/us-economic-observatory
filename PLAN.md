@@ -1,63 +1,42 @@
-# Project plan — US Economic Observatory (inaugural vintage v2026.12)
+# US Economic Observatory — canonical plan
 
-## Objective
-Produce a recurring, evidence-led assessment of the United States, beginning with the December 2026 snapshot entering 2027, with vintage-locked datasets and reproducible PDFs, without political rhetoric, predetermined conclusions or investment recommendations. Research hypothesis (not finding): output, capital, jobs, demographics and household purchasing power may be diverging. Test alternatives.
+## Purpose and current phase
 
-## Status and gates
-- G0: administrative bootstrap PR accepted; repository settings and work queue approved.
-- G1: source/series inventory and data-validation framework independently reviewed. Only after explicit maintainer authorization may research begin.
-- G2: each chapter evidence pack passes source, transformations, definition, consistency and claim review. Chapters may work in parallel after G1 if paths do not overlap.
-- G3: integration and cross-dimensional tests pass; contradictory results reconciled; limitations recorded.
-- G4: scenario analysis and PDF release candidate reproducibly build and pass audit.
-No phase starts solely because an issue exists. Maintainer explicitly authorizes each wave; issues are backlog, not running jobs. Every subsequent release repeats the cutoff, validation, review and publication gates; reuse accepted infrastructure instead of duplicating it. The runbook specifies retrospective and revision comparisons.
+Help people understand why different people experience the same economy differently. Connect economic evidence across output, labor, households, population, resources, markets and fiscal standing; preserve longitudinal context, uncertainty and source traceability. No political theater, predetermined conclusions or investment recommendations.
 
-**Midpoint checkpoint:** ADM-00, FND-01/02 and CH-01–05 accepted. ADM-01 ([#28](https://github.com/crazysal/us-economic-observatory/issues/28)) audits the accepted baseline and adds offline replay/export; CH-06 is held pending explicit instruction. The original task DAG and chapter order remain unchanged. See [midpoint review](docs/MIDPOINT_REVIEW.md) for integration priorities.
+**Checkpoint (2026-12-28): Phase I research accepted; Phase II product foundations defined by PROD-00 ([#38](https://github.com/crazysal/us-economic-observatory/issues/38)).** The inaugural evidence vintage is v2026.12, cutoff December 26 (Pacific). All twelve chapter packs and INT-01 were accepted and merged ([PR #37](https://github.com/crazysal/us-economic-observatory/pull/37), commit [150822e](https://github.com/crazysal/us-economic-observatory/commit/150822e383e9f5ad37d8a1da478ac59824dc7d7f)). This closes research acquisition/integration, not a public release or independent claim/rights audit.
 
-## Time, geography and analysis
-- Focus: 2022–2026 rolling five-year trajectory; 2019 baseline and 2010–2019 comparator; 2000 onward where structurally relevant; conditional 2027–2030 scenarios.
-- Compare same-month or same-quarter observations, full-year actuals and matched YTD where needed. Explicitly align federal fiscal, academic and visa seasons. Use cutoff 2026-12-26 Pacific.
-- US national, state GSP and selected metros (especially CA/Bay Area; also TX, WA, NY, FL, AZ, NV); global benchmarks (China, India, Germany, Japan, Canada, UK, South Korea) only where comparable.
-- Absolute levels, YoY, matched YTD/TTM, real vs nominal, per capita, ratios and index bases 2019 and 2022; confidence/revision labels. Not every transform fits every series.
+## Start here
 
-## Work packages (one bounded PR per package)
-| Wave | ID | Scope | Depends on |
-|---|---|---|---|
-| 0 | ADM-00 | Bootstrap, templates, standards, backlog only | — |
-| 1 | FND-01 | Audit inherited claims; source/series inventory and definition decisions | ADM-00 |
-| 1 | FND-02 | Build reusable ingestion/validation, run configuration, vintage-aware comparison framework and synthetic fixtures; pin environment | ADM-00; FND-01 |
-| 2 | CH-01 | GDP/GDI, GSP, output decomposition, productivity and profits | FND-01/02 |
-| 2 | CH-02 | Demography, domestic/international education, F-1/OPT/H-1B/PERM, migration and cohort timing | FND-01/02 |
-| 2 | CH-03 | Employment, labor demand, layoffs, occupations, compensation and grad outcomes | FND-01/02 |
-| 2 | CH-04 | Households, income, debt, savings, net worth and distribution | FND-01/02 |
-| 2 | CH-05 | Housing, rent, mortgage affordability, inventory, vacancy and commercial real estate | FND-01/02 |
-| 2 | CH-06 | Inflation, essential costs, wages and upstream price transmission | FND-01/02 |
-| 2 | CH-07 | CapEx, industrial capacity, construction, companies and corporate economics | FND-01/02 |
-| 2 | CH-08 | Energy, grid, utility rates, fuel, water and infrastructure | FND-01/02 |
-| 2 | CH-09 | Critical materials, import/export by end use, customs duties, tariffs and supplier concentration | FND-01/02 |
-| 2 | CH-10 | Rates, Fed balance sheet, bank performance, lending, delinquency, credit conditions | FND-01/02 |
-| 2 | CH-11 | Fiscal accounts, debt, interest, foreign assistance, state/local standing | FND-01/02 |
-| 2 | CH-12 | Equity/bond/commodity markets, external accounts, TIC/FDI and global comparisons | FND-01/02 |
-| 3 | INT-01 | Consolidate indicators, cross-dimensional tests and national balance sheet | CH-01–12 |
-| 3 | INT-02 | Conditional 2027–2030 scenarios, competing explanations, leading indicators | INT-01 |
-| 4 | REL-01 | Build report, source register, dataset, figures, dashboard, and release candidate | INT-01/02 |
-| 4 | REL-02 | Independent end-to-end audit; release only after maintainer approval | REL-01 |
+| Need | Canonical reference |
+|---|---|
+| Understand the evidence | [Chapter index](README.md#evidence-completed), [integration](research/v2026.12/INT-01/README.md), [rolling scorecard](research/v2026.12/INT-01/scorecard.md) |
+| Product purpose, audience, priorities and non-goals | [Product charter](docs/PRODUCT_CHARTER.md) |
+| User journeys, depth and experience requirements | [Experience specification](docs/EXPERIENCE_SPEC.md) |
+| Delivery milestones and next work | [Product roadmap](docs/PRODUCT_ROADMAP.md); [GitHub issues](https://github.com/crazysal/us-economic-observatory/issues) are the live task tracker |
+| Product data boundary, audit and publication | [Publication contract](docs/PUBLICATION_CONTRACT.md) |
+| Authorizations, branches, review and checkpoints | [Review and release](docs/REVIEW_AND_RELEASE.md), [AGENTS.md](AGENTS.md) |
+| Future research acquisition | [Research protocol](docs/RESEARCH_PROTOCOL.md), [data contract](docs/DATA_CONTRACT.md), [chapter preflight](docs/CHAPTER_PREFLIGHT.md), [recurring runbook](docs/OBSERVATORY_RUNBOOK.md) |
 
-## Chapter evidence packs
-Each CH task owns research/<release_id>/CH-xx/ and distinct validated data/figure outputs. Shared methodology stays versioned separately. Submit README (question, scope and sources), method, observation file(s)/manifest, source register entries, transformations, claim ledger, chapter draft, figure manifest and validation report. If a package becomes too large, propose subdivision as child issues before work; no mega-PRs. Separate source data and commentary in diffs. Review by a different reviewer or maintainer.
+## Phase I — completed baseline
 
-## Integration investigations
-Capital vs labor, output vs household prosperity, population vs housing, mortgage affordability, talent cohorts vs job demand, power/grid vs CapEx, materials/trade dependence, tariff pass-through, credit quality and bank performance, fiscal servicing vs GDP and tax capacity, asset prices vs profits/earnings, and regional redistribution. Use time lags and confounders; descriptive results are not causal proof.
+The original study asked where the US economy stands entering 2027, especially whether output, capital, jobs, demographics and purchasing power diverged. ADM-00, FND-01/02, ADM-01, CH-01–12 and INT-01 are accepted. The [historical work queue](config/backlog.json) retains the original scope, dependencies, accepted PRs and superseded tasks; [midpoint review](docs/MIDPOINT_REVIEW.md) is historical. The cutoff and run config remain immutable.
 
-At INT-01, reconcile publisher selectors, definition versions, geography IDs, overlapping values and source vintages before constructing the canonical master panel. Keep chapter-qualified input keys and retain unresolved differences; map chart/table-only derived indicators to repeatable transforms with lineage before exposing them in the master dashboard. See the midpoint review.
+Research scope: rolling 2022–26 trajectory, fixed 2019/2022 anchors, older context where meaningful; national, states/metros and documented international comparators; matched periods, levels and real/nominal/per-capita measures, with explicit FY/AY/YTD differences and status. Reuse localized chapter preflights and qualified provenance. All original accepted evidence, figures, scripts, manifests and reproducibility checks stay intact. Historical documents may describe draft status or the old next steps as of their own review.
 
-## Release package
-- Comprehensive PDF, executive summary, chapters, methodology, limitations, references.
-- Machine-readable observations and sources, master rolling tables, derived indicators, charts, dashboard.
-- Reproducible build instructions, environment/version lock, validation/claim audit, release manifest with checksums.
-- No single point forecast or invented probabilities. Conditional scenarios distinguish assumptions, evidence and falsifiers.
-- On subsequent cycles, previous-vintage comparisons include same-definition period change, revisions to historical periods, coverage changes, methodology changes, and scenario follow-up, without silently overwriting original results. Read [recurring runbook](docs/OBSERVATORY_RUNBOOK.md).
+INT-02 (forecast scenarios), REL-01 (PDF-first assembly), REL-02 (old release audit) are superseded, not delivered. Their useful audit and release requirements survive in the publication contract and M0/M2/M3 roadmap. Forward monitoring and retrospective tests replace speculative forecasts as the default. No tag or published site/PDF yet.
 
-## Decision log at bootstrap
-- Repository is public per maintainer choice; no private context.
-- No specific data redistribution license chosen yet; review source rights and repository license before release.
-- No external research tasks are launched; all backlog tasks remain held until authorization.
+## Phase II — product and public value
+
+- M0: product foundations and publication evidence boundary.
+- M1: discovery and one real, end-to-end vertical slice. Validate the experience before scaling.
+- M2: usable public snapshot, selected stories, evidence explorer, portable chart/data exports; launch only after independent quality/rights review and explicit approval.
+- M3: immutable publication archive and repeatable vintage updates, comparison and retrospective evaluation.
+
+Details and gates: [product roadmap](docs/PRODUCT_ROADMAP.md). Do not treat the roadmap as a running job or authorization for a future task. No implementation until its issue is explicitly authorized; no new data collection without an approved vintage and chapter scope.
+
+A static, data-driven site hosted from the repository is the initial architecture hypothesis, not a chosen framework. The publication layer uses the integrated data, not duplicated economics. A brief printable summary is secondary; a comprehensive PDF is optional. Maintain one repository, separate evidence and product version identities, and stable archived release links.
+
+## Decision and status ownership
+
+This plan is the stable entry point. Product docs own rationale and acceptance boundaries; issues own live state and decisions; PRs own exact evidence of implementation and review; release manifests own immutable public artifact identity. No duplicate live status spreadsheet or board. The Phase I JSON is a historical work ledger, not the Phase II tracker. A later agent starts from the current base branch, this plan and its authorized issue, not from chat history.

@@ -22,6 +22,17 @@ Use a fresh output directory. All chapter builders with committed bundle manifes
 
 The --export option writes five CSVs (series, sources, observations, transforms, claims) and the parent inventory.json records coverage, status, rights and exact-key overlaps. Every table contains release_id and chapter; all local keys are scoped by both. Join observations to series using (release_id, chapter, series_id, definition_version), and to sources using (release_id, chapter, source_id). Claims/transforms use semicolon-delimited references **within the same run and chapter**. Preserve blank missing values; never zero-fill or collapse duplicate IDs across chapters. The inventory's exact-key overlap test is not a semantic geography crosswalk.
 
-These are **local review exports**, not a deduplicated master panel or public distribution clearance. They preserve source redistribution flags; review source rights and exclude/reconcile restricted material appropriately before publication. Wide derived CSVs and chart-specific indicators are not automatically imported into the normalized observation export. Dashboard and PDF generation should consume the integrated, rights-reviewed layer developed at INT-01/REL-01, not independently recalculate economics.
+These are **local review exports**, not a deduplicated master panel or public distribution clearance. They preserve source redistribution flags; review source rights and exclude/reconcile restricted material appropriately before publication. Wide derived CSVs and chart-specific indicators are not automatically imported into the normalized observation export. The product, chart exports and any portable briefing consume the accepted INT-01 layer via a publication-safe adapter, after PUB-01 and the publication audit; never independently recalculate economics. See [publication contract](../docs/PUBLICATION_CONTRACT.md).
 
 New charts may import from tools.charting import Figure, COLORS after adding the repo root to Python's module path as existing builders do. Chapter code supplies series, titles, units, source footnotes and labels; shared primitives do not enforce financial or statistical definitions.
+
+## Composite integration
+
+Full offline rebuild from frozen inputs (no network):
+
+```sh
+python research/v2026.12/INT-01/test_integration.py
+python research/v2026.12/INT-01/build.py --out build/int01-new
+```
+
+The integrated builder replays verified chapter evidence by default (use a new output directory). The selected history, relationships, balance sheet, scorecard and figures are committed, while full master and qualified source catalogs regenerate locally. [Integration pack](../research/v2026.12/INT-01/README.md) documents identity and provenance. Publication is a separate rights/claims gate.

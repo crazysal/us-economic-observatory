@@ -1,8 +1,21 @@
 # US Economic Observatory
 
-A recurring, vintage-locked assessment of the United States: output, population, labor, households, property, resources, trade, fiscal accounts, credit and markets. The inaugural snapshot studies the economy entering 2027; later snapshots support as-published comparisons, restatements and retrospective evaluation.
+**Understand why different people experience the same economy differently.** A recurring, evidence-led observatory of the United States: output, population, labor, households, property, resources, trade, fiscal accounts, credit and markets. The inaugural snapshot studies the economy entering 2027; future vintages support as-published comparisons, restatements and retrospective evaluation.
 
-**v2026.12 · cutoff December 26, 2026 (Pacific) · research in progress.** Foundation and all twelve research chapters accepted; ADM-01 merged; INT-01 composite integration in review. See the chapter index and GitHub issues for subsequent work and current authorization. The integrated evidence layer and synthesis are in review; no final dashboard or PDF is published yet. See [midpoint review](docs/MIDPOINT_REVIEW.md) and [work queue](config/backlog.json). [GitHub issues](https://github.com/crazysal/us-economic-observatory/issues) track current authorization and acceptance.
+**Research baseline v2026.12 · cutoff December 26, 2026 (Pacific).** Phase I: all twelve chapter packs and composite integration accepted ([#37](https://github.com/crazysal/us-economic-observatory/pull/37)). Phase II begins with product foundations ([#38](https://github.com/crazysal/us-economic-observatory/issues/38)). No final public website, PDF, release tag or independent publication-rights/claim certification yet.
+
+## Explore the evidence
+
+- [Integrated analysis](research/v2026.12/INT-01/README.md): the combined story across production, employment, talent, affordability, investment, resources, trade and fiscal/market conditions.
+- [Rolling scorecard](research/v2026.12/INT-01/scorecard.md): 152 selected recurring indicators, with 2019 and 2022–26 anchors and explicit missingness.
+- [Selected metric history](data/processed/v2026.12/INT-01/metric_history.csv), [cross relationships](data/processed/v2026.12/INT-01/cross_relationships.csv), [balance sheet](data/processed/v2026.12/INT-01/balance_sheet.csv); [composite charts](figures/v2026.12/INT-01/).
+- [Competing hypotheses and monitoring](research/v2026.12/INT-01/hypotheses.csv): supporting and contrary evidence, indicators for later vintages.
+
+The integrated narrative and chapter artifacts are preserved as accepted, including historical draft/review labels. Code replay and committed data access are not independent factual verification or permission to redistribute source-restricted data. See [publication contract](docs/PUBLICATION_CONTRACT.md).
+
+## What's next
+
+A question-led public experience with progressive depth: snapshot, direct answers, guided visual stories, independent evidence exploration and original research. The repo stays the single source of truth. Begin with one real-data vertical slice and test reader value before building a broad dashboard. See the [product charter](docs/PRODUCT_CHARTER.md), [experience requirements](docs/EXPERIENCE_SPEC.md), [roadmap](docs/PRODUCT_ROADMAP.md) and [canonical plan](PLAN.md). Track live work in [GitHub issues](https://github.com/crazysal/us-economic-observatory/issues).
 
 ## Evidence completed
 
@@ -20,7 +33,7 @@ A recurring, vintage-locked assessment of the United States: output, population,
 | CH-10 | [Interest rates, banking and credit](research/v2026.12/CH-10/README.md) | [#34](https://github.com/crazysal/us-economic-observatory/pull/34) |
 | CH-11 | [Federal fiscal standing and external spending](research/v2026.12/CH-11/README.md) | [#35](https://github.com/crazysal/us-economic-observatory/pull/35) |
 | CH-12 | [Markets, international accounts and competitiveness](research/v2026.12/CH-12/README.md) | [#36](https://github.com/crazysal/us-economic-observatory/pull/36) |
-| INT-01 | [Integrated economy-wide assessment](research/v2026.12/INT-01/README.md) · [rolling scorecard](research/v2026.12/INT-01/scorecard.md) | [Issue #17](https://github.com/crazysal/us-economic-observatory/issues/17) |
+| INT-01 | [Integrated economy-wide assessment](research/v2026.12/INT-01/README.md) · [rolling scorecard](research/v2026.12/INT-01/scorecard.md) | [#37](https://github.com/crazysal/us-economic-observatory/pull/37) |
 
 ## Replay accepted evidence
 
@@ -33,7 +46,7 @@ python -m tools.replay_release v2026.12 --out build/replay-v2026.12 --export
 
 This rebuilds the chapter bundles and charts offline, checks the frozen manifests and committed outputs, and optionally writes chapter-qualified CSVs for local review. Choose a new output directory for each replay. It does not fetch new observations, certify their accuracy, or publish an integrated release. See [tools](tools/README.md) for the export key contract and rights limits.
 
-## Integrated evidence (draft)
+## Replay integrated evidence
 
 The [integration pack](research/v2026.12/INT-01/README.md) combines all chapter evidence, preserves qualified lineage, resolves exact semantic overlaps, and produces a selected report/dashboard metric history, conceptual balance sheet and hypothesis tests. Generate the complete local master (not a public data redistribution clearance) with:
 
@@ -47,17 +60,19 @@ Use a new output directory. The builder verifies the twelve chapter bundles and 
 
 | Path | Purpose |
 |---|---|
-| [config/](config/) | Run configs, backlog, discovery catalogs and series header |
+| [config/](config/) | Frozen run configs, historical Phase I work ledger, discovery catalogs and series header |
 | [research/](research/) | Chapter-specific inputs, evidence, findings, build code and manifests |
-| [data/processed/](data/processed/) | Frozen normalized input panels, reviewed derived tables and CSV headers |
+| [data/processed/](data/processed/) | Frozen normalized input panels, reviewed derived/selected integration tables and CSV headers |
 | [data/raw/](data/raw/) | Local, ignored source assets when permitted |
-| [figures/](figures/) | Reviewed, standalone SVG figures |
+| [figures/](figures/) | Reviewed, standalone chapter and integrated SVG figures |
 | [tools/](tools/) · [tests/](tests/) | Shared validation, replay, prospective chart primitives and fixtures |
-| [report/](report/) · [releases/](releases/) | Reserved for release assembly and approved manifests |
-| [docs/](docs/) | Methodology, workflow and maintenance decisions |
+| [report/](report/) · [releases/](releases/) | Optional portable briefs and immutable approved publication manifests |
+| [docs/](docs/) | Product, methodology, workflow and maintenance decisions |
 
-## Working on the next vintage or chapter
+## Contribute or continue the project
 
-Read [AGENTS.md](AGENTS.md), [PLAN.md](PLAN.md), the [research protocol](docs/RESEARCH_PROTOCOL.md), [data contract](docs/DATA_CONTRACT.md), [chapter preflight](docs/CHAPTER_PREFLIGHT.md), [runbook](docs/OBSERVATORY_RUNBOOK.md), [review process](docs/REVIEW_AND_RELEASE.md) and the approved [run config](config/runs/v2026.12.json). Each new unit requires explicit authorization. Preserve the immutable cutoff, existing chapter packs and provenance.
+Start with [AGENTS.md](AGENTS.md) and [PLAN.md](PLAN.md), the assigned issue and relevant linked docs. For product work, feature branches target `dev` after the transition is merged to `main` and dev is synchronized; reviewed milestone checkpoint PRs promote dev to main. See [review and release](docs/REVIEW_AND_RELEASE.md). No public deployment or research refresh follows a merge automatically.
 
-Public repository visibility does not grant data redistribution rights. No repository-wide license or final publication policy has been approved; source rights must be respected.
+For a new research vintage, read the [runbook](docs/OBSERVATORY_RUNBOOK.md), research protocol, data contract, chapter preflight and the separately approved run config. Keep the original vintage, provenance and chapter packs immutable. Every new work unit requires explicit authorization.
+
+Public repository visibility does not grant data redistribution rights. No repository-wide license or final publication policy has yet been approved; source rights must be respected.

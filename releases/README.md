@@ -1,3 +1,3 @@
-# Frozen release manifests
+# Frozen publication manifests
 
-No final research release has been approved. Chapter bundle manifests certify local staged evidence, not a G4 release. REL-02 will record an immutable release manifest, commit/tag, cutoff, rights-reviewed artifact references, checksums and approvals. See [runbook](../docs/OBSERVATORY_RUNBOOK.md); preserve as-published history separately from restatements.
+Phase I evidence is accepted; no final public release manifest or deployment is approved. Chapter bundle and INT-01 manifests establish reproducibility of staged/accepted evidence, not approval for public redistribution. At the first explicitly approved public release record immutable manifest with vintage, cutoff, reviewed commit/tag, software version/build, rights-reviewed artifact references, checksums, known limitations and approvals; see [publication contract](../docs/PUBLICATION_CONTRACT.md) and [runbook](../docs/OBSERVATORY_RUNBOOK.md). Preserve as-published history separately from restatements. Product software versions and research vintages are independent. Large approved assets may reside in GitHub Releases; no unapproved tags or deploy.

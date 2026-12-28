@@ -229,8 +229,9 @@
       ],
       "scope": "Join audited chapter datasets, normalize, cross-check cross-sector relationships and conceptual national balance sheet. On subsequent releases, compare as-published and restated views, revisions, definition breaks and fixed anchors.",
       "acceptance": "All chapter gates passed; align periods, source lineage and comparable units; document causation limitations and contradictory findings. Record noncomparable and unavailable historical observations rather than inventing a bridge.",
-      "status": "IN_REVIEW",
-      "issue": 17
+      "status": "ACCEPTED",
+      "issue": 17,
+      "accepted_pr": 37
     },
     {
       "id": "INT-02",
@@ -241,8 +242,10 @@
       ],
       "scope": "Conditional productivity expansion, decoupling, physical constraints and financial correction with leading indicators, falsifiers and explicit assumptions. Later vintages evaluate previously frozen scenarios against actual results without rewriting assumptions.",
       "acceptance": "No invented scenario probabilities or unqualified forecasts; distinguish observed/derived/scenario data and identify limitations.",
-      "status": "HOLD",
-      "issue": 18
+      "status": "SUPERSEDED",
+      "issue": 18,
+      "superseded_by": "Forward monitoring / M3; optional conditional scenarios only if separately authorized",
+      "decision_issue": 38
     },
     {
       "id": "REL-01",
@@ -254,8 +257,10 @@
       ],
       "scope": "Reproducible PDF, executive dashboard, dataset, charts, sources, claim ledger and build manifest. Write immutable per-release manifest, source vintages, toolchain and comparison policy.",
       "acceptance": "Report reflects accepted evidence, figures match dataset, exact reproducible commands and checksums recorded; draft only.",
-      "status": "HOLD",
-      "issue": 19
+      "status": "SUPERSEDED",
+      "issue": 19,
+      "superseded_by": "M1/M2 product experience and publication packaging",
+      "decision_issue": 38
     },
     {
       "id": "REL-02",
@@ -266,8 +271,10 @@
       ],
       "scope": "Review numeric claims, source vintages, cross-chapter consistency, figure accuracy, licenses, build, final release approval.",
       "acceptance": "Independent audit log and material defects resolved; maintainer explicitly approves publication/tag. Demonstrate replay from frozen inputs/manifest and verify previous-release artifacts remain unchanged when applicable.",
-      "status": "HOLD",
-      "issue": 20
+      "status": "SUPERSEDED",
+      "issue": 20,
+      "superseded_by": "PUB-01 (#40), M2 release audit, M2/M3 immutable manifest",
+      "decision_issue": 38
     },
     {
       "id": "ADM-01",
@@ -284,6 +291,6 @@
     }
   ],
   "run_config": "config/runs/v2026.12.json",
-  "recurrence": "Repeat chapter/integration/release tasks per explicitly approved vintage; foundation tasks refresh catalog and update infrastructure as needed. Stable ID plus release ID is issue identity.",
-  "status_note": "Checkpoint at INT-01 review; all twelve research chapters accepted. Issues record live authorization and acceptance. The run gate lives only in config/runs/v2026.12.json."
+  "recurrence": "Historical v2026.12 task ledger. For later approved research vintages reuse chapter/integration task identities with new run-specific issues and configs; publication follows the current publication contract and roadmap. Foundation work only as needed.",
+  "status_note": "Historical Phase I ledger: all research accepted at PR #37. INT-02, REL-01 and REL-02 superseded by Phase II on 2026-12-28; not completed. Product roadmap: docs/PRODUCT_ROADMAP.md. Live authorization/status: GitHub issues."
 }
