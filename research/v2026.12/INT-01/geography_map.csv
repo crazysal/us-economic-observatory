@@ -1,0 +1,12 @@
+context,chapter,series_id,source_geography_id,comparison_geography,relationship
+State gross product,CH-01,gdp_state_real_ca,CA,US-CA,California state
+State payroll,CH-03,CANA,06,US-CA,California state FIPS 06
+Residential electricity,CH-08,epm_state_price_res,US-CA,US-CA,California state
+State gross product,CH-01,gdp_state_real_tx,TX,US-TX,Texas state
+State payroll,CH-03,TXNA,48,US-TX,Texas state FIPS 48
+Residential electricity,CH-08,epm_state_price_res,US-TX,US-TX,Texas state
+State gross product,CH-01,gdp_state_real_fl,FL,US-FL,Florida state
+Metro payroll,CH-03,AUST448NA,MSA_12420,US-MSA-12420,Austin metropolitan area not Texas state
+Metro payroll,CH-03,SANF806NA,MSA_41860,US-MSA-41860,San Francisco metropolitan area not California state
+TIC holder residence,CH-12,tic_holdings,CA,Canada,CA here means Canada not California
+IMF economy,CH-12,weo_growth,CA,Canada,CA here means Canada not California
