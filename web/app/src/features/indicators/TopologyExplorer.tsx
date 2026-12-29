@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useRef, useState, type RefObject } from "react";
-import { Link } from "react-router-dom";
+import { Link, type To } from "react-router-dom";
 import type {
   Content,
   IndicatorRelation,
@@ -40,7 +40,7 @@ const status = (m: Measure) =>
 export function topologyLink(release: string, search: string, focus?: string) {
   const q = new URLSearchParams(search);
   for (const k of [...q.keys()])
-    if (!["view", "layers"].includes(k)) q.delete(k);
+    if (!["view", "layers", "graph"].includes(k)) q.delete(k);
   if (focus) q.set("focus", focus);
   return {
     pathname: "/indicators/" + release + "/topology",
@@ -58,7 +58,7 @@ const nameFor = (content: Content, m: Measure) =>
 function profileLink(release: string, search: string, mid: string) {
   const q = new URLSearchParams(search);
   for (const k of [...q.keys()])
-    if (!["view", "layers"].includes(k)) q.delete(k);
+    if (!["view", "layers", "graph"].includes(k)) q.delete(k);
   q.set("from", "topology");
   q.set("focus", mid);
   return {
@@ -66,13 +66,17 @@ function profileLink(release: string, search: string, mid: string) {
     search: q.toString(),
   };
 }
-function RelationCard({
+export function RelationCard({
   relation: r,
   catalog,
   content,
   topology,
   search,
-}: Common & { relation: IndicatorRelation }) {
+  linkForParticipant,
+}: Common & {
+  relation: IndicatorRelation;
+  linkForParticipant?: (id: string) => To;
+}) {
   return (
     <article className="relation-card">
       <span className="topology-tag">
@@ -88,7 +92,13 @@ function RelationCard({
           const m = catalog.find((m) => m.metric_id === p.metric_id)!;
           return (
             <li key={p.metric_id}>
-              <Link to={profileLink(topology.release_id, search, p.metric_id)}>
+              <Link
+                to={
+                  linkForParticipant
+                    ? linkForParticipant(p.metric_id)
+                    : profileLink(topology.release_id, search, p.metric_id)
+                }
+              >
                 {nameFor(content, m)}
               </Link>
               {p.role !== "peer" && <span> · {p.role}</span>}{" "}
@@ -311,6 +321,15 @@ export function TopologyExplorer({
         <h1 ref={heading} tabIndex={-1}>
           How is the economy connected?
         </h1>
+        <Link
+          className="topology-action"
+          to={{
+            pathname: "/indicators/" + topology.release_id + "/atlas",
+            search,
+          }}
+        >
+          Open economic atlas →
+        </Link>
         <p>
           Explore the whole indicator dictionary, from shared research questions
           to mechanical definitions. Choose which kinds of connections count,

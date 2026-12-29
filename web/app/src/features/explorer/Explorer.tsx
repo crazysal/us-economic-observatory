@@ -7,7 +7,10 @@ import type {
   Release,
   Selection,
   InvestigationRecipe,
+  IndicatorTopology,
 } from "../../domain/contracts";
+import { graphRelease, readInvestigationTopology } from "../../domain/atlas";
+import { InvestigationGraphPanel } from "../atlas/InvestigationGraphPanel";
 import { decodeRecipe, encodeRecipe } from "../../domain/recipe";
 import { AppHeader } from "../../components/AppHeader";
 import { Indicators } from "../indicators/Indicators";
@@ -16,7 +19,12 @@ import { compose, removeSelection, sameRecipe } from "../../domain/composition";
 import { selectionKey } from "../../domain/contracts";
 import { loadInvestigation, type InvestigationView } from "./loadInvestigation";
 import { InvestigationWorkspace } from "./InvestigationWorkspace";
-type Startup = { release: Release; content: Content; catalog: Measure[] };
+type Startup = {
+  release: Release;
+  content: Content;
+  catalog: Measure[];
+  topology?: IndicatorTopology;
+};
 
 export function Explorer({ provider }: { provider: EvidenceProvider }) {
   const location = useLocation();
@@ -55,6 +63,30 @@ function QuestionExplorer({ provider }: { provider: EvidenceProvider }) {
     }
   }, [location.search]);
   const recipe = parsed.recipe;
+  const graphParam = new URLSearchParams(location.search).get("graph");
+  const graphReleaseId = graphRelease(location.search);
+  const graphContext = useMemo(() => {
+    if (!graphParam || !startup) return { draft: null, error: "" };
+    try {
+      if (!startup.topology) throw new Error("Unavailable topology");
+      return {
+        draft: readInvestigationTopology(
+          location.search,
+          startup.release.release_id,
+          startup.catalog,
+          startup.topology,
+        ),
+        error: "",
+      };
+    } catch {
+      return {
+        draft: null,
+        error:
+          "This investigation topology is invalid for the installed release. No graph selection was imported.",
+      };
+    }
+  }, [graphParam, startup]);
+  const graph = graphContext.draft;
   const selections = recipe?.selections ?? [];
   const ready = !!(recipe && view && sameRecipe(view.resolved.recipe, recipe));
   const busy = loading || (!!recipe && !ready);
@@ -64,16 +96,18 @@ function QuestionExplorer({ provider }: { provider: EvidenceProvider }) {
     let active = true;
     void (async () => {
       const releases = await provider.listReleases();
-      const release = recipe
-        ? releases.find((r) => r.release_id === recipe.release_id)
+      const requestedRelease = recipe?.release_id ?? graphReleaseId;
+      const release = requestedRelease
+        ? releases.find((r) => r.release_id === requestedRelease)
         : releases.at(-1);
       if (!release) throw new Error("This evidence release is not installed.");
-      const [content, catalog] = await Promise.all([
+      const [content, catalog, topology] = await Promise.all([
         provider.getContent(release.release_id),
         provider.searchMeasures({ release_id: release.release_id }),
+        provider.getIndicatorTopology(release.release_id),
       ]);
       if (active) {
-        setStartup({ release, content, catalog });
+        setStartup({ release, content, catalog, topology });
         setError("");
       }
     })().catch((e) => {
@@ -85,7 +119,7 @@ function QuestionExplorer({ provider }: { provider: EvidenceProvider }) {
     return () => {
       active = false;
     };
-  }, [provider, recipe?.release_id]);
+  }, [provider, recipe?.release_id, graphReleaseId]);
   useEffect(() => {
     if (!startup) return;
     let active = true;
@@ -148,8 +182,9 @@ function QuestionExplorer({ provider }: { provider: EvidenceProvider }) {
     ++openRequest.current;
     setReplacement(undefined);
     focusNew.current = focus;
-    if (next)
-      navigate({ pathname: "/explore", search: "?" + encodeRecipe(next) });
+    const q = new URLSearchParams(next ? encodeRecipe(next) : "");
+    if (graph) q.set("graph", JSON.stringify(graph));
+    if (next || graph) navigate({ pathname: "/explore", search: q.toString() });
     else navigate("/");
   }
   function edit(index: number, s: Selection) {
@@ -232,6 +267,7 @@ function QuestionExplorer({ provider }: { provider: EvidenceProvider }) {
       <AppHeader
         release={startup?.release}
         context={ready ? (recipe ?? undefined) : undefined}
+        graph={graph ? JSON.stringify(graph) : undefined}
       />
       <main id="workspace" tabIndex={-1}>
         <section className="hero">
@@ -270,9 +306,42 @@ function QuestionExplorer({ provider }: { provider: EvidenceProvider }) {
             <button onClick={() => navigate("/")}>Reset view</button>
           </div>
         )}
+        {graphContext.error && (
+          <div className="alert" role="alert">
+            {graphContext.error}
+            <button
+              onClick={() => {
+                const q = new URLSearchParams(location.search);
+                q.delete("graph");
+                navigate({ pathname: location.pathname, search: q.toString() });
+              }}
+            >
+              Remove invalid graph
+            </button>
+          </div>
+        )}
         {startup && (
           <>
-            {!recipe && (
+            {graph && startup.topology && (
+              <InvestigationGraphPanel
+                draft={graph}
+                topology={startup.topology}
+                catalog={startup.catalog}
+                content={startup.content}
+                search={location.search}
+                disableAdd={busy}
+                onAdd={(m) => void open(m)}
+                onClear={() => {
+                  const q = new URLSearchParams(location.search);
+                  q.delete("graph");
+                  navigate({
+                    pathname: location.pathname,
+                    search: q.toString(),
+                  });
+                }}
+              />
+            )}
+            {!recipe && !graph && (
               <section
                 className="curated-section"
                 aria-label="Start with an investigation"
@@ -295,7 +364,7 @@ function QuestionExplorer({ provider }: { provider: EvidenceProvider }) {
                 </div>
               </section>
             )}
-            {!recipe && (
+            {!recipe && !graph && (
               <section aria-label="Start with a question" className="questions">
                 {startup.content.entry_points.map((item) => (
                   <button
@@ -357,7 +426,11 @@ function QuestionExplorer({ provider }: { provider: EvidenceProvider }) {
               >
                 {!recipe && !parsed.error && (
                   <div className="empty">
-                    <h2>Choose a question or indicator</h2>
+                    <h2>
+                      {graph
+                        ? "Choose how to use your selected indicators"
+                        : "Choose a question or indicator"}
+                    </h2>
                     <p>
                       Explore a measure's actual observation periods and
                       sources. Data availability differs across topics and

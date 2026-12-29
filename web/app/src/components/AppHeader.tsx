@@ -6,11 +6,15 @@ export function AppHeader({
   release,
   indicators,
   context,
+  graph,
 }: {
   release?: Release;
   indicators?: boolean;
   context?: InvestigationRecipe;
+  graph?: string;
 }) {
+  const q = new URLSearchParams(context ? encodeRecipe(context) : "");
+  if (graph) q.set("graph", graph);
   return (
     <header className="topbar">
       <div className="brand">
@@ -36,7 +40,7 @@ export function AppHeader({
             pathname: release
               ? "/indicators/" + release.release_id
               : "/indicators",
-            search: context ? "?" + encodeRecipe(context) : "",
+            search: q.toString(),
           }}
           aria-current={indicators ? "page" : undefined}
         >
