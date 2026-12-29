@@ -154,6 +154,34 @@ const sourceSchema = z.strictObject({
   research_url: z.url(),
   historical_access: z.string(),
 });
+const guideSchema = z.strictObject({
+  release_id: releaseId,
+  groups: z
+    .array(
+      z.strictObject({
+        id,
+        label: z.string().min(1),
+        description: z.string().min(1),
+        domains: z.array(z.string().min(1)).min(1),
+      }),
+    )
+    .min(1),
+  profiles: z.record(
+    z.string(),
+    z.strictObject({
+      definition_version: z.literal(1),
+      title: z.string().min(1),
+      kind: z.enum(["Price index", "Earnings", "Income"]),
+      population: z.string().min(1),
+      meaning: z.string().min(1),
+      why: z.string().min(1),
+      reading: z.string().min(1),
+      limits: z.string().min(1),
+    }),
+  ),
+});
+export type IndicatorGuide = z.infer<typeof guideSchema>;
+export type IndicatorProfile = IndicatorGuide["profiles"][string];
 const contentSchema = z.strictObject({
   schema: z.literal("explorer-content/v1"),
   heading: z.string(),
@@ -178,6 +206,7 @@ const contentSchema = z.strictObject({
     .default([]),
   aliases: z.record(z.string(), z.array(z.string())),
   anchor_notes: z.record(z.string(), z.string()),
+  indicator_guide: guideSchema.optional(),
 });
 export const packSchema = z.strictObject({
   schema: z.literal("app-evidence/v1"),

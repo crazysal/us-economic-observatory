@@ -9,6 +9,8 @@ import type {
   InvestigationRecipe,
 } from "../../domain/contracts";
 import { decodeRecipe, encodeRecipe } from "../../domain/recipe";
+import { AppHeader } from "../../components/AppHeader";
+import { Indicators } from "../indicators/Indicators";
 import { DiscoveryPanel } from "./DiscoveryPanel";
 import { compose, removeSelection, sameRecipe } from "../../domain/composition";
 import { selectionKey } from "../../domain/contracts";
@@ -17,6 +19,16 @@ import { InvestigationWorkspace } from "./InvestigationWorkspace";
 type Startup = { release: Release; content: Content; catalog: Measure[] };
 
 export function Explorer({ provider }: { provider: EvidenceProvider }) {
+  const location = useLocation();
+  return location.pathname === "/indicators" ||
+    location.pathname.startsWith("/indicators/") ? (
+    <Indicators provider={provider} />
+  ) : (
+    <QuestionExplorer provider={provider} />
+  );
+}
+
+function QuestionExplorer({ provider }: { provider: EvidenceProvider }) {
   const location = useLocation(),
     navigate = useNavigate();
   const [startup, setStartup] = useState<Startup>();
@@ -217,28 +229,10 @@ export function Explorer({ provider }: { provider: EvidenceProvider }) {
       >
         Skip to explorer
       </a>
-      <header className="topbar">
-        <div className="brand">
-          <span className="brandmark" aria-hidden="true">
-            <i />
-            <i />
-            <i />
-          </span>
-          <div>
-            <strong>US Economic Observatory</strong>
-            <span>Independent evidence exploration</span>
-          </div>
-        </div>
-        <span className="vintage">
-          {startup ? (
-            <>
-              Evidence <strong>{startup.release.release_id}</strong>
-            </>
-          ) : (
-            "Loading evidence"
-          )}
-        </span>
-      </header>
+      <AppHeader
+        release={startup?.release}
+        context={ready ? (recipe ?? undefined) : undefined}
+      />
       <main id="workspace" tabIndex={-1}>
         <section className="hero">
           <div className="hero-copy">
