@@ -1,0 +1,171 @@
+{
+  "release_id": "v2026.12",
+  "relations": [
+    {
+      "id": "real-pay-definition",
+      "kind": "derivation",
+      "label": "How inflation-adjusted hourly pay is constructed",
+      "why": "Nominal hourly earnings divided by the all-items CPI, multiplied by 100, defines this real hourly earnings proxy.",
+      "limits": "This is a joint definition, not two independent effects. It is not household purchasing power or a new calculation here.",
+      "review": "definition",
+      "participants": [
+        {
+          "metric_id": "ahe",
+          "role": "numerator"
+        },
+        {
+          "metric_id": "cpi",
+          "role": "denominator"
+        },
+        {
+          "metric_id": "real_ahe",
+          "role": "output"
+        }
+      ],
+      "claims": []
+    },
+    {
+      "id": "grocery-component",
+      "kind": "component",
+      "label": "Groceries are part of the consumer price basket",
+      "why": "Food-at-home is a category within the all-items consumer price index.",
+      "limits": "The category has its own weighting and index base. Its index level is not an expenditure share or a contribution to inflation.",
+      "review": "definition",
+      "participants": [
+        {
+          "metric_id": "food_cpi",
+          "role": "component"
+        },
+        {
+          "metric_id": "cpi",
+          "role": "whole"
+        }
+      ],
+      "claims": []
+    },
+    {
+      "id": "pay-prices",
+      "kind": "benchmark",
+      "label": "Pay growth versus overall prices",
+      "why": "Compare nominal pay and consumer-price changes to understand the difference between nominal and real earnings.",
+      "limits": "Reviewed November windows use 2019, 2022 and the preceding year. Compare changes, not absolute levels; no causal inference.",
+      "review": "reviewed_comparison",
+      "participants": [
+        {
+          "metric_id": "ahe",
+          "role": "peer"
+        },
+        {
+          "metric_id": "cpi",
+          "role": "peer"
+        }
+      ],
+      "claims": [
+        "worker_pay_prices",
+        "worker_pay_recent"
+      ]
+    },
+    {
+      "id": "pay-groceries",
+      "kind": "benchmark",
+      "label": "Pay growth versus grocery prices",
+      "why": "Grocery-price growth is one useful benchmark against nominal hourly earnings.",
+      "limits": "Reviewed November 2019 and 2022 anchors also require all-items CPI. Groceries are not the entire household basket.",
+      "review": "reviewed_comparison",
+      "participants": [
+        {
+          "metric_id": "ahe",
+          "role": "peer"
+        },
+        {
+          "metric_id": "food_cpi",
+          "role": "peer"
+        }
+      ],
+      "claims": [
+        "worker_grocery_prices"
+      ]
+    },
+    {
+      "id": "pay-home-prices",
+      "kind": "benchmark",
+      "label": "Pay growth versus house prices",
+      "why": "Compare the growth of earnings with purchase-only home prices.",
+      "limits": "September house prices and November pay use separate endpoints; results depend on the 2019 or 2022 anchor. Not a measure of affordability.",
+      "review": "reviewed_comparison",
+      "participants": [
+        {
+          "metric_id": "house_hpi",
+          "role": "peer"
+        },
+        {
+          "metric_id": "ahe",
+          "role": "peer"
+        }
+      ],
+      "claims": [
+        "worker_home_prices"
+      ]
+    },
+    {
+      "id": "real-pay-median",
+      "kind": "contrast",
+      "label": "Hourly pay and household income tell different stories",
+      "why": "Real hourly earnings and real median household income describe distinct measures of prosperity.",
+      "limits": "Calendar-year 2024–25 household income and November 2025–26 hourly pay differ in scope and period; neither confirms nor contradicts the other by itself.",
+      "review": "reviewed_comparison",
+      "participants": [
+        {
+          "metric_id": "real_ahe",
+          "role": "peer"
+        },
+        {
+          "metric_id": "median_income",
+          "role": "peer"
+        }
+      ],
+      "claims": [
+        "worker_median_income",
+        "worker_pay_recent"
+      ]
+    },
+    {
+      "id": "housing-income-context",
+      "kind": "context",
+      "label": "Home prices and household income",
+      "why": "These measures offer different context for a housing investigation.",
+      "limits": "No reviewed price-to-income ratio, matched window or statistical relationship is asserted.",
+      "review": "context_candidate",
+      "participants": [
+        {
+          "metric_id": "house_hpi",
+          "role": "peer"
+        },
+        {
+          "metric_id": "median_income",
+          "role": "peer"
+        }
+      ],
+      "claims": []
+    },
+    {
+      "id": "housing-mortgage-context",
+      "kind": "context",
+      "label": "Home prices and mortgage rates",
+      "why": "Financing conditions and purchase prices are useful topics to investigate together.",
+      "limits": "Mortgage rates are reference only in this release. No mortgage calculation, numerical comparison or causal effect is asserted.",
+      "review": "context_candidate",
+      "participants": [
+        {
+          "metric_id": "house_hpi",
+          "role": "peer"
+        },
+        {
+          "metric_id": "mortgage",
+          "role": "peer"
+        }
+      ],
+      "claims": []
+    }
+  ]
+}

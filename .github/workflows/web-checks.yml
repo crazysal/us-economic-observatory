@@ -1,7 +1,7 @@
 name: App review checks
 on:
   pull_request:
-    branches: [dev, main]
+    branches: [dev, main, 'feature/web-03-a*']
     paths:
       - 'web/**'
       - 'tools/**'

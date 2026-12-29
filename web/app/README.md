@@ -56,3 +56,26 @@ From repo root: `python -m unittest discover -s tests` and `python -m tools.chec
 - UI calls `EvidenceProvider` only; no per-page fetch, CSV reads, hardcoded figures, derivation or metric-year switches.
 - New plain-language entry points, curated recipes, related IDs and aliases belong in `../content/explorer.json`, referencing canonical IDs. A new curated claim must be explicitly cleared and remain attached to exact evidence and scope.
 - Test the actual production build, report limits, and keep source/chart labels and missing states visible. Do not interpret passing automation as independent evidence review or reader testing.
+
+## Catalog topology (WEB-03-A2)
+
+Open **Indicators → Explore catalog topology** (`/#/indicators/v2026.12/topology`), or follow **Explore this indicator in the catalog** from any profile. It is a catalog navigation/interpretation surface, not an economic graph or a new investigation. All 152 indicators are included, even when reference-only, withheld, blocked or unreviewed. Choose layers independently, examine the connected groups (components), search all indicators or a chosen component, and inspect individual memberships. Profile links preserve the selected layers/focus and the existing comparison recipe; layer toggles never change that recipe. An empty selected-layer set is valid and preserved in the URL.
+
+The default layers are recorded research comparisons, shared literal chapter-qualified inputs, shared research-question membership, and catalog domain membership. Additional layers: balance sheet sector membership and curated relationships. Members of a structural group are projected into distinct undirected pairs only for counting/reachability. Duplicate pairs within a layer count once; a pair in multiple layers counts once in the union and once per participating layer for the layer-pair count. No self-pairs. Isolates are components of size one. The derivation relation projects input → output pairs only (not input ↔ input) for topology; its original joint roles are retained. No inference from paths or missing edges, no implied statistical association, causation, confidence or comparability.
+
+| Selected layers | Unique pairs | Components | Largest component | Isolates |
+| --- | ---: | ---: | ---: | ---: |
+| Recorded comparisons | 8 | 144 | 3 | 138 |
+| Shared inputs | 37 | 127 | 14 | 118 |
+| Research questions | 514 | 50 | 58 | 44 |
+| Domain membership | 742 | 16 | 18 | 0 |
+| Balance sheet sectors | 8 | 146 | 3 | 142 |
+| Default four layers | 964 | 3 | 134 | 0 |
+| Default without domain | 533 | 42 | 73 | 37 |
+| No layers | 0 | 152 | 1 | 152 |
+
+Default components have sizes 134, 14 and 4; 1,301 layer-pair connections. Six of the 14 recorded comparison rows concern the same indicator, not a distinct pair. Eleven hundred-ish connections are not eleven hundred proven economic relationships. These release-specific figures are derived from the [INT-01 input ledgers](../../research/v2026.12/INT-01/) and independently asserted by tests, not fixed UI constants. A2 does not interpret the historical hypothesis assessments or release recorded comparison results.
+
+Eight individually curated relation instances are separate from those membership groups: two definition/mechanical structures, four reviewed descriptive benchmark/contrast relations, and two context candidates (including a reference-only mortgage indicator). The [editorial registry](../content/indicator-relationships.json) identifies endpoints, roles, rationale, limits and exact reviewed claim dependencies. The generator checks textual-ledger hashes against the accepted manifest (LF-normalized text only), validates all IDs and reconstructs exact already-allowed selection references from the claim ledger; the runtime checks refs, roles and allowed selection dependencies again. For definitions see the [integrated dictionary](../../research/v2026.12/INT-01/metrics.csv) and [BLS November 2026 CPI table](https://www.bls.gov/news.release/archives/cpi_12102026.htm). The optional `indicator-topology/v1` projection within `app-evidence/v1` adds no observation values, raw input identifiers, source rights or newly reviewed claims; legacy packs without topology remain readable.
+
+A2 deliberately uses a compact component summary and inspectable membership lists rather than a single force-directed hairball. A3 owns the visual graph, path/subgraph exploration and selection affordances; B/C own arbitrary exploration intent, analytical roles and computation. Absence of a relationship never restricts the underlying recipe. Reader review remains necessary: try making sense of the three default components, disabling domain membership, finding an isolated measure and inspecting reference-only mortgage context. [Issue #61](https://github.com/crazysal/us-economic-observatory/issues/61).
