@@ -1,6 +1,6 @@
 # US Economic Observatory — application
 
-WEB-02A established the cumulative application (M1); WEB-02B adds composable investigations. This is not a public site. [Software architecture](../../docs/SOFTWARE_ARCHITECTURE.md) and [semantic contract](../../docs/SEMANTIC_EXPLORATION_CONTRACT.md) are canonical. [WEB-01](../worker-household/README.md) is a retained publishing prototype.
+WEB-02A established the cumulative application (M1); WEB-02B adds composable investigations; WEB-03-A1 adds the independent indicator library. This is not a public site. [Software architecture](../../docs/SOFTWARE_ARCHITECTURE.md) and [semantic contract](../../docs/SEMANTIC_EXPLORATION_CONTRACT.md) are canonical. [WEB-01](../worker-household/README.md) is a retained publishing prototype.
 
 ## Run locally
 
@@ -29,6 +29,14 @@ Serve `dist/` using any local static HTTP server; the app intentionally does not
 4. Expand a card for its chart, evidence table and sources. Use the related perspective links to open a separate curated recipe. Edits remove the curated question framing; the previous recipe remains in browser history.
 5. Refresh or open the copied URL on the same hosted app. It restores the vintage, order, all selections and alignment request. Download JSON (exact recipe, selected results, source records) or CSV (one row per selection, structured source metadata in a quoted JSON cell). Both exports contain exact selected values only, not the full chart history; denied rows have blank/null evidence and explicit dispositions. Use a keyboard, narrow screen and back/forward navigation.
 6. A not-reviewed result is an evidence gap, not zero. No causal conclusions, live retrieval, new data clearance, re-publication or arbitrary transformations in this increment.
+
+### Indicator library (WEB-03-A1)
+
+- Open **Indicators**, choose an everyday topic or search “cost of living”, “groceries”, “hourly pay”, “house prices” or “interest rates”. Search opens a profile rather than modifying a selection. Browse starts with six editorial topic groups and the cleared-data list; filters enable the full catalog in bounded pages. Topic groups partition existing domains and are not statistical or causal relationships. More filters are limited to cleared definitions and authored profile attributes.
+- A profile is release-qualified (for example, `/#/indicators/v2026.12/cpi`). It distinguishes an editorial explanation from the original catalog label, actual evidence, population, units and exact slot dispositions. Six profiles have curated meaning, relevance, reading guidance and limits. Remaining profiles expose safe catalog metadata only, with no invented definition, numeric value or publisher link. Check median income and mortgage as partial/reference-only examples.
+- **Explore data** starts a new native-period investigation at the latest exact cleared level. Opening Indicators from a resolved comparison carries its existing `investigation/v1` recipe in the URL; the profile can return to that recipe or explicitly add the most recent unused cleared level. Order, periods, alignment and existing denied selections are preserved. Invalid or cross-release context cannot add. No silent edits, duplicate selection, stateful wizard or new analytical operators. Existing explorer search remains the direct composition path.
+- The optional release-keyed `indicator_guide` in `web/content/explorer.json` contains editorial groups and six authored profiles, not numeric values; Python validates group partition and profile clearance, and the provider validates identity/clearance again. Earlier bundles without the guide remain readable. This extension changes app editorial metadata, not the immutable research/publication vintage. Review the [accepted source and first-slice ledgers](../../publication/v2026.12/README.md) and [consumer price methodology](https://www.bls.gov/cpi/questions-and-answers.htm).
+- Desktop/mobile review: see the indicator library, CPI profile, partial household-income and reference-only screenshots from the app-review workflow. A2/A3 own relationships; B1 owns the composition redesign; C/D own authored investigation answers and serving. No new evidence or claim clearance is implied. Representative-reader comprehension remains a human acceptance task.
 
 ## Validation
 

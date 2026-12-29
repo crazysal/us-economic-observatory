@@ -15,6 +15,36 @@ from tools.check_architecture import ReferenceResolver, RELEASE
 from tools.build_publication import ROOT, read_csv, require
 
 
+def validate_indicator_guide(guide, catalog, selections):
+    """Only release-qualified editorial text may enter the profile projection."""
+    require(isinstance(guide, dict) and set(guide) == {"release_id", "groups", "profiles"},
+            "Invalid indicator guide fields")
+    require(guide["release_id"] == RELEASE, "Indicator guide release mismatch")
+    groups = guide["groups"]
+    nonempty_text = lambda value: isinstance(value, str) and bool(value.strip())
+    require(isinstance(groups, list) and bool(groups), "Missing indicator groups")
+    for group in groups:
+        require(isinstance(group, dict) and set(group) == {"id", "label", "description", "domains"}
+                and all(nonempty_text(group[k]) for k in ("id", "label", "description"))
+                and isinstance(group["domains"], list) and bool(group["domains"])
+                and all(nonempty_text(d) for d in group["domains"]), "Invalid indicator group")
+    domains = [domain for group in groups for domain in group["domains"]]
+    require(len({g["id"] for g in groups}) == len(groups), "Duplicate indicator group")
+    require(len(domains) == len(set(domains)) and set(domains) == {m["domain"] for m in catalog},
+            "Indicator groups must partition catalog domains")
+    allowed = {r["selection"]["metric_id"] for r in selections
+               if r["selection"]["operation"] == "level" and r["disposition"] == "allow"}
+    text_fields = {"title", "kind", "population", "meaning", "why", "reading", "limits"}
+    require(isinstance(guide["profiles"], dict), "Invalid indicator profiles")
+    for mid, profile in guide["profiles"].items():
+        require(isinstance(profile, dict) and set(profile) == text_fields | {"definition_version"}
+                and all(nonempty_text(profile[k]) for k in text_fields)
+                and profile["kind"] in ("Price index", "Earnings", "Income"),
+                "Invalid indicator profile fields")
+        require(mid in allowed and type(profile["definition_version"]) is int and profile["definition_version"] == 1,
+                "Indicator profile must reference a cleared definition")
+
+
 def project(root=ROOT):
     resolver = ReferenceResolver(root)
     bundle = resolver.bundle
@@ -56,6 +86,9 @@ def project(root=ROOT):
     require(all(item["metric_id"] in resolver.definitions for item in content["entry_points"]),
             "Unknown editorial measure")
     require(set(content["aliases"]) <= resolver.definitions, "Unknown alias measure")
+    guide = content.get("indicator_guide")
+    if guide is not None:
+        validate_indicator_guide(guide, catalog, selections)
     investigations = content.get("investigations", [])
     ids = {item["id"] for item in investigations}
     require(len(ids) == len(investigations), "Duplicate curated investigation")

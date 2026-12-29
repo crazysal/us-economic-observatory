@@ -14,6 +14,7 @@ import {
 } from "../domain/contracts";
 import type { EvidenceProvider, MeasureQuery, MeasureRef } from "./port";
 
+import { searchRank } from "../domain/indicatorSearch";
 import { reasons } from "../domain/dispositions";
 function empty(
   selection: Selection,
@@ -84,6 +85,27 @@ export class StaticEvidenceProvider implements EvidenceProvider {
             throw new Error("Unsafe anchor");
         }
       }
+      const guide = pack.content.indicator_guide;
+      const levels = new Set(
+        pack.selections
+          .filter((r) => r.selection.operation === "level")
+          .map((r) => r.selection.metric_id),
+      );
+      if (Object.keys(pack.content.aliases).some((id) => !ids.has(id)))
+        throw new Error("Unknown alias measure");
+      if (guide) {
+        const domains = guide.groups.flatMap((group) => group.domains);
+        const knownDomains = new Set(pack.catalog.map((m) => m.domain));
+        if (
+          guide.release_id !== release ||
+          new Set(guide.groups.map((g) => g.id)).size !== guide.groups.length ||
+          domains.length !== knownDomains.size ||
+          new Set(domains).size !== domains.length ||
+          domains.some((d) => !knownDomains.has(d)) ||
+          Object.keys(guide.profiles).some((id) => !levels.has(id))
+        )
+          throw new Error("Unsafe indicator guide");
+      }
       const curated = new Set(pack.content.investigations.map((r) => r.id));
       const allowed = new Set(
         pack.selections.map((r) => selectionKey(r.selection)),
@@ -109,26 +131,29 @@ export class StaticEvidenceProvider implements EvidenceProvider {
   }
   async searchMeasures(query: MeasureQuery) {
     const pack = await this.pack(query.release_id);
-    const terms = (query.text ?? "")
-      .toLowerCase()
-      .trim()
-      .split(/\s+/)
-      .filter(Boolean);
-    return pack.catalog.filter((m) => {
-      const haystack = [
-        m.label,
-        m.domain,
-        m.metric_id,
-        ...(pack.content.aliases[m.metric_id] ?? []),
-      ]
-        .join(" ")
-        .toLowerCase();
-      return (
-        (!query.domain || m.domain === query.domain) &&
-        (!query.availableOnly || !!m.definition) &&
-        terms.every((t) => haystack.includes(t))
-      );
-    });
+    return pack.catalog
+      .filter(
+        (m) =>
+          (!query.domain || m.domain === query.domain) &&
+          (!query.availableOnly ||
+            pack.selections.some(
+              (r) =>
+                r.selection.metric_id === m.metric_id &&
+                r.selection.operation === "level",
+            )),
+      )
+      .map((m) => ({
+        m,
+        rank: searchRank(
+          query.text ?? "",
+          m,
+          pack.content.aliases[m.metric_id] ?? [],
+          pack.content.indicator_guide?.profiles[m.metric_id]?.title,
+        ),
+      }))
+      .filter(({ rank }) => rank >= 0)
+      .sort((a, b) => b.rank - a.rank)
+      .map(({ m }) => m);
   }
   async getMeasure(ref: MeasureRef) {
     return (await this.pack(ref.release_id)).catalog.find(

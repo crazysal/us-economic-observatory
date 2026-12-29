@@ -10,18 +10,147 @@
   ],
   "anchor_notes": {"2019": "pre-pandemic", "2022": "inflation and tightening transition"},
   "aliases": {
-    "ahe": ["wages", "salary", "pay", "income"],
-    "real_ahe": ["purchasing power", "wages", "inflation", "real pay"],
-    "food_cpi": ["grocery", "groceries", "food", "cost of living"],
-    "cpi": ["inflation", "cost of living", "prices"],
-    "house_hpi": ["home", "houses", "real estate", "housing", "homeowner"],
-    "median_income": ["income", "household", "salary"],
+    "ahe": ["wages", "salary", "pay", "income", "hourly pay", "hourly wage", "hourly wages"],
+    "real_ahe": ["purchasing power", "wages", "inflation", "real pay", "real hourly pay", "hourly pay", "inflation adjusted pay"],
+    "food_cpi": ["grocery", "groceries", "food", "cost of living", "grocery prices", "food prices"],
+    "cpi": ["inflation", "cost of living", "prices", "consumer prices", "consumer price index"],
+    "house_hpi": ["home", "houses", "real estate", "housing", "homeowner", "house prices", "house price", "home prices", "home price"],
+    "median_income": ["income", "household", "salary", "typical household income", "median household income"],
     "rent_cpi": ["renters", "rent", "housing"],
     "od_new": ["F-1", "student", "immigration", "international"],
     "od_opt": ["OPT", "immigration", "student"],
     "four_capex": ["AI", "technology", "capital expenditure", "datacenter"],
     "dc_construction": ["AI", "data center", "investment"],
-    "information": ["technology", "tech jobs", "payroll"]
+    "information": ["technology", "tech jobs", "payroll"],
+    "fedfunds": ["interest rates", "interest rate", "policy rate"],
+    "yield10": ["interest rates", "interest rate", "treasury yield"],
+    "yield_real": ["interest rates", "interest rate", "real yield"],
+    "mortgage": ["interest rates", "interest rate", "mortgage rates"]
+  },
+  "indicator_guide": {
+    "release_id": "v2026.12",
+    "groups": [
+      {
+        "id": "household",
+        "label": "Household economy",
+        "domains": [
+          "Households",
+          "Prices",
+          "Housing"
+        ],
+        "description": "Pay, everyday prices and housing."
+      },
+      {
+        "id": "work",
+        "label": "Work, education & population",
+        "domains": [
+          "Labor",
+          "Talent",
+          "Population"
+        ],
+        "description": "Jobs, skills and the people behind the economy."
+      },
+      {
+        "id": "production",
+        "label": "Production & investment",
+        "domains": [
+          "Output",
+          "Capital"
+        ],
+        "description": "Economic output, business activity and investment."
+      },
+      {
+        "id": "resources",
+        "label": "Energy, resources & trade",
+        "domains": [
+          "Resources",
+          "Trade"
+        ],
+        "description": "Energy, materials and cross-border goods."
+      },
+      {
+        "id": "finance",
+        "label": "Finance & public accounts",
+        "domains": [
+          "Credit",
+          "Fiscal",
+          "Markets",
+          "External"
+        ],
+        "description": "Credit, interest rates, markets and public finances."
+      },
+      {
+        "id": "world",
+        "label": "Regions & world",
+        "domains": [
+          "Regions",
+          "Global"
+        ],
+        "description": "Geographic and international economic indicators."
+      }
+    ],
+    "profiles": {
+      "cpi": {
+        "title": "Consumer prices (CPI)",
+        "kind": "Price index",
+        "population": "Urban consumers",
+        "meaning": "Tracks how the prices of a broad basket of goods and services bought by urban consumers change over time.",
+        "why": "Helps you distinguish a higher paycheck from greater buying power. It captures the overall price level, not just groceries.",
+        "reading": "The base period 1982–84 equals 100. An index level is not a dollar price or an inflation rate. A reviewed percent change compares two index levels over a stated window.",
+        "limits": "The basket represents a population average, not your household’s receipt. A slower rise in the index is not necessarily falling prices. The series is seasonally adjusted.",
+        "definition_version": 1
+      },
+      "food_cpi": {
+        "title": "Grocery prices",
+        "kind": "Price index",
+        "population": "Urban consumers",
+        "meaning": "Tracks prices for food bought to eat at home, rather than everything households buy.",
+        "why": "Helps separate grocery price pressure from changes in the broad consumer price basket.",
+        "reading": "An index tracks price movement relative to its reference base; its level is not a grocery bill. Use reviewed percent changes to understand movement between two dates.",
+        "limits": "Excludes restaurant meals and does not measure the amount of money a household spends or changes in how much food it buys. The series is seasonally adjusted.",
+        "definition_version": 1
+      },
+      "ahe": {
+        "title": "Hourly pay",
+        "kind": "Earnings",
+        "population": "Private nonfarm payroll employees",
+        "meaning": "Average hourly earnings of employees on private nonfarm payrolls, in dollars at the time they were earned.",
+        "why": "Shows how the average hourly wage has moved before accounting for changes in prices.",
+        "reading": "The level is dollars per hour, not annual salary or total household income. Reviewed percent changes compare nominal pay across the selected periods.",
+        "limits": "The average can change as the mix of jobs changes; it does not track the same workers over time. The most recent reviewed observation is preliminary.",
+        "definition_version": 1
+      },
+      "real_ahe": {
+        "title": "Buying power of hourly pay",
+        "kind": "Earnings",
+        "population": "Private nonfarm payroll employees",
+        "meaning": "A purchasing-power proxy calculated from reviewed average hourly earnings divided by the all-items CPI and multiplied by 100.",
+        "why": "Helps assess whether the average hourly wage buys more or less after broad consumer price changes.",
+        "reading": "The level uses an index-base dollar-per-hour proxy, not today’s cash pay. Percent changes describe purchasing-power movement over the selected period.",
+        "limits": "Uses the same pay and CPI inputs, so it is not independent corroboration of them. It is not a matched-worker or personal income measure and inherits preliminary input status.",
+        "definition_version": 1
+      },
+      "house_hpi": {
+        "title": "Home prices",
+        "kind": "Price index",
+        "population": "Financed repeat home sales",
+        "meaning": "Tracks price changes for financed homes that have sold more than once, using the FHFA purchase-only index.",
+        "why": "Shows how the price of the housing stock measured by this index has moved over time.",
+        "reading": "An index level is not a median dollar sale price. A reviewed percent change compares the price index between selected observation periods.",
+        "limits": "Does not capture all home sales, local price differences, mortgage payments or affordability. The last reviewed September observation is preliminary.",
+        "definition_version": 1
+      },
+      "median_income": {
+        "title": "Typical household income",
+        "kind": "Income",
+        "population": "Households",
+        "meaning": "Annual pretax median household money income, adjusted to constant 2025 dollars: half of households are above the median and half below.",
+        "why": "Adds a household-level perspective that is different from the average pay of an individual worker.",
+        "reading": "The level is annual income in 2025 dollars, not an hourly wage. A reviewed change compares the two cleared calendar years.",
+        "limits": "The Census CPS ASEC estimate has sampling error. It is not an individual salary, and earlier years are not cleared in this release; the 2026 annual estimate is unavailable at the cutoff.",
+        "definition_version": 1
+      }
+    }
   },
   "investigations": [
     {
