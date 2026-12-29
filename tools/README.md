@@ -36,3 +36,7 @@ python research/v2026.12/INT-01/build.py --out build/int01-new
 ```
 
 The integrated builder replays verified chapter evidence by default (use a new output directory). The selected history, relationships, balance sheet, scorecard and figures are committed, while full master and qualified source catalogs regenerate locally. [Integration pack](../research/v2026.12/INT-01/README.md) documents identity and provenance. Publication is a separate rights/claims gate.
+
+## ARCH-01 conformance (local, no new publication)
+
+`python -m tools.check_architecture` resolves the [investigation fixtures](../docs/arch-01/investigations.v1.json) against the existing v1 publication adapter and local inventory/review status. It exercises exact selection, accepted frozen comparisons, mixed-period alignment, unavailable and unreviewed/blocked cases. It reports statuses only, writes no bundle, executes no new economic calculation and is not a public runtime. See [semantic exploration contract](../docs/SEMANTIC_EXPLORATION_CONTRACT.md).

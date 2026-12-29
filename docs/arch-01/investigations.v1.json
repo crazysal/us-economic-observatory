@@ -1,0 +1,193 @@
+{
+  "schema": "investigation-conformance-cases/v1",
+  "cases": [
+    {
+      "id": "pay_price_levels",
+      "question": "Exact reviewed nominal pay, CPI and real-pay-proxy levels; aligned time does not equate units",
+      "recipe": {
+        "schema": "investigation/v1", "release_id": "v2026.12", "alignment": "same_period",
+        "selections": [
+          {"metric_id": "ahe", "definition_version": 1, "year": 2026, "operation": "level"},
+          {"metric_id": "cpi", "definition_version": 1, "year": 2026, "operation": "level"},
+          {"metric_id": "real_ahe", "definition_version": 1, "year": 2026, "operation": "level"}
+        ]
+      },
+      "expected_dispositions": ["allow", "allow", "allow"],
+      "expected_alignment": "matched"
+    },
+    {
+      "id": "pay_cpi_matched",
+      "question": "Compare pay and prices at exact November endpoints",
+      "recipe": {
+        "schema": "investigation/v1", "release_id": "v2026.12", "alignment": "same_period",
+        "selections": [
+          {"metric_id": "ahe", "definition_version": 1, "year": 2026, "operation": "frozen_percent_change", "anchor_year": 2019},
+          {"metric_id": "cpi", "definition_version": 1, "year": 2026, "operation": "frozen_percent_change", "anchor_year": 2019}
+        ]
+      },
+      "expected_dispositions": ["allow", "allow"],
+      "expected_alignment": "matched"
+    },
+    {
+      "id": "housing_pay_2019",
+      "question": "Juxtapose differently dated growth since pre-pandemic anchor",
+      "recipe": {
+        "schema": "investigation/v1", "release_id": "v2026.12", "alignment": "native",
+        "selections": [
+          {"metric_id": "ahe", "definition_version": 1, "year": 2026, "operation": "frozen_percent_change", "anchor_year": 2019},
+          {"metric_id": "house_hpi", "definition_version": 1, "year": 2026, "operation": "frozen_percent_change", "anchor_year": 2019}
+        ]
+      },
+      "expected_dispositions": ["allow", "allow"],
+      "expected_alignment": "native"
+    },
+    {
+      "id": "housing_pay_2022",
+      "question": "Change anchor to inflation/tightening transition",
+      "recipe": {
+        "schema": "investigation/v1", "release_id": "v2026.12", "alignment": "native",
+        "selections": [
+          {"metric_id": "ahe", "definition_version": 1, "year": 2026, "operation": "frozen_percent_change", "anchor_year": 2022},
+          {"metric_id": "house_hpi", "definition_version": 1, "year": 2026, "operation": "frozen_percent_change", "anchor_year": 2022}
+        ]
+      },
+      "expected_dispositions": ["allow", "allow"],
+      "expected_alignment": "native"
+    },
+    {
+      "id": "different_anchors_rejected",
+      "question": "Same endpoint month but different baseline intervals are not a matched change",
+      "recipe": {
+        "schema": "investigation/v1", "release_id": "v2026.12", "alignment": "same_period",
+        "selections": [
+          {"metric_id": "ahe", "definition_version": 1, "year": 2026, "operation": "frozen_percent_change", "anchor_year": 2019},
+          {"metric_id": "cpi", "definition_version": 1, "year": 2026, "operation": "frozen_percent_change", "anchor_year": 2022}
+        ]
+      },
+      "expected_dispositions": ["allow", "allow"],
+      "expected_alignment": "incompatible_periods"
+    },
+    {
+      "id": "housing_pay_match_rejected",
+      "question": "Do not silently label September and November as matched",
+      "recipe": {
+        "schema": "investigation/v1", "release_id": "v2026.12", "alignment": "same_period",
+        "selections": [
+          {"metric_id": "ahe", "definition_version": 1, "year": 2026, "operation": "frozen_percent_change", "anchor_year": 2019},
+          {"metric_id": "house_hpi", "definition_version": 1, "year": 2026, "operation": "frozen_percent_change", "anchor_year": 2019}
+        ]
+      },
+      "expected_dispositions": ["allow", "allow"],
+      "expected_alignment": "incompatible_periods"
+    },
+    {
+      "id": "household_income",
+      "question": "Historical income endpoints and missing latest annual observation",
+      "recipe": {
+        "schema": "investigation/v1", "release_id": "v2026.12", "alignment": "native",
+        "selections": [
+          {"metric_id": "median_income", "definition_version": 1, "year": 2025, "operation": "frozen_percent_change", "anchor_year": 2024},
+          {"metric_id": "median_income", "definition_version": 1, "year": 2025, "operation": "frozen_percent_change", "anchor_year": 2019},
+          {"metric_id": "median_income", "definition_version": 1, "year": 2026, "operation": "level"}
+        ]
+      },
+      "expected_dispositions": ["allow", "withheld", "unavailable"],
+      "expected_alignment": "incomplete"
+    },
+    {
+      "id": "unapproved_custom_anchor",
+      "question": "Allowed levels alone do not clear a new operation",
+      "recipe": {
+        "schema": "investigation/v1", "release_id": "v2026.12", "alignment": "native",
+        "selections": [
+          {"metric_id": "ahe", "definition_version": 1, "year": 2026, "operation": "frozen_percent_change", "anchor_year": 2023}
+        ]
+      },
+      "expected_dispositions": ["operator_not_enabled"],
+      "expected_alignment": "incomplete"
+    },
+    {
+      "id": "blocked_sources",
+      "question": "Requested GDP and mortgage levels still blocked/reference-only",
+      "recipe": {
+        "schema": "investigation/v1", "release_id": "v2026.12", "alignment": "native",
+        "selections": [
+          {"metric_id": "real_gdp", "definition_version": 1, "year": 2026, "operation": "level"},
+          {"metric_id": "mortgage", "definition_version": 1, "year": 2026, "operation": "level"}
+        ]
+      },
+      "expected_dispositions": ["blocked", "reference_only"],
+      "expected_alignment": "incomplete"
+    },
+    {
+      "id": "talent_labor_clocks",
+      "question": "Academic-year intake and OPT, fiscal-year sponsorship/labor certifications, monthly payroll",
+      "recipe": {
+        "schema": "investigation/v1", "release_id": "v2026.12", "alignment": "native",
+        "selections": [
+          {"metric_id": "od_new", "definition_version": 1, "year": 2026, "operation": "level"},
+          {"metric_id": "od_opt", "definition_version": 1, "year": 2026, "operation": "level"},
+          {"metric_id": "hcap_eligible", "definition_version": 1, "year": 2026, "operation": "level"},
+          {"metric_id": "perm_receipts", "definition_version": 1, "year": 2026, "operation": "level"},
+          {"metric_id": "information", "definition_version": 1, "year": 2026, "operation": "level"}
+        ]
+      },
+      "expected_dispositions": ["not_reviewed", "not_reviewed", "not_reviewed", "not_reviewed", "not_reviewed"],
+      "expected_alignment": "incomplete"
+    },
+    {
+      "id": "investment_resources",
+      "question": "Global issuer investment vs national construction, electricity, payroll and imports",
+      "recipe": {
+        "schema": "investigation/v1", "release_id": "v2026.12", "alignment": "native",
+        "selections": [
+          {"metric_id": "four_capex", "definition_version": 1, "year": 2026, "operation": "level"},
+          {"metric_id": "dc_construction", "definition_version": 1, "year": 2026, "operation": "level"},
+          {"metric_id": "electricity_com", "definition_version": 1, "year": 2026, "operation": "level"},
+          {"metric_id": "information", "definition_version": 1, "year": 2026, "operation": "level"},
+          {"metric_id": "cap_imports", "definition_version": 1, "year": 2026, "operation": "level"}
+        ]
+      },
+      "expected_dispositions": ["not_reviewed", "not_reviewed", "not_reviewed", "not_reviewed", "not_reviewed"],
+      "expected_alignment": "incomplete"
+    },
+    {
+      "id": "tertiary_specific_event",
+      "question": "Hypothetical Kansas project and Buffalo graduate admissions are not known measure IDs; no substitution",
+      "recipe": {
+        "schema": "investigation/v1", "release_id": "v2026.12", "alignment": "native",
+        "selections": [
+          {"metric_id": "hypothetical.kansas_project_acquisition", "definition_version": 1, "year": 2026, "operation": "level"},
+          {"metric_id": "hypothetical.buffalo_graduate_admissions", "definition_version": 1, "year": 2026, "operation": "level"}
+        ]
+      },
+      "expected_dispositions": ["unknown_measure", "unknown_measure"],
+      "expected_alignment": "incomplete"
+    },
+    {
+      "id": "deferred_operator",
+      "question": "A valid measure does not authorize a rolling or association operator",
+      "recipe": {
+        "schema": "investigation/v1", "release_id": "v2026.12", "alignment": "native",
+        "selections": [
+          {"metric_id": "ahe", "definition_version": 1, "year": 2026, "operation": "rolling_window"},
+          {"metric_id": "cpi", "definition_version": 1, "year": 2026, "operation": "association"}
+        ]
+      },
+      "expected_dispositions": ["operator_not_enabled", "operator_not_enabled"],
+      "expected_alignment": "incomplete"
+    },
+    {
+      "id": "outside_selected_history",
+      "question": "Known metric selected outside integrated slots; no nearest-year substitution",
+      "recipe": {
+        "schema": "investigation/v1", "release_id": "v2026.12", "alignment": "native",
+        "selections": [
+          {"metric_id": "ahe", "definition_version": 1, "year": 2018, "operation": "level"}
+        ]
+      },
+      "expected_dispositions": ["unavailable"],
+      "expected_alignment": "incomplete"
+    }
+  ]
+}
