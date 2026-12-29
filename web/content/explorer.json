@@ -22,5 +22,61 @@
     "four_capex": ["AI", "technology", "capital expenditure", "datacenter"],
     "dc_construction": ["AI", "data center", "investment"],
     "information": ["technology", "tech jobs", "payroll"]
-  }
+  },
+  "investigations": [
+    {
+      "id": "pay-and-prices",
+      "question": "Has pay kept up with prices?",
+      "description": "Compare nominal hourly pay, all-items prices and inflation-adjusted pay against the same pre-pandemic month.",
+      "recipe": {
+        "schema": "investigation/v1", "release_id": "v2026.12", "alignment": "same_period",
+        "selections": [
+          {"metric_id": "ahe", "definition_version": 1, "year": 2026, "operation": "frozen_percent_change", "anchor_year": 2019},
+          {"metric_id": "cpi", "definition_version": 1, "year": 2026, "operation": "frozen_percent_change", "anchor_year": 2019},
+          {"metric_id": "real_ahe", "definition_version": 1, "year": 2026, "operation": "frozen_percent_change", "anchor_year": 2019}
+        ]
+      },
+      "related": ["recent-pay", "pay-and-housing"]
+    },
+    {
+      "id": "recent-pay",
+      "question": "What changes if we look at just one year?",
+      "description": "Compare the same three measures over the most recent reviewed November-to-November window.",
+      "recipe": {
+        "schema": "investigation/v1", "release_id": "v2026.12", "alignment": "same_period",
+        "selections": [
+          {"metric_id": "ahe", "definition_version": 1, "year": 2026, "operation": "frozen_percent_change", "anchor_year": 2025},
+          {"metric_id": "cpi", "definition_version": 1, "year": 2026, "operation": "frozen_percent_change", "anchor_year": 2025},
+          {"metric_id": "real_ahe", "definition_version": 1, "year": 2026, "operation": "frozen_percent_change", "anchor_year": 2025}
+        ]
+      },
+      "related": ["pay-and-prices", "household-and-pay"]
+    },
+    {
+      "id": "pay-and-housing",
+      "question": "Have pay and house prices moved together?",
+      "description": "Compare changes from 2019 in hourly earnings and house prices. Their source months differ; this is not an affordability calculation.",
+      "recipe": {
+        "schema": "investigation/v1", "release_id": "v2026.12", "alignment": "native",
+        "selections": [
+          {"metric_id": "ahe", "definition_version": 1, "year": 2026, "operation": "frozen_percent_change", "anchor_year": 2019},
+          {"metric_id": "house_hpi", "definition_version": 1, "year": 2026, "operation": "frozen_percent_change", "anchor_year": 2019}
+        ]
+      },
+      "related": ["pay-and-prices", "household-and-pay"]
+    },
+    {
+      "id": "household-and-pay",
+      "question": "Does household income tell the same story as hourly pay?",
+      "description": "Juxtapose annual real median household income and a distinct recent inflation-adjusted hourly pay measure.",
+      "recipe": {
+        "schema": "investigation/v1", "release_id": "v2026.12", "alignment": "native",
+        "selections": [
+          {"metric_id": "median_income", "definition_version": 1, "year": 2025, "operation": "frozen_percent_change", "anchor_year": 2024},
+          {"metric_id": "real_ahe", "definition_version": 1, "year": 2026, "operation": "frozen_percent_change", "anchor_year": 2025}
+        ]
+      },
+      "related": ["recent-pay", "pay-and-housing"]
+    }
+  ]
 }

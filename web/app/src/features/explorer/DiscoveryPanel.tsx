@@ -9,7 +9,11 @@ export function DiscoveryPanel({
   setOnly,
   matches,
   domains,
-  selectedId,
+  selectedIds,
+  replacement,
+  onCancel,
+  composing,
+  disabled,
   onOpen,
 }: {
   query: string;
@@ -20,12 +24,36 @@ export function DiscoveryPanel({
   setOnly: (b: boolean) => void;
   matches: Measure[];
   domains: string[];
-  selectedId?: string;
+  selectedIds: string[];
+  replacement?: string;
+  onCancel: () => void;
+  composing: boolean;
+  disabled: boolean;
   onOpen: (m: Measure) => void;
 }) {
   return (
     <aside className="discover" aria-label="Find an indicator">
-      <h2>Find an indicator</h2>
+      <h2>
+        {replacement
+          ? "Replace indicator"
+          : composing
+            ? "Add an indicator"
+            : "Find an indicator"}
+      </h2>
+      {replacement && (
+        <p className="subtle">
+          Replacing {replacement}.{" "}
+          <button className="share" onClick={onCancel}>
+            Cancel replacement
+          </button>
+        </p>
+      )}
+      {composing && !replacement && (
+        <p className="subtle">
+          Choose a measure to add another selection; existing selections stay in
+          place.
+        </p>
+      )}
       <label htmlFor="search">Search by topic or name</label>
       <input
         id="search"
@@ -54,19 +82,22 @@ export function DiscoveryPanel({
         Only indicators with cleared data
       </label>
       <p className="result-count" aria-live="polite">
-        {matches.length} indicators
+        {matches.length} {matches.length === 1 ? "indicator" : "indicators"}
       </p>
       <ul className="measure-list">
         {matches.map((m) => (
           <li key={m.metric_id}>
             <button
               className={
-                selectedId === m.metric_id ? "measure active" : "measure"
+                selectedIds.includes(m.metric_id) ? "measure active" : "measure"
               }
-              aria-pressed={selectedId === m.metric_id}
+              disabled={disabled}
               onClick={() => onOpen(m)}
             >
-              <span>{m.label}</span>
+              <span>
+                {m.label}
+                {selectedIds.includes(m.metric_id) && <small> · In view</small>}
+              </span>
               <small>
                 {m.domain} ·{" "}
                 <span className={m.definition ? "available" : ""}>

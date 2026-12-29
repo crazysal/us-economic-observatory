@@ -56,6 +56,16 @@ def project(root=ROOT):
     require(all(item["metric_id"] in resolver.definitions for item in content["entry_points"]),
             "Unknown editorial measure")
     require(set(content["aliases"]) <= resolver.definitions, "Unknown alias measure")
+    investigations = content.get("investigations", [])
+    ids = {item["id"] for item in investigations}
+    require(len(ids) == len(investigations), "Duplicate curated investigation")
+    for item in investigations:
+        require(set(item["related"]) <= ids - {item["id"]}, "Unknown related investigation")
+        recipe = item["recipe"]
+        require(1 <= len(recipe["selections"]) <= 24, "Curated investigation size")
+        resolved = resolver.resolve(recipe)
+        require(all(r["disposition"] == "allow" for r in resolved["results"]),
+                f"Curated investigation contains uncleared evidence: {item['id']}")
     return {"schema": "app-evidence/v1", "release_id": RELEASE, "cutoff": bundle["cutoff"],
             "catalog": catalog, "selections": selections, "sources": bundle["sources"],
             "content": content}
