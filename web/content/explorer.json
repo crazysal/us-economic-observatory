@@ -1,0 +1,26 @@
+{
+  "schema": "explorer-content/v1",
+  "heading": "Explore the economy through your own questions.",
+  "intro": "Start with something you notice in everyday life. Change the time period, see what the evidence says, and look underneath the headline.",
+  "entry_points": [
+    {"question": "How has pay changed?", "description": "Average private-sector hourly earnings", "metric_id": "ahe"},
+    {"question": "What happened to grocery prices?", "description": "Food-at-home price index", "metric_id": "food_cpi"},
+    {"question": "How have house prices moved?", "description": "Purchase-only house price index", "metric_id": "house_hpi"},
+    {"question": "What can pay actually buy?", "description": "Inflation-adjusted hourly pay proxy", "metric_id": "real_ahe"}
+  ],
+  "anchor_notes": {"2019": "pre-pandemic", "2022": "inflation and tightening transition"},
+  "aliases": {
+    "ahe": ["wages", "salary", "pay", "income"],
+    "real_ahe": ["purchasing power", "wages", "inflation", "real pay"],
+    "food_cpi": ["grocery", "groceries", "food", "cost of living"],
+    "cpi": ["inflation", "cost of living", "prices"],
+    "house_hpi": ["home", "houses", "real estate", "housing", "homeowner"],
+    "median_income": ["income", "household", "salary"],
+    "rent_cpi": ["renters", "rent", "housing"],
+    "od_new": ["F-1", "student", "immigration", "international"],
+    "od_opt": ["OPT", "immigration", "student"],
+    "four_capex": ["AI", "technology", "capital expenditure", "datacenter"],
+    "dc_construction": ["AI", "data center", "investment"],
+    "information": ["technology", "tech jobs", "payroll"]
+  }
+}
