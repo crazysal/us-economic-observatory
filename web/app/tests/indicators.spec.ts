@@ -222,7 +222,7 @@ test("contextual add preserves the recipe and back navigation", async ({
   });
   await page.goBack();
   await expect(
-    page.getByRole("heading", { name: "Home prices" }),
+    page.getByRole("heading", { name: "Home prices", exact: true }),
   ).toBeVisible();
 });
 

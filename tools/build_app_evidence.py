@@ -13,6 +13,7 @@ from pathlib import Path
 
 from tools.check_architecture import ReferenceResolver, RELEASE
 from tools.build_publication import ROOT, read_csv, require
+from tools.build_indicator_topology import build_topology
 
 
 def validate_indicator_guide(guide, catalog, selections):
@@ -101,7 +102,8 @@ def project(root=ROOT):
                 f"Curated investigation contains uncleared evidence: {item['id']}")
     return {"schema": "app-evidence/v1", "release_id": RELEASE, "cutoff": bundle["cutoff"],
             "catalog": catalog, "selections": selections, "sources": bundle["sources"],
-            "content": content}
+            "content": content,
+            "topology": build_topology(root, RELEASE, catalog, selections, bundle)}
 
 
 def main():

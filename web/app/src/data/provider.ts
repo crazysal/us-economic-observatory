@@ -14,6 +14,7 @@ import {
 } from "../domain/contracts";
 import type { EvidenceProvider, MeasureQuery, MeasureRef } from "./port";
 
+import { validateTopology, connectionsFor } from "../domain/topology";
 import { searchRank } from "../domain/indicatorSearch";
 import { reasons } from "../domain/dispositions";
 function empty(
@@ -120,11 +121,19 @@ export class StaticEvidenceProvider implements EvidenceProvider {
         )
       )
         throw new Error("Unsafe curated investigation");
+      validateTopology(pack);
       return pack;
     });
     this.packs.set(release, pending);
     void pending.catch(() => this.packs.delete(release));
     return pending;
+  }
+  async getIndicatorTopology(release: string) {
+    return (await this.pack(release)).topology;
+  }
+  async getRelatedIndicators(ref: MeasureRef) {
+    const topology = await this.getIndicatorTopology(ref.release_id);
+    return topology && connectionsFor(topology, ref.metric_id);
   }
   async getContent(release: string) {
     return (await this.pack(release)).content;

@@ -208,6 +208,74 @@ const contentSchema = z.strictObject({
   anchor_notes: z.record(z.string(), z.string()),
   indicator_guide: guideSchema.optional(),
 });
+const topologyRef = { metric_id: id, definition_version: z.literal(1) };
+export const groupKindSchema = z.enum([
+  "domain",
+  "shared_input",
+  "hypothesis",
+  "recorded_comparison",
+  "balance_sheet",
+]);
+export const topologySchema = z.strictObject({
+  schema: z.literal("indicator-topology/v1"),
+  release_id: releaseId,
+  recorded_comparison_count: z.number().int().nonnegative(),
+  within_measure_comparison_count: z.number().int().nonnegative(),
+  groups: z.array(
+    z.strictObject({
+      id,
+      kind: groupKindSchema,
+      label: z.string().min(1),
+      members: z.array(z.strictObject(topologyRef)).min(1),
+    }),
+  ),
+  relations: z.array(
+    z.strictObject({
+      id,
+      kind: z.enum([
+        "derivation",
+        "component",
+        "benchmark",
+        "contrast",
+        "context",
+      ]),
+      label: z.string().min(1),
+      why: z.string().min(1),
+      limits: z.string().min(1),
+      review: z.enum([
+        "definition",
+        "reviewed_comparison",
+        "context_candidate",
+      ]),
+      participants: z
+        .array(
+          z.strictObject({
+            ...topologyRef,
+            role: z.enum([
+              "numerator",
+              "denominator",
+              "output",
+              "component",
+              "whole",
+              "peer",
+            ]),
+          }),
+        )
+        .min(2)
+        .max(3),
+      claim_dependencies: z.array(
+        z.strictObject({
+          claim_id: id,
+          selections: z.array(selectionSchema).min(1),
+        }),
+      ),
+    }),
+  ),
+});
+export type IndicatorTopology = z.infer<typeof topologySchema>;
+export type TopologyGroup = IndicatorTopology["groups"][number];
+export type IndicatorRelation = IndicatorTopology["relations"][number];
+export type TopologyLayer = z.infer<typeof groupKindSchema> | "reviewed";
 export const packSchema = z.strictObject({
   schema: z.literal("app-evidence/v1"),
   release_id: releaseId,
@@ -216,6 +284,7 @@ export const packSchema = z.strictObject({
   selections: z.array(resultSchema),
   sources: z.record(z.string(), sourceSchema),
   content: contentSchema,
+  topology: topologySchema.optional(),
 });
 export const manifestSchema = z.strictObject({
   schema: z.literal("app-releases/v1"),

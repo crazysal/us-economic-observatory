@@ -13,6 +13,7 @@ import type { EvidenceProvider } from "../../data/port";
 import type {
   Content,
   IndicatorProfile,
+  IndicatorTopology,
   InvestigationRecipe,
   Measure,
   Release,
@@ -20,12 +21,24 @@ import type {
   SelectionResult,
   Source,
 } from "../../domain/contracts";
+import { defaultLayers, layers } from "../../domain/topology";
 import { compose } from "../../domain/composition";
 import { selectionKey } from "../../domain/contracts";
 import { reasons } from "../../domain/dispositions";
 import { decodeRecipe, encodeRecipe, makeRecipe } from "../../domain/recipe";
 
-type Library = { release: Release; content: Content; catalog: Measure[] };
+import {
+  TopologyExplorer,
+  RelationshipPanel,
+  topologyLink,
+} from "./TopologyExplorer";
+
+type Library = {
+  release: Release;
+  content: Content;
+  catalog: Measure[];
+  topology?: IndicatorTopology;
+};
 type Detail = {
   measure: Measure;
   capabilities: SelectionCapabilities;
@@ -100,7 +113,8 @@ export function Indicators({ provider }: { provider: EvidenceProvider }) {
   }
   const parts = location.pathname.split("/").filter(Boolean);
   const requested = parts[1];
-  const metric = parts[2];
+  const topologyMode = parts[2] === "topology";
+  const metric = topologyMode ? undefined : parts[2];
   const invalidPath = parts.length > 3;
   const [library, setLibrary] = useState<Library>();
   const [detail, setDetail] = useState<Detail>();
@@ -169,11 +183,12 @@ export function Indicators({ provider }: { provider: EvidenceProvider }) {
         throw new Error(
           "This indicator address or evidence release is not available.",
         );
-      const [content, catalog] = await Promise.all([
+      const [content, catalog, topology] = await Promise.all([
         provider.getContent(release.release_id),
         provider.searchMeasures({ release_id: release.release_id }),
+        provider.getIndicatorTopology(release.release_id),
       ]);
-      if (active) setLibrary({ release, content, catalog });
+      if (active) setLibrary({ release, content, catalog, topology });
     })().catch((e) => {
       if (active)
         setError(e instanceof Error ? e.message : "Unable to load indicators.");
@@ -267,7 +282,7 @@ export function Indicators({ provider }: { provider: EvidenceProvider }) {
   useEffect(() => {
     let active = true;
     setVisible(limit);
-    if (!library || metric) return;
+    if (!library || metric || topologyMode) return;
     void provider
       .searchMeasures({
         release_id: library.release.release_id,
@@ -291,6 +306,7 @@ export function Indicators({ provider }: { provider: EvidenceProvider }) {
     provider,
     library,
     metric,
+    topologyMode,
     query,
     domain,
     availability,
@@ -411,10 +427,73 @@ export function Indicators({ provider }: { provider: EvidenceProvider }) {
           </section>
         ) : !library || (metric && detail?.measure.metric_id !== metric) ? (
           <p role="status">Loading indicators…</p>
+        ) : topologyMode ? (
+          library.topology ? (
+            <>
+              {context && (
+                <div className="comparison-context">
+                  <span>
+                    Current comparison · {context.selections.length} selections
+                  </span>
+                  <Link to={investigationPath(context)}>
+                    Return to comparison
+                  </Link>
+                </div>
+              )}
+              <TopologyExplorer
+                topology={library.topology}
+                catalog={catalog}
+                content={library.content}
+                search={location.search}
+                heading={heading}
+                setLayerParam={(value) => {
+                  const next = currentFilters();
+                  next.set("layers", value);
+                  replaceFilters(next);
+                }}
+                toggleLayer={(kind) => {
+                  const next = currentFilters();
+                  const raw = next.get("layers");
+                  const enabled = raw === null ? defaultLayers : raw.split(",");
+                  next.set(
+                    "layers",
+                    layers
+                      .filter((l) =>
+                        l.id === kind
+                          ? !enabled.includes(kind)
+                          : enabled.includes(l.id),
+                      )
+                      .map((l) => l.id)
+                      .join(","),
+                  );
+                  replaceFilters(next);
+                }}
+                setFocusParam={(value) => setFilter("focus", value)}
+              />
+            </>
+          ) : (
+            <section className="indicator-empty">
+              <h1>Topology unavailable for this release</h1>
+              <Link to={backToIndex}>Browse indicators</Link>
+            </section>
+          )
         ) : metric && detail ? (
           <>
             <div className="indicator-crumbs">
               <Link to={backToIndex}>← All indicators</Link>
+              {library.topology && (
+                <Link
+                  to={topologyLink(
+                    library.release.release_id,
+                    location.search,
+                    metric,
+                  )}
+                >
+                  {params.get("from") === "topology"
+                    ? "Return to catalog topology"
+                    : "Explore indicator connections"}
+                </Link>
+              )}
             </div>
             {context && (
               <div className="comparison-context">
@@ -444,6 +523,15 @@ export function Indicators({ provider }: { provider: EvidenceProvider }) {
               }
               notice={notice}
             />
+            {library.topology && (
+              <RelationshipPanel
+                topology={library.topology}
+                catalog={catalog}
+                content={library.content}
+                search={location.search}
+                metric={metric}
+              />
+            )}
           </>
         ) : (
           <>
@@ -481,6 +569,23 @@ export function Indicators({ provider }: { provider: EvidenceProvider }) {
                 No valid comparison context is available. You can still browse
                 independently.
               </p>
+            )}
+            {library.topology && (
+              <section className="topology-entry">
+                <div>
+                  <h2>Explore how indicators connect</h2>
+                  <p>
+                    See the entire dictionary, inspect its connected groups, and
+                    discover why measures might belong together.
+                  </p>
+                </div>
+                <Link
+                  className="topology-action"
+                  to={topologyLink(library.release.release_id, location.search)}
+                >
+                  Explore catalog topology →
+                </Link>
+              </section>
             )}
             <section className="indicator-search" aria-label="Find indicators">
               <label htmlFor="indicator-search">

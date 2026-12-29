@@ -1280,3 +1280,329 @@ footer {
 .indicator-results h2:focus {
   outline: none;
 }
+
+/* WEB-03-A2: structural topology, separate from publication availability. */
+.topology-entry,
+.topology-panel {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 22px;
+  margin-bottom: 18px;
+  min-width: 0;
+}
+.topology-entry,
+.topology-panel-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+.topology-entry > div,
+.topology-panel-heading > div:first-child {
+  flex: 1 1 280px;
+}
+.topology-entry h2,
+.topology-panel h2 {
+  margin: 0 0 8px;
+  font-size: 1.3rem;
+}
+.topology-entry p,
+.topology-panel-heading p,
+.topology-intro p {
+  margin: 0;
+  color: var(--muted);
+}
+.topology-intro {
+  margin-bottom: 22px;
+  max-width: 820px;
+}
+.topology-intro h1 {
+  font-size: clamp(1.9rem, 4vw, 2.8rem);
+  margin: 8px 0 12px;
+  letter-spacing: -0.045em;
+}
+.topology-action {
+  background: #245c43;
+  color: #fff !important;
+  padding: 12px 16px;
+  border-radius: 7px;
+  text-decoration: none;
+  font-weight: 600;
+  display: inline-block;
+}
+.topology-overview {
+  border-top: 3px solid #23704e;
+}
+.topology-stats {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+  margin: 20px 0;
+}
+.topology-stats > div {
+  background: #f3f6f3;
+  border-radius: 7px;
+  padding: 13px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.topology-stats strong {
+  font-size: clamp(1.5rem, 3vw, 2.15rem);
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.05em;
+}
+.topology-stats span,
+.topology-component-summary {
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+.topology-component-strip {
+  display: flex;
+  height: 20px;
+  border-radius: 4px;
+  overflow: hidden;
+  gap: 1px;
+  margin-top: 20px;
+}
+.topology-component-strip span {
+  flex-basis: 0;
+  min-width: 0;
+}
+.topology-component-summary {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-top: 8px;
+}
+.topology-actions {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.topology-layers,
+.topology-components,
+.relation-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+  margin: 16px 0;
+}
+.topology-layer {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+  border: 1px solid var(--line);
+  padding: 13px;
+  border-radius: 7px;
+  cursor: pointer;
+}
+.topology-layer.chosen,
+.topology-component.chosen {
+  background: #edf5ef;
+  border-color: #80ab91;
+}
+.topology-layer input {
+  margin-top: 4px;
+  accent-color: #245c43;
+}
+.topology-layer span {
+  flex: 1;
+  min-width: 0;
+}
+.topology-layer small,
+.topology-component small,
+.topology-members small,
+.topology-membership small,
+.topology-participants small {
+  display: block;
+  color: var(--muted);
+  font-size: 0.8rem;
+  line-height: 1.4;
+  margin-top: 3px;
+}
+.topology-layer b {
+  font-variant-numeric: tabular-nums;
+  font-size: 0.95rem;
+}
+.topology-component {
+  text-align: left;
+  padding: 13px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  background: #fff;
+  white-space: normal;
+}
+.topology-component span {
+  font-size: 0.84rem;
+  color: var(--muted);
+}
+.topology-browser {
+  display: grid;
+  grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+  gap: 16px;
+  align-items: start;
+}
+.topology-field {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  margin: 12px 0;
+  font-size: 0.88rem;
+  font-weight: 600;
+}
+.topology-field input,
+.topology-field select {
+  padding: 10px;
+  width: 100%;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: white;
+  color: inherit;
+  font: inherit;
+}
+.topology-members,
+.topology-participants {
+  list-style: none;
+  padding: 0;
+  margin: 10px 0;
+}
+.topology-members li + li {
+  border-top: 1px solid var(--line);
+}
+.topology-members button {
+  background: white;
+  border: 0;
+  border-radius: 4px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  text-align: left;
+  padding: 10px 8px;
+  white-space: normal;
+}
+.topology-members button.selected {
+  background: #e8f2ec;
+  box-shadow: inset 3px 0 #23704e;
+}
+.topology-members span,
+.topology-members small {
+  font-size: 0.8rem;
+  color: var(--muted);
+}
+.topology-members .topology-available {
+  color: #236347;
+}
+.topology-subheading {
+  margin-top: 24px;
+  padding-top: 16px;
+  border-top: 1px solid var(--line);
+}
+.topology-membership {
+  border: 1px solid var(--line);
+  padding: 10px;
+  border-radius: 6px;
+  margin: 8px 0;
+  overflow-wrap: anywhere;
+}
+.topology-membership summary,
+.relation-card summary {
+  cursor: pointer;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+.topology-membership ul {
+  padding-left: 16px;
+}
+.topology-membership li {
+  margin: 8px 0;
+}
+.topology-membership button {
+  font-size: 0.86rem;
+  text-align: left;
+  white-space: normal;
+}
+.relation-card {
+  border: 1px solid var(--line);
+  border-radius: 7px;
+  background: #fafbf9;
+  padding: 15px;
+  margin: 8px 0;
+  overflow-wrap: anywhere;
+}
+.relation-card h3 {
+  margin: 8px 0;
+  font-size: 1.05rem;
+}
+.topology-tag {
+  font-size: 0.75rem;
+  color: #38634e;
+  font-weight: 650;
+}
+.relation-card p,
+.relation-card li,
+.relation-card details {
+  font-size: 0.88rem;
+}
+.topology-limit {
+  background: #fcf5e9;
+  border-left: 3px solid #b48b4f;
+  padding: 10px;
+  margin: 8px 0;
+}
+.topology-method p {
+  font-size: 0.9rem;
+}
+@media (max-width: 720px) {
+  .topology-entry,
+  .topology-panel {
+    padding: 15px;
+  }
+  .topology-stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+  }
+  .topology-layers,
+  .topology-components,
+  .relation-grid,
+  .topology-browser {
+    grid-template-columns: 1fr;
+  }
+  .topology-action {
+    width: 100%;
+    text-align: center;
+  }
+}
+.topology-members {
+  max-height: 540px;
+  overflow-y: auto;
+  padding-right: 4px;
+}
+.topology-browser h2:focus {
+  outline: none;
+}
+@media (max-width: 720px) {
+  .topology-members {
+    max-height: 320px;
+  }
+}
+
+.topology button:not(.topology-component):not(.topology-members button) {
+  background: white;
+  border: 1px solid #b7c7bc;
+  border-radius: 6px;
+  padding: 7px 11px;
+  font-size: 0.88rem;
+  font-weight: 550;
+}
+.topology button:not(.topology-members button):hover {
+  border-color: #23704e;
+}
+.topology-component {
+  border: 1px solid var(--line);
+  border-radius: 7px;
+}
