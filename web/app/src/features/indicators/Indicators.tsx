@@ -6,6 +6,7 @@ import {
   useNavigationType,
   useSearchParams,
 } from "react-router-dom";
+import { AtlasWorkbench, atlasLink } from "../atlas/AtlasWorkbench";
 import { AppHeader } from "../../components/AppHeader";
 import { formatValue, periodLabel } from "../../components/evidence";
 import { SourcePanel } from "../../components/SourcePanel";
@@ -68,10 +69,14 @@ function status(m: Measure) {
 }
 const profilePath = (release: string, id?: string) =>
   "/indicators/" + release + (id ? "/" + encodeURIComponent(id) : "");
-const investigationPath = (recipe: InvestigationRecipe) => ({
-  pathname: "/explore",
-  search: "?" + encodeRecipe(recipe),
-});
+const investigationPath = (
+  recipe: InvestigationRecipe,
+  graph?: string | null,
+) => {
+  const q = new URLSearchParams(encodeRecipe(recipe));
+  if (graph) q.set("graph", graph);
+  return { pathname: "/explore", search: q.toString() };
+};
 function getContext(search: string) {
   try {
     return decodeRecipe(search);
@@ -114,7 +119,8 @@ export function Indicators({ provider }: { provider: EvidenceProvider }) {
   const parts = location.pathname.split("/").filter(Boolean);
   const requested = parts[1];
   const topologyMode = parts[2] === "topology";
-  const metric = topologyMode ? undefined : parts[2];
+  const atlasMode = parts[2] === "atlas";
+  const metric = topologyMode || atlasMode ? undefined : parts[2];
   const invalidPath = parts.length > 3;
   const [library, setLibrary] = useState<Library>();
   const [detail, setDetail] = useState<Detail>();
@@ -282,7 +288,7 @@ export function Indicators({ provider }: { provider: EvidenceProvider }) {
   useEffect(() => {
     let active = true;
     setVisible(limit);
-    if (!library || metric || topologyMode) return;
+    if (!library || metric || topologyMode || atlasMode) return;
     void provider
       .searchMeasures({
         release_id: library.release.release_id,
@@ -307,6 +313,7 @@ export function Indicators({ provider }: { provider: EvidenceProvider }) {
     library,
     metric,
     topologyMode,
+    atlasMode,
     query,
     domain,
     availability,
@@ -396,6 +403,7 @@ export function Indicators({ provider }: { provider: EvidenceProvider }) {
       navigate(
         investigationPath(
           compose(current ?? null, library.release.release_id, latest),
+          params.get("graph"),
         ),
       );
     } catch (e) {
@@ -415,8 +423,19 @@ export function Indicators({ provider }: { provider: EvidenceProvider }) {
       >
         Skip to indicators
       </a>
-      <AppHeader release={library?.release} indicators context={context} />
-      <main id="indicator-main" className="indicator-main" tabIndex={-1}>
+      <AppHeader
+        release={library?.release}
+        indicators
+        context={context}
+        graph={params.get("graph") ?? undefined}
+      />
+      <main
+        id="indicator-main"
+        className={
+          "indicator-main" + (atlasMode ? " indicator-atlas-main" : "")
+        }
+        tabIndex={-1}
+      >
         {error ? (
           <section className="indicator-empty" role="alert">
             <h1 ref={heading} tabIndex={-1}>
@@ -427,6 +446,23 @@ export function Indicators({ provider }: { provider: EvidenceProvider }) {
           </section>
         ) : !library || (metric && detail?.measure.metric_id !== metric) ? (
           <p role="status">Loading indicators…</p>
+        ) : atlasMode ? (
+          library.topology ? (
+            <AtlasWorkbench
+              key={library.release.release_id}
+              topology={library.topology}
+              catalog={catalog}
+              content={library.content}
+              release={library.release}
+              context={context}
+              heading={heading}
+            />
+          ) : (
+            <section className="indicator-empty">
+              <h1>Atlas unavailable for this release</h1>
+              <Link to={backToIndex}>Browse indicators</Link>
+            </section>
+          )
         ) : topologyMode ? (
           library.topology ? (
             <>
@@ -435,7 +471,7 @@ export function Indicators({ provider }: { provider: EvidenceProvider }) {
                   <span>
                     Current comparison · {context.selections.length} selections
                   </span>
-                  <Link to={investigationPath(context)}>
+                  <Link to={investigationPath(context, params.get("graph"))}>
                     Return to comparison
                   </Link>
                 </div>
@@ -483,6 +519,19 @@ export function Indicators({ provider }: { provider: EvidenceProvider }) {
               <Link to={backToIndex}>← All indicators</Link>
               {library.topology && (
                 <Link
+                  to={atlasLink(
+                    library.release.release_id,
+                    location.search,
+                    metric,
+                  )}
+                >
+                  {params.get("from") === "atlas"
+                    ? "Return to economic atlas"
+                    : "Open in economic atlas"}
+                </Link>
+              )}
+              {library.topology && (
+                <Link
                   to={topologyLink(
                     library.release.release_id,
                     location.search,
@@ -500,7 +549,7 @@ export function Indicators({ provider }: { provider: EvidenceProvider }) {
                 <span>
                   Current comparison · {context.selections.length} selections
                 </span>
-                <Link to={investigationPath(context)}>
+                <Link to={investigationPath(context, params.get("graph"))}>
                   Return to comparison
                 </Link>
               </div>
@@ -559,7 +608,7 @@ export function Indicators({ provider }: { provider: EvidenceProvider }) {
                 <span>
                   Current comparison · {context.selections.length} selections
                 </span>
-                <Link to={investigationPath(context)}>
+                <Link to={investigationPath(context, params.get("graph"))}>
                   Return to comparison
                 </Link>
               </div>
@@ -584,6 +633,12 @@ export function Indicators({ provider }: { provider: EvidenceProvider }) {
                   to={topologyLink(library.release.release_id, location.search)}
                 >
                   Explore catalog topology →
+                </Link>
+                <Link
+                  className="topology-action"
+                  to={atlasLink(library.release.release_id, location.search)}
+                >
+                  Open economic atlas →
                 </Link>
               </section>
             )}
