@@ -15,13 +15,15 @@ For the product discovery and coverage review, see [EXP-01](docs/ECOSYSTEM_RECON
 
 The integrated narrative and chapter artifacts are preserved as accepted, including historical draft/review labels. Code replay and committed data access are not independent factual verification or permission to redistribute source-restricted data. See [publication contract](docs/PUBLICATION_CONTRACT.md).
 
-## Experience prototype
+## Application and experience
+
+**WEB-02A:** [Run the React application](web/app/README.md) and read the [software architecture](docs/SOFTWARE_ARCHITECTURE.md). The first cumulative app provides independent indicator discovery, supported period and comparison selection, charts, tables, source inspection and version-pinned shared links; six numerically cleared measures, safe metadata for 152. No public deployment.
 
 The first M1 slice tests why rising pay may not feel like rising purchasing power. [Build and review the standalone interactive preview](web/worker-household/README.md) using the [reviewed evidence boundary](publication/v2026.12/README.md). This is a local prototype, not an authorized public release.
 
-A question-led public experience with progressive depth: snapshot, direct answers, guided visual stories, independent evidence exploration and original research. The repo stays the single source of truth. The first real-data vertical slice ([UX-01/WEB-01](https://github.com/crazysal/us-economic-observatory/pull/44)) tests publishing. [ARCH-01](docs/SEMANTIC_EXPLORATION_CONTRACT.md) specifies the shared investigation recipe, temporal and publication semantics; independent exploration and a second cross-domain slice follow review. Actual reader tests precede broad expansion. See the [product charter](docs/PRODUCT_CHARTER.md), [experience requirements](docs/EXPERIENCE_SPEC.md), [roadmap](docs/PRODUCT_ROADMAP.md) and [canonical plan](PLAN.md). Track live work in [GitHub issues](https://github.com/crazysal/us-economic-observatory/issues).
+A question-led public experience with progressive depth: snapshot, direct answers, guided visual stories, independent evidence exploration and original research. The repo stays the single source of truth. The first real-data vertical slice ([UX-01/WEB-01](https://github.com/crazysal/us-economic-observatory/pull/44)) tests publishing. [ARCH-01](docs/SEMANTIC_EXPLORATION_CONTRACT.md) specifies the shared investigation recipe, temporal and publication semantics; WEB-02A implements the independent explorer; WEB-02B and a second cross-domain slice follow review. Actual reader tests precede broad expansion. See the [product charter](docs/PRODUCT_CHARTER.md), [experience requirements](docs/EXPERIENCE_SPEC.md), [roadmap](docs/PRODUCT_ROADMAP.md) and [canonical plan](PLAN.md). Track live work in [GitHub issues](https://github.com/crazysal/us-economic-observatory/issues).
 
-Validate the semantic contract against the first publication bundle locally: `python -m tools.check_architecture`. This is not an explorer implementation, new data publication or rights audit.
+Validate the semantic contract against the first publication bundle locally: `python -m tools.check_architecture`. This checks the semantic resolver, not independent factual or rights review.
 
 ## Evidence completed
 
@@ -74,6 +76,7 @@ Use a new output directory. The builder verifies the twelve chapter bundles and 
 | [tools/](tools/) · [tests/](tests/) | Shared validation, replay, prospective chart primitives and fixtures |
 | [report/](report/) · [releases/](releases/) | Optional portable briefs and immutable approved publication manifests |
 | [docs/](docs/) | Product, methodology, workflow and maintenance decisions ([EXP-01](docs/ECOSYSTEM_RECONCILIATION.md), [ARCH-01](docs/SEMANTIC_EXPLORATION_CONTRACT.md) and data coverage crosswalk) |
+| [web/app/](web/app/README.md) · [web/content/](web/content/) | Cumulative software and authored content; WEB-01 reference retained separately |
 | [publication/](publication/) | Versioned evidence review and field-level exposure decisions; not a new fact store |
 
 ## Contribute or continue the project
