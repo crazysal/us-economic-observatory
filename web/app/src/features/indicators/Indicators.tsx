@@ -1,8 +1,9 @@
-import { useEffect, useMemo, useRef, useState } from "react";
+import { useEffect, useLayoutEffect, useMemo, useRef, useState } from "react";
 import {
   Link,
   useLocation,
   useNavigate,
+  useNavigationType,
   useSearchParams,
 } from "react-router-dom";
 import { AppHeader } from "../../components/AppHeader";
@@ -70,6 +71,33 @@ export function Indicators({ provider }: { provider: EvidenceProvider }) {
   const location = useLocation(),
     navigate = useNavigate();
   const [params, setParams] = useSearchParams();
+  const navigationType = useNavigationType();
+  // Router replace updates may commit after the next input event. Build rapid
+  // changes on the last requested URL, not the previous render's parameters.
+  // A user navigation (including Back/Forward) always supersedes this draft.
+  const pendingFilters = useRef<{
+    pathname: string;
+    params: URLSearchParams;
+  } | null>(null);
+  useLayoutEffect(() => {
+    const pending = pendingFilters.current;
+    if (
+      navigationType !== "REPLACE" ||
+      pending?.pathname !== location.pathname ||
+      pending.params.toString() === params.toString()
+    )
+      pendingFilters.current = null;
+  }, [location, navigationType, params]);
+  function currentFilters() {
+    const pending = pendingFilters.current;
+    return new URLSearchParams(
+      pending?.pathname === location.pathname ? pending.params : params,
+    );
+  }
+  function replaceFilters(next: URLSearchParams) {
+    pendingFilters.current = { pathname: location.pathname, params: next };
+    setParams(next, { replace: true });
+  }
   const parts = location.pathname.split("/").filter(Boolean);
   const requested = parts[1];
   const metric = parts[2];
@@ -77,9 +105,12 @@ export function Indicators({ provider }: { provider: EvidenceProvider }) {
   const [library, setLibrary] = useState<Library>();
   const [detail, setDetail] = useState<Detail>();
   const [error, setError] = useState("");
-  const [matches, setMatches] = useState<Measure[]>([]);
-  const [searching, setSearching] = useState(false);
-  const [searchError, setSearchError] = useState(false);
+  const [searchResult, setSearchResult] = useState<{
+    key: string;
+    rows: Measure[];
+    error: boolean;
+  }>();
+
   const [checkedContext, setCheckedContext] = useState<{
     key: string;
     recipe?: InvestigationRecipe;
@@ -101,6 +132,19 @@ export function Indicators({ provider }: { provider: EvidenceProvider }) {
   const kind = params.get("kind") ?? "";
   const population = params.get("population") ?? "";
   const geography = params.get("geography") ?? "";
+  const searchKey = JSON.stringify([
+    library?.release.release_id,
+    query,
+    topic,
+    domain,
+    availability,
+    kind,
+    population,
+    geography,
+  ]);
+  const searching = searchResult?.key !== searchKey;
+  const matches = searching ? [] : searchResult.rows;
+  const searchError = !searching && searchResult.error;
   const filtering = !!(
     query ||
     topic ||
@@ -224,8 +268,6 @@ export function Indicators({ provider }: { provider: EvidenceProvider }) {
     let active = true;
     setVisible(limit);
     if (!library || metric) return;
-    setSearching(true);
-    setSearchError(false);
     void provider
       .searchMeasures({
         release_id: library.release.release_id,
@@ -235,14 +277,11 @@ export function Indicators({ provider }: { provider: EvidenceProvider }) {
       })
       .then((rows) => {
         if (!active) return;
-        setMatches(rows);
-        setSearching(false);
+        setSearchResult({ key: searchKey, rows, error: false });
       })
       .catch(() => {
         if (active) {
-          setMatches([]);
-          setSearchError(true);
-          setSearching(false);
+          setSearchResult({ key: searchKey, rows: [], error: true });
         }
       });
     return () => {
@@ -259,6 +298,7 @@ export function Indicators({ provider }: { provider: EvidenceProvider }) {
     kind,
     population,
     geography,
+    searchKey,
   ]);
 
   useEffect(() => {
@@ -308,16 +348,17 @@ export function Indicators({ provider }: { provider: EvidenceProvider }) {
       }
     : "/indicators";
   function setFilter(key: string, value: string) {
-    const next = new URLSearchParams(params);
+    const next = currentFilters();
     if (value) next.set(key, value);
     else next.delete(key);
     if (key === "topic") next.delete("domain");
-    setParams(next, { replace: true });
+    replaceFilters(next);
   }
   function clearFilters() {
     const next = new URLSearchParams();
-    if (viewParam) next.set("view", viewParam);
-    setParams(next, { replace: true });
+    const view = currentFilters().get("view");
+    if (view) next.set("view", view);
+    replaceFilters(next);
     document.getElementById("indicator-search")?.focus();
   }
   function explore(add: boolean) {

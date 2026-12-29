@@ -44,6 +44,12 @@ test("browse topics, find everyday terms, read CPI and open a release-qualified 
   await expect(
     results.getByRole("link", { name: /Consumer prices/ }),
   ).toBeVisible();
+  const activeFilters = new URLSearchParams(
+    new URL(page.url()).hash.split("?")[1],
+  );
+  expect(activeFilters.get("q")).toBe("cost of living");
+  expect(activeFilters.has("topic")).toBe(false);
+  expect(activeFilters.has("availability")).toBe(false);
   await expect(
     results.getByRole("link", { name: /Grocery prices/ }),
   ).toBeVisible();
