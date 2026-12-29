@@ -18,3 +18,9 @@ data/raw/**
 report/output/
 *.zip
 *.tar.gz
+
+# Product app: generated evidence and dependency/test output
+node_modules/
+web/app/public/evidence/
+web/app/test-results/
+web/app/playwright-report/

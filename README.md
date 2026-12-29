@@ -11,11 +11,19 @@
 - [Selected metric history](data/processed/v2026.12/INT-01/metric_history.csv), [cross relationships](data/processed/v2026.12/INT-01/cross_relationships.csv), [balance sheet](data/processed/v2026.12/INT-01/balance_sheet.csv); [composite charts](figures/v2026.12/INT-01/).
 - [Competing hypotheses and monitoring](research/v2026.12/INT-01/hypotheses.csv): supporting and contrary evidence, indicators for later vintages.
 
+For the product discovery and coverage review, see [EXP-01](docs/ECOSYSTEM_RECONCILIATION.md): existing vs external evidence, reuse decisions, publication coverage and next-step design. The accepted research remains separate from the narrow [first publication review](publication/v2026.12/README.md).
+
 The integrated narrative and chapter artifacts are preserved as accepted, including historical draft/review labels. Code replay and committed data access are not independent factual verification or permission to redistribute source-restricted data. See [publication contract](docs/PUBLICATION_CONTRACT.md).
 
-## What's next
+## Application and experience
 
-A question-led public experience with progressive depth: snapshot, direct answers, guided visual stories, independent evidence exploration and original research. The repo stays the single source of truth. Begin with one real-data vertical slice and test reader value before building a broad dashboard. See the [product charter](docs/PRODUCT_CHARTER.md), [experience requirements](docs/EXPERIENCE_SPEC.md), [roadmap](docs/PRODUCT_ROADMAP.md) and [canonical plan](PLAN.md). Track live work in [GitHub issues](https://github.com/crazysal/us-economic-observatory/issues).
+**WEB-02A:** [Run the React application](web/app/README.md) and read the [software architecture](docs/SOFTWARE_ARCHITECTURE.md). The first cumulative app provides independent indicator discovery, supported period and comparison selection, charts, tables, source inspection and version-pinned shared links; six numerically cleared measures, safe metadata for 152. No public deployment.
+
+The first M1 slice tests why rising pay may not feel like rising purchasing power. [Build and review the standalone interactive preview](web/worker-household/README.md) using the [reviewed evidence boundary](publication/v2026.12/README.md). This is a local prototype, not an authorized public release.
+
+A question-led public experience with progressive depth: snapshot, direct answers, guided visual stories, independent evidence exploration and original research. The repo stays the single source of truth. The first real-data vertical slice ([UX-01/WEB-01](https://github.com/crazysal/us-economic-observatory/pull/44)) tests publishing. [ARCH-01](docs/SEMANTIC_EXPLORATION_CONTRACT.md) specifies the shared investigation recipe, temporal and publication semantics; WEB-02A implements the independent explorer; WEB-02B extends it with editable, shareable multi-measure investigations and selected-evidence exports. The second cross-domain slice follows review. Actual reader tests precede broad expansion. See the [product charter](docs/PRODUCT_CHARTER.md), [experience requirements](docs/EXPERIENCE_SPEC.md), [roadmap](docs/PRODUCT_ROADMAP.md) and [canonical plan](PLAN.md). Track live work in [GitHub issues](https://github.com/crazysal/us-economic-observatory/issues).
+
+Validate the semantic contract against the first publication bundle locally: `python -m tools.check_architecture`. This checks the semantic resolver, not independent factual or rights review.
 
 ## Evidence completed
 
@@ -67,7 +75,9 @@ Use a new output directory. The builder verifies the twelve chapter bundles and 
 | [figures/](figures/) | Reviewed, standalone chapter and integrated SVG figures |
 | [tools/](tools/) · [tests/](tests/) | Shared validation, replay, prospective chart primitives and fixtures |
 | [report/](report/) · [releases/](releases/) | Optional portable briefs and immutable approved publication manifests |
-| [docs/](docs/) | Product, methodology, workflow and maintenance decisions |
+| [docs/](docs/) | Product, methodology, workflow and maintenance decisions ([EXP-01](docs/ECOSYSTEM_RECONCILIATION.md), [ARCH-01](docs/SEMANTIC_EXPLORATION_CONTRACT.md) and data coverage crosswalk) |
+| [web/app/](web/app/README.md) · [web/content/](web/content/) | Cumulative software and authored content; WEB-01 reference retained separately |
+| [publication/](publication/) | Versioned evidence review and field-level exposure decisions; not a new fact store |
 
 ## Contribute or continue the project
 

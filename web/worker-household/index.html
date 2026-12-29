@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>Pay, prices & purchasing power — U.S. Economic Observatory</title>
+<style>/* INLINE_CSS */</style>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to story</a>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="#main"><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span><span>U.S. Economic<br><strong>Observatory</strong></span></a>
+    <nav aria-label="Main navigation"><a href="#main">Story</a><a href="#evidence">Explore data</a><a href="#method">Method & sources</a></nav>
+    <div class="edition"><span class="edition-dot"></span><span id="edition-label">December snapshot</span></div>
+  </div>
+</header>
+<main id="main" tabindex="-1" class="page">
+  <div id="load-error" class="error" role="alert" hidden>Data could not be loaded. Rebuild the preview from the reviewed evidence pack.</div>
+  <noscript><p class="error">Enable JavaScript to read this offline interactive story.</p></noscript>
+  <div id="experience" hidden>
+    <section class="hero" aria-labelledby="question">
+      <div class="hero-copy">
+        <p class="eyebrow"><span>Work & household finances</span><span class="eyebrow-divider"></span><span id="hero-period"></span></p>
+        <h1 id="question">Why doesn't a bigger paycheck always feel bigger?</h1>
+        <p class="lede">Pay has risen, but so have prices. What matters for purchasing power is how much of that gain remains after inflation.</p>
+        <div class="hero-summary">
+          <span>In the latest matched year</span>
+          <strong id="hero-recent"></strong>
+          <small>change in inflation-adjusted hourly pay <span id="hero-recent-period"></span></small>
+        </div>
+        <a class="text-link" href="#recent">Understand the recent squeeze <span aria-hidden="true">↓</span></a>
+      </div>
+      <div class="hero-chart">
+        <div class="chart-header">
+          <div><p class="chart-kicker">Wages versus prices</p><h2>Where did the pay gain go?</h2></div>
+          <fieldset class="segmented" id="baselines"><legend class="sr-only">Comparison baseline</legend></fieldset>
+        </div>
+        <p id="pay-period" class="chart-period"></p>
+        <div id="pay-bars" class="bar-chart" aria-live="polite"></div>
+        <div class="chart-source"><span>United States · seasonally adjusted · percent change</span><span>Source: <a data-source="ahe" href="https://data.bls.gov/timeseries/CES0500000003">BLS wages</a> &amp; <a data-source="cpi" href="https://data.bls.gov/timeseries/CUSR0000SA0">CPI-U</a>.</span></div>
+        <details class="inline-detail"><summary>What does inflation-adjusted pay mean?</summary><p id="real-definition"></p></details>
+      </div>
+    </section>
+    <section class="section recent" id="recent" aria-labelledby="recent-title">
+      <div class="section-intro"><p class="eyebrow">The recent squeeze</p><h2 id="recent-title">The latest year tells a different story.</h2><p id="recent-explainer"></p></div>
+      <div class="recent-grid" id="recent-grid"></div>
+      <p class="footnote" id="recent-note"></p>
+    </section>
+    <section class="section costs" id="costs" aria-labelledby="cost-title">
+      <div class="section-intro section-intro-wide"><p class="eyebrow">Essential costs</p><h2 id="cost-title">Not every price moves at the same pace.</h2><p>National price indexes tell us how prices changed, not how much an individual household spends.</p></div>
+      <div class="cost-grid">
+        <article class="data-card">
+          <div class="card-heading"><h3>Groceries and everyday prices</h3><p id="food-period" class="chart-period"></p></div>
+          <div id="food-bars" class="bar-chart" aria-live="polite"></div>
+          <p class="chart-source">Percent change, U.S. city average, SA. <a data-source="food_cpi" href="https://data.bls.gov/timeseries/CUSR0000SAF11">BLS food-at-home CPI</a>; <a data-source="cpi" href="https://data.bls.gov/timeseries/CUSR0000SA0">all items</a>; <a data-source="ahe" href="https://data.bls.gov/timeseries/CES0500000003">private pay</a>.</p>
+          <p class="card-note">Food at home excludes restaurant meals. It is not a grocery bill or a personal inflation rate.</p>
+        </article>
+        <article class="data-card">
+          <div class="card-heading"><h3>Buying a home</h3><p id="housing-period" class="chart-period"></p></div>
+          <div id="housing-bars" class="bar-chart" aria-live="polite"></div>
+          <p id="housing-interpretation" class="card-note emphasis"></p>
+          <p class="chart-source">U.S. purchase-only HPI (September), nominal private pay (November); percent change. Sources: <a data-source="house_hpi" href="https://www.fhfa.gov/reports/house-price-index/2026/Q3">FHFA</a>, <a data-source="ahe" href="https://data.bls.gov/timeseries/CES0500000003">BLS</a>. House price index ≠ purchase cost or affordability; financing, location and income matter.</p>
+        </article>
+      </div>
+    </section>
+    <section class="counterpoint" aria-labelledby="income-title">
+      <div><p class="eyebrow">A counterpoint</p><h2 id="income-title">Household income is not hourly pay.</h2><p id="income-copy"></p><p class="card-note">This is a different population and period: annual pretax household money income, adjusted to 2025 dollars. Survey estimates have sampling uncertainty. The 2026 number was not yet published at the cutoff.</p><a class="text-link metric-jump" href="#metric-median_income" data-metric="median_income">Explore income evidence <span aria-hidden="true">→</span></a></div>
+      <div class="income-visual" id="income-visual"></div>
+    </section>
+    <section class="section evidence" id="evidence" aria-labelledby="evidence-title">
+      <div class="section-intro section-intro-wide"><p class="eyebrow">Explore the evidence</p><h2 id="evidence-title">Follow the data yourself.</h2><p>Select an indicator to see the actual levels, period-specific comparisons, and original source. Missing or withheld observations remain blank.</p></div>
+      <div class="explorer">
+        <div class="explorer-controls">
+          <label for="metric-select">Indicator <select id="metric-select"></select></label>
+          <label for="comparison-select">Compare each year with <select id="comparison-select"><option value="yoy">Previous year</option><option value="from_2019">2019</option><option value="from_2022">2022</option></select></label>
+          <button class="outline-button" id="download-csv" type="button">Download CSV <span aria-hidden="true">↓</span></button>
+        </div>
+        <div id="metric-description" class="metric-description"></div>
+        <div class="table-wrap">
+          <table id="indicator-table"><caption id="table-caption"></caption><thead><tr><th scope="col">Period</th><th scope="col">Level <span id="table-unit"></span></th><th scope="col" id="comparison-heading">Change</th><th scope="col">Status / evidence</th></tr></thead><tbody></tbody></table>
+        </div>
+        <div id="observation-detail" class="observation-detail" aria-live="polite"></div>
+        <div class="export-row"><span>Export contains only reviewed levels and eligible comparisons; source IDs and vintage included.</span><button class="text-button" id="download-json" type="button">Download full slice JSON ↓</button></div>
+      </div>
+    </section>
+    <section class="section method" id="method">
+      <div class="section-intro section-intro-wide"><p class="eyebrow">Method &amp; sources</p><h2>What this snapshot does—and doesn't—show.</h2><p>The story is national, not a personalized cost-of-living calculation. It uses reviewed observations from a frozen research vintage and leaves unverified or restricted data out of the numeric experience.</p></div>
+      <div class="method-grid">
+        <article class="method-card"><h3>Study coverage</h3><p id="coverage-summary"></p><details><summary>Why some indicators are not shown</summary><ul id="omissions"></ul></details></article>
+        <article class="method-card"><h3>Original publishers</h3><ul id="publishers" class="publisher-list"></ul><a href="https://github.com/crazysal/us-economic-observatory" class="text-link">Research repository →</a></article>
+        <article class="method-card"><h3>Reproducibility</h3><p id="method-cutoff"></p><p>Comparisons are computed by the accepted research pipeline, then filtered by the publication review. The interface only renders eligible fields.</p><a href="https://github.com/crazysal/us-economic-observatory/tree/dev/publication/v2026.12" class="text-link">Publication review and methods →</a></article>
+      </div>
+    </section>
+  </div>
+</main>
+<footer><div class="footer-inner"><span>U.S. Economic Observatory</span><span>Local experience prototype · not a public release</span><a href="#main">Back to top ↑</a></div></footer>
+<script id="evidence-data" type="application/json"><!-- INLINE_DATA --></script>
+<script>/* INLINE_JS */</script>
+</body>
+</html>
