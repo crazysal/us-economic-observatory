@@ -8,6 +8,9 @@ const inspector = (page: Page) =>
     .locator(".atlas-inspector");
 
 async function openControls(page: Page) {
+  await expect(
+    page.getByRole("heading", { name: "Economic atlas", exact: true }),
+  ).toBeVisible();
   const more = page.getByRole("button", { name: /^Graph controls/ });
   if (await more.isVisible()) await more.click();
 }
