@@ -165,6 +165,17 @@ const contentSchema = z.strictObject({
       metric_id: id,
     }),
   ),
+  investigations: z
+    .array(
+      z.strictObject({
+        id,
+        question: z.string().min(1),
+        description: z.string(),
+        recipe: recipeSchema,
+        related: z.array(id),
+      }),
+    )
+    .default([]),
   aliases: z.record(z.string(), z.array(z.string())),
   anchor_notes: z.record(z.string(), z.string()),
 });

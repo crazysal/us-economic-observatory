@@ -1,3 +1,4 @@
+import { useId } from "react";
 import type {
   Measure,
   Selection,
@@ -11,22 +12,28 @@ export function PeriodSelector({
   options,
   onChange,
   anchorNotes,
+  disabled = false,
+  compact = false,
 }: {
   metric: Measure;
   current: Selection;
   options: SelectionCapabilities;
   onChange: (s: Selection) => void;
   anchorNotes: Record<string, string>;
+  disabled?: boolean;
+  compact?: boolean;
 }) {
+  const uid = useId();
   const anchors = options.changes.filter((s) => s.year === current.year);
   const canChange = anchors.length > 0;
   return (
     <div>
       <div className="controls">
         <div>
-          <label htmlFor="period">Observation period</label>
+          <label htmlFor={uid + "-period"}>Observation period</label>
           <select
-            id="period"
+            id={uid + "-period"}
+            disabled={disabled}
             value={current.year}
             onChange={(e) => {
               const year = Number(e.target.value);
@@ -60,9 +67,10 @@ export function PeriodSelector({
           </select>
         </div>
         <div>
-          <label htmlFor="view-mode">View</label>
+          <label htmlFor={uid + "-view-mode"}>View</label>
           <select
-            id="view-mode"
+            id={uid + "-view-mode"}
+            disabled={disabled}
             value={
               current.operation === "frozen_percent_change"
                 ? "change"
@@ -96,9 +104,10 @@ export function PeriodSelector({
         {current.operation === "frozen_percent_change" &&
           "anchor_year" in current && (
             <div>
-              <label htmlFor="baseline">Baseline period</label>
+              <label htmlFor={uid + "-baseline"}>Baseline period</label>
               <select
-                id="baseline"
+                id={uid + "-baseline"}
+                disabled={disabled}
                 value={current.anchor_year}
                 onChange={(e) => {
                   const a = anchors.find(
@@ -137,11 +146,14 @@ export function PeriodSelector({
             </div>
           )}
       </div>
-      <p className="subtle">
-        The default is the latest cleared observation. Periods are selected
-        snapshots, not necessarily annual totals. Changes use reviewed earlier
-        observations only; the baseline is retained when supported.
-      </p>
+      {!compact && (
+        <p className="subtle">
+          New indicators start at a cleared observation where available. Periods
+          are selected snapshots, not necessarily annual totals. Changes use
+          reviewed earlier observations only; the baseline is retained when
+          supported.
+        </p>
+      )}
     </div>
   );
 }

@@ -6,11 +6,14 @@ import type {
   Measure,
   Release,
   Selection,
-  Source,
+  InvestigationRecipe,
 } from "../../domain/contracts";
-import { decodeRecipe, encodeRecipe, makeRecipe } from "../../domain/recipe";
+import { decodeRecipe, encodeRecipe } from "../../domain/recipe";
 import { DiscoveryPanel } from "./DiscoveryPanel";
-import { InvestigationPanel, type Detail } from "./InvestigationPanel";
+import { compose, removeSelection, sameRecipe } from "../../domain/composition";
+import { selectionKey } from "../../domain/contracts";
+import { loadInvestigation, type InvestigationView } from "./loadInvestigation";
+import { InvestigationWorkspace } from "./InvestigationWorkspace";
 type Startup = { release: Release; content: Content; catalog: Measure[] };
 
 export function Explorer({ provider }: { provider: EvidenceProvider }) {
@@ -22,7 +25,8 @@ export function Explorer({ provider }: { provider: EvidenceProvider }) {
   const [domain, setDomain] = useState("");
   const [only, setOnly] = useState(false);
   const [matches, setMatches] = useState<Measure[]>([]);
-  const [detail, setDetail] = useState<Detail>();
+  const [view, setView] = useState<InvestigationView>();
+  const [replacement, setReplacement] = useState<number>();
   const [loading, setLoading] = useState(false);
   const [copied, setCopied] = useState("");
   const focusNew = useRef(false);
@@ -39,8 +43,11 @@ export function Explorer({ provider }: { provider: EvidenceProvider }) {
     }
   }, [location.search]);
   const recipe = parsed.recipe;
-  const selection = recipe?.selections[0];
-  const multi = (recipe?.selections.length ?? 0) > 1;
+  const selections = recipe?.selections ?? [];
+  const ready = !!(recipe && view && sameRecipe(view.resolved.recipe, recipe));
+  const busy = loading || (!!recipe && !ready);
+  const routeRef = useRef(location.search);
+  routeRef.current = location.search;
   useEffect(() => {
     let active = true;
     void (async () => {
@@ -89,57 +96,22 @@ export function Explorer({ provider }: { provider: EvidenceProvider }) {
   }, [provider, startup, query, domain, only]);
   useEffect(() => {
     setCopied("");
-    if (!recipe || !selection || multi) {
-      setDetail(undefined);
+    setReplacement(undefined);
+    if (!recipe) {
+      setView(undefined);
       setLoading(false);
       return;
     }
     let active = true;
     setLoading(true);
     setError("");
-    void (async () => {
-      const ref = {
-        release_id: recipe.release_id,
-        metric_id: selection.metric_id,
-      };
-      const [measure, options, resolved] = await Promise.all([
-        provider.getMeasure(ref),
-        provider.getCapabilities(ref),
-        provider.resolveInvestigation(recipe),
-      ]);
-      const result = resolved.results[0]!;
-      const relevant =
-        selection.operation === "level"
-          ? options.levels
-          : selection.operation === "frozen_percent_change" &&
-              "anchor_year" in selection
-            ? options.changes.filter(
-                (s) =>
-                  "anchor_year" in s && s.anchor_year === selection.anchor_year,
-              )
-            : [];
-      const history = relevant.length
-        ? (
-            await provider.resolveInvestigation({
-              ...recipe,
-              alignment: "native",
-              selections: relevant,
-            })
-          ).results
-        : [];
-      const ids = [
-        ...new Set([result, ...history].flatMap((r) => r.source_ids)),
-      ];
-      const sources = (
-        await Promise.all(
-          ids.map((id) => provider.getSource(recipe.release_id, id)),
-        )
-      ).filter((s): s is Source => !!s);
-      if (active) setDetail({ measure, result, history, sources, options });
-    })()
+    void loadInvestigation(provider, recipe)
+      .then((v) => {
+        if (active) setView(v);
+      })
       .catch((e) => {
         if (active) {
-          setDetail(undefined);
+          setView(undefined);
           setError(
             e instanceof Error ? e.message : "Could not resolve investigation.",
           );
@@ -151,59 +123,76 @@ export function Explorer({ provider }: { provider: EvidenceProvider }) {
     return () => {
       active = false;
     };
-  }, [provider, recipe, multi, selection]);
+  }, [provider, recipe]);
+
   useEffect(() => {
-    if (detail && !loading && focusNew.current) {
+    if (ready && !loading && focusNew.current) {
       focusNew.current = false;
       detailRef.current?.focus();
     }
-  }, [detail, loading]);
-  function change(s: Selection) {
-    if (!startup) return;
-    navigate({
-      pathname: "/explore",
-      search: "?" + encodeRecipe(makeRecipe(startup.release.release_id, s)),
-    });
+  }, [ready, loading]);
+
+  function go(next: InvestigationRecipe | null, focus = false) {
+    ++openRequest.current;
+    setReplacement(undefined);
+    focusNew.current = focus;
+    if (next)
+      navigate({ pathname: "/explore", search: "?" + encodeRecipe(next) });
+    else navigate("/");
   }
-  async function open(m: Measure) {
-    if (!startup) return;
-    const request = ++openRequest.current;
-    let options;
+  function edit(index: number, s: Selection) {
+    if (!recipe || !startup || !ready) return;
     try {
-      options = await provider.getCapabilities({
+      go(compose(recipe, startup.release.release_id, s, index));
+    } catch (e) {
+      setCopied(e instanceof Error ? e.message : "Cannot change selection.");
+    }
+  }
+  function focusSearch(index?: number) {
+    ++openRequest.current;
+    setReplacement(index);
+    document.getElementById("search")?.focus();
+  }
+  async function open(m: Measure, start = false) {
+    if (!startup || (!start && recipe && !ready)) return;
+    const request = ++openRequest.current;
+    const route = location.search;
+    const current = start ? null : recipe;
+    const index = start ? undefined : replacement;
+    try {
+      const options = await provider.getCapabilities({
         release_id: startup.release.release_id,
         metric_id: m.metric_id,
       });
-    } catch {
-      if (request === openRequest.current)
-        setError("Could not load indicator capabilities.");
-      return;
+      if (request !== openRequest.current || routeRef.current !== route) return;
+      const used = new Set(
+        current?.selections.filter((_, i) => i !== index).map(selectionKey),
+      );
+      const latest = [...options.levels]
+        .reverse()
+        .find((s) => !used.has(selectionKey(s)));
+      const other = [...options.changes]
+        .reverse()
+        .find((s) => !used.has(selectionKey(s)));
+      const candidate: Selection = latest ??
+        other ?? {
+          metric_id: m.metric_id,
+          definition_version: 1,
+          year:
+            m.slots.at(-1)?.year ?? Number(startup.release.cutoff.slice(0, 4)),
+          operation: "level",
+        };
+      go(compose(current, startup.release.release_id, candidate, index), true);
+    } catch (e) {
+      if (request === openRequest.current && routeRef.current === route)
+        setCopied(e instanceof Error ? e.message : "Could not add indicator.");
     }
-    if (request !== openRequest.current) return;
-    focusNew.current = true;
-    const latest = options.levels.at(-1);
-    const slot = m.slots.at(-1);
-    if (latest) change(latest);
-    else if (slot)
-      change({
-        metric_id: m.metric_id,
-        definition_version: 1,
-        year: slot.year,
-        operation: "level",
-      });
-    else
-      change({
-        metric_id: m.metric_id,
-        definition_version: 1,
-        year: Number(startup.release.cutoff.slice(0, 4)),
-        operation: "level",
-      });
   }
   async function share() {
     try {
       await navigator.clipboard.writeText(window.location.href);
       setCopied(
-        "Link copied. It preserves this evidence vintage and selection.",
+        "Link copied. It preserves this evidence vintage, order and all selections.",
       );
     } catch {
       setCopied(
@@ -287,44 +276,56 @@ export function Explorer({ provider }: { provider: EvidenceProvider }) {
             <button onClick={() => navigate("/")}>Reset view</button>
           </div>
         )}
-        {multi && (
-          <div className="alert" role="alert">
-            This link contains multiple selections. This increment displays one
-            measure at a time.{" "}
-            <button onClick={() => navigate("/")}>Start a new view</button>
-          </div>
-        )}
         {startup && (
           <>
-            <section aria-label="Start with a question" className="questions">
-              {startup.content.entry_points.map((item) => (
-                <button
-                  key={item.metric_id}
-                  className={
-                    selection?.metric_id === item.metric_id
-                      ? "question selected"
-                      : "question"
-                  }
-                  onClick={() => {
-                    const m = startup.catalog.find(
-                      (m) => m.metric_id === item.metric_id,
-                    );
-                    if (m) void open(m);
-                  }}
-                >
-                  <strong>{item.question}</strong>
-                  <span>{item.description}</span>
-                  <span className="question-arrow" aria-hidden="true">
-                    +
-                  </span>
-                </button>
-              ))}
-            </section>
+            {!recipe && (
+              <section
+                className="curated-section"
+                aria-label="Start with an investigation"
+              >
+                <h2>Start with an investigation</h2>
+                <div className="questions curated">
+                  {startup.content.investigations.map((item) => (
+                    <button
+                      className="question"
+                      key={item.id}
+                      onClick={() => go(item.recipe, true)}
+                    >
+                      <strong>{item.question}</strong>
+                      <span>{item.description}</span>
+                      <span className="question-arrow" aria-hidden="true">
+                        ↗
+                      </span>
+                    </button>
+                  ))}
+                </div>
+              </section>
+            )}
+            {!recipe && (
+              <section aria-label="Start with a question" className="questions">
+                {startup.content.entry_points.map((item) => (
+                  <button
+                    key={item.metric_id}
+                    className="question"
+                    onClick={() => {
+                      const m = startup.catalog.find(
+                        (m) => m.metric_id === item.metric_id,
+                      );
+                      if (m) void open(m, true);
+                    }}
+                  >
+                    <strong>{item.question}</strong>
+                    <span>{item.description}</span>
+                    <span className="question-arrow" aria-hidden="true">
+                      +
+                    </span>
+                  </button>
+                ))}
+              </section>
+            )}
             <div
               className={
-                selection && !multi
-                  ? "workspace-grid has-selection"
-                  : "workspace-grid"
+                recipe ? "workspace-grid has-selection" : "workspace-grid"
               }
             >
               <DiscoveryPanel
@@ -338,7 +339,19 @@ export function Explorer({ provider }: { provider: EvidenceProvider }) {
                   matches,
                   domains,
                 }}
-                selectedId={selection?.metric_id}
+                selectedIds={selections.map((s) => s.metric_id)}
+                composing={!!recipe}
+                replacement={
+                  replacement === undefined
+                    ? undefined
+                    : (view?.details[replacement]?.measure?.label ??
+                      selections[replacement]?.metric_id)
+                }
+                onCancel={() => {
+                  ++openRequest.current;
+                  setReplacement(undefined);
+                }}
+                disabled={!!recipe && busy}
                 onOpen={(m) => void open(m)}
               />
               <section
@@ -346,9 +359,9 @@ export function Explorer({ provider }: { provider: EvidenceProvider }) {
                 tabIndex={-1}
                 className="detail"
                 aria-label="Investigation"
-                aria-busy={loading}
+                aria-busy={!!recipe && busy}
               >
-                {!selection && !parsed.error && (
+                {!recipe && !parsed.error && (
                   <div className="empty">
                     <h2>Choose a question or indicator</h2>
                     <p>
@@ -358,25 +371,39 @@ export function Explorer({ provider }: { provider: EvidenceProvider }) {
                     </p>
                   </div>
                 )}
-                {selection && !multi && loading && (
+                {recipe && busy && !error && (
                   <p role="status" className="loading">
-                    Loading investigation…
+                    Updating investigation…
                   </p>
                 )}
-                {detail && selection && !multi && !parsed.error && (
-                  <InvestigationPanel
-                    detail={detail}
-                    release={startup.release}
-                    copied={copied}
-                    loading={loading}
-                    anchorNotes={startup.content.anchor_notes}
-                    onFindAnother={() =>
-                      document.getElementById("search")?.focus()
-                    }
-                    onShare={() => void share()}
-                    onChange={change}
-                  />
+                {!recipe && copied && (
+                  <p role="status" className="notice">
+                    {copied}
+                  </p>
                 )}
+                {view &&
+                  recipe &&
+                  view.resolved.release_id === startup.release.release_id &&
+                  !parsed.error &&
+                  !error && (
+                    <InvestigationWorkspace
+                      view={view}
+                      recipe={view.resolved.recipe}
+                      release={startup.release}
+                      content={startup.content}
+                      notice={copied}
+                      loading={busy}
+                      onNotice={setCopied}
+                      onChange={edit}
+                      onAlignment={(alignment) => go({ ...recipe, alignment })}
+                      onReplace={focusSearch}
+                      onAdd={() => focusSearch()}
+                      onRemove={(i) => go(removeSelection(recipe, i), true)}
+                      onReset={() => go(null)}
+                      onShare={() => void share()}
+                      onOpen={(r) => go(r, true)}
+                    />
+                  )}
               </section>
             </div>
           </>

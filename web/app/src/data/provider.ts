@@ -84,6 +84,20 @@ export class StaticEvidenceProvider implements EvidenceProvider {
             throw new Error("Unsafe anchor");
         }
       }
+      const curated = new Set(pack.content.investigations.map((r) => r.id));
+      const allowed = new Set(
+        pack.selections.map((r) => selectionKey(r.selection)),
+      );
+      if (
+        curated.size !== pack.content.investigations.length ||
+        pack.content.investigations.some(
+          (r) =>
+            r.recipe.release_id !== release ||
+            r.recipe.selections.some((s) => !allowed.has(selectionKey(s))) ||
+            r.related.some((id) => id === r.id || !curated.has(id)),
+        )
+      )
+        throw new Error("Unsafe curated investigation");
       return pack;
     });
     this.packs.set(release, pending);

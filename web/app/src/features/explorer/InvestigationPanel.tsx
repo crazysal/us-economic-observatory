@@ -1,50 +1,42 @@
-import { lazy, Suspense } from "react";
-import type {
-  Measure,
-  Release,
-  Selection,
-  SelectionResult,
-  Source,
-} from "../../domain/contracts";
+import { lazy, Suspense, useState } from "react";
+import type { Release, Selection } from "../../domain/contracts";
 import { formatValue, periodLabel } from "../../components/evidence";
 import { PeriodSelector } from "../../components/PeriodSelector";
 import { EvidenceTable } from "../../components/EvidenceTable";
 import { SourcePanel } from "../../components/SourcePanel";
 import { reasons } from "../../domain/dispositions";
 const EvidenceChart = lazy(() => import("../../visualization/EvidenceChart"));
-export type Detail = {
-  measure?: Measure;
-  result: SelectionResult;
-  history: SelectionResult[];
-  sources: Source[];
-  options: { levels: Selection[]; changes: Selection[] };
-};
+import type { Detail } from "./loadInvestigation";
 export function InvestigationPanel({
   detail,
   release,
-  copied,
-  onShare,
-  onFindAnother,
   onChange,
   loading,
   anchorNotes,
+  onReplace,
+  onRemove,
+  compact,
+  index,
 }: {
   detail: Detail;
   release: Release;
-  copied: string;
-  onShare: () => void;
-  onFindAnother: () => void;
   onChange: (s: Selection) => void;
   loading: boolean;
   anchorNotes: Record<string, string>;
+  onReplace: () => void;
+  onRemove: () => void;
+  compact: boolean;
+  index: number;
 }) {
+  const [expanded, setExpanded] = useState(false);
+  const showEvidence = !compact || expanded;
   const current = detail.result.selection;
   const metric = detail.measure;
   return (
-    <article>
-      <button className="find-another" onClick={onFindAnother}>
-        Find another indicator
-      </button>
+    <article
+      className="indicator-card"
+      aria-label={`Indicator ${index + 1}: ${metric?.label ?? current.metric_id}`}
+    >
       <div className="detail-heading">
         <div>
           <span className="eyebrow">
@@ -56,15 +48,15 @@ export function InvestigationPanel({
               "This indicator is in the integrated research catalog. Numeric publication is governed separately."}
           </p>
         </div>
-        <button className="share" disabled={loading} onClick={onShare}>
-          Share link
-        </button>
+        <div className="indicator-actions">
+          <button className="share" disabled={loading} onClick={onReplace}>
+            Replace
+          </button>
+          <button className="share" disabled={loading} onClick={onRemove}>
+            Remove
+          </button>
+        </div>
       </div>
-      {copied && (
-        <p role="status" className="notice">
-          {copied}
-        </p>
-      )}
       {metric && (
         <PeriodSelector
           metric={metric}
@@ -72,6 +64,8 @@ export function InvestigationPanel({
           options={detail.options}
           onChange={onChange}
           anchorNotes={anchorNotes}
+          disabled={loading}
+          compact={compact}
         />
       )}
       {detail.result.disposition !== "allow" ? (
@@ -111,6 +105,19 @@ export function InvestigationPanel({
               </small>
             </div>
           </div>
+        </>
+      )}
+      {compact && detail.result.disposition === "allow" && (
+        <button
+          className="evidence-toggle"
+          aria-expanded={expanded}
+          onClick={() => setExpanded(!expanded)}
+        >
+          {expanded ? "Hide chart and evidence" : "Explore chart and evidence"}
+        </button>
+      )}
+      {showEvidence && detail.result.disposition === "allow" && (
+        <>
           <figure className="figure">
             <figcaption>
               <h3>
@@ -153,17 +160,21 @@ export function InvestigationPanel({
           />
         </>
       )}
-      {metric?.definition && (
-        <SourcePanel
-          definition={metric.definition}
-          sources={detail.sources}
-          result={detail.result}
-        />
+      {showEvidence &&
+        metric?.definition &&
+        detail.result.disposition === "allow" && (
+          <SourcePanel
+            definition={metric.definition}
+            sources={detail.sources}
+            result={detail.result}
+          />
+        )}
+      {!compact && (
+        <p className="interpretation">
+          Exploratory evidence, not an explanation of individual outcomes or
+          proof of causation.
+        </p>
       )}
-      <p className="interpretation">
-        Exploratory evidence, not an explanation of individual outcomes or proof
-        of causation.
-      </p>
     </article>
   );
 }
